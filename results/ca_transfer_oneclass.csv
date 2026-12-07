@@ -1,0 +1,241 @@
+train,features,target,seed,n,alarm_rate,roc_auc_vs_train_humans
+balabit,shape,sapimouse human,0,539,0.18552875695732837,0.8548564910829662
+balabit,shape,FP-Agent human,0,531,0.35969868173258,0.8381670503282321
+balabit,shape,"FP-Agent agent, has mouse",0,93,0.989247311827957,0.9993245949063697
+balabit,shape,"FP-Agent agent, all",0,7181,0.012811586130065451,0.018428750008031028
+balabit,shape+click,sapimouse human,0,539,0.04267161410018553,0.6844639518347134
+balabit,shape+click,FP-Agent human,0,531,0.2542372881355932,0.7136324951401125
+balabit,shape+click,"FP-Agent agent, has mouse",0,93,1.0,0.9998445970581028
+balabit,shape+click,"FP-Agent agent, all",0,7181,0.054449241052778166,0.7937127025729298
+balabit,all mouse,sapimouse human,0,539,0.6808905380333952,0.9417982160775776
+balabit,all mouse,FP-Agent human,0,531,0.9152542372881356,0.9832497443128585
+balabit,all mouse,"FP-Agent agent, has mouse",0,93,1.0,0.9996832170799788
+balabit,all mouse,"FP-Agent agent, all",0,7181,0.2687647959894165,0.8113409800227098
+balabit,shape,sapimouse human,1,539,0.21335807050092764,0.7934225511006079
+balabit,shape,FP-Agent human,1,531,0.3050847457627119,0.8130252853351569
+balabit,shape,"FP-Agent agent, has mouse",1,93,0.989247311827957,0.9992377056800223
+balabit,shape,"FP-Agent agent, all",1,7181,0.012811586130065451,0.019198918696351687
+balabit,shape+click,sapimouse human,1,539,0.09090909090909091,0.6127998802350388
+balabit,shape+click,FP-Agent human,1,531,0.24293785310734464,0.6526395198011474
+balabit,shape+click,"FP-Agent agent, has mouse",1,93,0.989247311827957,0.9990455827213288
+balabit,shape+click,"FP-Agent agent, all",1,7181,0.014204149839855174,0.298356413638777
+balabit,all mouse,sapimouse human,1,539,0.45269016697588127,0.9142653970154999
+balabit,all mouse,FP-Agent human,1,531,0.8888888888888888,0.9781186060773811
+balabit,all mouse,"FP-Agent agent, has mouse",1,93,0.989247311827957,0.9989774100585666
+balabit,all mouse,"FP-Agent agent, all",1,7181,0.23854616348697952,0.39136257342563047
+balabit,shape,sapimouse human,2,539,0.15769944341372913,0.7704681997760053
+balabit,shape,FP-Agent human,2,531,0.2448210922787194,0.7782847207391442
+balabit,shape,"FP-Agent agent, has mouse",2,93,0.989247311827957,0.999057754129254
+balabit,shape,"FP-Agent agent, all",2,7181,0.012811586130065451,0.014069280124319407
+balabit,shape+click,sapimouse human,2,539,0.03710575139146568,0.5187143898484105
+balabit,shape+click,FP-Agent human,2,531,0.20527306967984935,0.6215045204211725
+balabit,shape+click,"FP-Agent agent, has mouse",2,93,0.989247311827957,0.9983495301087586
+balabit,shape+click,"FP-Agent agent, all",2,7181,0.01462191895279209,0.34264436841971774
+balabit,all mouse,sapimouse human,2,539,0.44712430426716143,0.8984841046696715
+balabit,all mouse,FP-Agent human,2,531,0.8907721280602636,0.9730673069248409
+balabit,all mouse,"FP-Agent agent, has mouse",2,93,0.989247311827957,0.9980662405005604
+balabit,all mouse,"FP-Agent agent, all",2,7181,0.21139117114607994,0.4250705812860812
+balabit,shape,sapimouse human,3,539,0.17625231910946196,0.7903833198384009
+balabit,shape,FP-Agent human,3,531,0.2617702448210923,0.7913012902237667
+balabit,shape,"FP-Agent agent, has mouse",3,93,0.989247311827957,0.9991686065846359
+balabit,shape,"FP-Agent agent, all",3,7181,0.012811586130065451,0.01407071575700991
+balabit,shape+click,sapimouse human,3,539,0.04081632653061224,0.5193933868455223
+balabit,shape+click,FP-Agent human,3,531,0.21092278719397364,0.6237102616041401
+balabit,shape+click,"FP-Agent agent, has mouse",3,93,0.989247311827957,0.998552759610292
+balabit,shape+click,"FP-Agent agent, all",3,7181,0.017824815485308454,0.3837076905088568
+balabit,all mouse,sapimouse human,3,539,0.41187384044526903,0.9017526410751742
+balabit,all mouse,FP-Agent human,3,531,0.8832391713747646,0.9738784156630275
+balabit,all mouse,"FP-Agent agent, has mouse",3,93,0.989247311827957,0.998509650322088
+balabit,all mouse,"FP-Agent agent, all",3,7181,0.21584737501740706,0.472769876214964
+balabit,shape,sapimouse human,4,539,0.07421150278293136,0.8109285857630228
+balabit,shape,FP-Agent human,4,531,0.2523540489642185,0.7897451460515028
+balabit,shape,"FP-Agent agent, has mouse",4,93,0.989247311827957,0.9982672268508628
+balabit,shape,"FP-Agent agent, all",4,7181,0.012811586130065451,0.013654707116389983
+balabit,shape+click,sapimouse human,4,539,0.03525046382189239,0.6146544509836847
+balabit,shape+click,FP-Agent human,4,531,0.2071563088512241,0.6596173379950085
+balabit,shape+click,"FP-Agent agent, has mouse",4,93,0.989247311827957,0.9940262843488651
+balabit,shape+click,"FP-Agent agent, all",4,7181,0.013229355243002368,0.2580558888383713
+balabit,all mouse,sapimouse human,4,539,0.3692022263450835,0.9095523419080656
+balabit,all mouse,FP-Agent human,4,531,0.8662900188323918,0.9664619908567975
+balabit,all mouse,"FP-Agent agent, has mouse",4,93,0.989247311827957,0.9960280725074573
+balabit,all mouse,"FP-Agent agent, all",4,7181,0.2086060437265005,0.37376000091812883
+balabit,shape,sapimouse human,5,539,0.17439703153988867,0.7968755943048167
+balabit,shape,FP-Agent human,5,531,0.2693032015065913,0.8119763715686653
+balabit,shape,"FP-Agent agent, has mouse",5,93,0.989247311827957,0.9989590222156907
+balabit,shape,"FP-Agent agent, all",5,7181,0.012811586130065451,0.02249307604000556
+balabit,shape+click,sapimouse human,5,539,0.08163265306122448,0.6746506015949556
+balabit,shape+click,FP-Agent human,5,531,0.23540489642184556,0.6978484314204942
+balabit,shape+click,"FP-Agent agent, has mouse",5,93,0.989247311827957,0.9985487545006981
+balabit,shape+click,"FP-Agent agent, all",5,7181,0.014204149839855174,0.4049967025740858
+balabit,all mouse,sapimouse human,5,539,0.4675324675324675,0.9295265424455141
+balabit,all mouse,FP-Agent human,5,531,0.8851224105461394,0.9807718706699441
+balabit,all mouse,"FP-Agent agent, has mouse",5,93,0.989247311827957,0.9987998138486786
+balabit,all mouse,"FP-Agent agent, all",5,7181,0.2392424453418744,0.5093801378542909
+balabit,shape,sapimouse human,6,539,0.1391465677179963,0.7997192790689008
+balabit,shape,FP-Agent human,6,531,0.2937853107344633,0.7954066386759786
+balabit,shape,"FP-Agent agent, has mouse",6,93,0.989247311827957,0.9990903081826452
+balabit,shape,"FP-Agent agent, all",6,7181,0.012811586130065451,0.014741342097472177
+balabit,shape+click,sapimouse human,6,539,0.03525046382189239,0.5596170632254451
+balabit,shape+click,FP-Agent human,6,531,0.21092278719397364,0.6512545949087208
+balabit,shape+click,"FP-Agent agent, has mouse",6,93,0.989247311827957,0.9980955372744585
+balabit,shape+click,"FP-Agent agent, all",6,7181,0.014482662581813117,0.3246079568700219
+balabit,all mouse,sapimouse human,6,539,0.4007421150278293,0.9099141012018153
+balabit,all mouse,FP-Agent human,6,531,0.8907721280602636,0.973008815576669
+balabit,all mouse,"FP-Agent agent, has mouse",6,93,0.989247311827957,0.997198934548001
+balabit,all mouse,"FP-Agent agent, all",6,7181,0.20930232558139536,0.40547666574309377
+balabit,shape,sapimouse human,7,539,0.24304267161410018,0.8661343879416482
+balabit,shape,FP-Agent human,7,531,0.4086629001883239,0.8525100100875517
+balabit,shape,"FP-Agent agent, has mouse",7,93,1.0,0.9994004442609737
+balabit,shape,"FP-Agent agent, all",7,7181,0.012950842501044424,0.013394197108100919
+balabit,shape+click,sapimouse human,7,539,0.03710575139146568,0.654884290428819
+balabit,shape+click,FP-Agent human,7,531,0.19962335216572505,0.7006897750785831
+balabit,shape+click,"FP-Agent agent, has mouse",7,93,0.989247311827957,0.9970120500874762
+balabit,shape+click,"FP-Agent agent, all",7,7181,0.014900431694750034,0.46411774469852013
+balabit,all mouse,sapimouse human,7,539,0.35992578849721707,0.9168045978570921
+balabit,all mouse,FP-Agent human,7,531,0.8945386064030132,0.9689024537194835
+balabit,all mouse,"FP-Agent agent, has mouse",7,93,0.989247311827957,0.9978818973481944
+balabit,all mouse,"FP-Agent agent, all",7,7181,0.2099986074362902,0.4841618790394213
+balabit,shape,sapimouse human,8,539,0.2077922077922078,0.7475814229060983
+balabit,shape,FP-Agent human,8,531,0.2222222222222222,0.7046255690323486
+balabit,shape,"FP-Agent agent, has mouse",8,93,0.989247311827957,0.997927997927998
+balabit,shape,"FP-Agent agent, all",8,7181,0.012811586130065451,0.013690946290862784
+balabit,shape+click,sapimouse human,8,539,0.10018552875695733,0.6472315563224653
+balabit,shape+click,FP-Agent human,8,531,0.23163841807909605,0.636245110821382
+balabit,shape+click,"FP-Agent agent, has mouse",8,93,0.989247311827957,0.9981869981869982
+balabit,shape+click,"FP-Agent agent, all",8,7181,0.013229355243002368,0.18137487696045002
+balabit,all mouse,sapimouse human,8,539,0.5454545454545454,0.909869351427793
+balabit,all mouse,FP-Agent human,8,531,0.8832391713747646,0.9718874973112261
+balabit,all mouse,"FP-Agent agent, has mouse",8,93,0.989247311827957,0.9972345456216424
+balabit,all mouse,"FP-Agent agent, all",8,7181,0.2086060437265005,0.3291229651068114
+balabit,shape,sapimouse human,9,539,0.07606679035250463,0.777621666589638
+balabit,shape,FP-Agent human,9,531,0.20527306967984935,0.7733907017579132
+balabit,shape,"FP-Agent agent, has mouse",9,93,0.989247311827957,0.9990739677802013
+balabit,shape,"FP-Agent agent, all",9,7181,0.012811586130065451,0.014343901785108066
+balabit,shape+click,sapimouse human,9,539,0.027829313543599257,0.6227058147749557
+balabit,shape+click,FP-Agent human,9,531,0.19397363465160075,0.6632205400406137
+balabit,shape+click,"FP-Agent agent, has mouse",9,93,0.989247311827957,0.9980714039719895
+balabit,shape+click,"FP-Agent agent, all",9,7181,0.013647124355939285,0.36663546200655045
+balabit,all mouse,sapimouse human,9,539,0.4025974025974026,0.9178074594444701
+balabit,all mouse,FP-Agent human,9,531,0.8757062146892656,0.9747324258935333
+balabit,all mouse,"FP-Agent agent, has mouse",9,93,0.989247311827957,0.9977117055064478
+balabit,all mouse,"FP-Agent agent, all",9,7181,0.20888455646845844,0.44396447525374644
+sapimouse,shape,balabit human,0,6065,0.86760098928277,0.968407839800016
+sapimouse,shape,FP-Agent human,0,531,0.3785310734463277,0.8514792539942895
+sapimouse,shape,"FP-Agent agent, has mouse",0,93,1.0,1.0
+sapimouse,shape,"FP-Agent agent, all",0,7181,0.012950842501044424,0.012950842501044424
+sapimouse,shape+click,balabit human,0,6065,0.8148392415498763,0.9490466186208547
+sapimouse,shape+click,FP-Agent human,0,531,0.3766478342749529,0.8617337950306787
+sapimouse,shape+click,"FP-Agent agent, has mouse",0,93,1.0,0.9999306278182448
+sapimouse,shape+click,"FP-Agent agent, all",0,7181,0.7145244394931068,0.860920619376401
+sapimouse,all mouse,balabit human,0,6065,0.8695795548227535,0.9687982341834429
+sapimouse,all mouse,FP-Agent human,0,531,0.4519774011299435,0.8831298220035234
+sapimouse,all mouse,"FP-Agent agent, has mouse",0,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",0,7181,0.7278930511070881,0.8900782081747983
+sapimouse,shape,balabit human,1,6065,0.8948062654575433,0.9756806503963871
+sapimouse,shape,FP-Agent human,1,531,0.4463276836158192,0.8779329377346645
+sapimouse,shape,"FP-Agent agent, has mouse",1,93,1.0,0.9999323730303645
+sapimouse,shape,"FP-Agent agent, all",1,7181,0.012950842501044424,0.012949966674811852
+sapimouse,shape+click,balabit human,1,6065,0.9027205276174773,0.9675320298444006
+sapimouse,shape+click,FP-Agent human,1,531,0.6271186440677966,0.9015622594132348
+sapimouse,shape+click,"FP-Agent agent, has mouse",1,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",1,7181,0.7177273360256232,0.9392982354728893
+sapimouse,all mouse,balabit human,1,6065,0.9061830173124484,0.9766170469805617
+sapimouse,all mouse,FP-Agent human,1,531,0.6741996233521658,0.9168413696715585
+sapimouse,all mouse,"FP-Agent agent, has mouse",1,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",1,7181,0.7271967692521933,0.9456295833081533
+sapimouse,shape,balabit human,2,6065,0.8773289365210223,0.9682062466736934
+sapimouse,shape,FP-Agent human,2,531,0.4105461393596987,0.8700684164104031
+sapimouse,shape,"FP-Agent agent, has mouse",2,93,1.0,0.999795835034708
+sapimouse,shape,"FP-Agent agent, all",2,7181,0.012950842501044424,0.012948198392734696
+sapimouse,shape+click,balabit human,2,6065,0.8136850783182193,0.9545524747722458
+sapimouse,shape+click,FP-Agent human,2,531,0.4143126177024482,0.8834179599036927
+sapimouse,shape+click,"FP-Agent agent, has mouse",2,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",2,7181,0.7120178248154853,0.8749892032244019
+sapimouse,all mouse,balabit human,2,6065,0.8504534212695796,0.9726016675884666
+sapimouse,all mouse,FP-Agent human,2,531,0.455743879472693,0.9039428830246252
+sapimouse,all mouse,"FP-Agent agent, has mouse",2,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",2,7181,0.7255256928004457,0.911438236273993
+sapimouse,shape,balabit human,3,6065,0.8184666117065128,0.9520882266017514
+sapimouse,shape,FP-Agent human,3,531,0.35969868173258,0.8100534176645465
+sapimouse,shape,"FP-Agent agent, has mouse",3,93,1.0,0.9996618651518225
+sapimouse,shape,"FP-Agent agent, all",3,7181,0.012950842501044424,0.012946463369881563
+sapimouse,shape+click,balabit human,3,6065,0.8179719703215169,0.9599464916237614
+sapimouse,shape+click,FP-Agent human,3,531,0.35969868173258,0.8672612490968744
+sapimouse,shape+click,"FP-Agent agent, has mouse",3,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",3,7181,0.7042194680406628,0.8955331986312587
+sapimouse,all mouse,balabit human,3,6065,0.8530915086562242,0.9780667506623736
+sapimouse,all mouse,FP-Agent human,3,531,0.3973634651600753,0.8920157765696621
+sapimouse,all mouse,"FP-Agent agent, has mouse",3,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",3,7181,0.7058905444924105,0.9283644207854586
+sapimouse,shape,balabit human,4,6065,0.7655399835119538,0.9562524132029595
+sapimouse,shape,FP-Agent human,4,531,0.2504708097928437,0.8344775799184726
+sapimouse,shape,"FP-Agent agent, has mouse",4,93,1.0,0.9996597250578467
+sapimouse,shape,"FP-Agent agent, all",4,7181,0.012950842501044424,0.012946435653861546
+sapimouse,shape+click,balabit human,4,6065,0.8103874690849134,0.957111252569735
+sapimouse,shape+click,FP-Agent human,4,531,0.3258003766478343,0.8732270137547974
+sapimouse,shape+click,"FP-Agent agent, has mouse",4,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",4,7181,0.577913939562735,0.8563279681437832
+sapimouse,all mouse,balabit human,4,6065,0.8364385820280297,0.9682542498460768
+sapimouse,all mouse,FP-Agent human,4,531,0.3239171374764595,0.8854084721924242
+sapimouse,all mouse,"FP-Agent agent, has mouse",4,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",4,7181,0.58264865617602,0.8910433475116295
+sapimouse,shape,balabit human,5,6065,0.8122011541632317,0.9542725015488034
+sapimouse,shape,FP-Agent human,5,531,0.32015065913371,0.8347206900010029
+sapimouse,shape,"FP-Agent agent, has mouse",5,93,1.0,1.0
+sapimouse,shape,"FP-Agent agent, all",5,7181,0.012950842501044424,0.018791370060209873
+sapimouse,shape+click,balabit human,5,6065,0.8466611706512778,0.9570344931877052
+sapimouse,shape+click,FP-Agent human,5,531,0.4274952919020716,0.8452623719898817
+sapimouse,shape+click,"FP-Agent agent, has mouse",5,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",5,7181,0.6911293691686394,0.8383999854975613
+sapimouse,all mouse,balabit human,5,6065,0.8415498763396537,0.9684434406357165
+sapimouse,all mouse,FP-Agent human,5,531,0.3540489642184557,0.8647633693266028
+sapimouse,all mouse,"FP-Agent agent, has mouse",5,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",5,7181,0.6202478763403426,0.8963965560004252
+sapimouse,shape,balabit human,6,6065,0.7469084913437758,0.9505631665450192
+sapimouse,shape,FP-Agent human,6,531,0.2711864406779661,0.840836302133938
+sapimouse,shape,"FP-Agent agent, has mouse",6,93,1.0,0.9997945346209164
+sapimouse,shape,"FP-Agent agent, all",6,7181,0.012950842501044424,0.012948181551280495
+sapimouse,shape+click,balabit human,6,6065,0.7967023907666941,0.9471825919838691
+sapimouse,shape+click,FP-Agent human,6,531,0.3540489642184557,0.8417839192966042
+sapimouse,shape+click,"FP-Agent agent, has mouse",6,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",6,7181,0.7170310541707283,0.9304747045680525
+sapimouse,all mouse,balabit human,6,6065,0.8247320692497939,0.9601272835156295
+sapimouse,all mouse,FP-Agent human,6,531,0.4331450094161959,0.8843307303849245
+sapimouse,all mouse,"FP-Agent agent, has mouse",6,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",6,7181,0.7333240495752681,0.933473594952001
+sapimouse,shape,balabit human,7,6065,0.689530090684254,0.9489082695747337
+sapimouse,shape,FP-Agent human,7,531,0.2749529190207156,0.8365987158731734
+sapimouse,shape,"FP-Agent agent, has mouse",7,93,1.0,0.9994969502609571
+sapimouse,shape,"FP-Agent agent, all",7,7181,0.012950842501044424,0.012944327583103887
+sapimouse,shape+click,balabit human,7,6065,0.7795548227535037,0.9488590947002019
+sapimouse,shape+click,FP-Agent human,7,531,0.3672316384180791,0.8615654012621008
+sapimouse,shape+click,"FP-Agent agent, has mouse",7,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",7,7181,0.7040802116696839,0.8989267487057708
+sapimouse,all mouse,balabit human,7,6065,0.8435284418796373,0.970216417658601
+sapimouse,all mouse,FP-Agent human,7,531,0.4067796610169492,0.88016651798989
+sapimouse,all mouse,"FP-Agent agent, has mouse",7,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",7,7181,0.723854616348698,0.9244456822788532
+sapimouse,shape,balabit human,8,6065,0.8403957131079967,0.9596779127585331
+sapimouse,shape,FP-Agent human,8,531,0.3502824858757062,0.8209383031896623
+sapimouse,shape,"FP-Agent agent, has mouse",8,93,1.0,1.0
+sapimouse,shape,"FP-Agent agent, all",8,7181,0.012950842501044424,0.012950842501044424
+sapimouse,shape+click,balabit human,8,6065,0.8339653751030502,0.9624352533092753
+sapimouse,shape+click,FP-Agent human,8,531,0.423728813559322,0.877411789787869
+sapimouse,shape+click,"FP-Agent agent, has mouse",8,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",8,7181,0.5965742932739173,0.8966901650844866
+sapimouse,all mouse,balabit human,8,6065,0.8760098928276999,0.9793028356328455
+sapimouse,all mouse,FP-Agent human,8,531,0.4406779661016949,0.8930936052778073
+sapimouse,all mouse,"FP-Agent agent, has mouse",8,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",8,7181,0.6358445898899875,0.9351722180912417
+sapimouse,shape,balabit human,9,6065,0.8466611706512778,0.9589543511186946
+sapimouse,shape,FP-Agent human,9,531,0.3709981167608286,0.8534686637761135
+sapimouse,shape,"FP-Agent agent, has mouse",9,93,1.0,1.0
+sapimouse,shape,"FP-Agent agent, all",9,7181,0.012950842501044424,0.012950842501044424
+sapimouse,shape+click,balabit human,9,6065,0.8695795548227535,0.9652830767461033
+sapimouse,shape+click,FP-Agent human,9,531,0.5423728813559322,0.8906516883458153
+sapimouse,shape+click,"FP-Agent agent, has mouse",9,93,1.0,1.0
+sapimouse,shape+click,"FP-Agent agent, all",9,7181,0.7106252611056956,0.9428020648805149
+sapimouse,all mouse,balabit human,9,6065,0.8903544929925804,0.982868728311509
+sapimouse,all mouse,FP-Agent human,9,531,0.5329566854990584,0.918133841369947
+sapimouse,all mouse,"FP-Agent agent, has mouse",9,93,1.0,1.0
+sapimouse,all mouse,"FP-Agent agent, all",9,7181,0.7259434619133825,0.9604009935780145

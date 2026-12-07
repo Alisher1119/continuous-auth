@@ -1,0 +1,118 @@
+experiment,setting,metric,mean,ci_low,ci_high,n_seeds
+3 unseen users,balabit | shape,eer,0.33512445061348595,0.29706288143865084,0.3749158203095568,10
+3 unseen users,balabit | shape+click,eer,0.29755407873834544,0.26255698597072585,0.33247258180074796,10
+3 unseen users,balabit | all mouse,eer,0.2966840350870591,0.2580572133604256,0.3364876090366947,10
+3 unseen users,sapimouse | shape,eer,0.19080924899010848,0.17882612213798685,0.20424387030189484,10
+3 unseen users,sapimouse | shape+click,eer,0.14498114806758958,0.1362443801175232,0.155285879301117,10
+3 unseen users,sapimouse | all mouse,eer,0.11405551462097663,0.10752075682321913,0.1211529160884833,10
+3 unseen users,balabit | shape,roc_auc,0.7497132124697924,0.6962422881425621,0.7966790851361063,10
+3 unseen users,balabit | shape+click,roc_auc,0.7753080891236347,0.7348169661265305,0.8136245354821543,10
+3 unseen users,balabit | all mouse,roc_auc,0.7761478093435769,0.7260656606116334,0.8226622459625879,10
+3 unseen users,sapimouse | shape,roc_auc,0.8847958201852709,0.8753738376919984,0.8926255698480835,10
+3 unseen users,sapimouse | shape+click,roc_auc,0.9329426918313123,0.9265949835348318,0.9377210884636102,10
+3 unseen users,sapimouse | all mouse,roc_auc,0.9557785575855631,0.9508838836998635,0.9604695247102465,10
+4 cross-dataset,balabit | sapimouse | shape,eer,0.26996265636497424,0.26420224659676234,0.27574834437086093,10
+4 cross-dataset,balabit | sapimouse | shape+click,eer,0.21226582045621778,0.2053829102281089,0.2194684119757174,10
+4 cross-dataset,balabit | sapimouse | all mouse,eer,0.16563088668138337,0.15931736571008095,0.17244004782928626,10
+4 cross-dataset,sapimouse | balabit | shape,eer,0.3225474299240278,0.3110629084374824,0.33442084655952037,10
+4 cross-dataset,sapimouse | balabit | shape+click,eer,0.31064073063178055,0.29706021738917326,0.32340772316733923,10
+4 cross-dataset,sapimouse | balabit | all mouse,eer,0.3048845123382246,0.2904564390374941,0.3198420389719823,10
+4 cross-dataset,balabit | sapimouse | shape,roc_auc,0.8009356144223695,0.7960515084621045,0.80578940397351,10
+4 cross-dataset,balabit | sapimouse | shape+click,roc_auc,0.8583622148638705,0.8508495814937455,0.8648200928991906,10
+4 cross-dataset,balabit | sapimouse | all mouse,roc_auc,0.9113495217071377,0.9079222498160413,0.9143359087564387,10
+4 cross-dataset,sapimouse | balabit | shape,roc_auc,0.7397618644569445,0.7264321527293239,0.7524093487338281,10
+4 cross-dataset,sapimouse | balabit | shape+click,roc_auc,0.7529707226732825,0.7398734173854243,0.7660347919823782,10
+4 cross-dataset,sapimouse | balabit | all mouse,roc_auc,0.7652358984408856,0.7519824671854346,0.7771538031795755,10
+5 block length,balabit | 15,eer,0.3132230416821199,0.27804545999282587,0.3479941067222365,10
+5 block length,sapimouse | 15,eer,0.16239835788472562,0.1517439277608581,0.1723509129227135,10
+5 block length,balabit | 30,eer,0.30266308943168674,0.27096096139022613,0.33693493065988983,10
+5 block length,sapimouse | 30,eer,0.1387711497439626,0.1253254325873528,0.1525532620842266,10
+5 block length,balabit | 60,eer,0.2966840350870591,0.2580572133604256,0.3364876090366947,10
+5 block length,sapimouse | 60,eer,0.11405551462097663,0.10752075682321913,0.1211529160884833,10
+5 block length,balabit | 120,eer,0.28195160348923426,0.24194366437399756,0.32182660398338453,10
+5 block length,sapimouse | 120,eer,0.10004826958105646,0.08645397313296908,0.11471265938069217,10
+6 Balabit test sessions,shape+click,roc_auc,0.8902469774872724,0.8817501530173791,0.8990232464364333,5
+6 Balabit test sessions,all mouse,roc_auc,0.879977260215959,0.8708571258002609,0.8899175119564614,5
+6 Balabit test sessions,shape+click,eer,0.173883817279097,0.16052461106307092,0.18646677629715797,5
+6 Balabit test sessions,all mouse,eer,0.18080306334729346,0.17303919094676828,0.1885669357478186,5
+7 agents as impostors,balabit | other human | CA,caught_at_5frr,0.4126666666666666,0.306,0.5193333333333333,10
+7 agents as impostors,balabit | other human | human model,caught_at_5frr,0.054666666666666676,0.04066666666666667,0.06933333333333333,10
+7 agents as impostors,balabit | other human | fusion,caught_at_5frr,0.15866666666666668,0.11400000000000002,0.2053333333333333,10
+7 agents as impostors,balabit | FP-Agent human | CA,caught_at_5frr,0.6933333333333334,0.558,0.8073333333333335,10
+7 agents as impostors,balabit | FP-Agent human | human model,caught_at_5frr,0.17266666666666666,0.14266666666666666,0.196,10
+7 agents as impostors,balabit | FP-Agent human | fusion,caught_at_5frr,0.33066666666666666,0.26733333333333337,0.39333333333333337,10
+7 agents as impostors,"balabit | agent, has mouse | CA",caught_at_5frr,0.9800000000000001,0.9479999999999998,0.9986666666666666,10
+7 agents as impostors,"balabit | agent, has mouse | human model",caught_at_5frr,0.9906666666666666,0.9873333333333333,0.994,10
+7 agents as impostors,"balabit | agent, has mouse | fusion",caught_at_5frr,0.9986666666666666,0.9966666666666667,1.0,10
+7 agents as impostors,"balabit | agent, all | CA",caught_at_5frr,0.9166666666666667,0.75,1.0,10
+7 agents as impostors,"balabit | agent, all | human model",caught_at_5frr,0.018666666666666665,0.011333333333333334,0.02733333333333333,10
+7 agents as impostors,"balabit | agent, all | fusion",caught_at_5frr,0.20066666666666663,0.06598333333333334,0.3706833333333332,10
+7 agents as impostors,balabit | agent: Comet | CA,caught_at_5frr,0.9846666666666668,0.9566666666666667,1.0,10
+7 agents as impostors,balabit | agent: Comet | human model,caught_at_5frr,0.9993333333333332,0.998,1.0,10
+7 agents as impostors,balabit | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,sapimouse | other human | CA,caught_at_5frr,0.7975555555555556,0.7571666666666668,0.836111111111111,10
+7 agents as impostors,sapimouse | other human | human model,caught_at_5frr,0.043388888888888894,0.03788888888888889,0.049444444444444444,10
+7 agents as impostors,sapimouse | other human | fusion,caught_at_5frr,0.183,0.16194444444444445,0.20366805555555553,10
+7 agents as impostors,sapimouse | FP-Agent human | CA,caught_at_5frr,0.9211666666666666,0.8906097222222221,0.9477236111111113,10
+7 agents as impostors,sapimouse | FP-Agent human | human model,caught_at_5frr,0.38216666666666665,0.32333055555555557,0.4425,10
+7 agents as impostors,sapimouse | FP-Agent human | fusion,caught_at_5frr,0.7691111111111112,0.7203888888888889,0.8065,10
+7 agents as impostors,"sapimouse | agent, has mouse | CA",caught_at_5frr,0.9999444444444444,0.9998333333333334,1.0,10
+7 agents as impostors,"sapimouse | agent, has mouse | human model",caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,"sapimouse | agent, has mouse | fusion",caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,"sapimouse | agent, all | CA",caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,"sapimouse | agent, all | human model",caught_at_5frr,0.5559444444444446,0.37977638888888887,0.6954458333333333,10
+7 agents as impostors,"sapimouse | agent, all | fusion",caught_at_5frr,0.8598333333333332,0.8370000000000001,0.8918888888888888,10
+7 agents as impostors,sapimouse | agent: Comet | CA,caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,sapimouse | agent: Comet | human model,caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,sapimouse | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+8a humans-only model,balabit | shape | sapimouse human,alarm_rate,0.16474953617810764,0.13116419294990722,0.1957374768089053,10
+8a humans-only model,balabit | shape | FP-Agent human,alarm_rate,0.28229755178907723,0.2489642184557439,0.3205273069679849,10
+8a humans-only model,"balabit | shape | FP-Agent agent, has mouse",alarm_rate,0.9903225806451612,0.9892473118279568,0.99247311827957,10
+8a humans-only model,"balabit | shape | FP-Agent agent, all",alarm_rate,0.012825511767163348,0.01281158613006545,0.012853363041359141,10
+8a humans-only model,balabit | shape+click | sapimouse human,alarm_rate,0.05287569573283859,0.038033395176252316,0.07012987012987013,10
+8a humans-only model,balabit | shape+click | FP-Agent human,alarm_rate,0.21920903954802257,0.207909604519774,0.23182674199623352,10
+8a humans-only model,"balabit | shape+click | FP-Agent agent, has mouse",alarm_rate,0.9903225806451612,0.9892473118279568,0.99247311827957,10
+8a humans-only model,"balabit | shape+click | FP-Agent agent, all",alarm_rate,0.018479320428909624,0.013925637097897231,0.02677900013925637,10
+8a humans-only model,balabit | all mouse | sapimouse human,alarm_rate,0.4538033395176253,0.4050092764378478,0.5168831168831168,10
+8a humans-only model,balabit | all mouse | FP-Agent human,alarm_rate,0.8873822975517891,0.880409604519774,0.8954802259887005,10
+8a humans-only model,"balabit | all mouse | FP-Agent agent, has mouse",alarm_rate,0.9903225806451612,0.9892473118279568,0.99247311827957,10
+8a humans-only model,"balabit | all mouse | FP-Agent agent, all",alarm_rate,0.22191895279209026,0.21119621222670934,0.23588671494220861,10
+8a humans-only model,sapimouse | shape | balabit human,alarm_rate,0.8159439406430338,0.7769987633965375,0.8516075845012366,10
+8a humans-only model,sapimouse | shape | FP-Agent human,alarm_rate,0.3433145009416196,0.30583804143126175,0.3802306967984933,10
+8a humans-only model,"sapimouse | shape | FP-Agent agent, has mouse",alarm_rate,1.0,1.0,1.0,10
+8a humans-only model,"sapimouse | shape | FP-Agent agent, all",alarm_rate,0.012950842501044424,0.012950842501044424,0.012950842501044424,10
+8a humans-only model,sapimouse | shape+click | balabit human,alarm_rate,0.8286067600989282,0.8088870568837594,0.8508009068425392,10
+8a humans-only model,sapimouse | shape+click | FP-Agent human,alarm_rate,0.42184557438794734,0.3721280602636535,0.4821092278719397,10
+8a humans-only model,"sapimouse | shape+click | FP-Agent agent, has mouse",alarm_rate,1.0,1.0,1.0,10
+8a humans-only model,"sapimouse | shape+click | FP-Agent agent, all",alarm_rate,0.6845843197326278,0.6493385322378499,0.7109316251218493,10
+8a humans-only model,sapimouse | all mouse | balabit human,alarm_rate,0.8591920857378401,0.8446986809563065,0.8750869744435286,10
+8a humans-only model,sapimouse | all mouse | FP-Agent human,alarm_rate,0.44708097928436913,0.39510357815442565,0.5111111111111111,10
+8a humans-only model,"sapimouse | all mouse | FP-Agent agent, has mouse",alarm_rate,1.0,1.0,1.0,10
+8a humans-only model,"sapimouse | all mouse | FP-Agent agent, all",alarm_rate,0.6908369307895835,0.6559660910736665,0.7215715081464977,10
+8b FP-Agent detector,shape | FP-Agent held-out agents (in-domain),alarm_rate,0.999860788863109,0.9997215777262181,1.0,10
+8b FP-Agent detector,shape | FP-Agent held-out humans (in-domain),alarm_rate,0.0443223363190901,0.04141790966280295,0.046936113870268414,10
+8b FP-Agent detector,shape | balabit human,alarm_rate,0.140560593569662,0.021581203627370156,0.2648153338829349,10
+8b FP-Agent detector,shape | sapimouse human,alarm_rate,0.0693877551020408,0.05658627087198516,0.08200371057513915,10
+8b FP-Agent detector,shape | DELBOT human,alarm_rate,0.2573033707865169,0.05617977528089888,0.49213483146067416,10
+8b FP-Agent detector,shape | DELBOT bot:gan,alarm_rate,0.2336842105263158,0.08421052631578946,0.41684210526315785,10
+8b FP-Agent detector,shape | DELBOT bot:naturalmousemotion,alarm_rate,0.12105263157894737,0.02631578947368421,0.2631578947368421,10
+8b FP-Agent detector,shape | DELBOT bot:pyhm,alarm_rate,0.38,0.13999999999999999,0.6599999999999999,10
+8b FP-Agent detector,shape | DELBOT bot:pynput,alarm_rate,0.3524999999999999,0.19,0.5475,10
+8b FP-Agent detector,shape+click | FP-Agent held-out agents (in-domain),alarm_rate,1.0,1.0,1.0,10
+8b FP-Agent detector,shape+click | FP-Agent held-out humans (in-domain),alarm_rate,0.04811308391712622,0.0447497676053637,0.051506907711587085,10
+8b FP-Agent detector,shape+click | balabit human,alarm_rate,0.024962901896125305,0.01169002473206925,0.040032976092333056,10
+8b FP-Agent detector,shape+click | sapimouse human,alarm_rate,0.0450834879406308,0.02782931354359926,0.061595547309833035,10
+8b FP-Agent detector,shape+click | DELBOT human,alarm_rate,0.01348314606741573,0.006741573033707865,0.020224719101123594,10
+8b FP-Agent detector,shape+click | DELBOT bot:gan,alarm_rate,0.014736842105263156,0.010526315789473684,0.018947368421052633,10
+8b FP-Agent detector,shape+click | DELBOT bot:naturalmousemotion,alarm_rate,0.0,0.0,0.0,10
+8b FP-Agent detector,shape+click | DELBOT bot:pyhm,alarm_rate,0.02,0.0,0.06000000000000001,10
+8b FP-Agent detector,shape+click | DELBOT bot:pynput,alarm_rate,0.015,0.0,0.045,10
+8b FP-Agent detector,all mouse | FP-Agent held-out agents (in-domain),alarm_rate,1.0,1.0,1.0,10
+8b FP-Agent detector,all mouse | FP-Agent held-out humans (in-domain),alarm_rate,0.051846646582775345,0.04983609964197233,0.053473919307026635,10
+8b FP-Agent detector,all mouse | balabit human,alarm_rate,0.054921681780708984,0.03347032151690025,0.07700041220115417,10
+8b FP-Agent detector,all mouse | sapimouse human,alarm_rate,0.06103896103896104,0.04471243042671614,0.07810760667903524,10
+8b FP-Agent detector,all mouse | DELBOT human,alarm_rate,0.05730337078651686,0.015730337078651686,0.13370786516853933,10
+8b FP-Agent detector,all mouse | DELBOT bot:gan,alarm_rate,0.015263157894736843,0.011052631578947368,0.018947368421052636,10
+8b FP-Agent detector,all mouse | DELBOT bot:naturalmousemotion,alarm_rate,0.0,0.0,0.0,10
+8b FP-Agent detector,all mouse | DELBOT bot:pyhm,alarm_rate,0.1,0.0,0.3,10
+8b FP-Agent detector,all mouse | DELBOT bot:pynput,alarm_rate,0.0025,0.0,0.0075000000000000015,10

@@ -1,0 +1,13 @@
+claim,baseline,proposed,pairs,n_pairs,mean_baseline,mean_proposed,mean_diff,frac_pairs_improved,p_wilcoxon,p_holm,significant_0.05
+"hardened > naive, mouse faked",naive,hardened,held_out_agent x seed,70,0.11729585518510018,0.9970100436706257,0.8797141884855256,1.0,3.5590592899035074e-13,3.906852081059474e-12,True
+"hardened > naive, mouse+scroll+keys faked",naive,hardened,held_out_agent x seed,70,0.07377194312775968,0.9472275396092917,0.8734555964815319,1.0,3.5541406619720776e-13,3.906852081059474e-12,True
+"hardened = naive, everything faked (expected: no difference)",naive,hardened,held_out_agent x seed,70,0.05421135348982586,0.05225618554308433,-0.0019551679467415227,0.45714285714285713,0.3089473885437196,0.3089473885437196,False
+removing pacing breaks robustness,all features,without pacing,held_out_agent x seed,70,0.9478901699448644,0.05316118292734999,-0.8947289870175144,0.0,3.551683710054067e-13,3.906852081059474e-12,True
+removing mouse does not (expected: no difference),all features,without mouse,held_out_agent x seed,70,0.9478901699448644,0.9519743587094106,0.00408418876454625,0.38571428571428573,0.09581477816402935,0.1916295563280587,False
+"pacing-aware training helps, mouse+keys+pacing faked",hardened,hardened + pacing,held_out_agent x seed,70,0.05971275375751363,0.7076746588807347,0.647961905123221,0.8571428571428571,3.665919206096075e-12,2.5661434442672525e-11,True
+"pacing-aware training helps, pacing faked",hardened,hardened + pacing,held_out_agent x seed,70,0.8004032409544747,0.9998993963782697,0.19949615542379492,1.0,3.558239080936819e-13,3.906852081059474e-12,True
+"FP+Motor > FP-Agent, which agent on unseen task",FP-Agent,FP+Motor,task x seed,30,0.7598531804318485,0.9146213425992135,0.15476816216736508,0.8333333333333334,6.910413503646851e-07,4.14624810218811e-06,True
+"fusion > verifier, agent with victim's mouse",CA,fusion,seed,10,0.059807692307692305,0.9986538461538462,0.938846153846154,1.0,0.001953125,0.009765625,True
+"fusion vs verifier, other human (cost of fusion)",CA,fusion,seed,10,0.7615384615384615,0.7059615384615385,-0.05557692307692306,0.0,0.001953125,0.009765625,True
+"hardened > naive, takeover with victim's mouse, first window",naive,hardened,seed,10,0.17481577596863257,0.9510604876838654,0.7762447117152329,1.0,0.001953125,0.009765625,True
+ClawBench: all timing vs pacing only,pacing,all timing,held_out_model x seed,120,0.9628332910181421,0.9932379186880679,0.030404627669925754,0.9916666666666667,2.1805873173075642e-21,2.616704780769077e-20,True

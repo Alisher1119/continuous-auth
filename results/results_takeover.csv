@@ -1,0 +1,477 @@
+model,takeover,agent,windows_after_switch,detect_window
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Atlas Agent,1,1.0
+hardened,agent,Atlas Agent,1,1.0
+naive,agent + victim's mouse,Atlas Agent,1,
+hardened,agent + victim's mouse,Atlas Agent,1,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Skyvern,3,1.0
+hardened,agent,Skyvern,3,1.0
+naive,agent + victim's mouse,Skyvern,3,
+hardened,agent + victim's mouse,Skyvern,3,1.0
+naive,agent,Skyvern,3,1.0
+hardened,agent,Skyvern,3,1.0
+naive,agent + victim's mouse,Skyvern,3,
+hardened,agent + victim's mouse,Skyvern,3,1.0
+naive,agent,Claude,3,1.0
+hardened,agent,Claude,3,1.0
+naive,agent + victim's mouse,Claude,3,1.0
+hardened,agent + victim's mouse,Claude,3,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Browser Use,1,1.0
+hardened,agent,Browser Use,1,1.0
+naive,agent + victim's mouse,Browser Use,1,
+hardened,agent + victim's mouse,Browser Use,1,
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Comet,3,1.0
+hardened,agent,Comet,3,1.0
+naive,agent + victim's mouse,Comet,3,2.0
+hardened,agent + victim's mouse,Comet,3,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,1.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Atlas Agent,2,1.0
+hardened,agent,Atlas Agent,2,1.0
+naive,agent + victim's mouse,Atlas Agent,2,
+hardened,agent + victim's mouse,Atlas Agent,2,1.0
+naive,agent,Skyvern,3,1.0
+hardened,agent,Skyvern,3,1.0
+naive,agent + victim's mouse,Skyvern,3,
+hardened,agent + victim's mouse,Skyvern,3,1.0
+naive,agent,Atlas Agent,2,1.0
+hardened,agent,Atlas Agent,2,1.0
+naive,agent + victim's mouse,Atlas Agent,2,
+hardened,agent + victim's mouse,Atlas Agent,2,1.0
+naive,agent,Manus,3,1.0
+hardened,agent,Manus,3,1.0
+naive,agent + victim's mouse,Manus,3,
+hardened,agent + victim's mouse,Manus,3,1.0
+naive,agent,Claude,1,1.0
+hardened,agent,Claude,1,1.0
+naive,agent + victim's mouse,Claude,1,
+hardened,agent + victim's mouse,Claude,1,1.0
+naive,agent,Manus,1,1.0
+hardened,agent,Manus,1,1.0
+naive,agent + victim's mouse,Manus,1,
+hardened,agent + victim's mouse,Manus,1,1.0
+naive,agent,Comet,1,1.0
+hardened,agent,Comet,1,1.0
+naive,agent + victim's mouse,Comet,1,
+hardened,agent + victim's mouse,Comet,1,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Claude,4,1.0
+hardened,agent,Claude,4,1.0
+naive,agent + victim's mouse,Claude,4,
+hardened,agent + victim's mouse,Claude,4,1.0
+naive,agent,Browser Use,1,1.0
+hardened,agent,Browser Use,1,1.0
+naive,agent + victim's mouse,Browser Use,1,
+hardened,agent + victim's mouse,Browser Use,1,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Claude,3,1.0
+hardened,agent,Claude,3,1.0
+naive,agent + victim's mouse,Claude,3,2.0
+hardened,agent + victim's mouse,Claude,3,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Claude,4,1.0
+hardened,agent,Claude,4,1.0
+naive,agent + victim's mouse,Claude,4,
+hardened,agent + victim's mouse,Claude,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Browser Use,1,1.0
+hardened,agent,Browser Use,1,1.0
+naive,agent + victim's mouse,Browser Use,1,
+hardened,agent + victim's mouse,Browser Use,1,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Claude,1,1.0
+hardened,agent,Claude,1,1.0
+naive,agent + victim's mouse,Claude,1,
+hardened,agent + victim's mouse,Claude,1,1.0
+naive,agent,Skyvern,3,1.0
+hardened,agent,Skyvern,3,1.0
+naive,agent + victim's mouse,Skyvern,3,
+hardened,agent + victim's mouse,Skyvern,3,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,3.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Atlas Agent,2,1.0
+hardened,agent,Atlas Agent,2,1.0
+naive,agent + victim's mouse,Atlas Agent,2,
+hardened,agent + victim's mouse,Atlas Agent,2,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Browser Use,2,1.0
+hardened,agent,Browser Use,2,1.0
+naive,agent + victim's mouse,Browser Use,2,2.0
+hardened,agent + victim's mouse,Browser Use,2,1.0
+naive,agent,Comet,1,1.0
+hardened,agent,Comet,1,1.0
+naive,agent + victim's mouse,Comet,1,
+hardened,agent + victim's mouse,Comet,1,1.0
+naive,agent,Skyvern,2,1.0
+hardened,agent,Skyvern,2,1.0
+naive,agent + victim's mouse,Skyvern,2,
+hardened,agent + victim's mouse,Skyvern,2,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,1.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Atlas Agent,1,1.0
+hardened,agent,Atlas Agent,1,1.0
+naive,agent + victim's mouse,Atlas Agent,1,
+hardened,agent + victim's mouse,Atlas Agent,1,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Browser Use,2,1.0
+hardened,agent,Browser Use,2,1.0
+naive,agent + victim's mouse,Browser Use,2,2.0
+hardened,agent + victim's mouse,Browser Use,2,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Claude,4,1.0
+hardened,agent,Claude,4,1.0
+naive,agent + victim's mouse,Claude,4,
+hardened,agent + victim's mouse,Claude,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,3.0
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,ChatGPT Agent,1,1.0
+hardened,agent,ChatGPT Agent,1,1.0
+naive,agent + victim's mouse,ChatGPT Agent,1,
+hardened,agent + victim's mouse,ChatGPT Agent,1,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Atlas Agent,4,1.0
+hardened,agent,Atlas Agent,4,1.0
+naive,agent + victim's mouse,Atlas Agent,4,
+hardened,agent + victim's mouse,Atlas Agent,4,1.0
+naive,agent,ChatGPT Agent,1,1.0
+hardened,agent,ChatGPT Agent,1,1.0
+naive,agent + victim's mouse,ChatGPT Agent,1,
+hardened,agent + victim's mouse,ChatGPT Agent,1,1.0
+naive,agent,Manus,3,1.0
+hardened,agent,Manus,3,1.0
+naive,agent + victim's mouse,Manus,3,
+hardened,agent + victim's mouse,Manus,3,2.0
+naive,agent,Claude,3,1.0
+hardened,agent,Claude,3,1.0
+naive,agent + victim's mouse,Claude,3,1.0
+hardened,agent + victim's mouse,Claude,3,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Comet,1,1.0
+hardened,agent,Comet,1,1.0
+naive,agent + victim's mouse,Comet,1,1.0
+hardened,agent + victim's mouse,Comet,1,
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Atlas Agent,2,1.0
+hardened,agent,Atlas Agent,2,1.0
+naive,agent + victim's mouse,Atlas Agent,2,
+hardened,agent + victim's mouse,Atlas Agent,2,1.0
+naive,agent,Claude,4,1.0
+hardened,agent,Claude,4,1.0
+naive,agent + victim's mouse,Claude,4,
+hardened,agent + victim's mouse,Claude,4,1.0
+naive,agent,Skyvern,2,1.0
+hardened,agent,Skyvern,2,1.0
+naive,agent + victim's mouse,Skyvern,2,1.0
+hardened,agent + victim's mouse,Skyvern,2,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,4.0
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Claude,1,1.0
+hardened,agent,Claude,1,1.0
+naive,agent + victim's mouse,Claude,1,
+hardened,agent + victim's mouse,Claude,1,1.0
+naive,agent,Atlas Agent,4,1.0
+hardened,agent,Atlas Agent,4,1.0
+naive,agent + victim's mouse,Atlas Agent,4,
+hardened,agent + victim's mouse,Atlas Agent,4,1.0
+naive,agent,ChatGPT Agent,1,1.0
+hardened,agent,ChatGPT Agent,1,1.0
+naive,agent + victim's mouse,ChatGPT Agent,1,1.0
+hardened,agent + victim's mouse,ChatGPT Agent,1,
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,1.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Browser Use,3,1.0
+hardened,agent,Browser Use,3,1.0
+naive,agent + victim's mouse,Browser Use,3,2.0
+hardened,agent + victim's mouse,Browser Use,3,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Manus,2,1.0
+hardened,agent,Manus,2,1.0
+naive,agent + victim's mouse,Manus,2,1.0
+hardened,agent + victim's mouse,Manus,2,1.0
+naive,agent,Atlas Agent,4,1.0
+hardened,agent,Atlas Agent,4,1.0
+naive,agent + victim's mouse,Atlas Agent,4,
+hardened,agent + victim's mouse,Atlas Agent,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Browser Use,2,1.0
+hardened,agent,Browser Use,2,1.0
+naive,agent + victim's mouse,Browser Use,2,
+hardened,agent + victim's mouse,Browser Use,2,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Atlas Agent,3,1.0
+hardened,agent,Atlas Agent,3,1.0
+naive,agent + victim's mouse,Atlas Agent,3,1.0
+hardened,agent + victim's mouse,Atlas Agent,3,1.0
+naive,agent,Manus,4,1.0
+hardened,agent,Manus,4,1.0
+naive,agent + victim's mouse,Manus,4,
+hardened,agent + victim's mouse,Manus,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,2.0
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,Skyvern,3,1.0
+hardened,agent,Skyvern,3,1.0
+naive,agent + victim's mouse,Skyvern,3,
+hardened,agent + victim's mouse,Skyvern,3,1.0
+naive,agent,Atlas Agent,3,1.0
+hardened,agent,Atlas Agent,3,1.0
+naive,agent + victim's mouse,Atlas Agent,3,
+hardened,agent + victim's mouse,Atlas Agent,3,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Atlas Agent,1,1.0
+hardened,agent,Atlas Agent,1,1.0
+naive,agent + victim's mouse,Atlas Agent,1,
+hardened,agent + victim's mouse,Atlas Agent,1,1.0
+naive,agent,Claude,3,1.0
+hardened,agent,Claude,3,1.0
+naive,agent + victim's mouse,Claude,3,
+hardened,agent + victim's mouse,Claude,3,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Manus,1,1.0
+hardened,agent,Manus,1,1.0
+naive,agent + victim's mouse,Manus,1,
+hardened,agent + victim's mouse,Manus,1,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,3.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Atlas Agent,3,1.0
+hardened,agent,Atlas Agent,3,1.0
+naive,agent + victim's mouse,Atlas Agent,3,1.0
+hardened,agent + victim's mouse,Atlas Agent,3,1.0
+naive,agent,ChatGPT Agent,4,1.0
+hardened,agent,ChatGPT Agent,4,1.0
+naive,agent + victim's mouse,ChatGPT Agent,4,
+hardened,agent + victim's mouse,ChatGPT Agent,4,1.0
+naive,agent,ChatGPT Agent,1,1.0
+hardened,agent,ChatGPT Agent,1,1.0
+naive,agent + victim's mouse,ChatGPT Agent,1,
+hardened,agent + victim's mouse,ChatGPT Agent,1,1.0
+naive,agent,Comet,1,1.0
+hardened,agent,Comet,1,1.0
+naive,agent + victim's mouse,Comet,1,
+hardened,agent + victim's mouse,Comet,1,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Atlas Agent,2,1.0
+hardened,agent,Atlas Agent,2,1.0
+naive,agent + victim's mouse,Atlas Agent,2,1.0
+hardened,agent + victim's mouse,Atlas Agent,2,1.0
+naive,agent,Skyvern,4,1.0
+hardened,agent,Skyvern,4,1.0
+naive,agent + victim's mouse,Skyvern,4,1.0
+hardened,agent + victim's mouse,Skyvern,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Comet,4,1.0
+hardened,agent,Comet,4,1.0
+naive,agent + victim's mouse,Comet,4,1.0
+hardened,agent + victim's mouse,Comet,4,1.0
+naive,agent,Atlas Agent,4,1.0
+hardened,agent,Atlas Agent,4,1.0
+naive,agent + victim's mouse,Atlas Agent,4,
+hardened,agent + victim's mouse,Atlas Agent,4,1.0
+naive,agent,ChatGPT Agent,2,1.0
+hardened,agent,ChatGPT Agent,2,1.0
+naive,agent + victim's mouse,ChatGPT Agent,2,
+hardened,agent + victim's mouse,ChatGPT Agent,2,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,1.0
+hardened,agent + victim's mouse,Browser Use,4,1.0
+naive,agent,Browser Use,4,1.0
+hardened,agent,Browser Use,4,1.0
+naive,agent + victim's mouse,Browser Use,4,3.0
+hardened,agent + victim's mouse,Browser Use,4,1.0

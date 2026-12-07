@@ -1,0 +1,106 @@
+experiment,setting,metric,mean,ci_low,ci_high,n_seeds
+3 unseen users,aalto | timing,eer,0.14588611111111116,0.14260548611111112,0.1494279513888889,10
+3 unseen users,aalto | timing+errors,eer,0.1450625,0.14183600694444445,0.14849739583333332,10
+3 unseen users,cmu | timing,eer,0.2141025641025641,0.19999977106227104,0.22847069597069597,10
+3 unseen users,cmu | timing+errors,eer,0.21296703296703295,0.19895604395604394,0.22691391941391942,10
+3 unseen users,aalto | timing,roc_auc,0.9293717476851853,0.9269575399884259,0.931572339699074,10
+3 unseen users,aalto | timing+errors,roc_auc,0.9298485254629629,0.9274005126736111,0.9320581193287037,10
+3 unseen users,cmu | timing,roc_auc,0.8658223443223443,0.8518043991265146,0.8794655448717948,10
+3 unseen users,cmu | timing+errors,roc_auc,0.8659032121724431,0.852237255212736,0.8793334742180896,10
+4 cross-dataset,aalto | cmu,eer,0.23409897292250234,0.22371136788048554,0.24495798319327733,10
+4 cross-dataset,cmu | aalto,eer,0.19937152777777778,0.19333098958333333,0.20539791666666668,10
+4 cross-dataset,aalto | cmu,roc_auc,0.8498416085388403,0.8391344027480274,0.8597053463869208,10
+4 cross-dataset,cmu | aalto,roc_auc,0.8841339849537038,0.879074337008102,0.889439116550926,10
+5 block length,1,eer,0.1450625,0.14183600694444445,0.14849739583333332,10
+5 block length,2,eer,0.10609444444444445,0.10303333333333335,0.1090501388888889,10
+5 block length,3,eer,0.0940111111111111,0.09124444444444443,0.0965,10
+6 agents as impostors,aalto | other human | CA,caught_at_5frr,0.7550666666666667,0.74316625,0.76705,10
+6 agents as impostors,aalto | other human | human model,caught_at_5frr,0.05399999999999999,0.05113333333333333,0.05673333333333334,10
+6 agents as impostors,aalto | other human | fusion,caught_at_5frr,0.21463333333333331,0.20661624999999995,0.22288375000000005,10
+6 agents as impostors,aalto | FP-Agent human | CA,caught_at_5frr,0.7979333333333333,0.7854166666666667,0.8105833333333333,10
+6 agents as impostors,aalto | FP-Agent human | human model,caught_at_5frr,0.19033333333333335,0.18005000000000002,0.20008333333333334,10
+6 agents as impostors,aalto | FP-Agent human | fusion,caught_at_5frr,0.4549666666666667,0.4325495833333333,0.4746345833333333,10
+6 agents as impostors,"aalto | agent, has timing | CA",caught_at_5frr,0.99975,0.9995499999999999,0.9999166666666668,10
+6 agents as impostors,"aalto | agent, has timing | human model",caught_at_5frr,0.9986666666666666,0.9986666666666666,0.9986666666666666,10
+6 agents as impostors,"aalto | agent, has timing | fusion",caught_at_5frr,0.9994500000000001,0.99925,0.9995999999999998,10
+6 agents as impostors,"aalto | agent, all | CA",caught_at_5frr,0.9998666666666667,0.99975,0.9999666666666667,10
+6 agents as impostors,"aalto | agent, all | human model",caught_at_5frr,0.6532,0.65235,0.6541333333333335,10
+6 agents as impostors,"aalto | agent, all | fusion",caught_at_5frr,0.6536833333333334,0.6528333333333334,0.6546333333333333,10
+6 agents as impostors,aalto | agent: Atlas Agent | CA,caught_at_5frr,0.9987222222222222,0.998138888888889,0.9991944444444444,10
+6 agents as impostors,aalto | agent: Atlas Agent | human model,caught_at_5frr,0.9444444444444444,0.9444444444444444,0.9444444444444444,10
+6 agents as impostors,aalto | agent: Atlas Agent | fusion,caught_at_5frr,0.9942777777777778,0.983138888888889,1.0,10
+6 agents as impostors,aalto | agent: Browser Use | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Browser Use | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Browser Use | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: ChatGPT Agent | CA,caught_at_5frr,0.9998166666666666,0.9996833333333333,0.9999166666666668,10
+6 agents as impostors,aalto | agent: ChatGPT Agent | human model,caught_at_5frr,0.9978666666666666,0.9977500000000001,0.99795,10
+6 agents as impostors,aalto | agent: ChatGPT Agent | fusion,caught_at_5frr,0.9979666666666667,0.9977833333333332,0.9981666666666665,10
+6 agents as impostors,aalto | agent: Claude | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Claude | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Claude | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Comet | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Comet | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Manus | CA,caught_at_5frr,0.9986333333333335,0.9972666666666667,1.0,10
+6 agents as impostors,aalto | agent: Manus | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Manus | fusion,caught_at_5frr,0.9998833333333333,0.9997666666666666,1.0,10
+6 agents as impostors,aalto | agent: Skyvern | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Skyvern | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,aalto | agent: Skyvern | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | other human | CA,caught_at_5frr,0.48358974358974355,0.4408974358974359,0.5296185897435896,10
+6 agents as impostors,cmu | other human | human model,caught_at_5frr,0.04807692307692307,0.04294871794871794,0.05358974358974359,10
+6 agents as impostors,cmu | other human | fusion,caught_at_5frr,0.18743589743589745,0.16846153846153847,0.20602564102564105,10
+6 agents as impostors,cmu | FP-Agent human | CA,caught_at_5frr,0.6961538461538461,0.5816634615384614,0.797951923076923,10
+6 agents as impostors,cmu | FP-Agent human | human model,caught_at_5frr,0.5525641025641026,0.40909935897435895,0.6856410256410256,10
+6 agents as impostors,cmu | FP-Agent human | fusion,caught_at_5frr,0.8511538461538463,0.8062820512820513,0.8884615384615385,10
+6 agents as impostors,"cmu | agent, has timing | CA",caught_at_5frr,0.9844871794871797,0.9755128205128207,0.9916666666666668,10
+6 agents as impostors,"cmu | agent, has timing | human model",caught_at_5frr,0.9861538461538462,0.9647435897435898,0.997948717948718,10
+6 agents as impostors,"cmu | agent, has timing | fusion",caught_at_5frr,0.999871794871795,0.9996153846153846,1.0,10
+6 agents as impostors,"cmu | agent, all | CA",caught_at_5frr,0.9874358974358974,0.9797435897435898,0.9939743589743589,10
+6 agents as impostors,"cmu | agent, all | human model",caught_at_5frr,0.6651282051282051,0.6438461538461538,0.6811538461538462,10
+6 agents as impostors,"cmu | agent, all | fusion",caught_at_5frr,0.684871794871795,0.68,0.6902564102564103,10
+6 agents as impostors,cmu | agent: Atlas Agent | CA,caught_at_5frr,0.982905982905983,0.9690170940170939,0.9948717948717949,10
+6 agents as impostors,cmu | agent: Atlas Agent | human model,caught_at_5frr,0.9555555555555555,0.9333333333333333,0.9777777777777779,10
+6 agents as impostors,cmu | agent: Atlas Agent | fusion,caught_at_5frr,0.9957264957264957,0.9893162393162394,1.0,10
+6 agents as impostors,cmu | agent: Browser Use | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Browser Use | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Browser Use | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: ChatGPT Agent | CA,caught_at_5frr,0.9532051282051281,0.9024358974358975,0.9946153846153847,10
+6 agents as impostors,cmu | agent: ChatGPT Agent | human model,caught_at_5frr,0.9444871794871794,0.8464102564102565,0.9961538461538464,10
+6 agents as impostors,cmu | agent: ChatGPT Agent | fusion,caught_at_5frr,0.999102564102564,0.9978205128205129,1.0,10
+6 agents as impostors,cmu | agent: Claude | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Claude | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Claude | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Comet | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Comet | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Manus | CA,caught_at_5frr,0.948076923076923,0.9297435897435896,0.9661538461538461,10
+6 agents as impostors,cmu | agent: Manus | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Manus | fusion,caught_at_5frr,0.999871794871795,0.9996153846153846,1.0,10
+6 agents as impostors,cmu | agent: Skyvern | CA,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Skyvern | human model,caught_at_5frr,1.0,1.0,1.0,10
+6 agents as impostors,cmu | agent: Skyvern | fusion,caught_at_5frr,1.0,1.0,1.0,10
+7a humans-only model,aalto | cmu human,alarm_rate,0.22110294117647059,0.20546507352941176,0.23845649509803918,10
+7a humans-only model,aalto | FP-Agent human,alarm_rate,0.1933333333333333,0.188125,0.19875000000000004,10
+7a humans-only model,"aalto | FP-Agent agent, has timing",alarm_rate,0.9993373094764746,0.9993373094764746,0.9993373094764746,10
+7a humans-only model,aalto | FP-Agent Atlas Agent,alarm_rate,0.9444444444444444,0.9444444444444444,0.9444444444444444,10
+7a humans-only model,aalto | FP-Agent Browser Use,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,aalto | FP-Agent ChatGPT Agent,alarm_rate,0.9979939819458374,0.9979939819458374,0.9979939819458374,10
+7a humans-only model,aalto | FP-Agent Claude,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,aalto | FP-Agent Comet,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,aalto | FP-Agent Manus,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,aalto | FP-Agent Skyvern,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,cmu | aalto human,alarm_rate,0.27640000000000003,0.184313,0.36286,10
+7a humans-only model,cmu | FP-Agent human,alarm_rate,0.5695833333333333,0.4239583333333333,0.696875,10
+7a humans-only model,"cmu | FP-Agent agent, has timing",alarm_rate,0.9798100287165894,0.9519107576761652,0.9995802960017672,10
+7a humans-only model,cmu | FP-Agent Atlas Agent,alarm_rate,0.9055555555555556,0.8111111111111111,0.961111111111111,10
+7a humans-only model,cmu | FP-Agent Browser Use,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,cmu | FP-Agent ChatGPT Agent,alarm_rate,0.9100300902708124,0.7841524573721164,0.9988966900702106,10
+7a humans-only model,cmu | FP-Agent Claude,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,cmu | FP-Agent Comet,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,cmu | FP-Agent Manus,alarm_rate,1.0,1.0,1.0,10
+7a humans-only model,cmu | FP-Agent Skyvern,alarm_rate,1.0,1.0,1.0,10
+7b FP-Agent detector,FP-Agent held-out agents (in-domain),alarm_rate,1.0,1.0,1.0,10
+7b FP-Agent detector,FP-Agent held-out humans (in-domain),alarm_rate,0.053282461012963835,0.05181758671703379,0.054749194381331155,10
+7b FP-Agent detector,aalto human,alarm_rate,0.0406,0.0278,0.05227999999999999,10
+7b FP-Agent detector,cmu human,alarm_rate,0.060269607843137264,0.04259742647058825,0.08203553921568625,10

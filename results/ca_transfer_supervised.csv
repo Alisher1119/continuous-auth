@@ -1,0 +1,271 @@
+features,seed,target,n,alarm_rate,alarm_rate_at_0_5
+shape,0,FP-Agent held-out agents (in-domain),2155,1.0,0.9995359628770302
+shape,0,FP-Agent held-out humans (in-domain),142,0.04225352112676056,0.007042253521126761
+shape,0,balabit human,6065,0.009727947238252268,0.0018136850783182193
+shape,0,sapimouse human,539,0.06679035250463822,0.027829313543599257
+shape,0,DELBOT human,89,0.0,0.0
+shape,0,DELBOT bot:gan,190,0.02631578947368421,0.021052631578947368
+shape,0,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape,0,DELBOT bot:pyhm,5,0.0,0.0
+shape,0,DELBOT bot:pynput,40,0.175,0.0
+shape+click,0,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape+click,0,FP-Agent held-out humans (in-domain),142,0.056338028169014086,0.0
+shape+click,0,balabit human,6065,0.0036273701566364386,0.0
+shape+click,0,sapimouse human,539,0.08163265306122448,0.0
+shape+click,0,DELBOT human,89,0.02247191011235955,0.0
+shape+click,0,DELBOT bot:gan,190,0.021052631578947368,0.0
+shape+click,0,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,0,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,0,DELBOT bot:pynput,40,0.0,0.0
+all mouse,0,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+all mouse,0,FP-Agent held-out humans (in-domain),142,0.056338028169014086,0.0
+all mouse,0,balabit human,6065,0.07353668590272053,0.0
+all mouse,0,sapimouse human,539,0.08534322820037106,0.025974025974025976
+all mouse,0,DELBOT human,89,0.02247191011235955,0.0
+all mouse,0,DELBOT bot:gan,190,0.021052631578947368,0.0
+all mouse,0,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,0,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,0,DELBOT bot:pynput,40,0.0,0.0
+shape,1,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape,1,FP-Agent held-out humans (in-domain),172,0.046511627906976744,0.005813953488372093
+shape,1,balabit human,6065,0.010057708161582853,0.00016488046166529267
+shape,1,sapimouse human,539,0.06679035250463822,0.0
+shape,1,DELBOT human,89,0.0,0.0
+shape,1,DELBOT bot:gan,190,0.02631578947368421,0.0
+shape,1,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape,1,DELBOT bot:pyhm,5,0.0,0.0
+shape,1,DELBOT bot:pynput,40,0.15,0.0
+shape+click,1,FP-Agent held-out agents (in-domain),2155,1.0,0.9976798143851509
+shape+click,1,FP-Agent held-out humans (in-domain),172,0.05232558139534884,0.0
+shape+click,1,balabit human,6065,0.016982687551525145,0.0
+shape+click,1,sapimouse human,539,0.06679035250463822,0.0
+shape+click,1,DELBOT human,89,0.02247191011235955,0.0
+shape+click,1,DELBOT bot:gan,190,0.005263157894736842,0.0
+shape+click,1,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,1,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,1,DELBOT bot:pynput,40,0.0,0.0
+all mouse,1,FP-Agent held-out agents (in-domain),2155,1.0,0.9976798143851509
+all mouse,1,FP-Agent held-out humans (in-domain),172,0.05232558139534884,0.0
+all mouse,1,balabit human,6065,0.0054410552349546575,0.0
+all mouse,1,sapimouse human,539,0.07606679035250463,0.0
+all mouse,1,DELBOT human,89,0.02247191011235955,0.0
+all mouse,1,DELBOT bot:gan,190,0.005263157894736842,0.0
+all mouse,1,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,1,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,1,DELBOT bot:pynput,40,0.0,0.0
+shape,2,FP-Agent held-out agents (in-domain),2155,0.9995359628770302,0.9990719257540603
+shape,2,FP-Agent held-out humans (in-domain),172,0.03488372093023256,0.005813953488372093
+shape,2,balabit human,6065,0.04105523495465787,0.00032976092333058534
+shape,2,sapimouse human,539,0.08348794063079777,0.0
+shape,2,DELBOT human,89,0.6853932584269663,0.0
+shape,2,DELBOT bot:gan,190,0.24210526315789474,0.0
+shape,2,DELBOT bot:naturalmousemotion,19,0.21052631578947367,0.0
+shape,2,DELBOT bot:pyhm,5,1.0,0.0
+shape,2,DELBOT bot:pynput,40,0.6,0.0
+shape+click,2,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape+click,2,FP-Agent held-out humans (in-domain),172,0.040697674418604654,0.0
+shape+click,2,balabit human,6065,0.009727947238252268,0.00016488046166529267
+shape+click,2,sapimouse human,539,0.0037105751391465678,0.0
+shape+click,2,DELBOT human,89,0.02247191011235955,0.0
+shape+click,2,DELBOT bot:gan,190,0.005263157894736842,0.0
+shape+click,2,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,2,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,2,DELBOT bot:pynput,40,0.0,0.0
+all mouse,2,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+all mouse,2,FP-Agent held-out humans (in-domain),172,0.05232558139534884,0.0
+all mouse,2,balabit human,6065,0.036273701566364384,0.00016488046166529267
+all mouse,2,sapimouse human,539,0.03525046382189239,0.0
+all mouse,2,DELBOT human,89,0.02247191011235955,0.0
+all mouse,2,DELBOT bot:gan,190,0.005263157894736842,0.0
+all mouse,2,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,2,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,2,DELBOT bot:pynput,40,0.0,0.0
+shape,3,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape,3,FP-Agent held-out humans (in-domain),158,0.04430379746835443,0.006329113924050633
+shape,3,balabit human,6065,0.030502885408079144,0.000494641384995878
+shape,3,sapimouse human,539,0.03153988868274583,0.0
+shape,3,DELBOT human,89,0.6853932584269663,0.0
+shape,3,DELBOT bot:gan,190,0.031578947368421054,0.0
+shape,3,DELBOT bot:naturalmousemotion,19,0.05263157894736842,0.0
+shape,3,DELBOT bot:pyhm,5,1.0,0.0
+shape,3,DELBOT bot:pynput,40,0.7,0.0
+shape+click,3,FP-Agent held-out agents (in-domain),2155,1.0,0.997215777262181
+shape+click,3,FP-Agent held-out humans (in-domain),158,0.04430379746835443,0.0
+shape+click,3,balabit human,6065,0.06661170651277823,0.0
+shape+click,3,sapimouse human,539,0.04452690166975881,0.0
+shape+click,3,DELBOT human,89,0.02247191011235955,0.0
+shape+click,3,DELBOT bot:gan,190,0.015789473684210527,0.0
+shape+click,3,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,3,DELBOT bot:pyhm,5,0.2,0.0
+shape+click,3,DELBOT bot:pynput,40,0.0,0.0
+all mouse,3,FP-Agent held-out agents (in-domain),2155,1.0,0.997215777262181
+all mouse,3,FP-Agent held-out humans (in-domain),158,0.04430379746835443,0.0
+all mouse,3,balabit human,6065,0.1147568013190437,0.0
+all mouse,3,sapimouse human,539,0.08719851576994433,0.0
+all mouse,3,DELBOT human,89,0.39325842696629215,0.0
+all mouse,3,DELBOT bot:gan,190,0.021052631578947368,0.0
+all mouse,3,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,3,DELBOT bot:pyhm,5,1.0,0.0
+all mouse,3,DELBOT bot:pynput,40,0.0,0.0
+shape,4,FP-Agent held-out agents (in-domain),2155,0.9995359628770302,0.9995359628770302
+shape,4,FP-Agent held-out humans (in-domain),153,0.0392156862745098,0.026143790849673203
+shape,4,balabit human,6065,0.010057708161582853,0.00032976092333058534
+shape,4,sapimouse human,539,0.06493506493506493,0.0
+shape,4,DELBOT human,89,0.0,0.0
+shape,4,DELBOT bot:gan,190,0.02631578947368421,0.015789473684210527
+shape,4,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape,4,DELBOT bot:pyhm,5,0.0,0.0
+shape,4,DELBOT bot:pynput,40,0.175,0.0
+shape+click,4,FP-Agent held-out agents (in-domain),2155,1.0,0.9981438515081207
+shape+click,4,FP-Agent held-out humans (in-domain),153,0.05228758169934641,0.0
+shape+click,4,balabit human,6065,0.018136850783182192,0.0
+shape+click,4,sapimouse human,539,0.04081632653061224,0.0
+shape+click,4,DELBOT human,89,0.0,0.0
+shape+click,4,DELBOT bot:gan,190,0.015789473684210527,0.005263157894736842
+shape+click,4,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,4,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,4,DELBOT bot:pynput,40,0.0,0.0
+all mouse,4,FP-Agent held-out agents (in-domain),2155,1.0,0.9981438515081207
+all mouse,4,FP-Agent held-out humans (in-domain),153,0.05228758169934641,0.0
+all mouse,4,balabit human,6065,0.0450123660346249,0.0
+all mouse,4,sapimouse human,539,0.0575139146567718,0.0
+all mouse,4,DELBOT human,89,0.02247191011235955,0.0
+all mouse,4,DELBOT bot:gan,190,0.021052631578947368,0.005263157894736842
+all mouse,4,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,4,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,4,DELBOT bot:pynput,40,0.0,0.0
+shape,5,FP-Agent held-out agents (in-domain),2155,1.0,0.9995359628770302
+shape,5,FP-Agent held-out humans (in-domain),155,0.04516129032258064,0.012903225806451613
+shape,5,balabit human,6065,0.4250618301731245,0.0016488046166529267
+shape,5,sapimouse human,539,0.10018552875695733,0.0
+shape,5,DELBOT human,89,0.10112359550561797,0.0
+shape,5,DELBOT bot:gan,190,0.6157894736842106,0.0
+shape,5,DELBOT bot:naturalmousemotion,19,0.10526315789473684,0.0
+shape,5,DELBOT bot:pyhm,5,0.4,0.0
+shape,5,DELBOT bot:pynput,40,0.325,0.0
+shape+click,5,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape+click,5,FP-Agent held-out humans (in-domain),155,0.05161290322580645,0.0
+shape+click,5,balabit human,6065,0.0032976092333058533,0.0
+shape+click,5,sapimouse human,539,0.05194805194805195,0.0
+shape+click,5,DELBOT human,89,0.0,0.0
+shape+click,5,DELBOT bot:gan,190,0.005263157894736842,0.0
+shape+click,5,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,5,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,5,DELBOT bot:pynput,40,0.0,0.0
+all mouse,5,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+all mouse,5,FP-Agent held-out humans (in-domain),155,0.05161290322580645,0.0
+all mouse,5,balabit human,6065,0.0032976092333058533,0.0
+all mouse,5,sapimouse human,539,0.027829313543599257,0.0
+all mouse,5,DELBOT human,89,0.02247191011235955,0.0
+all mouse,5,DELBOT bot:gan,190,0.005263157894736842,0.0
+all mouse,5,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,5,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,5,DELBOT bot:pynput,40,0.0,0.0
+shape,6,FP-Agent held-out agents (in-domain),2155,1.0,0.9986078886310905
+shape,6,FP-Agent held-out humans (in-domain),134,0.05223880597014925,0.014925373134328358
+shape,6,balabit human,6065,0.4110469909315746,0.000494641384995878
+shape,6,sapimouse human,539,0.04452690166975881,0.0
+shape,6,DELBOT human,89,0.11235955056179775,0.0
+shape,6,DELBOT bot:gan,190,0.6052631578947368,0.0
+shape,6,DELBOT bot:naturalmousemotion,19,0.15789473684210525,0.0
+shape,6,DELBOT bot:pyhm,5,0.4,0.0
+shape,6,DELBOT bot:pynput,40,0.075,0.0
+shape+click,6,FP-Agent held-out agents (in-domain),2155,1.0,0.9986078886310905
+shape+click,6,FP-Agent held-out humans (in-domain),134,0.04477611940298507,0.0
+shape+click,6,balabit human,6065,0.03660346248969497,0.0
+shape+click,6,sapimouse human,539,0.0018552875695732839,0.0
+shape+click,6,DELBOT human,89,0.0,0.0
+shape+click,6,DELBOT bot:gan,190,0.015789473684210527,0.0
+shape+click,6,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,6,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,6,DELBOT bot:pynput,40,0.0,0.0
+all mouse,6,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+all mouse,6,FP-Agent held-out humans (in-domain),134,0.05223880597014925,0.0
+all mouse,6,balabit human,6065,0.04649629018961253,0.0
+all mouse,6,sapimouse human,539,0.02411873840445269,0.0
+all mouse,6,DELBOT human,89,0.02247191011235955,0.0
+all mouse,6,DELBOT bot:gan,190,0.015789473684210527,0.0
+all mouse,6,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,6,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,6,DELBOT bot:pynput,40,0.0,0.0
+shape,7,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape,7,FP-Agent held-out humans (in-domain),148,0.0472972972972973,0.006756756756756757
+shape,7,balabit human,6065,0.012530915086562242,0.00032976092333058534
+shape,7,sapimouse human,539,0.06679035250463822,0.0
+shape,7,DELBOT human,89,0.0,0.0
+shape,7,DELBOT bot:gan,190,0.02631578947368421,0.015789473684210527
+shape,7,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape,7,DELBOT bot:pyhm,5,0.0,0.0
+shape,7,DELBOT bot:pynput,40,0.15,0.0
+shape+click,7,FP-Agent held-out agents (in-domain),2155,1.0,0.9986078886310905
+shape+click,7,FP-Agent held-out humans (in-domain),148,0.05405405405405406,0.0
+shape+click,7,balabit human,6065,0.06578730420445177,0.0
+shape+click,7,sapimouse human,539,0.07977736549165121,0.0
+shape+click,7,DELBOT human,89,0.02247191011235955,0.0
+shape+click,7,DELBOT bot:gan,190,0.02631578947368421,0.0
+shape+click,7,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,7,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,7,DELBOT bot:pynput,40,0.15,0.0
+all mouse,7,FP-Agent held-out agents (in-domain),2155,1.0,0.9981438515081207
+all mouse,7,FP-Agent held-out humans (in-domain),148,0.05405405405405406,0.0
+all mouse,7,balabit human,6065,0.10403957131079968,0.0
+all mouse,7,sapimouse human,539,0.11131725417439703,0.0
+all mouse,7,DELBOT human,89,0.02247191011235955,0.0
+all mouse,7,DELBOT bot:gan,190,0.021052631578947368,0.0
+all mouse,7,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,7,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,7,DELBOT bot:pynput,40,0.025,0.0
+shape,8,FP-Agent held-out agents (in-domain),2155,1.0,0.9990719257540603
+shape,8,FP-Agent held-out humans (in-domain),200,0.045,0.0
+shape,8,balabit human,6065,0.4455070074196208,0.00016488046166529267
+shape,8,sapimouse human,539,0.10204081632653061,0.0
+shape,8,DELBOT human,89,0.9887640449438202,0.0
+shape,8,DELBOT bot:gan,190,0.7105263157894737,0.0
+shape,8,DELBOT bot:naturalmousemotion,19,0.6842105263157895,0.0
+shape,8,DELBOT bot:pyhm,5,1.0,0.0
+shape,8,DELBOT bot:pynput,40,1.0,0.0
+shape+click,8,FP-Agent held-out agents (in-domain),2155,1.0,0.9976798143851509
+shape+click,8,FP-Agent held-out humans (in-domain),200,0.045,0.0
+shape+click,8,balabit human,6065,0.027370156636438582,0.0
+shape+click,8,sapimouse human,539,0.061224489795918366,0.0
+shape+click,8,DELBOT human,89,0.02247191011235955,0.0
+shape+click,8,DELBOT bot:gan,190,0.021052631578947368,0.0
+shape+click,8,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,8,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,8,DELBOT bot:pynput,40,0.0,0.0
+all mouse,8,FP-Agent held-out agents (in-domain),2155,1.0,0.9976798143851509
+all mouse,8,FP-Agent held-out humans (in-domain),200,0.05,0.0
+all mouse,8,balabit human,6065,0.08178070898598516,0.0
+all mouse,8,sapimouse human,539,0.04638218923933209,0.0
+all mouse,8,DELBOT human,89,0.02247191011235955,0.0
+all mouse,8,DELBOT bot:gan,190,0.021052631578947368,0.0
+all mouse,8,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,8,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,8,DELBOT bot:pynput,40,0.0,0.0
+shape,9,FP-Agent held-out agents (in-domain),2155,0.9995359628770302,0.9990719257540603
+shape,9,FP-Agent held-out humans (in-domain),151,0.046357615894039736,0.013245033112582781
+shape,9,balabit human,6065,0.010057708161582853,0.00032976092333058534
+shape,9,sapimouse human,539,0.06679035250463822,0.0
+shape,9,DELBOT human,89,0.0,0.0
+shape,9,DELBOT bot:gan,190,0.02631578947368421,0.0
+shape,9,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape,9,DELBOT bot:pyhm,5,0.0,0.0
+shape,9,DELBOT bot:pynput,40,0.175,0.0
+shape+click,9,FP-Agent held-out agents (in-domain),2155,1.0,0.9981438515081207
+shape+click,9,FP-Agent held-out humans (in-domain),151,0.039735099337748346,0.0
+shape+click,9,balabit human,6065,0.001483924154987634,0.0
+shape+click,9,sapimouse human,539,0.01855287569573284,0.0
+shape+click,9,DELBOT human,89,0.0,0.0
+shape+click,9,DELBOT bot:gan,190,0.015789473684210527,0.0
+shape+click,9,DELBOT bot:naturalmousemotion,19,0.0,0.0
+shape+click,9,DELBOT bot:pyhm,5,0.0,0.0
+shape+click,9,DELBOT bot:pynput,40,0.0,0.0
+all mouse,9,FP-Agent held-out agents (in-domain),2155,1.0,0.9986078886310905
+all mouse,9,FP-Agent held-out humans (in-domain),151,0.052980132450331126,0.0
+all mouse,9,balabit human,6065,0.038582028029678486,0.0
+all mouse,9,sapimouse human,539,0.059369202226345084,0.0
+all mouse,9,DELBOT human,89,0.0,0.0
+all mouse,9,DELBOT bot:gan,190,0.015789473684210527,0.0
+all mouse,9,DELBOT bot:naturalmousemotion,19,0.0,0.0
+all mouse,9,DELBOT bot:pyhm,5,0.0,0.0
+all mouse,9,DELBOT bot:pynput,40,0.0,0.0

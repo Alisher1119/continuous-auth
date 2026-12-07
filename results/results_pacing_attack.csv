@@ -1,0 +1,1261 @@
+model,attack,held_out_agent,seed,tpr_at_5fpr
+naive,none,Atlas Agent,0,1.0
+naive,pacing,Atlas Agent,0,1.0
+naive,mouse+pacing,Atlas Agent,0,0.06338028169014084
+naive,mouse+scroll+keys,Atlas Agent,0,0.04527162977867203
+naive,mouse+keys+pacing,Atlas Agent,0,0.059356136820925554
+naive,everything,Atlas Agent,0,0.0613682092555332
+hardened,none,Atlas Agent,0,1.0
+hardened,pacing,Atlas Agent,0,0.9094567404426559
+hardened,mouse+pacing,Atlas Agent,0,0.8943661971830986
+hardened,mouse+scroll+keys,Atlas Agent,0,0.8561368209255533
+hardened,mouse+keys+pacing,Atlas Agent,0,0.05533199195171026
+hardened,everything,Atlas Agent,0,0.047283702213279676
+hardened + pacing,none,Atlas Agent,0,1.0
+hardened + pacing,pacing,Atlas Agent,0,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,0,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,0,0.7987927565392354
+hardened + pacing,mouse+keys+pacing,Atlas Agent,0,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,0,0.05835010060362173
+naive,none,Browser Use,0,1.0
+naive,pacing,Browser Use,0,1.0
+naive,mouse+pacing,Browser Use,0,0.0553116769095698
+naive,mouse+scroll+keys,Browser Use,0,0.06233538191395961
+naive,mouse+keys+pacing,Browser Use,0,0.06672519754170325
+naive,everything,Browser Use,0,0.06057945566286216
+hardened,none,Browser Use,0,0.9991220368744512
+hardened,pacing,Browser Use,0,0.9236172080772608
+hardened,mouse+pacing,Browser Use,0,0.7919227392449517
+hardened,mouse+scroll+keys,Browser Use,0,0.9991220368744512
+hardened,mouse+keys+pacing,Browser Use,0,0.05970149253731343
+hardened,everything,Browser Use,0,0.053555750658472345
+hardened + pacing,none,Browser Use,0,0.9991220368744512
+hardened + pacing,pacing,Browser Use,0,1.0
+hardened + pacing,mouse+pacing,Browser Use,0,0.9956101843722563
+hardened + pacing,mouse+scroll+keys,Browser Use,0,1.0
+hardened + pacing,mouse+keys+pacing,Browser Use,0,0.8560140474100087
+hardened + pacing,everything,Browser Use,0,0.048287971905179985
+naive,none,ChatGPT Agent,0,1.0
+naive,pacing,ChatGPT Agent,0,1.0
+naive,mouse+pacing,ChatGPT Agent,0,0.06118355065195587
+naive,mouse+scroll+keys,ChatGPT Agent,0,0.13440320962888666
+naive,mouse+keys+pacing,ChatGPT Agent,0,0.05917753259779338
+naive,everything,ChatGPT Agent,0,0.0641925777331996
+hardened,none,ChatGPT Agent,0,0.9989969909729187
+hardened,pacing,ChatGPT Agent,0,0.6670010030090271
+hardened,mouse+pacing,ChatGPT Agent,0,0.2938816449348044
+hardened,mouse+scroll+keys,ChatGPT Agent,0,0.8014042126379137
+hardened,mouse+keys+pacing,ChatGPT Agent,0,0.06920762286860582
+hardened,everything,ChatGPT Agent,0,0.05315947843530592
+hardened + pacing,none,ChatGPT Agent,0,1.0
+hardened + pacing,pacing,ChatGPT Agent,0,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,0,0.14944834503510532
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0,0.641925777331996
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0,0.02708124373119358
+hardened + pacing,everything,ChatGPT Agent,0,0.05717151454363089
+naive,none,Claude,0,1.0
+naive,pacing,Claude,0,1.0
+naive,mouse+pacing,Claude,0,0.1437125748502994
+naive,mouse+scroll+keys,Claude,0,0.16367265469061876
+naive,mouse+keys+pacing,Claude,0,0.054890219560878244
+naive,everything,Claude,0,0.05788423153692615
+hardened,none,Claude,0,1.0
+hardened,pacing,Claude,0,0.7944111776447106
+hardened,mouse+pacing,Claude,0,0.7365269461077845
+hardened,mouse+scroll+keys,Claude,0,1.0
+hardened,mouse+keys+pacing,Claude,0,0.05688622754491018
+hardened,everything,Claude,0,0.0688622754491018
+hardened + pacing,none,Claude,0,1.0
+hardened + pacing,pacing,Claude,0,1.0
+hardened + pacing,mouse+pacing,Claude,0,0.9540918163672655
+hardened + pacing,mouse+scroll+keys,Claude,0,1.0
+hardened + pacing,mouse+keys+pacing,Claude,0,0.782435129740519
+hardened + pacing,everything,Claude,0,0.06087824351297405
+naive,none,Comet,0,1.0
+naive,pacing,Comet,0,1.0
+naive,mouse+pacing,Comet,0,0.10916179337231968
+naive,mouse+scroll+keys,Comet,0,0.07309941520467836
+naive,mouse+keys+pacing,Comet,0,0.05360623781676413
+naive,everything,Comet,0,0.049707602339181284
+hardened,none,Comet,0,1.0
+hardened,pacing,Comet,0,0.9269005847953217
+hardened,mouse+pacing,Comet,0,0.8742690058479532
+hardened,mouse+scroll+keys,Comet,0,0.97953216374269
+hardened,mouse+keys+pacing,Comet,0,0.06042884990253411
+hardened,everything,Comet,0,0.0594541910331384
+hardened + pacing,none,Comet,0,1.0
+hardened + pacing,pacing,Comet,0,1.0
+hardened + pacing,mouse+pacing,Comet,0,1.0
+hardened + pacing,mouse+scroll+keys,Comet,0,0.9132553606237817
+hardened + pacing,mouse+keys+pacing,Comet,0,0.854775828460039
+hardened + pacing,everything,Comet,0,0.042884990253411304
+naive,none,Manus,0,1.0
+naive,pacing,Manus,0,1.0
+naive,mouse+pacing,Manus,0,0.09959758551307847
+naive,mouse+scroll+keys,Manus,0,0.10764587525150905
+naive,mouse+keys+pacing,Manus,0,0.043259557344064385
+naive,everything,Manus,0,0.05432595573440644
+hardened,none,Manus,0,1.0
+hardened,pacing,Manus,0,0.4959758551307847
+hardened,mouse+pacing,Manus,0,0.3672032193158954
+hardened,mouse+scroll+keys,Manus,0,0.9828973843058351
+hardened,mouse+keys+pacing,Manus,0,0.059356136820925554
+hardened,everything,Manus,0,0.06639839034205232
+hardened + pacing,none,Manus,0,1.0
+hardened + pacing,pacing,Manus,0,1.0
+hardened + pacing,mouse+pacing,Manus,0,0.9124748490945674
+hardened + pacing,mouse+scroll+keys,Manus,0,0.9828973843058351
+hardened + pacing,mouse+keys+pacing,Manus,0,0.852112676056338
+hardened + pacing,everything,Manus,0,0.052313883299798795
+naive,none,Skyvern,0,1.0
+naive,pacing,Skyvern,0,1.0
+naive,mouse+pacing,Skyvern,0,0.047619047619047616
+naive,mouse+scroll+keys,Skyvern,0,0.062196307094266275
+naive,mouse+keys+pacing,Skyvern,0,0.05830903790087463
+naive,everything,Skyvern,0,0.05344995140913508
+hardened,none,Skyvern,0,1.0
+hardened,pacing,Skyvern,0,0.8542274052478134
+hardened,mouse+pacing,Skyvern,0,0.783284742468416
+hardened,mouse+scroll+keys,Skyvern,0,0.9795918367346939
+hardened,mouse+keys+pacing,Skyvern,0,0.042759961127308066
+hardened,everything,Skyvern,0,0.056365403304178816
+hardened + pacing,none,Skyvern,0,1.0
+hardened + pacing,pacing,Skyvern,0,1.0
+hardened + pacing,mouse+pacing,Skyvern,0,0.9980563654033042
+hardened + pacing,mouse+scroll+keys,Skyvern,0,0.9718172983479106
+hardened + pacing,mouse+keys+pacing,Skyvern,0,0.2730806608357629
+hardened + pacing,everything,Skyvern,0,0.04664723032069971
+naive,none,Atlas Agent,1,1.0
+naive,pacing,Atlas Agent,1,1.0
+naive,mouse+pacing,Atlas Agent,1,0.07142857142857142
+naive,mouse+scroll+keys,Atlas Agent,1,0.05030181086519115
+naive,mouse+keys+pacing,Atlas Agent,1,0.06740442655935613
+naive,everything,Atlas Agent,1,0.05030181086519115
+hardened,none,Atlas Agent,1,1.0
+hardened,pacing,Atlas Agent,1,0.9305835010060363
+hardened,mouse+pacing,Atlas Agent,1,0.8853118712273642
+hardened,mouse+scroll+keys,Atlas Agent,1,0.864185110663984
+hardened,mouse+keys+pacing,Atlas Agent,1,0.05533199195171026
+hardened,everything,Atlas Agent,1,0.05835010060362173
+hardened + pacing,none,Atlas Agent,1,1.0
+hardened + pacing,pacing,Atlas Agent,1,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,1,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,1,0.7686116700201208
+hardened + pacing,mouse+keys+pacing,Atlas Agent,1,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,1,0.05030181086519115
+naive,none,Browser Use,1,1.0
+naive,pacing,Browser Use,1,1.0
+naive,mouse+pacing,Browser Use,1,0.05794556628621598
+naive,mouse+scroll+keys,Browser Use,1,0.05970149253731343
+naive,mouse+keys+pacing,Browser Use,1,0.0456540825285338
+naive,everything,Browser Use,1,0.050921861281826165
+hardened,none,Browser Use,1,0.9991220368744512
+hardened,pacing,Browser Use,1,0.9341527655838455
+hardened,mouse+pacing,Browser Use,1,0.8068481123792801
+hardened,mouse+scroll+keys,Browser Use,1,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,1,0.06409130816505706
+hardened,everything,Browser Use,1,0.06057945566286216
+hardened + pacing,none,Browser Use,1,0.9991220368744512
+hardened + pacing,pacing,Browser Use,1,1.0
+hardened + pacing,mouse+pacing,Browser Use,1,0.990342405618964
+hardened + pacing,mouse+scroll+keys,Browser Use,1,0.9956101843722563
+hardened + pacing,mouse+keys+pacing,Browser Use,1,0.8077260755048288
+hardened + pacing,everything,Browser Use,1,0.058823529411764705
+naive,none,ChatGPT Agent,1,1.0
+naive,pacing,ChatGPT Agent,1,1.0
+naive,mouse+pacing,ChatGPT Agent,1,0.04312938816449348
+naive,mouse+scroll+keys,ChatGPT Agent,1,0.06519558676028084
+naive,mouse+keys+pacing,ChatGPT Agent,1,0.044132397191574725
+naive,everything,ChatGPT Agent,1,0.05315947843530592
+hardened,none,ChatGPT Agent,1,1.0
+hardened,pacing,ChatGPT Agent,1,0.8144433299899699
+hardened,mouse+pacing,ChatGPT Agent,1,0.5646940822467402
+hardened,mouse+scroll+keys,ChatGPT Agent,1,0.8214643931795386
+hardened,mouse+keys+pacing,ChatGPT Agent,1,0.06018054162487462
+hardened,everything,ChatGPT Agent,1,0.06118355065195587
+hardened + pacing,none,ChatGPT Agent,1,1.0
+hardened + pacing,pacing,ChatGPT Agent,1,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,1,0.13239719157472418
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,1,0.6118355065195586
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,1,0.01905717151454363
+hardened + pacing,everything,ChatGPT Agent,1,0.05717151454363089
+naive,none,Claude,1,1.0
+naive,pacing,Claude,1,1.0
+naive,mouse+pacing,Claude,1,0.250499001996008
+naive,mouse+scroll+keys,Claude,1,0.1217564870259481
+naive,mouse+keys+pacing,Claude,1,0.059880239520958084
+naive,everything,Claude,1,0.05389221556886228
+hardened,none,Claude,1,1.0
+hardened,pacing,Claude,1,0.8512974051896207
+hardened,mouse+pacing,Claude,1,0.6946107784431138
+hardened,mouse+scroll+keys,Claude,1,1.0
+hardened,mouse+keys+pacing,Claude,1,0.0658682634730539
+hardened,everything,Claude,1,0.05688622754491018
+hardened + pacing,none,Claude,1,1.0
+hardened + pacing,pacing,Claude,1,1.0
+hardened + pacing,mouse+pacing,Claude,1,0.9960079840319361
+hardened + pacing,mouse+scroll+keys,Claude,1,1.0
+hardened + pacing,mouse+keys+pacing,Claude,1,0.7914171656686627
+hardened + pacing,everything,Claude,1,0.06686626746506986
+naive,none,Comet,1,1.0
+naive,pacing,Comet,1,1.0
+naive,mouse+pacing,Comet,1,0.08576998050682261
+naive,mouse+scroll+keys,Comet,1,0.056530214424951264
+naive,mouse+keys+pacing,Comet,1,0.0682261208576998
+naive,everything,Comet,1,0.06335282651072124
+hardened,none,Comet,1,1.0
+hardened,pacing,Comet,1,0.9259259259259259
+hardened,mouse+pacing,Comet,1,0.9074074074074074
+hardened,mouse+scroll+keys,Comet,1,0.9912280701754386
+hardened,mouse+keys+pacing,Comet,1,0.05263157894736842
+hardened,everything,Comet,1,0.056530214424951264
+hardened + pacing,none,Comet,1,1.0
+hardened + pacing,pacing,Comet,1,1.0
+hardened + pacing,mouse+pacing,Comet,1,0.9970760233918129
+hardened + pacing,mouse+scroll+keys,Comet,1,0.919103313840156
+hardened + pacing,mouse+keys+pacing,Comet,1,0.8674463937621832
+hardened + pacing,everything,Comet,1,0.056530214424951264
+naive,none,Manus,1,1.0
+naive,pacing,Manus,1,1.0
+naive,mouse+pacing,Manus,1,0.0744466800804829
+naive,mouse+scroll+keys,Manus,1,0.07042253521126761
+naive,mouse+keys+pacing,Manus,1,0.052313883299798795
+naive,everything,Manus,1,0.05835010060362173
+hardened,none,Manus,1,1.0
+hardened,pacing,Manus,1,0.5392354124748491
+hardened,mouse+pacing,Manus,1,0.403420523138833
+hardened,mouse+scroll+keys,Manus,1,0.9879275653923542
+hardened,mouse+keys+pacing,Manus,1,0.06237424547283702
+hardened,everything,Manus,1,0.05130784708249497
+hardened + pacing,none,Manus,1,1.0
+hardened + pacing,pacing,Manus,1,1.0
+hardened + pacing,mouse+pacing,Manus,1,0.9164989939637826
+hardened + pacing,mouse+scroll+keys,Manus,1,0.9798792756539235
+hardened + pacing,mouse+keys+pacing,Manus,1,0.8199195171026157
+hardened + pacing,everything,Manus,1,0.05533199195171026
+naive,none,Skyvern,1,1.0
+naive,pacing,Skyvern,1,1.0
+naive,mouse+pacing,Skyvern,1,0.08649173955296405
+naive,mouse+scroll+keys,Skyvern,1,0.11467444120505345
+naive,mouse+keys+pacing,Skyvern,1,0.0456754130223518
+naive,everything,Skyvern,1,0.05928085519922255
+hardened,none,Skyvern,1,1.0
+hardened,pacing,Skyvern,1,0.9329446064139941
+hardened,mouse+pacing,Skyvern,1,0.8454810495626822
+hardened,mouse+scroll+keys,Skyvern,1,0.9912536443148688
+hardened,mouse+keys+pacing,Skyvern,1,0.04956268221574344
+hardened,everything,Skyvern,1,0.03498542274052478
+hardened + pacing,none,Skyvern,1,1.0
+hardened + pacing,pacing,Skyvern,1,1.0
+hardened + pacing,mouse+pacing,Skyvern,1,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,1,0.9805636540330418
+hardened + pacing,mouse+keys+pacing,Skyvern,1,0.43537414965986393
+hardened + pacing,everything,Skyvern,1,0.0369290573372206
+naive,none,Atlas Agent,2,1.0
+naive,pacing,Atlas Agent,2,1.0
+naive,mouse+pacing,Atlas Agent,2,0.06740442655935613
+naive,mouse+scroll+keys,Atlas Agent,2,0.03621730382293763
+naive,mouse+keys+pacing,Atlas Agent,2,0.05835010060362173
+naive,everything,Atlas Agent,2,0.04929577464788732
+hardened,none,Atlas Agent,2,1.0
+hardened,pacing,Atlas Agent,2,0.9436619718309859
+hardened,mouse+pacing,Atlas Agent,2,0.8983903420523138
+hardened,mouse+scroll+keys,Atlas Agent,2,0.8672032193158954
+hardened,mouse+keys+pacing,Atlas Agent,2,0.07344064386317907
+hardened,everything,Atlas Agent,2,0.052313883299798795
+hardened + pacing,none,Atlas Agent,2,1.0
+hardened + pacing,pacing,Atlas Agent,2,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,2,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,2,0.7474849094567404
+hardened + pacing,mouse+keys+pacing,Atlas Agent,2,0.9949698189134809
+hardened + pacing,everything,Atlas Agent,2,0.05734406438631791
+naive,none,Browser Use,2,1.0
+naive,pacing,Browser Use,2,1.0
+naive,mouse+pacing,Browser Use,2,0.050921861281826165
+naive,mouse+scroll+keys,Browser Use,2,0.05267778753292362
+naive,mouse+keys+pacing,Browser Use,2,0.05706760316066725
+naive,everything,Browser Use,2,0.05179982440737489
+hardened,none,Browser Use,2,0.9991220368744512
+hardened,pacing,Browser Use,2,0.9086918349429324
+hardened,mouse+pacing,Browser Use,2,0.8165057067603161
+hardened,mouse+scroll+keys,Browser Use,2,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,2,0.050921861281826165
+hardened,everything,Browser Use,2,0.05706760316066725
+hardened + pacing,none,Browser Use,2,0.9991220368744512
+hardened + pacing,pacing,Browser Use,2,1.0
+hardened + pacing,mouse+pacing,Browser Use,2,0.9982440737489026
+hardened + pacing,mouse+scroll+keys,Browser Use,2,0.9982440737489026
+hardened + pacing,mouse+keys+pacing,Browser Use,2,0.762071992976295
+hardened + pacing,everything,Browser Use,2,0.05443371378402107
+naive,none,ChatGPT Agent,2,1.0
+naive,pacing,ChatGPT Agent,2,1.0
+naive,mouse+pacing,ChatGPT Agent,2,0.09729187562688064
+naive,mouse+scroll+keys,ChatGPT Agent,2,0.10431293881644935
+naive,mouse+keys+pacing,ChatGPT Agent,2,0.048144433299899696
+naive,everything,ChatGPT Agent,2,0.05115346038114343
+hardened,none,ChatGPT Agent,2,0.9979939819458375
+hardened,pacing,ChatGPT Agent,2,0.6870611835506519
+hardened,mouse+pacing,ChatGPT Agent,2,0.47141424272818455
+hardened,mouse+scroll+keys,ChatGPT Agent,2,0.7813440320962889
+hardened,mouse+keys+pacing,ChatGPT Agent,2,0.06720160481444333
+hardened,everything,ChatGPT Agent,2,0.058174523570712136
+hardened + pacing,none,ChatGPT Agent,2,1.0
+hardened + pacing,pacing,ChatGPT Agent,2,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,2,0.12637913741223672
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,2,0.60481444332999
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,2,0.03009027081243731
+hardened + pacing,everything,ChatGPT Agent,2,0.055165496489468405
+naive,none,Claude,2,1.0
+naive,pacing,Claude,2,1.0
+naive,mouse+pacing,Claude,2,0.15269461077844312
+naive,mouse+scroll+keys,Claude,2,0.1317365269461078
+naive,mouse+keys+pacing,Claude,2,0.0499001996007984
+naive,everything,Claude,2,0.05389221556886228
+hardened,none,Claude,2,1.0
+hardened,pacing,Claude,2,0.8413173652694611
+hardened,mouse+pacing,Claude,2,0.7654690618762475
+hardened,mouse+scroll+keys,Claude,2,1.0
+hardened,mouse+keys+pacing,Claude,2,0.0718562874251497
+hardened,everything,Claude,2,0.05189620758483034
+hardened + pacing,none,Claude,2,1.0
+hardened + pacing,pacing,Claude,2,1.0
+hardened + pacing,mouse+pacing,Claude,2,0.9580838323353293
+hardened + pacing,mouse+scroll+keys,Claude,2,1.0
+hardened + pacing,mouse+keys+pacing,Claude,2,0.779441117764471
+hardened + pacing,everything,Claude,2,0.05788423153692615
+naive,none,Comet,2,1.0
+naive,pacing,Comet,2,1.0
+naive,mouse+pacing,Comet,2,0.12573099415204678
+naive,mouse+scroll+keys,Comet,2,0.06530214424951267
+naive,mouse+keys+pacing,Comet,2,0.05360623781676413
+naive,everything,Comet,2,0.06237816764132553
+hardened,none,Comet,2,1.0
+hardened,pacing,Comet,2,0.9259259259259259
+hardened,mouse+pacing,Comet,2,0.854775828460039
+hardened,mouse+scroll+keys,Comet,2,0.9902534113060428
+hardened,mouse+keys+pacing,Comet,2,0.05847953216374269
+hardened,everything,Comet,2,0.05458089668615984
+hardened + pacing,none,Comet,2,1.0
+hardened + pacing,pacing,Comet,2,1.0
+hardened + pacing,mouse+pacing,Comet,2,0.9970760233918129
+hardened + pacing,mouse+scroll+keys,Comet,2,0.8752436647173489
+hardened + pacing,mouse+keys+pacing,Comet,2,0.8528265107212476
+hardened + pacing,everything,Comet,2,0.05458089668615984
+naive,none,Manus,2,1.0
+naive,pacing,Manus,2,1.0
+naive,mouse+pacing,Manus,2,0.18712273641851107
+naive,mouse+scroll+keys,Manus,2,0.07545271629778671
+naive,mouse+keys+pacing,Manus,2,0.05533199195171026
+naive,everything,Manus,2,0.05835010060362173
+hardened,none,Manus,2,1.0
+hardened,pacing,Manus,2,0.49798792756539234
+hardened,mouse+pacing,Manus,2,0.40543259557344064
+hardened,mouse+scroll+keys,Manus,2,0.9899396378269618
+hardened,mouse+keys+pacing,Manus,2,0.08853118712273642
+hardened,everything,Manus,2,0.056338028169014086
+hardened + pacing,none,Manus,2,1.0
+hardened + pacing,pacing,Manus,2,1.0
+hardened + pacing,mouse+pacing,Manus,2,0.9114688128772636
+hardened + pacing,mouse+scroll+keys,Manus,2,0.9859154929577465
+hardened + pacing,mouse+keys+pacing,Manus,2,0.8078470824949698
+hardened + pacing,everything,Manus,2,0.04627766599597585
+naive,none,Skyvern,2,1.0
+naive,pacing,Skyvern,2,1.0
+naive,mouse+pacing,Skyvern,2,0.05442176870748299
+naive,mouse+scroll+keys,Skyvern,2,0.2108843537414966
+naive,mouse+keys+pacing,Skyvern,2,0.04956268221574344
+naive,everything,Skyvern,2,0.05150631681243926
+hardened,none,Skyvern,2,1.0
+hardened,pacing,Skyvern,2,0.9368318756073858
+hardened,mouse+pacing,Skyvern,2,0.8056365403304179
+hardened,mouse+scroll+keys,Skyvern,2,0.9854227405247813
+hardened,mouse+keys+pacing,Skyvern,2,0.0369290573372206
+hardened,everything,Skyvern,2,0.06705539358600583
+hardened + pacing,none,Skyvern,2,1.0
+hardened + pacing,pacing,Skyvern,2,1.0
+hardened + pacing,mouse+pacing,Skyvern,2,0.9990281827016521
+hardened + pacing,mouse+scroll+keys,Skyvern,2,0.966958211856171
+hardened + pacing,mouse+keys+pacing,Skyvern,2,0.391642371234208
+hardened + pacing,everything,Skyvern,2,0.04956268221574344
+naive,none,Atlas Agent,3,1.0
+naive,pacing,Atlas Agent,3,1.0
+naive,mouse+pacing,Atlas Agent,3,0.03420523138832998
+naive,mouse+scroll+keys,Atlas Agent,3,0.06539235412474849
+naive,mouse+keys+pacing,Atlas Agent,3,0.05533199195171026
+naive,everything,Atlas Agent,3,0.04426559356136821
+hardened,none,Atlas Agent,3,1.0
+hardened,pacing,Atlas Agent,3,0.9285714285714286
+hardened,mouse+pacing,Atlas Agent,3,0.9074446680080482
+hardened,mouse+scroll+keys,Atlas Agent,3,0.8782696177062375
+hardened,mouse+keys+pacing,Atlas Agent,3,0.056338028169014086
+hardened,everything,Atlas Agent,3,0.056338028169014086
+hardened + pacing,none,Atlas Agent,3,1.0
+hardened + pacing,pacing,Atlas Agent,3,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,3,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,3,0.7917505030181087
+hardened + pacing,mouse+keys+pacing,Atlas Agent,3,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,3,0.05130784708249497
+naive,none,Browser Use,3,1.0
+naive,pacing,Browser Use,3,1.0
+naive,mouse+pacing,Browser Use,3,0.05179982440737489
+naive,mouse+scroll+keys,Browser Use,3,0.06233538191395961
+naive,mouse+keys+pacing,Browser Use,3,0.046532045654082525
+naive,everything,Browser Use,3,0.0456540825285338
+hardened,none,Browser Use,3,0.9991220368744512
+hardened,pacing,Browser Use,3,0.9157155399473222
+hardened,mouse+pacing,Browser Use,3,0.8946444249341527
+hardened,mouse+scroll+keys,Browser Use,3,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,3,0.09920983318700614
+hardened,everything,Browser Use,3,0.05443371378402107
+hardened + pacing,none,Browser Use,3,0.9991220368744512
+hardened + pacing,pacing,Browser Use,3,1.0
+hardened + pacing,mouse+pacing,Browser Use,3,0.9991220368744512
+hardened + pacing,mouse+scroll+keys,Browser Use,3,0.9982440737489026
+hardened + pacing,mouse+keys+pacing,Browser Use,3,0.845478489903424
+hardened + pacing,everything,Browser Use,3,0.05794556628621598
+naive,none,ChatGPT Agent,3,1.0
+naive,pacing,ChatGPT Agent,3,1.0
+naive,mouse+pacing,ChatGPT Agent,3,0.05115346038114343
+naive,mouse+scroll+keys,ChatGPT Agent,3,0.12036108324974924
+naive,mouse+keys+pacing,ChatGPT Agent,3,0.04914744232698094
+naive,everything,ChatGPT Agent,3,0.05015045135406219
+hardened,none,ChatGPT Agent,3,0.9979939819458375
+hardened,pacing,ChatGPT Agent,3,0.36810431293881646
+hardened,mouse+pacing,ChatGPT Agent,3,0.1624874623871615
+hardened,mouse+scroll+keys,ChatGPT Agent,3,0.9067201604814443
+hardened,mouse+keys+pacing,ChatGPT Agent,3,0.05115346038114343
+hardened,everything,ChatGPT Agent,3,0.05215646940822467
+hardened + pacing,none,ChatGPT Agent,3,1.0
+hardened + pacing,pacing,ChatGPT Agent,3,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,3,0.04012036108324975
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,3,0.6820461384152458
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,3,0.012036108324974924
+hardened + pacing,everything,ChatGPT Agent,3,0.04914744232698094
+naive,none,Claude,3,1.0
+naive,pacing,Claude,3,1.0
+naive,mouse+pacing,Claude,3,0.05089820359281437
+naive,mouse+scroll+keys,Claude,3,0.12974051896207583
+naive,mouse+keys+pacing,Claude,3,0.05788423153692615
+naive,everything,Claude,3,0.05189620758483034
+hardened,none,Claude,3,1.0
+hardened,pacing,Claude,3,0.8962075848303394
+hardened,mouse+pacing,Claude,3,0.8552894211576846
+hardened,mouse+scroll+keys,Claude,3,1.0
+hardened,mouse+keys+pacing,Claude,3,0.06087824351297405
+hardened,everything,Claude,3,0.06187624750499002
+hardened + pacing,none,Claude,3,1.0
+hardened + pacing,pacing,Claude,3,1.0
+hardened + pacing,mouse+pacing,Claude,3,0.9860279441117764
+hardened + pacing,mouse+scroll+keys,Claude,3,1.0
+hardened + pacing,mouse+keys+pacing,Claude,3,0.7784431137724551
+hardened + pacing,everything,Claude,3,0.05888223552894212
+naive,none,Comet,3,1.0
+naive,pacing,Comet,3,1.0
+naive,mouse+pacing,Comet,3,0.06335282651072124
+naive,mouse+scroll+keys,Comet,3,0.07309941520467836
+naive,mouse+keys+pacing,Comet,3,0.04775828460038986
+naive,everything,Comet,3,0.0594541910331384
+hardened,none,Comet,3,1.0
+hardened,pacing,Comet,3,0.9015594541910331
+hardened,mouse+pacing,Comet,3,0.8801169590643275
+hardened,mouse+scroll+keys,Comet,3,0.9883040935672515
+hardened,mouse+keys+pacing,Comet,3,0.06920077972709551
+hardened,everything,Comet,3,0.04191033138401559
+hardened + pacing,none,Comet,3,1.0
+hardened + pacing,pacing,Comet,3,1.0
+hardened + pacing,mouse+pacing,Comet,3,1.0
+hardened + pacing,mouse+scroll+keys,Comet,3,0.9239766081871345
+hardened + pacing,mouse+keys+pacing,Comet,3,0.8625730994152047
+hardened + pacing,everything,Comet,3,0.04678362573099415
+naive,none,Manus,3,1.0
+naive,pacing,Manus,3,1.0
+naive,mouse+pacing,Manus,3,0.08148893360160966
+naive,mouse+scroll+keys,Manus,3,0.06237424547283702
+naive,mouse+keys+pacing,Manus,3,0.05331991951710262
+naive,everything,Manus,3,0.052313883299798795
+hardened,none,Manus,3,1.0
+hardened,pacing,Manus,3,0.5754527162977867
+hardened,mouse+pacing,Manus,3,0.44064386317907445
+hardened,mouse+scroll+keys,Manus,3,0.9899396378269618
+hardened,mouse+keys+pacing,Manus,3,0.08148893360160966
+hardened,everything,Manus,3,0.04929577464788732
+hardened + pacing,none,Manus,3,0.9979879275653923
+hardened + pacing,pacing,Manus,3,0.9989939637826962
+hardened + pacing,mouse+pacing,Manus,3,0.8943661971830986
+hardened + pacing,mouse+scroll+keys,Manus,3,0.9778672032193159
+hardened + pacing,mouse+keys+pacing,Manus,3,0.8269617706237424
+hardened + pacing,everything,Manus,3,0.04426559356136821
+naive,none,Skyvern,3,1.0
+naive,pacing,Skyvern,3,1.0
+naive,mouse+pacing,Skyvern,3,0.062196307094266275
+naive,mouse+scroll+keys,Skyvern,3,0.17881438289601556
+naive,mouse+keys+pacing,Skyvern,3,0.0456754130223518
+naive,everything,Skyvern,3,0.0456754130223518
+hardened,none,Skyvern,3,1.0
+hardened,pacing,Skyvern,3,0.9261418853255587
+hardened,mouse+pacing,Skyvern,3,0.8493683187560739
+hardened,mouse+scroll+keys,Skyvern,3,0.9795918367346939
+hardened,mouse+keys+pacing,Skyvern,3,0.03595724003887269
+hardened,everything,Skyvern,3,0.05928085519922255
+hardened + pacing,none,Skyvern,3,1.0
+hardened + pacing,pacing,Skyvern,3,1.0
+hardened + pacing,mouse+pacing,Skyvern,3,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,3,0.9737609329446064
+hardened + pacing,mouse+keys+pacing,Skyvern,3,0.5267249757045676
+hardened + pacing,everything,Skyvern,3,0.05539358600583091
+naive,none,Atlas Agent,4,1.0
+naive,pacing,Atlas Agent,4,1.0
+naive,mouse+pacing,Atlas Agent,4,0.07645875251509054
+naive,mouse+scroll+keys,Atlas Agent,4,0.0482897384305835
+naive,mouse+keys+pacing,Atlas Agent,4,0.059356136820925554
+naive,everything,Atlas Agent,4,0.04527162977867203
+hardened,none,Atlas Agent,4,1.0
+hardened,pacing,Atlas Agent,4,0.8651911468812877
+hardened,mouse+pacing,Atlas Agent,4,0.7354124748490946
+hardened,mouse+scroll+keys,Atlas Agent,4,0.8440643863179075
+hardened,mouse+keys+pacing,Atlas Agent,4,0.06338028169014084
+hardened,everything,Atlas Agent,4,0.04527162977867203
+hardened + pacing,none,Atlas Agent,4,1.0
+hardened + pacing,pacing,Atlas Agent,4,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,4,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,4,0.8038229376257545
+hardened + pacing,mouse+keys+pacing,Atlas Agent,4,1.0
+hardened + pacing,everything,Atlas Agent,4,0.047283702213279676
+naive,none,Browser Use,4,1.0
+naive,pacing,Browser Use,4,1.0
+naive,mouse+pacing,Browser Use,4,0.06672519754170325
+naive,mouse+scroll+keys,Browser Use,4,0.05443371378402107
+naive,mouse+keys+pacing,Browser Use,4,0.0456540825285338
+naive,everything,Browser Use,4,0.05706760316066725
+hardened,none,Browser Use,4,0.9991220368744512
+hardened,pacing,Browser Use,4,0.8656716417910447
+hardened,mouse+pacing,Browser Use,4,0.7445127304653204
+hardened,mouse+scroll+keys,Browser Use,4,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,4,0.05706760316066725
+hardened,everything,Browser Use,4,0.05179982440737489
+hardened + pacing,none,Browser Use,4,0.9991220368744512
+hardened + pacing,pacing,Browser Use,4,1.0
+hardened + pacing,mouse+pacing,Browser Use,4,0.9973661106233538
+hardened + pacing,mouse+scroll+keys,Browser Use,4,0.9982440737489026
+hardened + pacing,mouse+keys+pacing,Browser Use,4,0.8639157155399473
+hardened + pacing,everything,Browser Use,4,0.05267778753292362
+naive,none,ChatGPT Agent,4,1.0
+naive,pacing,ChatGPT Agent,4,1.0
+naive,mouse+pacing,ChatGPT Agent,4,0.048144433299899696
+naive,mouse+scroll+keys,ChatGPT Agent,4,0.048144433299899696
+naive,mouse+keys+pacing,ChatGPT Agent,4,0.05115346038114343
+naive,everything,ChatGPT Agent,4,0.06619859578736209
+hardened,none,ChatGPT Agent,4,0.9979939819458375
+hardened,pacing,ChatGPT Agent,4,0.518555667001003
+hardened,mouse+pacing,ChatGPT Agent,4,0.19558676028084251
+hardened,mouse+scroll+keys,ChatGPT Agent,4,0.7321965897693079
+hardened,mouse+keys+pacing,ChatGPT Agent,4,0.03610832497492478
+hardened,everything,ChatGPT Agent,4,0.048144433299899696
+hardened + pacing,none,ChatGPT Agent,4,1.0
+hardened + pacing,pacing,ChatGPT Agent,4,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,4,0.17853560682046138
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,4,0.6740220661985958
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,4,0.034102306920762285
+hardened + pacing,everything,ChatGPT Agent,4,0.05917753259779338
+naive,none,Claude,4,1.0
+naive,pacing,Claude,4,1.0
+naive,mouse+pacing,Claude,4,0.20059880239520958
+naive,mouse+scroll+keys,Claude,4,0.04091816367265469
+naive,mouse+keys+pacing,Claude,4,0.054890219560878244
+naive,everything,Claude,4,0.046906187624750496
+hardened,none,Claude,4,1.0
+hardened,pacing,Claude,4,0.7624750499001997
+hardened,mouse+pacing,Claude,4,0.592814371257485
+hardened,mouse+scroll+keys,Claude,4,1.0
+hardened,mouse+keys+pacing,Claude,4,0.05389221556886228
+hardened,everything,Claude,4,0.05089820359281437
+hardened + pacing,none,Claude,4,1.0
+hardened + pacing,pacing,Claude,4,1.0
+hardened + pacing,mouse+pacing,Claude,4,0.9850299401197605
+hardened + pacing,mouse+scroll+keys,Claude,4,1.0
+hardened + pacing,mouse+keys+pacing,Claude,4,0.812375249500998
+hardened + pacing,everything,Claude,4,0.05389221556886228
+naive,none,Comet,4,1.0
+naive,pacing,Comet,4,1.0
+naive,mouse+pacing,Comet,4,0.17641325536062377
+naive,mouse+scroll+keys,Comet,4,0.05165692007797271
+naive,mouse+keys+pacing,Comet,4,0.04678362573099415
+naive,everything,Comet,4,0.04580896686159844
+hardened,none,Comet,4,1.0
+hardened,pacing,Comet,4,0.898635477582846
+hardened,mouse+pacing,Comet,4,0.7748538011695907
+hardened,mouse+scroll+keys,Comet,4,0.969785575048733
+hardened,mouse+keys+pacing,Comet,4,0.06432748538011696
+hardened,everything,Comet,4,0.057504873294346975
+hardened + pacing,none,Comet,4,1.0
+hardened + pacing,pacing,Comet,4,1.0
+hardened + pacing,mouse+pacing,Comet,4,1.0
+hardened + pacing,mouse+scroll+keys,Comet,4,0.9307992202729045
+hardened + pacing,mouse+keys+pacing,Comet,4,0.8976608187134503
+hardened + pacing,everything,Comet,4,0.05165692007797271
+naive,none,Manus,4,1.0
+naive,pacing,Manus,4,1.0
+naive,mouse+pacing,Manus,4,0.1056338028169014
+naive,mouse+scroll+keys,Manus,4,0.0482897384305835
+naive,mouse+keys+pacing,Manus,4,0.052313883299798795
+naive,everything,Manus,4,0.05130784708249497
+hardened,none,Manus,4,1.0
+hardened,pacing,Manus,4,0.4818913480885312
+hardened,mouse+pacing,Manus,4,0.3641851106639839
+hardened,mouse+scroll+keys,Manus,4,0.9879275653923542
+hardened,mouse+keys+pacing,Manus,4,0.07142857142857142
+hardened,everything,Manus,4,0.05533199195171026
+hardened + pacing,none,Manus,4,1.0
+hardened + pacing,pacing,Manus,4,1.0
+hardened + pacing,mouse+pacing,Manus,4,0.9265593561368209
+hardened + pacing,mouse+scroll+keys,Manus,4,0.9839034205231388
+hardened + pacing,mouse+keys+pacing,Manus,4,0.8329979879275654
+hardened + pacing,everything,Manus,4,0.05734406438631791
+naive,none,Skyvern,4,1.0
+naive,pacing,Skyvern,4,1.0
+naive,mouse+pacing,Skyvern,4,0.07580174927113703
+naive,mouse+scroll+keys,Skyvern,4,0.07094266277939747
+naive,mouse+keys+pacing,Skyvern,4,0.04470359572400389
+naive,everything,Skyvern,4,0.04956268221574344
+hardened,none,Skyvern,4,1.0
+hardened,pacing,Skyvern,4,0.880466472303207
+hardened,mouse+pacing,Skyvern,4,0.7395529640427599
+hardened,mouse+scroll+keys,Skyvern,4,0.9786200194363459
+hardened,mouse+keys+pacing,Skyvern,4,0.047619047619047616
+hardened,everything,Skyvern,4,0.04664723032069971
+hardened + pacing,none,Skyvern,4,1.0
+hardened + pacing,pacing,Skyvern,4,1.0
+hardened + pacing,mouse+pacing,Skyvern,4,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,4,0.9708454810495627
+hardened + pacing,mouse+keys+pacing,Skyvern,4,0.5966958211856171
+hardened + pacing,everything,Skyvern,4,0.043731778425655975
+naive,none,Atlas Agent,5,1.0
+naive,pacing,Atlas Agent,5,1.0
+naive,mouse+pacing,Atlas Agent,5,0.05835010060362173
+naive,mouse+scroll+keys,Atlas Agent,5,0.05030181086519115
+naive,mouse+keys+pacing,Atlas Agent,5,0.05432595573440644
+naive,everything,Atlas Agent,5,0.05533199195171026
+hardened,none,Atlas Agent,5,1.0
+hardened,pacing,Atlas Agent,5,0.886317907444668
+hardened,mouse+pacing,Atlas Agent,5,0.8772635814889336
+hardened,mouse+scroll+keys,Atlas Agent,5,0.8601609657947686
+hardened,mouse+keys+pacing,Atlas Agent,5,0.0482897384305835
+hardened,everything,Atlas Agent,5,0.06438631790744467
+hardened + pacing,none,Atlas Agent,5,1.0
+hardened + pacing,pacing,Atlas Agent,5,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,5,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,5,0.7545271629778671
+hardened + pacing,mouse+keys+pacing,Atlas Agent,5,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,5,0.052313883299798795
+naive,none,Browser Use,5,1.0
+naive,pacing,Browser Use,5,1.0
+naive,mouse+pacing,Browser Use,5,0.05004389815627744
+naive,mouse+scroll+keys,Browser Use,5,0.09657594381035997
+naive,mouse+keys+pacing,Browser Use,5,0.041264266900790166
+naive,everything,Browser Use,5,0.05706760316066725
+hardened,none,Browser Use,5,0.9991220368744512
+hardened,pacing,Browser Use,5,0.8656716417910447
+hardened,mouse+pacing,Browser Use,5,0.7629499561018437
+hardened,mouse+scroll+keys,Browser Use,5,0.9991220368744512
+hardened,mouse+keys+pacing,Browser Use,5,0.05970149253731343
+hardened,everything,Browser Use,5,0.0553116769095698
+hardened + pacing,none,Browser Use,5,0.9991220368744512
+hardened + pacing,pacing,Browser Use,5,1.0
+hardened + pacing,mouse+pacing,Browser Use,5,0.9947322212467077
+hardened + pacing,mouse+scroll+keys,Browser Use,5,0.9982440737489026
+hardened + pacing,mouse+keys+pacing,Browser Use,5,0.8779631255487269
+hardened + pacing,everything,Browser Use,5,0.04916593503072871
+naive,none,ChatGPT Agent,5,1.0
+naive,pacing,ChatGPT Agent,5,1.0
+naive,mouse+pacing,ChatGPT Agent,5,0.044132397191574725
+naive,mouse+scroll+keys,ChatGPT Agent,5,0.06519558676028084
+naive,mouse+keys+pacing,ChatGPT Agent,5,0.044132397191574725
+naive,everything,ChatGPT Agent,5,0.055165496489468405
+hardened,none,ChatGPT Agent,5,1.0
+hardened,pacing,ChatGPT Agent,5,0.6890672016048145
+hardened,mouse+pacing,ChatGPT Agent,5,0.5305917753259779
+hardened,mouse+scroll+keys,ChatGPT Agent,5,0.7773319959879639
+hardened,mouse+keys+pacing,ChatGPT Agent,5,0.07923771313941826
+hardened,everything,ChatGPT Agent,5,0.048144433299899696
+hardened + pacing,none,ChatGPT Agent,5,1.0
+hardened + pacing,pacing,ChatGPT Agent,5,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,5,0.13941825476429287
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,5,0.6359077231695085
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,5,0.03510531594784353
+hardened + pacing,everything,ChatGPT Agent,5,0.04613841524573721
+naive,none,Claude,5,1.0
+naive,pacing,Claude,5,1.0
+naive,mouse+pacing,Claude,5,0.15868263473053892
+naive,mouse+scroll+keys,Claude,5,0.10479041916167664
+naive,mouse+keys+pacing,Claude,5,0.05788423153692615
+naive,everything,Claude,5,0.05389221556886228
+hardened,none,Claude,5,1.0
+hardened,pacing,Claude,5,0.8083832335329342
+hardened,mouse+pacing,Claude,5,0.6746506986027944
+hardened,mouse+scroll+keys,Claude,5,1.0
+hardened,mouse+keys+pacing,Claude,5,0.05289421157684631
+hardened,everything,Claude,5,0.046906187624750496
+hardened + pacing,none,Claude,5,1.0
+hardened + pacing,pacing,Claude,5,1.0
+hardened + pacing,mouse+pacing,Claude,5,0.9441117764471058
+hardened + pacing,mouse+scroll+keys,Claude,5,1.0
+hardened + pacing,mouse+keys+pacing,Claude,5,0.7564870259481038
+hardened + pacing,everything,Claude,5,0.05089820359281437
+naive,none,Comet,5,1.0
+naive,pacing,Comet,5,1.0
+naive,mouse+pacing,Comet,5,0.06530214424951267
+naive,mouse+scroll+keys,Comet,5,0.06042884990253411
+naive,mouse+keys+pacing,Comet,5,0.0594541910331384
+naive,everything,Comet,5,0.04191033138401559
+hardened,none,Comet,5,1.0
+hardened,pacing,Comet,5,0.8830409356725146
+hardened,mouse+pacing,Comet,5,0.8937621832358674
+hardened,mouse+scroll+keys,Comet,5,0.9892787524366472
+hardened,mouse+keys+pacing,Comet,5,0.06140350877192982
+hardened,everything,Comet,5,0.05458089668615984
+hardened + pacing,none,Comet,5,1.0
+hardened + pacing,pacing,Comet,5,1.0
+hardened + pacing,mouse+pacing,Comet,5,0.9902534113060428
+hardened + pacing,mouse+scroll+keys,Comet,5,0.8830409356725146
+hardened + pacing,mouse+keys+pacing,Comet,5,0.7992202729044834
+hardened + pacing,everything,Comet,5,0.050682261208576995
+naive,none,Manus,5,1.0
+naive,pacing,Manus,5,1.0
+naive,mouse+pacing,Manus,5,0.12776659959758552
+naive,mouse+scroll+keys,Manus,5,0.05331991951710262
+naive,mouse+keys+pacing,Manus,5,0.056338028169014086
+naive,everything,Manus,5,0.05533199195171026
+hardened,none,Manus,5,1.0
+hardened,pacing,Manus,5,0.4939637826961771
+hardened,mouse+pacing,Manus,5,0.4154929577464789
+hardened,mouse+scroll+keys,Manus,5,0.9919517102615694
+hardened,mouse+keys+pacing,Manus,5,0.06438631790744467
+hardened,everything,Manus,5,0.05432595573440644
+hardened + pacing,none,Manus,5,1.0
+hardened + pacing,pacing,Manus,5,0.9979879275653923
+hardened + pacing,mouse+pacing,Manus,5,0.9054325955734407
+hardened + pacing,mouse+scroll+keys,Manus,5,0.9828973843058351
+hardened + pacing,mouse+keys+pacing,Manus,5,0.8470824949698189
+hardened + pacing,everything,Manus,5,0.060362173038229376
+naive,none,Skyvern,5,1.0
+naive,pacing,Skyvern,5,1.0
+naive,mouse+pacing,Skyvern,5,0.027210884353741496
+naive,mouse+scroll+keys,Skyvern,5,0.04956268221574344
+naive,mouse+keys+pacing,Skyvern,5,0.052478134110787174
+naive,everything,Skyvern,5,0.0456754130223518
+hardened,none,Skyvern,5,1.0
+hardened,pacing,Skyvern,5,0.8658892128279884
+hardened,mouse+pacing,Skyvern,5,0.7628765792031098
+hardened,mouse+scroll+keys,Skyvern,5,0.9834791059280855
+hardened,mouse+keys+pacing,Skyvern,5,0.04081632653061224
+hardened,everything,Skyvern,5,0.04178814382896016
+hardened + pacing,none,Skyvern,5,1.0
+hardened + pacing,pacing,Skyvern,5,1.0
+hardened + pacing,mouse+pacing,Skyvern,5,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,5,0.9689018464528668
+hardened + pacing,mouse+keys+pacing,Skyvern,5,0.3877551020408163
+hardened + pacing,everything,Skyvern,5,0.038872691933916424
+naive,none,Atlas Agent,6,1.0
+naive,pacing,Atlas Agent,6,1.0
+naive,mouse+pacing,Atlas Agent,6,0.04124748490945674
+naive,mouse+scroll+keys,Atlas Agent,6,0.08651911468812877
+naive,mouse+keys+pacing,Atlas Agent,6,0.05734406438631791
+naive,everything,Atlas Agent,6,0.056338028169014086
+hardened,none,Atlas Agent,6,1.0
+hardened,pacing,Atlas Agent,6,0.9768611670020121
+hardened,mouse+pacing,Atlas Agent,6,0.9195171026156942
+hardened,mouse+scroll+keys,Atlas Agent,6,0.8873239436619719
+hardened,mouse+keys+pacing,Atlas Agent,6,0.060362173038229376
+hardened,everything,Atlas Agent,6,0.047283702213279676
+hardened + pacing,none,Atlas Agent,6,1.0
+hardened + pacing,pacing,Atlas Agent,6,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,6,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,6,0.8028169014084507
+hardened + pacing,mouse+keys+pacing,Atlas Agent,6,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,6,0.047283702213279676
+naive,none,Browser Use,6,1.0
+naive,pacing,Browser Use,6,1.0
+naive,mouse+pacing,Browser Use,6,0.1009657594381036
+naive,mouse+scroll+keys,Browser Use,6,0.07901668129938542
+naive,mouse+keys+pacing,Browser Use,6,0.07550482879719052
+naive,everything,Browser Use,6,0.09482001755926252
+hardened,none,Browser Use,6,0.9991220368744512
+hardened,pacing,Browser Use,6,0.8902546093064091
+hardened,mouse+pacing,Browser Use,6,0.7682177348551361
+hardened,mouse+scroll+keys,Browser Use,6,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,6,0.061457418788410885
+hardened,everything,Browser Use,6,0.05004389815627744
+hardened + pacing,none,Browser Use,6,0.9991220368744512
+hardened + pacing,pacing,Browser Use,6,1.0
+hardened + pacing,mouse+pacing,Browser Use,6,0.9982440737489026
+hardened + pacing,mouse+scroll+keys,Browser Use,6,0.9991220368744512
+hardened + pacing,mouse+keys+pacing,Browser Use,6,0.8937664618086041
+hardened + pacing,everything,Browser Use,6,0.05267778753292362
+naive,none,ChatGPT Agent,6,1.0
+naive,pacing,ChatGPT Agent,6,1.0
+naive,mouse+pacing,ChatGPT Agent,6,0.1213640922768305
+naive,mouse+scroll+keys,ChatGPT Agent,6,0.1584754262788365
+naive,mouse+keys+pacing,ChatGPT Agent,6,0.04212637913741224
+naive,everything,ChatGPT Agent,6,0.04914744232698094
+hardened,none,ChatGPT Agent,6,1.0
+hardened,pacing,ChatGPT Agent,6,0.7171514543630892
+hardened,mouse+pacing,ChatGPT Agent,6,0.39618856569709127
+hardened,mouse+scroll+keys,ChatGPT Agent,6,0.8956870611835507
+hardened,mouse+keys+pacing,ChatGPT Agent,6,0.07522567703109329
+hardened,everything,ChatGPT Agent,6,0.04513540621865597
+hardened + pacing,none,ChatGPT Agent,6,1.0
+hardened + pacing,pacing,ChatGPT Agent,6,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,6,0.17753259779338015
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,6,0.7853560682046138
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,6,0.03009027081243731
+hardened + pacing,everything,ChatGPT Agent,6,0.05215646940822467
+naive,none,Claude,6,1.0
+naive,pacing,Claude,6,1.0
+naive,mouse+pacing,Claude,6,0.2405189620758483
+naive,mouse+scroll+keys,Claude,6,0.10479041916167664
+naive,mouse+keys+pacing,Claude,6,0.06287425149700598
+naive,everything,Claude,6,0.07085828343313373
+hardened,none,Claude,6,1.0
+hardened,pacing,Claude,6,0.9021956087824351
+hardened,mouse+pacing,Claude,6,0.7924151696606786
+hardened,mouse+scroll+keys,Claude,6,1.0
+hardened,mouse+keys+pacing,Claude,6,0.0748502994011976
+hardened,everything,Claude,6,0.04890219560878244
+hardened + pacing,none,Claude,6,1.0
+hardened + pacing,pacing,Claude,6,1.0
+hardened + pacing,mouse+pacing,Claude,6,0.9900199600798403
+hardened + pacing,mouse+scroll+keys,Claude,6,1.0
+hardened + pacing,mouse+keys+pacing,Claude,6,0.8013972055888223
+hardened + pacing,everything,Claude,6,0.04790419161676647
+naive,none,Comet,6,1.0
+naive,pacing,Comet,6,1.0
+naive,mouse+pacing,Comet,6,0.1354775828460039
+naive,mouse+scroll+keys,Comet,6,0.0847953216374269
+naive,mouse+keys+pacing,Comet,6,0.07309941520467836
+naive,everything,Comet,6,0.06530214424951267
+hardened,none,Comet,6,1.0
+hardened,pacing,Comet,6,0.9883040935672515
+hardened,mouse+pacing,Comet,6,0.9074074074074074
+hardened,mouse+scroll+keys,Comet,6,0.9941520467836257
+hardened,mouse+keys+pacing,Comet,6,0.07115009746588694
+hardened,everything,Comet,6,0.04775828460038986
+hardened + pacing,none,Comet,6,1.0
+hardened + pacing,pacing,Comet,6,1.0
+hardened + pacing,mouse+pacing,Comet,6,1.0
+hardened + pacing,mouse+scroll+keys,Comet,6,0.9532163742690059
+hardened + pacing,mouse+keys+pacing,Comet,6,0.9161793372319688
+hardened + pacing,everything,Comet,6,0.05360623781676413
+naive,none,Manus,6,1.0
+naive,pacing,Manus,6,1.0
+naive,mouse+pacing,Manus,6,0.1750503018108652
+naive,mouse+scroll+keys,Manus,6,0.09356136820925554
+naive,mouse+keys+pacing,Manus,6,0.04024144869215292
+naive,everything,Manus,6,0.05331991951710262
+hardened,none,Manus,6,1.0
+hardened,pacing,Manus,6,0.5633802816901409
+hardened,mouse+pacing,Manus,6,0.4305835010060362
+hardened,mouse+scroll+keys,Manus,6,0.9909456740442656
+hardened,mouse+keys+pacing,Manus,6,0.06639839034205232
+hardened,everything,Manus,6,0.039235412474849095
+hardened + pacing,none,Manus,6,1.0
+hardened + pacing,pacing,Manus,6,0.9989939637826962
+hardened + pacing,mouse+pacing,Manus,6,0.9356136820925554
+hardened + pacing,mouse+scroll+keys,Manus,6,0.9768611670020121
+hardened + pacing,mouse+keys+pacing,Manus,6,0.8601609657947686
+hardened + pacing,everything,Manus,6,0.0482897384305835
+naive,none,Skyvern,6,1.0
+naive,pacing,Skyvern,6,1.0
+naive,mouse+pacing,Skyvern,6,0.25267249757045673
+naive,mouse+scroll+keys,Skyvern,6,0.08746355685131195
+naive,mouse+keys+pacing,Skyvern,6,0.05344995140913508
+naive,everything,Skyvern,6,0.05344995140913508
+hardened,none,Skyvern,6,1.0
+hardened,pacing,Skyvern,6,0.901846452866861
+hardened,mouse+pacing,Skyvern,6,0.8736637512147716
+hardened,mouse+scroll+keys,Skyvern,6,0.9805636540330418
+hardened,mouse+keys+pacing,Skyvern,6,0.03984450923226433
+hardened,everything,Skyvern,6,0.05539358600583091
+hardened + pacing,none,Skyvern,6,1.0
+hardened + pacing,pacing,Skyvern,6,1.0
+hardened + pacing,mouse+pacing,Skyvern,6,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,6,0.9786200194363459
+hardened + pacing,mouse+keys+pacing,Skyvern,6,0.8989310009718173
+hardened + pacing,everything,Skyvern,6,0.06025267249757046
+naive,none,Atlas Agent,7,1.0
+naive,pacing,Atlas Agent,7,1.0
+naive,mouse+pacing,Atlas Agent,7,0.07344064386317907
+naive,mouse+scroll+keys,Atlas Agent,7,0.04124748490945674
+naive,mouse+keys+pacing,Atlas Agent,7,0.06237424547283702
+naive,everything,Atlas Agent,7,0.07847082494969819
+hardened,none,Atlas Agent,7,1.0
+hardened,pacing,Atlas Agent,7,0.9758551307847082
+hardened,mouse+pacing,Atlas Agent,7,0.920523138832998
+hardened,mouse+scroll+keys,Atlas Agent,7,0.886317907444668
+hardened,mouse+keys+pacing,Atlas Agent,7,0.059356136820925554
+hardened,everything,Atlas Agent,7,0.06740442655935613
+hardened + pacing,none,Atlas Agent,7,1.0
+hardened + pacing,pacing,Atlas Agent,7,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,7,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,7,0.7877263581488934
+hardened + pacing,mouse+keys+pacing,Atlas Agent,7,1.0
+hardened + pacing,everything,Atlas Agent,7,0.059356136820925554
+naive,none,Browser Use,7,1.0
+naive,pacing,Browser Use,7,1.0
+naive,mouse+pacing,Browser Use,7,0.048287971905179985
+naive,mouse+scroll+keys,Browser Use,7,0.056189640035118525
+naive,mouse+keys+pacing,Browser Use,7,0.05970149253731343
+naive,everything,Browser Use,7,0.04302019315188762
+hardened,none,Browser Use,7,0.9991220368744512
+hardened,pacing,Browser Use,7,0.9218612818261633
+hardened,mouse+pacing,Browser Use,7,0.7980684811237928
+hardened,mouse+scroll+keys,Browser Use,7,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,7,0.06760316066725197
+hardened,everything,Browser Use,7,0.06672519754170325
+hardened + pacing,none,Browser Use,7,0.9991220368744512
+hardened + pacing,pacing,Browser Use,7,1.0
+hardened + pacing,mouse+pacing,Browser Use,7,0.9991220368744512
+hardened + pacing,mouse+scroll+keys,Browser Use,7,0.9973661106233538
+hardened + pacing,mouse+keys+pacing,Browser Use,7,0.7840210711150132
+hardened + pacing,everything,Browser Use,7,0.050921861281826165
+naive,none,ChatGPT Agent,7,1.0
+naive,pacing,ChatGPT Agent,7,1.0
+naive,mouse+pacing,ChatGPT Agent,7,0.05215646940822467
+naive,mouse+scroll+keys,ChatGPT Agent,7,0.03610832497492478
+naive,mouse+keys+pacing,ChatGPT Agent,7,0.044132397191574725
+naive,everything,ChatGPT Agent,7,0.05416248746238716
+hardened,none,ChatGPT Agent,7,0.9979939819458375
+hardened,pacing,ChatGPT Agent,7,0.6198595787362087
+hardened,mouse+pacing,ChatGPT Agent,7,0.26278836509528586
+hardened,mouse+scroll+keys,ChatGPT Agent,7,0.7402206619859579
+hardened,mouse+keys+pacing,ChatGPT Agent,7,0.05616850551654965
+hardened,everything,ChatGPT Agent,7,0.05717151454363089
+hardened + pacing,none,ChatGPT Agent,7,1.0
+hardened + pacing,pacing,ChatGPT Agent,7,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,7,0.0732196589769308
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,7,0.5305917753259779
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,7,0.026078234704112337
+hardened + pacing,everything,ChatGPT Agent,7,0.0641925777331996
+naive,none,Claude,7,1.0
+naive,pacing,Claude,7,1.0
+naive,mouse+pacing,Claude,7,0.06387225548902195
+naive,mouse+scroll+keys,Claude,7,0.0748502994011976
+naive,mouse+keys+pacing,Claude,7,0.07784431137724551
+naive,everything,Claude,7,0.06986027944111776
+hardened,none,Claude,7,1.0
+hardened,pacing,Claude,7,0.8632734530938124
+hardened,mouse+pacing,Claude,7,0.7584830339321357
+hardened,mouse+scroll+keys,Claude,7,1.0
+hardened,mouse+keys+pacing,Claude,7,0.04590818363273453
+hardened,everything,Claude,7,0.05189620758483034
+hardened + pacing,none,Claude,7,1.0
+hardened + pacing,pacing,Claude,7,1.0
+hardened + pacing,mouse+pacing,Claude,7,0.9630738522954092
+hardened + pacing,mouse+scroll+keys,Claude,7,1.0
+hardened + pacing,mouse+keys+pacing,Claude,7,0.7684630738522954
+hardened + pacing,everything,Claude,7,0.05888223552894212
+naive,none,Comet,7,1.0
+naive,pacing,Comet,7,1.0
+naive,mouse+pacing,Comet,7,0.11208576998050682
+naive,mouse+scroll+keys,Comet,7,0.05458089668615984
+naive,mouse+keys+pacing,Comet,7,0.05360623781676413
+naive,everything,Comet,7,0.057504873294346975
+hardened,none,Comet,7,1.0
+hardened,pacing,Comet,7,0.9619883040935673
+hardened,mouse+pacing,Comet,7,0.9113060428849903
+hardened,mouse+scroll+keys,Comet,7,0.9883040935672515
+hardened,mouse+keys+pacing,Comet,7,0.04483430799220273
+hardened,everything,Comet,7,0.06627680311890838
+hardened + pacing,none,Comet,7,1.0
+hardened + pacing,pacing,Comet,7,1.0
+hardened + pacing,mouse+pacing,Comet,7,1.0
+hardened + pacing,mouse+scroll+keys,Comet,7,0.9239766081871345
+hardened + pacing,mouse+keys+pacing,Comet,7,0.8654970760233918
+hardened + pacing,everything,Comet,7,0.07017543859649122
+naive,none,Manus,7,1.0
+naive,pacing,Manus,7,1.0
+naive,mouse+pacing,Manus,7,0.10261569416498995
+naive,mouse+scroll+keys,Manus,7,0.056338028169014086
+naive,mouse+keys+pacing,Manus,7,0.05734406438631791
+naive,everything,Manus,7,0.059356136820925554
+hardened,none,Manus,7,1.0
+hardened,pacing,Manus,7,0.5392354124748491
+hardened,mouse+pacing,Manus,7,0.3782696177062374
+hardened,mouse+scroll+keys,Manus,7,0.9899396378269618
+hardened,mouse+keys+pacing,Manus,7,0.05030181086519115
+hardened,everything,Manus,7,0.05130784708249497
+hardened + pacing,none,Manus,7,1.0
+hardened + pacing,pacing,Manus,7,0.9989939637826962
+hardened + pacing,mouse+pacing,Manus,7,0.8873239436619719
+hardened + pacing,mouse+scroll+keys,Manus,7,0.9808853118712274
+hardened + pacing,mouse+keys+pacing,Manus,7,0.8511066398390342
+hardened + pacing,everything,Manus,7,0.05432595573440644
+naive,none,Skyvern,7,1.0
+naive,pacing,Skyvern,7,1.0
+naive,mouse+pacing,Skyvern,7,0.0456754130223518
+naive,mouse+scroll+keys,Skyvern,7,0.03984450923226433
+naive,mouse+keys+pacing,Skyvern,7,0.04178814382896016
+naive,everything,Skyvern,7,0.05150631681243926
+hardened,none,Skyvern,7,1.0
+hardened,pacing,Skyvern,7,0.8999028182701652
+hardened,mouse+pacing,Skyvern,7,0.8095238095238095
+hardened,mouse+scroll+keys,Skyvern,7,0.9863945578231292
+hardened,mouse+keys+pacing,Skyvern,7,0.06899902818270165
+hardened,everything,Skyvern,7,0.06025267249757046
+hardened + pacing,none,Skyvern,7,1.0
+hardened + pacing,pacing,Skyvern,7,1.0
+hardened + pacing,mouse+pacing,Skyvern,7,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,7,0.9757045675413022
+hardened + pacing,mouse+keys+pacing,Skyvern,7,0.6627793974732751
+hardened + pacing,everything,Skyvern,7,0.06025267249757046
+naive,none,Atlas Agent,8,1.0
+naive,pacing,Atlas Agent,8,1.0
+naive,mouse+pacing,Atlas Agent,8,0.04024144869215292
+naive,mouse+scroll+keys,Atlas Agent,8,0.04929577464788732
+naive,mouse+keys+pacing,Atlas Agent,8,0.04426559356136821
+naive,everything,Atlas Agent,8,0.06841046277665996
+hardened,none,Atlas Agent,8,1.0
+hardened,pacing,Atlas Agent,8,0.9265593561368209
+hardened,mouse+pacing,Atlas Agent,8,0.8209255533199196
+hardened,mouse+scroll+keys,Atlas Agent,8,0.8631790744466801
+hardened,mouse+keys+pacing,Atlas Agent,8,0.052313883299798795
+hardened,everything,Atlas Agent,8,0.047283702213279676
+hardened + pacing,none,Atlas Agent,8,1.0
+hardened + pacing,pacing,Atlas Agent,8,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,8,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,8,0.8158953722334004
+hardened + pacing,mouse+keys+pacing,Atlas Agent,8,1.0
+hardened + pacing,everything,Atlas Agent,8,0.04527162977867203
+naive,none,Browser Use,8,1.0
+naive,pacing,Browser Use,8,1.0
+naive,mouse+pacing,Browser Use,8,0.05443371378402107
+naive,mouse+scroll+keys,Browser Use,8,0.05004389815627744
+naive,mouse+keys+pacing,Browser Use,8,0.04214223002633889
+naive,everything,Browser Use,8,0.048287971905179985
+hardened,none,Browser Use,8,0.9991220368744512
+hardened,pacing,Browser Use,8,0.887620719929763
+hardened,mouse+pacing,Browser Use,8,0.7313432835820896
+hardened,mouse+scroll+keys,Browser Use,8,0.9991220368744512
+hardened,mouse+keys+pacing,Browser Use,8,0.05706760316066725
+hardened,everything,Browser Use,8,0.050921861281826165
+hardened + pacing,none,Browser Use,8,0.9991220368744512
+hardened + pacing,pacing,Browser Use,8,1.0
+hardened + pacing,mouse+pacing,Browser Use,8,0.9956101843722563
+hardened + pacing,mouse+scroll+keys,Browser Use,8,0.9991220368744512
+hardened + pacing,mouse+keys+pacing,Browser Use,8,0.874451273046532
+hardened + pacing,everything,Browser Use,8,0.06057945566286216
+naive,none,ChatGPT Agent,8,1.0
+naive,pacing,ChatGPT Agent,8,1.0
+naive,mouse+pacing,ChatGPT Agent,8,0.04914744232698094
+naive,mouse+scroll+keys,ChatGPT Agent,8,0.06519558676028084
+naive,mouse+keys+pacing,ChatGPT Agent,8,0.06018054162487462
+naive,everything,ChatGPT Agent,8,0.04312938816449348
+hardened,none,ChatGPT Agent,8,0.9879638916750251
+hardened,pacing,ChatGPT Agent,8,0.33600802407221664
+hardened,mouse+pacing,ChatGPT Agent,8,0.17251755265797392
+hardened,mouse+scroll+keys,ChatGPT Agent,8,0.753259779338014
+hardened,mouse+keys+pacing,ChatGPT Agent,8,0.05315947843530592
+hardened,everything,ChatGPT Agent,8,0.04914744232698094
+hardened + pacing,none,ChatGPT Agent,8,1.0
+hardened + pacing,pacing,ChatGPT Agent,8,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,8,0.09227683049147442
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,8,0.6850551654964895
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,8,0.029087261785356068
+hardened + pacing,everything,ChatGPT Agent,8,0.05917753259779338
+naive,none,Claude,8,1.0
+naive,pacing,Claude,8,1.0
+naive,mouse+pacing,Claude,8,0.046906187624750496
+naive,mouse+scroll+keys,Claude,8,0.07385229540918163
+naive,mouse+keys+pacing,Claude,8,0.04491017964071856
+naive,everything,Claude,8,0.054890219560878244
+hardened,none,Claude,8,1.0
+hardened,pacing,Claude,8,0.8592814371257484
+hardened,mouse+pacing,Claude,8,0.7405189620758483
+hardened,mouse+scroll+keys,Claude,8,1.0
+hardened,mouse+keys+pacing,Claude,8,0.04491017964071856
+hardened,everything,Claude,8,0.054890219560878244
+hardened + pacing,none,Claude,8,1.0
+hardened + pacing,pacing,Claude,8,1.0
+hardened + pacing,mouse+pacing,Claude,8,0.9830339321357285
+hardened + pacing,mouse+scroll+keys,Claude,8,1.0
+hardened + pacing,mouse+keys+pacing,Claude,8,0.8363273453093812
+hardened + pacing,everything,Claude,8,0.05289421157684631
+naive,none,Comet,8,1.0
+naive,pacing,Comet,8,1.0
+naive,mouse+pacing,Comet,8,0.06237816764132553
+naive,mouse+scroll+keys,Comet,8,0.05165692007797271
+naive,mouse+keys+pacing,Comet,8,0.04678362573099415
+naive,everything,Comet,8,0.05555555555555555
+hardened,none,Comet,8,1.0
+hardened,pacing,Comet,8,0.8996101364522417
+hardened,mouse+pacing,Comet,8,0.8099415204678363
+hardened,mouse+scroll+keys,Comet,8,0.9736842105263158
+hardened,mouse+keys+pacing,Comet,8,0.06432748538011696
+hardened,everything,Comet,8,0.04093567251461988
+hardened + pacing,none,Comet,8,1.0
+hardened + pacing,pacing,Comet,8,1.0
+hardened + pacing,mouse+pacing,Comet,8,0.9990253411306043
+hardened + pacing,mouse+scroll+keys,Comet,8,0.9385964912280702
+hardened + pacing,mouse+keys+pacing,Comet,8,0.8888888888888888
+hardened + pacing,everything,Comet,8,0.042884990253411304
+naive,none,Manus,8,1.0
+naive,pacing,Manus,8,1.0
+naive,mouse+pacing,Manus,8,0.05030181086519115
+naive,mouse+scroll+keys,Manus,8,0.0482897384305835
+naive,mouse+keys+pacing,Manus,8,0.06841046277665996
+naive,everything,Manus,8,0.05734406438631791
+hardened,none,Manus,8,1.0
+hardened,pacing,Manus,8,0.4426559356136821
+hardened,mouse+pacing,Manus,8,0.352112676056338
+hardened,mouse+scroll+keys,Manus,8,0.9869215291750503
+hardened,mouse+keys+pacing,Manus,8,0.06338028169014084
+hardened,everything,Manus,8,0.0482897384305835
+hardened + pacing,none,Manus,8,1.0
+hardened + pacing,pacing,Manus,8,0.9989939637826962
+hardened + pacing,mouse+pacing,Manus,8,0.9014084507042254
+hardened + pacing,mouse+scroll+keys,Manus,8,0.9788732394366197
+hardened + pacing,mouse+keys+pacing,Manus,8,0.852112676056338
+hardened + pacing,everything,Manus,8,0.03822937625754527
+naive,none,Skyvern,8,1.0
+naive,pacing,Skyvern,8,1.0
+naive,mouse+pacing,Skyvern,8,0.062196307094266275
+naive,mouse+scroll+keys,Skyvern,8,0.08357628765792031
+naive,mouse+keys+pacing,Skyvern,8,0.057337220602526724
+naive,everything,Skyvern,8,0.04859086491739553
+hardened,none,Skyvern,8,1.0
+hardened,pacing,Skyvern,8,0.8231292517006803
+hardened,mouse+pacing,Skyvern,8,0.7541302235179786
+hardened,mouse+scroll+keys,Skyvern,8,0.9815354713313897
+hardened,mouse+keys+pacing,Skyvern,8,0.03984450923226433
+hardened,everything,Skyvern,8,0.05150631681243926
+hardened + pacing,none,Skyvern,8,1.0
+hardened + pacing,pacing,Skyvern,8,1.0
+hardened + pacing,mouse+pacing,Skyvern,8,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,8,0.9718172983479106
+hardened + pacing,mouse+keys+pacing,Skyvern,8,0.8046647230320699
+hardened + pacing,everything,Skyvern,8,0.05150631681243926
+naive,none,Atlas Agent,9,1.0
+naive,pacing,Atlas Agent,9,1.0
+naive,mouse+pacing,Atlas Agent,9,0.052313883299798795
+naive,mouse+scroll+keys,Atlas Agent,9,0.047283702213279676
+naive,mouse+keys+pacing,Atlas Agent,9,0.056338028169014086
+naive,everything,Atlas Agent,9,0.052313883299798795
+hardened,none,Atlas Agent,9,1.0
+hardened,pacing,Atlas Agent,9,0.96579476861167
+hardened,mouse+pacing,Atlas Agent,9,0.920523138832998
+hardened,mouse+scroll+keys,Atlas Agent,9,0.8812877263581489
+hardened,mouse+keys+pacing,Atlas Agent,9,0.06338028169014084
+hardened,everything,Atlas Agent,9,0.047283702213279676
+hardened + pacing,none,Atlas Agent,9,1.0
+hardened + pacing,pacing,Atlas Agent,9,1.0
+hardened + pacing,mouse+pacing,Atlas Agent,9,1.0
+hardened + pacing,mouse+scroll+keys,Atlas Agent,9,0.7877263581488934
+hardened + pacing,mouse+keys+pacing,Atlas Agent,9,0.9989939637826962
+hardened + pacing,everything,Atlas Agent,9,0.05331991951710262
+naive,none,Browser Use,9,1.0
+naive,pacing,Browser Use,9,1.0
+naive,mouse+pacing,Browser Use,9,0.061457418788410885
+naive,mouse+scroll+keys,Browser Use,9,0.06321334503950835
+naive,mouse+keys+pacing,Browser Use,9,0.05004389815627744
+naive,everything,Browser Use,9,0.056189640035118525
+hardened,none,Browser Use,9,0.9991220368744512
+hardened,pacing,Browser Use,9,0.932396839332748
+hardened,mouse+pacing,Browser Use,9,0.8788410886742757
+hardened,mouse+scroll+keys,Browser Use,9,0.9982440737489026
+hardened,mouse+keys+pacing,Browser Use,9,0.07374890254609306
+hardened,everything,Browser Use,9,0.0456540825285338
+hardened + pacing,none,Browser Use,9,0.9991220368744512
+hardened + pacing,pacing,Browser Use,9,1.0
+hardened + pacing,mouse+pacing,Browser Use,9,0.9991220368744512
+hardened + pacing,mouse+scroll+keys,Browser Use,9,0.9982440737489026
+hardened + pacing,mouse+keys+pacing,Browser Use,9,0.8823529411764706
+hardened + pacing,everything,Browser Use,9,0.04916593503072871
+naive,none,ChatGPT Agent,9,1.0
+naive,pacing,ChatGPT Agent,9,1.0
+naive,mouse+pacing,ChatGPT Agent,9,0.06118355065195587
+naive,mouse+scroll+keys,ChatGPT Agent,9,0.06619859578736209
+naive,mouse+keys+pacing,ChatGPT Agent,9,0.04312938816449348
+naive,everything,ChatGPT Agent,9,0.044132397191574725
+hardened,none,ChatGPT Agent,9,0.9879638916750251
+hardened,pacing,ChatGPT Agent,9,0.33901705115346037
+hardened,mouse+pacing,ChatGPT Agent,9,0.17352056168505517
+hardened,mouse+scroll+keys,ChatGPT Agent,9,0.9037111334002006
+hardened,mouse+keys+pacing,ChatGPT Agent,9,0.062186559679037114
+hardened,everything,ChatGPT Agent,9,0.0641925777331996
+hardened + pacing,none,ChatGPT Agent,9,1.0
+hardened + pacing,pacing,ChatGPT Agent,9,1.0
+hardened + pacing,mouse+pacing,ChatGPT Agent,9,0.044132397191574725
+hardened + pacing,mouse+scroll+keys,ChatGPT Agent,9,0.7171514543630892
+hardened + pacing,mouse+keys+pacing,ChatGPT Agent,9,0.01905717151454363
+hardened + pacing,everything,ChatGPT Agent,9,0.05616850551654965
+naive,none,Claude,9,1.0
+naive,pacing,Claude,9,1.0
+naive,mouse+pacing,Claude,9,0.09780439121756487
+naive,mouse+scroll+keys,Claude,9,0.06087824351297405
+naive,mouse+keys+pacing,Claude,9,0.05189620758483034
+naive,everything,Claude,9,0.06986027944111776
+hardened,none,Claude,9,1.0
+hardened,pacing,Claude,9,0.9161676646706587
+hardened,mouse+pacing,Claude,9,0.8243512974051896
+hardened,mouse+scroll+keys,Claude,9,1.0
+hardened,mouse+keys+pacing,Claude,9,0.05289421157684631
+hardened,everything,Claude,9,0.04790419161676647
+hardened + pacing,none,Claude,9,1.0
+hardened + pacing,pacing,Claude,9,1.0
+hardened + pacing,mouse+pacing,Claude,9,0.9930139720558883
+hardened + pacing,mouse+scroll+keys,Claude,9,1.0
+hardened + pacing,mouse+keys+pacing,Claude,9,0.782435129740519
+hardened + pacing,everything,Claude,9,0.05788423153692615
+naive,none,Comet,9,1.0
+naive,pacing,Comet,9,1.0
+naive,mouse+pacing,Comet,9,0.06140350877192982
+naive,mouse+scroll+keys,Comet,9,0.04873294346978557
+naive,mouse+keys+pacing,Comet,9,0.05458089668615984
+naive,everything,Comet,9,0.06432748538011696
+hardened,none,Comet,9,1.0
+hardened,pacing,Comet,9,0.9327485380116959
+hardened,mouse+pacing,Comet,9,0.9317738791423001
+hardened,mouse+scroll+keys,Comet,9,0.9951267056530214
+hardened,mouse+keys+pacing,Comet,9,0.07407407407407407
+hardened,everything,Comet,9,0.057504873294346975
+hardened + pacing,none,Comet,9,1.0
+hardened + pacing,pacing,Comet,9,1.0
+hardened + pacing,mouse+pacing,Comet,9,1.0
+hardened + pacing,mouse+scroll+keys,Comet,9,0.9444444444444444
+hardened + pacing,mouse+keys+pacing,Comet,9,0.9005847953216374
+hardened + pacing,everything,Comet,9,0.05165692007797271
+naive,none,Manus,9,1.0
+naive,pacing,Manus,9,1.0
+naive,mouse+pacing,Manus,9,0.05533199195171026
+naive,mouse+scroll+keys,Manus,9,0.06639839034205232
+naive,mouse+keys+pacing,Manus,9,0.05533199195171026
+naive,everything,Manus,9,0.047283702213279676
+hardened,none,Manus,9,1.0
+hardened,pacing,Manus,9,0.5975855130784709
+hardened,mouse+pacing,Manus,9,0.44969818913480886
+hardened,mouse+scroll+keys,Manus,9,0.9909456740442656
+hardened,mouse+keys+pacing,Manus,9,0.079476861167002
+hardened,everything,Manus,9,0.052313883299798795
+hardened + pacing,none,Manus,9,1.0
+hardened + pacing,pacing,Manus,9,0.9989939637826962
+hardened + pacing,mouse+pacing,Manus,9,0.9074446680080482
+hardened + pacing,mouse+scroll+keys,Manus,9,0.9839034205231388
+hardened + pacing,mouse+keys+pacing,Manus,9,0.8480885311871227
+hardened + pacing,everything,Manus,9,0.05533199195171026
+naive,none,Skyvern,9,1.0
+naive,pacing,Skyvern,9,1.0
+naive,mouse+pacing,Skyvern,9,0.05442176870748299
+naive,mouse+scroll+keys,Skyvern,9,0.052478134110787174
+naive,mouse+keys+pacing,Skyvern,9,0.03595724003887269
+naive,everything,Skyvern,9,0.05053449951409135
+hardened,none,Skyvern,9,1.0
+hardened,pacing,Skyvern,9,0.9290573372206026
+hardened,mouse+pacing,Skyvern,9,0.8960155490767736
+hardened,mouse+scroll+keys,Skyvern,9,0.9786200194363459
+hardened,mouse+keys+pacing,Skyvern,9,0.04081632653061224
+hardened,everything,Skyvern,9,0.04859086491739553
+hardened + pacing,none,Skyvern,9,1.0
+hardened + pacing,pacing,Skyvern,9,1.0
+hardened + pacing,mouse+pacing,Skyvern,9,1.0
+hardened + pacing,mouse+scroll+keys,Skyvern,9,0.9766763848396501
+hardened + pacing,mouse+keys+pacing,Skyvern,9,0.8678328474246841
+hardened + pacing,everything,Skyvern,9,0.043731778425655975

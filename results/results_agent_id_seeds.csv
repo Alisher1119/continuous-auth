@@ -1,0 +1,121 @@
+features,seed,task,macro_f1
+FP-Agent,0,Flight-booking,0.6665651689091652
+FP-Agent,0,Forums,0.8692910476362601
+FP-Agent,0,Shopping,0.771376923157679
+FP-Agent,1,Flight-booking,0.6553808298318378
+FP-Agent,1,Forums,0.8674198444821803
+FP-Agent,1,Shopping,0.7720509894668789
+FP-Agent,2,Flight-booking,0.6593625200071177
+FP-Agent,2,Forums,0.868418846294908
+FP-Agent,2,Shopping,0.7695195029649866
+FP-Agent,3,Flight-booking,0.6503440335501769
+FP-Agent,3,Forums,0.8510568086532077
+FP-Agent,3,Shopping,0.7713312569541715
+FP-Agent,4,Flight-booking,0.6684111246688702
+FP-Agent,4,Forums,0.8374171942010626
+FP-Agent,4,Shopping,0.7722727409377601
+FP-Agent,5,Flight-booking,0.652806806858816
+FP-Agent,5,Forums,0.850990608312475
+FP-Agent,5,Shopping,0.7710289609825558
+FP-Agent,6,Flight-booking,0.6537534161424291
+FP-Agent,6,Forums,0.8438388396315936
+FP-Agent,6,Shopping,0.7791135449391446
+FP-Agent,7,Flight-booking,0.6555549306141792
+FP-Agent,7,Forums,0.8327214036041451
+FP-Agent,7,Shopping,0.7716759792657516
+FP-Agent,8,Flight-booking,0.6599175714105721
+FP-Agent,8,Forums,0.8274143668909779
+FP-Agent,8,Shopping,0.7713151052433207
+FP-Agent,9,Flight-booking,0.6516705704366513
+FP-Agent,9,Forums,0.8507593975534635
+FP-Agent,9,Shopping,0.7728150793531173
+Motor,0,Flight-booking,0.9829545036354167
+Motor,0,Forums,0.7740290458591585
+Motor,0,Shopping,0.9327668968386975
+Motor,1,Flight-booking,0.9837568678278396
+Motor,1,Forums,0.7789496935095849
+Motor,1,Shopping,0.9342897212664591
+Motor,2,Flight-booking,0.9830062879592288
+Motor,2,Forums,0.7806768981632876
+Motor,2,Shopping,0.9325275787569649
+Motor,3,Flight-booking,0.9800767933956431
+Motor,3,Forums,0.7895787240592494
+Motor,3,Shopping,0.9314998883939603
+Motor,4,Flight-booking,0.9818251587049349
+Motor,4,Forums,0.7626267393211166
+Motor,4,Shopping,0.9319744814038922
+Motor,5,Flight-booking,0.9807624269260451
+Motor,5,Forums,0.774550385558685
+Motor,5,Shopping,0.930714064852918
+Motor,6,Flight-booking,0.9792967394921017
+Motor,6,Forums,0.7682557573448688
+Motor,6,Shopping,0.9338848957774282
+Motor,7,Flight-booking,0.9829916813067857
+Motor,7,Forums,0.7738159455967832
+Motor,7,Shopping,0.9307176461724433
+Motor,8,Flight-booking,0.9804525548073797
+Motor,8,Forums,0.8038680576145101
+Motor,8,Shopping,0.9328096124148756
+Motor,9,Flight-booking,0.981125596108044
+Motor,9,Forums,0.7770174329232049
+Motor,9,Shopping,0.9345374507758295
+FP+Motor,0,Flight-booking,0.9203022562053186
+FP+Motor,0,Forums,0.8969509079784052
+FP+Motor,0,Shopping,0.9598976042574847
+FP+Motor,1,Flight-booking,0.9147374112337934
+FP+Motor,1,Forums,0.8149799935493892
+FP+Motor,1,Shopping,0.9632625578367111
+FP+Motor,2,Flight-booking,0.924515991760857
+FP+Motor,2,Forums,0.9174036930753194
+FP+Motor,2,Shopping,0.9563709481323358
+FP+Motor,3,Flight-booking,0.9161484767388892
+FP+Motor,3,Forums,0.8136314645724612
+FP+Motor,3,Shopping,0.9501304705249229
+FP+Motor,4,Flight-booking,0.9252464073640208
+FP+Motor,4,Forums,0.9225530825980714
+FP+Motor,4,Shopping,0.9640258521405138
+FP+Motor,5,Flight-booking,0.9086675805777165
+FP+Motor,5,Forums,0.8222176567208999
+FP+Motor,5,Shopping,0.9621928947720072
+FP+Motor,6,Flight-booking,0.9122346505130364
+FP+Motor,6,Forums,0.8209260165123409
+FP+Motor,6,Shopping,0.9622010272311373
+FP+Motor,7,Flight-booking,0.9100970050617393
+FP+Motor,7,Forums,0.8030237586996049
+FP+Motor,7,Shopping,0.9625900970384551
+FP+Motor,8,Flight-booking,0.888803313705687
+FP+Motor,8,Forums,0.9308030345463099
+FP+Motor,8,Shopping,0.9613722901898216
+FP+Motor,9,Flight-booking,0.9445600665144376
+FP+Motor,9,Forums,0.9266008731527129
+FP+Motor,9,Shopping,0.9621928947720072
+"FP+Motor, no counts",0,Flight-booking,0.973502983915099
+"FP+Motor, no counts",0,Forums,0.9287617205354349
+"FP+Motor, no counts",0,Shopping,0.9618135069461121
+"FP+Motor, no counts",1,Flight-booking,0.9586500585341312
+"FP+Motor, no counts",1,Forums,0.9160014555338014
+"FP+Motor, no counts",1,Shopping,0.9636174832592559
+"FP+Motor, no counts",2,Flight-booking,0.9720994512968157
+"FP+Motor, no counts",2,Forums,0.9101780605161218
+"FP+Motor, no counts",2,Shopping,0.9648403159156954
+"FP+Motor, no counts",3,Flight-booking,0.9620272352820214
+"FP+Motor, no counts",3,Forums,0.9201454455753102
+"FP+Motor, no counts",3,Shopping,0.9644010702435377
+"FP+Motor, no counts",4,Flight-booking,0.9716722794157011
+"FP+Motor, no counts",4,Forums,0.8108656272742135
+"FP+Motor, no counts",4,Shopping,0.9643867996739212
+"FP+Motor, no counts",5,Flight-booking,0.9579619365793001
+"FP+Motor, no counts",5,Forums,0.927521851328293
+"FP+Motor, no counts",5,Shopping,0.9628840634408166
+"FP+Motor, no counts",6,Flight-booking,0.969108854546489
+"FP+Motor, no counts",6,Forums,0.8143544272998307
+"FP+Motor, no counts",6,Shopping,0.961738487509835
+"FP+Motor, no counts",7,Flight-booking,0.9683560452277191
+"FP+Motor, no counts",7,Forums,0.8855538037203164
+"FP+Motor, no counts",7,Shopping,0.9636669750646341
+"FP+Motor, no counts",8,Flight-booking,0.9702991397957018
+"FP+Motor, no counts",8,Forums,0.9229519716979802
+"FP+Motor, no counts",8,Shopping,0.961790208428074
+"FP+Motor, no counts",9,Flight-booking,0.9664404954089065
+"FP+Motor, no counts",9,Forums,0.9388214064758236
+"FP+Motor, no counts",9,Shopping,0.9628840634408166

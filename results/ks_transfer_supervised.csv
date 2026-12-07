@@ -1,0 +1,41 @@
+target,seed,n,alarm_rate,alarm_rate_at_0_5
+FP-Agent held-out agents (in-domain),0,1359,1.0,0.9985283296541575
+FP-Agent held-out humans (in-domain),0,146,0.0547945205479452,0.00684931506849315
+aalto human,0,5000,0.0392,0.001
+cmu human,0,4080,0.047549019607843135,0.0
+FP-Agent held-out agents (in-domain),1,1359,1.0,0.9970566593083149
+FP-Agent held-out humans (in-domain),1,124,0.056451612903225805,0.0
+aalto human,1,5000,0.0552,0.0014
+cmu human,1,4080,0.13627450980392156,0.0
+FP-Agent held-out agents (in-domain),2,1359,1.0,0.9992641648270787
+FP-Agent held-out humans (in-domain),2,157,0.050955414012738856,0.03184713375796178
+aalto human,2,5000,0.0178,0.0006
+cmu human,2,4080,0.02892156862745098,0.0
+FP-Agent held-out agents (in-domain),3,1359,1.0,0.9963208241353937
+FP-Agent held-out humans (in-domain),3,139,0.050359712230215826,0.02158273381294964
+aalto human,3,5000,0.0382,0.001
+cmu human,3,4080,0.04068627450980392,0.0
+FP-Agent held-out agents (in-domain),4,1359,1.0,0.9963208241353937
+FP-Agent held-out humans (in-domain),4,143,0.055944055944055944,0.0
+aalto human,4,5000,0.0596,0.0008
+cmu human,4,4080,0.08627450980392157,0.0
+FP-Agent held-out agents (in-domain),5,1359,1.0,0.9985283296541575
+FP-Agent held-out humans (in-domain),5,138,0.050724637681159424,0.014492753623188406
+aalto human,5,5000,0.0086,0.0002
+cmu human,5,4080,0.026715686274509803,0.0
+FP-Agent held-out agents (in-domain),6,1359,1.0,0.9992641648270787
+FP-Agent held-out humans (in-domain),6,144,0.05555555555555555,0.027777777777777776
+aalto human,6,5000,0.0112,0.001
+cmu human,6,4080,0.05465686274509804,0.0007352941176470588
+FP-Agent held-out agents (in-domain),7,1359,1.0,1.0
+FP-Agent held-out humans (in-domain),7,184,0.05434782608695652,0.0
+aalto human,7,5000,0.0592,0.0006
+cmu human,7,4080,0.04215686274509804,0.0
+FP-Agent held-out agents (in-domain),8,1359,1.0,0.9985283296541575
+FP-Agent held-out humans (in-domain),8,149,0.053691275167785234,0.0
+aalto human,8,5000,0.0576,0.0002
+cmu human,8,4080,0.055392156862745096,0.0
+FP-Agent held-out agents (in-domain),9,1359,1.0,0.9963208241353937
+FP-Agent held-out humans (in-domain),9,180,0.05,0.0
+aalto human,9,5000,0.0594,0.0
+cmu human,9,4080,0.0840686274509804,0.0

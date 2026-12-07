@@ -1,0 +1,21 @@
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datasets and third-party clones (re-downloaded / re-cloned by the notebooks)
+data/
+DELBOT-Mouse/
+fp-agent/
+
+# Large or regenerable outputs
+archives/
+executed/
+results/*.zip
+results/features_full.csv
+results/features_clawbench.csv
+results/ca_blocks_*.csv
+results/ks_blocks_*.csv
+
+# Secrets
+.env

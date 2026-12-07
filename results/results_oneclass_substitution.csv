@@ -1,0 +1,1051 @@
+model,attack,held_out_agent,seed,roc_auc,tpr_at_5fpr
+One-Class SVM (84),none,Atlas Agent,0,0.9999645761895316,1.0
+One-Class SVM (84),mouse,Atlas Agent,0,0.9629396094879135,0.8470824949698189
+One-Class SVM (84),mouse+scroll,Atlas Agent,0,0.9678918581914019,0.9074446680080482
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,0,0.5865403689744098,0.09859154929577464
+One-Class SVM (84),everything,Atlas Agent,0,0.5062416754045399,0.06740442655935613
+One-Class SVM (84),none,Browser Use,0,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,0,0.9106023321668377,0.28797190517998245
+One-Class SVM (84),mouse+scroll,Browser Use,0,0.8621474236110253,0.2177348551360843
+One-Class SVM (84),mouse+scroll+keys,Browser Use,0,0.6755648023346399,0.12115891132572432
+One-Class SVM (84),everything,Browser Use,0,0.4914151281702506,0.0553116769095698
+One-Class SVM (84),none,ChatGPT Agent,0,0.9999858731122947,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,0,0.9384208964922938,0.40421263791374124
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,0,0.9394945399579019,0.45135406218655966
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,0,0.5304081257858082,0.10030090270812438
+One-Class SVM (84),everything,ChatGPT Agent,0,0.5002366253690649,0.05616850551654965
+One-Class SVM (84),none,Claude,0,1.0,1.0
+One-Class SVM (84),mouse,Claude,0,0.9064406398470665,0.249500998003992
+One-Class SVM (84),mouse+scroll,Claude,0,0.9161606364735319,0.3782435129740519
+One-Class SVM (84),mouse+scroll+keys,Claude,0,0.7021028365803604,0.12574850299401197
+One-Class SVM (84),everything,Claude,0,0.48370863905990835,0.04491017964071856
+One-Class SVM (84),none,Comet,0,0.9994028498476237,1.0
+One-Class SVM (84),mouse,Comet,0,0.9633885182439668,0.8118908382066277
+One-Class SVM (84),mouse+scroll,Comet,0,0.9644318150619113,0.8323586744639376
+One-Class SVM (84),mouse+scroll+keys,Comet,0,0.6230952969277654,0.11208576998050682
+One-Class SVM (84),everything,Comet,0,0.4890247920270159,0.049707602339181284
+One-Class SVM (84),none,Manus,0,1.0,1.0
+One-Class SVM (84),mouse,Manus,0,0.9379233145350979,0.5140845070422535
+One-Class SVM (84),mouse+scroll,Manus,0,0.8562076685464901,0.34507042253521125
+One-Class SVM (84),mouse+scroll+keys,Manus,0,0.6520885878652194,0.11569416498993963
+One-Class SVM (84),everything,Manus,0,0.5082324935528665,0.05734406438631791
+One-Class SVM (84),none,Skyvern,0,0.9999589372972529,1.0
+One-Class SVM (84),mouse,Skyvern,0,0.8617076609315758,0.17201166180758018
+One-Class SVM (84),mouse+scroll,Skyvern,0,0.8544190311939666,0.2001943634596696
+One-Class SVM (84),mouse+scroll+keys,Skyvern,0,0.6383744644739182,0.11467444120505345
+One-Class SVM (84),everything,Skyvern,0,0.4863842921474425,0.05344995140913508
+Isolation Forest (50),none,Atlas Agent,0,0.9952886332076969,1.0
+Isolation Forest (50),mouse,Atlas Agent,0,0.9192266273698528,0.28269617706237427
+Isolation Forest (50),mouse+scroll,Atlas Agent,0,0.922981551279508,0.2676056338028169
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,0,0.49473602176438913,0.05734406438631791
+Isolation Forest (50),everything,Atlas Agent,0,0.4822880947657778,0.04929577464788732
+Isolation Forest (50),none,Browser Use,0,0.9927908098282408,1.0
+Isolation Forest (50),mouse,Browser Use,0,0.7630612472022654,0.08252853380158033
+Isolation Forest (50),mouse+scroll,Browser Use,0,0.7943711434542283,0.05443371378402107
+Isolation Forest (50),mouse+scroll+keys,Browser Use,0,0.4905866277560005,0.06057945566286216
+Isolation Forest (50),everything,Browser Use,0,0.516764767710742,0.06233538191395961
+Isolation Forest (50),none,ChatGPT Agent,0,0.9930495712489582,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,0,0.8496616610394565,0.06820461384152457
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,0,0.8371099213132354,0.09628886659979939
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,0,0.49285532654300923,0.05315947843530592
+Isolation Forest (50),everything,ChatGPT Agent,0,0.5050821478520068,0.05215646940822467
+Isolation Forest (50),none,Claude,0,0.9939346658795086,1.0
+Isolation Forest (50),mouse,Claude,0,0.8690928003148632,0.10179640718562874
+Isolation Forest (50),mouse+scroll,Claude,0,0.8658176604537403,0.1157684630738523
+Isolation Forest (50),mouse+scroll+keys,Claude,0,0.509466981529898,0.05588822355289421
+Isolation Forest (50),everything,Claude,0,0.49623991453712296,0.04590818363273453
+Isolation Forest (50),none,Comet,0,0.9939804519122533,1.0
+Isolation Forest (50),mouse,Comet,0,0.9170373115888313,0.30896686159844056
+Isolation Forest (50),mouse+scroll,Comet,0,0.9135505038025423,0.22612085769980506
+Isolation Forest (50),mouse+scroll+keys,Comet,0,0.5024709661477638,0.05360623781676413
+Isolation Forest (50),everything,Comet,0,0.49124866156000324,0.056530214424951264
+Isolation Forest (50),none,Manus,0,0.9913849292940744,1.0
+Isolation Forest (50),mouse,Manus,0,0.769837333862329,0.04627766599597585
+Isolation Forest (50),mouse+scroll,Manus,0,0.7549451639413948,0.06438631790744467
+Isolation Forest (50),mouse+scroll+keys,Manus,0,0.5185479071612775,0.06438631790744467
+Isolation Forest (50),everything,Manus,0,0.4942330036557373,0.04929577464788732
+Isolation Forest (50),none,Skyvern,0,0.993135684857444,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,0,0.8123776673647326,0.08357628765792031
+Isolation Forest (50),mouse+scroll,Skyvern,0,0.7621032316347061,0.04081632653061224
+Isolation Forest (50),mouse+scroll+keys,Skyvern,0,0.5023987462188094,0.0641399416909621
+Isolation Forest (50),everything,Skyvern,0,0.5143958992047524,0.05830903790087463
+Isolation Forest (84),none,Atlas Agent,0,0.9929648312409669,1.0
+Isolation Forest (84),mouse,Atlas Agent,0,0.9425992575169326,0.4295774647887324
+Isolation Forest (84),mouse+scroll,Atlas Agent,0,0.9474452347890159,0.5181086519114688
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,0,0.6227753847025816,0.07344064386317907
+Isolation Forest (84),everything,Atlas Agent,0,0.5106979907614703,0.07243460764587525
+Isolation Forest (84),none,Browser Use,0,0.9909916037047571,1.0
+Isolation Forest (84),mouse,Browser Use,0,0.8193869096934548,0.030728709394205442
+Isolation Forest (84),mouse+scroll,Browser Use,0,0.78721759883268,0.05706760316066725
+Isolation Forest (84),mouse+scroll+keys,Browser Use,0,0.5336099123273442,0.07023705004389816
+Isolation Forest (84),everything,Browser Use,0,0.5030264996475782,0.05970149253731343
+Isolation Forest (84),none,ChatGPT Agent,0,0.9929012389280517,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,0,0.8723776964696908,0.06820461384152457
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,0,0.8711345303516183,0.07723169508525576
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,0,0.584196250724003,0.0732196589769308
+Isolation Forest (84),everything,ChatGPT Agent,0,0.5008582084281012,0.06018054162487462
+Isolation Forest (84),none,Claude,0,0.9925360546512609,1.0
+Isolation Forest (84),mouse,Claude,0,0.8975640268758258,0.313373253493014
+Isolation Forest (84),mouse+scroll,Claude,0,0.897163419639594,0.35129740518962077
+Isolation Forest (84),mouse+scroll+keys,Claude,0,0.6349484130330887,0.08283433133732535
+Isolation Forest (84),everything,Claude,0,0.5063464620055663,0.06187624750499002
+Isolation Forest (84),none,Comet,0,0.9928204705817752,1.0
+Isolation Forest (84),mouse,Comet,0,0.9386582653817642,0.5380116959064327
+Isolation Forest (84),mouse+scroll,Comet,0,0.9359745215934986,0.4902534113060429
+Isolation Forest (84),mouse+scroll+keys,Comet,0,0.6218460862641737,0.06432748538011696
+Isolation Forest (84),everything,Comet,0,0.5064931499327348,0.057504873294346975
+Isolation Forest (84),none,Manus,0,0.9924830674185962,1.0
+Isolation Forest (84),mouse,Manus,0,0.8739337433048999,0.23038229376257546
+Isolation Forest (84),mouse+scroll,Manus,0,0.8060050443506107,0.16096579476861167
+Isolation Forest (84),mouse+scroll+keys,Manus,0,0.5835505993708732,0.07344064386317907
+Isolation Forest (84),everything,Manus,0,0.5103295831325984,0.05432595573440644
+Isolation Forest (84),none,Skyvern,0,0.98732531241873,0.9990281827016521
+Isolation Forest (84),mouse,Skyvern,0,0.8195294214265183,0.01749271137026239
+Isolation Forest (84),mouse+scroll,Skyvern,0,0.7683652938036382,0.0456754130223518
+Isolation Forest (84),mouse+scroll+keys,Skyvern,0,0.5145259310967848,0.07774538386783285
+Isolation Forest (84),everything,Skyvern,0,0.5141563667720609,0.057337220602526724
+One-Class SVM (84),none,Atlas Agent,1,0.9999649057133498,1.0
+One-Class SVM (84),mouse,Atlas Agent,1,0.9769547517664123,0.9486921529175051
+One-Class SVM (84),mouse+scroll,Atlas Agent,1,0.9783292779935426,0.9436619718309859
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,1,0.5899466566842918,0.08249496981891348
+One-Class SVM (84),everything,Atlas Agent,1,0.4979294370876422,0.0482897384305835
+One-Class SVM (84),none,Browser Use,1,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,1,0.8940727280151908,0.2151009657594381
+One-Class SVM (84),mouse+scroll,Browser Use,1,0.8575709006268248,0.18788410886742757
+One-Class SVM (84),mouse+scroll+keys,Browser Use,1,0.6914623190477163,0.10535557506584724
+One-Class SVM (84),everything,Browser Use,1,0.4971083365661433,0.048287971905179985
+One-Class SVM (84),none,ChatGPT Agent,1,0.9999883371043362,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,1,0.9471145996127919,0.4974924774322969
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,1,0.9414231065288889,0.4483450351053159
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,1,0.5364698747405006,0.08926780341023069
+One-Class SVM (84),everything,ChatGPT Agent,1,0.5089950082806559,0.05115346038114343
+One-Class SVM (84),none,Claude,1,1.0,1.0
+One-Class SVM (84),mouse,Claude,1,0.9202235064754213,0.6137724550898204
+One-Class SVM (84),mouse+scroll,Claude,1,0.9217843383001438,0.5489021956087824
+One-Class SVM (84),mouse+scroll+keys,Claude,1,0.7055017871234275,0.11477045908183632
+One-Class SVM (84),everything,Claude,1,0.48136865803277173,0.04291417165668663
+One-Class SVM (84),none,Comet,1,0.9990140078879369,1.0
+One-Class SVM (84),mouse,Comet,1,0.9672185955845687,0.7797270955165692
+One-Class SVM (84),mouse+scroll,Comet,1,0.9694172446620427,0.8226120857699805
+One-Class SVM (84),mouse+scroll+keys,Comet,1,0.6231130150958792,0.09161793372319688
+One-Class SVM (84),everything,Comet,1,0.4825241398068815,0.04580896686159844
+One-Class SVM (84),none,Manus,1,1.0,1.0
+One-Class SVM (84),mouse,Manus,1,0.9231435122362079,0.4597585513078471
+One-Class SVM (84),mouse+scroll,Manus,1,0.8562070094988536,0.3209255533199195
+One-Class SVM (84),mouse+scroll+keys,Manus,1,0.6543037293528614,0.09959758551307847
+One-Class SVM (84),everything,Manus,1,0.4925600112301717,0.043259557344064385
+One-Class SVM (84),none,Skyvern,1,0.9999717494971411,1.0
+One-Class SVM (84),mouse,Skyvern,1,0.8609566750288156,0.16229348882410108
+One-Class SVM (84),mouse+scroll,Skyvern,1,0.8489671616154768,0.14480077745383868
+One-Class SVM (84),mouse+scroll+keys,Skyvern,1,0.6598074445725133,0.09329446064139942
+One-Class SVM (84),everything,Skyvern,1,0.5030143286550499,0.05928085519922255
+Isolation Forest (50),none,Atlas Agent,1,0.9944434046137289,1.0
+Isolation Forest (50),mouse,Atlas Agent,1,0.9424044265593562,0.3933601609657948
+Isolation Forest (50),mouse+scroll,Atlas Agent,1,0.9432759346778345,0.403420523138833
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,1,0.49108605119086624,0.04627766599597585
+Isolation Forest (50),everything,Atlas Agent,1,0.5006433952552525,0.04929577464788732
+Isolation Forest (50),none,Browser Use,1,0.9944157461665679,1.0
+Isolation Forest (50),mouse,Browser Use,1,0.8602762521183414,0.07550482879719052
+Isolation Forest (50),mouse+scroll,Browser Use,1,0.870857749555914,0.029850746268656716
+Isolation Forest (50),mouse+scroll+keys,Browser Use,1,0.5011000061253241,0.056189640035118525
+Isolation Forest (50),everything,Browser Use,1,0.5038921330420402,0.06057945566286216
+Isolation Forest (50),none,ChatGPT Agent,1,0.9942093723029554,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,1,0.8866133283571644,0.06619859578736209
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,1,0.876810664551795,0.09628886659979939
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,1,0.5136893237853094,0.05315947843530592
+Isolation Forest (50),everything,ChatGPT Agent,1,0.5145407151687621,0.0712136409227683
+Isolation Forest (50),none,Claude,1,0.9941860465116279,1.0
+Isolation Forest (50),mouse,Claude,1,0.9198927725943461,0.19461077844311378
+Isolation Forest (50),mouse+scroll,Claude,1,0.9120189852852434,0.10778443113772455
+Isolation Forest (50),mouse+scroll+keys,Claude,1,0.5127883767349023,0.059880239520958084
+Isolation Forest (50),everything,Claude,1,0.5051698927725943,0.05189620758483034
+Isolation Forest (50),none,Comet,1,0.9949567070130105,1.0
+Isolation Forest (50),mouse,Comet,1,0.9420757967269595,0.38011695906432746
+Isolation Forest (50),mouse+scroll,Comet,1,0.9337175302597579,0.3050682261208577
+Isolation Forest (50),mouse+scroll+keys,Comet,1,0.4922253955301692,0.05165692007797271
+Isolation Forest (50),everything,Comet,1,0.5104152500113333,0.0682261208576998
+Isolation Forest (50),none,Manus,1,0.994215291750503,1.0
+Isolation Forest (50),mouse,Manus,1,0.8490185297833514,0.06639839034205232
+Isolation Forest (50),mouse+scroll,Manus,1,0.8310327078751579,0.08048289738430583
+Isolation Forest (50),mouse+scroll+keys,Manus,1,0.5099199850264376,0.05734406438631791
+Isolation Forest (50),everything,Manus,1,0.500777923354078,0.05533199195171026
+Isolation Forest (50),none,Skyvern,1,0.9944459511379303,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,1,0.885286008090944,0.08066083576287658
+Isolation Forest (50),mouse+scroll,Skyvern,1,0.8394467421520103,0.022351797862001945
+Isolation Forest (50),mouse+scroll+keys,Skyvern,1,0.49529629127398467,0.052478134110787174
+Isolation Forest (50),everything,Skyvern,1,0.4942962234727779,0.04664723032069971
+Isolation Forest (84),none,Atlas Agent,1,0.9941918955594029,1.0
+Isolation Forest (84),mouse,Atlas Agent,1,0.9576938374432642,0.783702213279678
+Isolation Forest (84),mouse+scroll,Atlas Agent,1,0.950791961068738,0.6237424547283702
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,1,0.6277958448364607,0.05432595573440644
+Isolation Forest (84),everything,Atlas Agent,1,0.49163001263394324,0.04426559356136821
+Isolation Forest (84),none,Browser Use,1,0.986223125140372,1.0
+Isolation Forest (84),mouse,Browser Use,1,0.8603630275435409,0.013169446883230905
+Isolation Forest (84),mouse+scroll,Browser Use,1,0.8198491128488883,0.02370500438981563
+Isolation Forest (84),mouse+scroll+keys,Browser Use,1,0.5430865508299814,0.056189640035118525
+Isolation Forest (84),everything,Browser Use,1,0.5156221287543132,0.0649692712906058
+Isolation Forest (84),none,ChatGPT Agent,1,0.9939994401810082,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,1,0.8963868349233748,0.03911735205616851
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,1,0.8969874740500572,0.05115346038114343
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,1,0.5658778661566094,0.062186559679037114
+Isolation Forest (84),everything,ChatGPT Agent,1,0.49243369643815166,0.044132397191574725
+Isolation Forest (84),none,Claude,1,0.9913080815113958,1.0
+Isolation Forest (84),mouse,Claude,1,0.9190224202757276,0.45209580838323354
+Isolation Forest (84),mouse+scroll,Claude,1,0.9130518033700041,0.4311377245508982
+Isolation Forest (84),mouse+scroll+keys,Claude,1,0.6628487211623264,0.07385229540918163
+Isolation Forest (84),everything,Claude,1,0.5011430627117857,0.041916167664670656
+Isolation Forest (84),none,Comet,1,0.9936873838342627,1.0
+Isolation Forest (84),mouse,Comet,1,0.9480824153406773,0.6608187134502924
+Isolation Forest (84),mouse+scroll,Comet,1,0.9404268099188539,0.557504873294347
+Isolation Forest (84),mouse+scroll+keys,Comet,1,0.6433145201505054,0.07212475633528265
+Isolation Forest (84),everything,Comet,1,0.5071796092297929,0.05458089668615984
+Isolation Forest (84),none,Manus,1,0.9898343549670114,1.0
+Isolation Forest (84),mouse,Manus,1,0.9013616583220252,0.21830985915492956
+Isolation Forest (84),mouse+scroll,Manus,1,0.8306993121519817,0.17303822937625754
+Isolation Forest (84),mouse+scroll+keys,Manus,1,0.590256656216368,0.05835010060362173
+Isolation Forest (84),everything,Manus,1,0.5099082869308876,0.04627766599597585
+Isolation Forest (84),none,Skyvern,1,0.9864962596334215,0.9990281827016521
+Isolation Forest (84),mouse,Skyvern,1,0.8458313557981332,0.013605442176870748
+Isolation Forest (84),mouse+scroll,Skyvern,1,0.8014950166112957,0.011661807580174927
+Isolation Forest (84),mouse+scroll+keys,Skyvern,1,0.5218319886093973,0.06316812439261418
+Isolation Forest (84),everything,Skyvern,1,0.49019990055822993,0.052478134110787174
+One-Class SVM (84),none,Atlas Agent,2,0.999982452856675,1.0
+One-Class SVM (84),mouse,Atlas Agent,2,0.9841256843385897,0.9869215291750503
+One-Class SVM (84),mouse+scroll,Atlas Agent,2,0.9864536053530485,0.9879275653923542
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,2,0.5922277853165505,0.10462776659959759
+One-Class SVM (84),everything,Atlas Agent,2,0.4991577371203967,0.04024144869215292
+One-Class SVM (84),none,Browser Use,2,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,2,0.9357861853523082,0.4890254609306409
+One-Class SVM (84),mouse+scroll,Browser Use,2,0.8933581068664883,0.3415276558384548
+One-Class SVM (84),mouse+scroll+keys,Browser Use,2,0.69068134022092,0.14925373134328357
+One-Class SVM (84),everything,Browser Use,2,0.5017993139636973,0.05179982440737489
+One-Class SVM (84),none,ChatGPT Agent,2,0.9999941685521682,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,2,0.9626262508455599,0.7271815446339017
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,2,0.9616174103706469,0.7542627883650953
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,2,0.5530895010613235,0.08826479438314945
+One-Class SVM (84),everything,ChatGPT Agent,2,0.4903343752186793,0.04513540621865597
+One-Class SVM (84),none,Claude,2,1.0,1.0
+One-Class SVM (84),mouse,Claude,2,0.9318456111033746,0.6117764471057884
+One-Class SVM (84),mouse+scroll,Claude,2,0.9405955530798867,0.6447105788423154
+One-Class SVM (84),mouse+scroll+keys,Claude,2,0.7275158984356869,0.16966067864271456
+One-Class SVM (84),everything,Claude,2,0.49972148725804205,0.05189620758483034
+One-Class SVM (84),none,Comet,2,0.9995070039439684,1.0
+One-Class SVM (84),mouse,Comet,2,0.9814758148601478,0.9366471734892787
+One-Class SVM (84),mouse+scroll,Comet,2,0.9827224715535609,0.9512670565302144
+One-Class SVM (84),mouse+scroll+keys,Comet,2,0.6294199646402829,0.09746588693957114
+One-Class SVM (84),everything,Comet,2,0.48657577406047425,0.04775828460038986
+One-Class SVM (84),none,Manus,2,1.0,1.0
+One-Class SVM (84),mouse,Manus,2,0.9542253521126761,0.613682092555332
+One-Class SVM (84),mouse+scroll,Manus,2,0.8780064105563614,0.4346076458752515
+One-Class SVM (84),mouse+scroll+keys,Manus,2,0.6588367413785036,0.11971830985915492
+One-Class SVM (84),everything,Manus,2,0.5007720743063029,0.056338028169014086
+One-Class SVM (84),none,Skyvern,2,0.9999830496982847,1.0
+One-Class SVM (84),mouse,Skyvern,2,0.8948064275544104,0.2371234207968902
+One-Class SVM (84),mouse+scroll,Skyvern,2,0.8817829457364341,0.25072886297376096
+One-Class SVM (84),mouse+scroll+keys,Skyvern,2,0.6519425045765815,0.11564625850340136
+One-Class SVM (84),everything,Skyvern,2,0.4873522498700477,0.04664723032069971
+Isolation Forest (50),none,Atlas Agent,2,0.9954084974966075,1.0
+Isolation Forest (50),mouse,Atlas Agent,2,0.9467093257217725,0.42655935613682094
+Isolation Forest (50),mouse+scroll,Atlas Agent,2,0.9487213981563801,0.47484909456740443
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,2,0.49574189321978374,0.05533199195171026
+Isolation Forest (50),everything,Atlas Agent,2,0.5068199897056759,0.04426559356136821
+Isolation Forest (50),none,Browser Use,2,0.9943902239826857,1.0
+Isolation Forest (50),mouse,Browser Use,2,0.8138616085101171,0.09218612818261633
+Isolation Forest (50),mouse+scroll,Browser Use,2,0.8346111440063704,0.046532045654082525
+Isolation Forest (50),mouse+scroll+keys,Browser Use,2,0.49000806501010674,0.043898156277436345
+Isolation Forest (50),everything,Browser Use,2,0.5081441288768198,0.05004389815627744
+Isolation Forest (50),none,ChatGPT Agent,2,0.9942326980942828,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,2,0.903606167339227,0.119358074222668
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,2,0.8988768631475823,0.15045135406218657
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,2,0.4965390357117865,0.06920762286860582
+Isolation Forest (50),everything,ChatGPT Agent,2,0.5082952345408318,0.03911735205616851
+Isolation Forest (50),none,Claude,2,0.9943427099289792,1.0
+Isolation Forest (50),mouse,Claude,2,0.8996135635705336,0.12275449101796407
+Isolation Forest (50),mouse+scroll,Claude,2,0.9039189063732999,0.13672654690618763
+Isolation Forest (50),mouse+scroll+keys,Claude,2,0.4877918581441768,0.04590818363273453
+Isolation Forest (50),everything,Claude,2,0.5165947175416609,0.05788423153692615
+Isolation Forest (50),none,Comet,2,0.9950473729543496,1.0
+Isolation Forest (50),mouse,Comet,2,0.9448467745591368,0.35282651072124754
+Isolation Forest (50),mouse+scroll,Comet,2,0.940200145065506,0.3830409356725146
+Isolation Forest (50),mouse+scroll+keys,Comet,2,0.5143195521102497,0.06140350877192982
+Isolation Forest (50),everything,Comet,2,0.4947187089169954,0.0594541910331384
+Isolation Forest (50),none,Manus,2,0.9942269898460531,1.0
+Isolation Forest (50),mouse,Manus,2,0.8123917926161621,0.06338028169014084
+Isolation Forest (50),mouse+scroll,Manus,2,0.7776659959758552,0.079476861167002
+Isolation Forest (50),mouse+scroll+keys,Manus,2,0.5097503626409621,0.052313883299798795
+Isolation Forest (50),everything,Manus,2,0.5056618782462214,0.05130784708249497
+Isolation Forest (50),none,Skyvern,2,0.9943555495287817,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,2,0.8705392455985717,0.10398445092322643
+Isolation Forest (50),mouse+scroll,Skyvern,2,0.786782154722354,0.043731778425655975
+Isolation Forest (50),mouse+scroll+keys,Skyvern,2,0.4874370013786245,0.04859086491739553
+Isolation Forest (50),everything,Skyvern,2,0.4950420367482542,0.04859086491739553
+Isolation Forest (84),none,Atlas Agent,2,0.9941918955594029,1.0
+Isolation Forest (84),mouse,Atlas Agent,2,0.9564479902671844,0.5885311871227364
+Isolation Forest (84),mouse+scroll,Atlas Agent,2,0.9577172336343643,0.5784708249496981
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,2,0.619329348182116,0.07142857142857142
+Isolation Forest (84),everything,Atlas Agent,2,0.49763113565111605,0.05835010060362173
+Isolation Forest (84),none,Browser Use,2,0.9941860465116279,1.0
+Isolation Forest (84),mouse,Browser Use,2,0.8783051228127489,0.03775241439859526
+Isolation Forest (84),mouse+scroll,Browser Use,2,0.8206198828021316,0.0456540825285338
+Isolation Forest (84),mouse+scroll+keys,Browser Use,2,0.5470348326765625,0.05267778753292362
+Isolation Forest (84),everything,Browser Use,2,0.47804836964289366,0.03775241439859526
+Isolation Forest (84),none,ChatGPT Agent,2,0.9941510578246368,1.0
+Isolation Forest (84),mouse,ChatGPT Agent,2,0.9235613818198782,0.05717151454363089
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,2,0.9178698887359754,0.0712136409227683
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,2,0.5566291898952672,0.0712136409227683
+Isolation Forest (84),everything,ChatGPT Agent,2,0.5084002006018054,0.05416248746238716
+Isolation Forest (84),none,Claude,2,0.9941860465116279,1.0
+Isolation Forest (84),mouse,Claude,2,0.9217147101146543,0.3782435129740519
+Isolation Forest (84),mouse+scroll,Claude,2,0.9173687508703523,0.344311377245509
+Isolation Forest (84),mouse+scroll+keys,Claude,2,0.6547573457735691,0.05888223552894212
+Isolation Forest (84),everything,Claude,2,0.5110476720976651,0.05289421157684631
+Isolation Forest (84),none,Comet,2,0.9940443809782855,1.0
+Isolation Forest (84),mouse,Comet,2,0.9571716759599256,0.5818713450292398
+Isolation Forest (84),mouse+scroll,Comet,2,0.9516410535382385,0.5233918128654971
+Isolation Forest (84),mouse+scroll+keys,Comet,2,0.6194240446076431,0.05555555555555555
+Isolation Forest (84),everything,Comet,2,0.4891597533886396,0.037037037037037035
+Isolation Forest (84),none,Manus,2,0.9942035936549529,1.0
+Isolation Forest (84),mouse,Manus,2,0.9121648495624912,0.25553319919517103
+Isolation Forest (84),mouse+scroll,Manus,2,0.8193814047073137,0.1720321931589537
+Isolation Forest (84),mouse+scroll+keys,Manus,2,0.5779180899349585,0.06639839034205232
+Isolation Forest (84),everything,Manus,2,0.5128152636750737,0.05432595573440644
+Isolation Forest (84),none,Skyvern,2,0.9941238954053382,0.9990281827016521
+Isolation Forest (84),mouse,Skyvern,2,0.8596628019978756,0.03595724003887269
+Isolation Forest (84),mouse+scroll,Skyvern,2,0.8092865052997944,0.03984450923226433
+Isolation Forest (84),mouse+scroll+keys,Skyvern,2,0.5243547585147015,0.057337220602526724
+Isolation Forest (84),everything,Skyvern,2,0.49960166790968874,0.05928085519922255
+One-Class SVM (84),none,Atlas Agent,3,1.0,1.0
+One-Class SVM (84),mouse,Atlas Agent,3,0.9788095662583094,0.9818913480885312
+One-Class SVM (84),mouse+scroll,Atlas Agent,3,0.9826681608639177,0.9879275653923542
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,3,0.592249700736062,0.1096579476861167
+One-Class SVM (84),everything,Atlas Agent,3,0.5130211649644704,0.059356136820925554
+One-Class SVM (84),none,Browser Use,3,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,3,0.9127426901234705,0.3652326602282704
+One-Class SVM (84),mouse+scroll,Browser Use,3,0.8529300630133029,0.25548726953467954
+One-Class SVM (84),mouse+scroll+keys,Browser Use,3,0.669141263155555,0.1334503950834065
+One-Class SVM (84),everything,Browser Use,3,0.48260466098398563,0.04916593503072871
+One-Class SVM (84),none,ChatGPT Agent,3,1.0,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,3,0.9509668245242056,0.59679037111334
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,3,0.9526363901832078,0.5546639919759278
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,3,0.5430912992140979,0.10932798395185557
+One-Class SVM (84),everything,ChatGPT Agent,3,0.49806063760902963,0.04914744232698094
+One-Class SVM (84),none,Claude,3,1.0,1.0
+One-Class SVM (84),mouse,Claude,3,0.9143485181535662,0.42614770459081835
+One-Class SVM (84),mouse+scroll,Claude,3,0.9248212435887718,0.47005988023952094
+One-Class SVM (84),mouse+scroll+keys,Claude,3,0.6746443821218323,0.10878243512974052
+One-Class SVM (84),everything,Claude,3,0.5099105586295762,0.04890219560878244
+One-Class SVM (84),none,Comet,3,1.0,1.0
+One-Class SVM (84),mouse,Comet,3,0.9779776445332741,0.8323586744639376
+One-Class SVM (84),mouse+scroll,Comet,3,0.9767562365830188,0.878167641325536
+One-Class SVM (84),mouse+scroll+keys,Comet,3,0.6257988501492832,0.1111111111111111
+One-Class SVM (84),everything,Comet,3,0.4785698423273373,0.03313840155945419
+One-Class SVM (84),none,Manus,3,1.0,1.0
+One-Class SVM (84),mouse,Manus,3,0.9388610141863842,0.5201207243460765
+One-Class SVM (84),mouse+scroll,Manus,3,0.8111835570384331,0.386317907444668
+One-Class SVM (84),mouse+scroll+keys,Manus,3,0.6254616305427502,0.11066398390342053
+One-Class SVM (84),everything,Manus,3,0.4917861599979625,0.04527162977867203
+One-Class SVM (84),none,Skyvern,3,0.9999876985152107,1.0
+One-Class SVM (84),mouse,Skyvern,3,0.8610055233666702,0.19047619047619047
+One-Class SVM (84),mouse+scroll,Skyvern,3,0.8435681686779596,0.2585034013605442
+One-Class SVM (84),mouse+scroll+keys,Skyvern,3,0.6290056709844878,0.11564625850340136
+One-Class SVM (84),everything,Skyvern,3,0.49903740881524394,0.04470359572400389
+Isolation Forest (50),none,Atlas Agent,3,0.999987265364338,1.0
+Isolation Forest (50),mouse,Atlas Agent,3,0.9250248325395409,0.22233400402414488
+Isolation Forest (50),mouse+scroll,Atlas Agent,3,0.9296284033313806,0.26156941649899396
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,3,0.5047627537376156,0.05734406438631791
+Isolation Forest (50),everything,Atlas Agent,3,0.49572116241754327,0.052313883299798795
+Isolation Forest (50),none,Browser Use,3,1.0,1.0
+Isolation Forest (50),mouse,Browser Use,3,0.7920672141896623,0.0781387181738367
+Isolation Forest (50),mouse+scroll,Browser Use,3,0.8024360698369656,0.04741000877963126
+Isolation Forest (50),mouse+scroll+keys,Browser Use,3,0.5077155177204077,0.05794556628621598
+Isolation Forest (50),everything,Browser Use,3,0.5043759238061368,0.04302019315188762
+Isolation Forest (50),none,ChatGPT Agent,3,1.0,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,3,0.8449335347815599,0.10631895687061184
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,3,0.833487805187715,0.11133400200601805
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,3,0.49150933814100534,0.044132397191574725
+Isolation Forest (50),everything,ChatGPT Agent,3,0.49186483501136324,0.04513540621865597
+Isolation Forest (50),none,Claude,3,1.0,1.0
+Isolation Forest (50),mouse,Claude,3,0.8842757522928826,0.10578842315369262
+Isolation Forest (50),mouse+scroll,Claude,3,0.8829429748098739,0.12874251497005987
+Isolation Forest (50),mouse+scroll+keys,Claude,3,0.48120846913767407,0.04790419161676647
+Isolation Forest (50),everything,Claude,3,0.49432148361504835,0.04491017964071856
+Isolation Forest (50),none,Comet,3,1.0,1.0
+Isolation Forest (50),mouse,Comet,3,0.9261109877365707,0.3079922027290448
+Isolation Forest (50),mouse+scroll,Comet,3,0.9212993806598071,0.25048732943469787
+Isolation Forest (50),mouse+scroll+keys,Comet,3,0.4897290695092161,0.049707602339181284
+Isolation Forest (50),everything,Comet,3,0.5014990006662225,0.05360623781676413
+Isolation Forest (50),none,Manus,3,1.0,1.0
+Isolation Forest (50),mouse,Manus,3,0.8036573873621475,0.06539235412474849
+Isolation Forest (50),mouse+scroll,Manus,3,0.7837977230471437,0.08953722334004025
+Isolation Forest (50),mouse+scroll+keys,Manus,3,0.4925438708198559,0.04527162977867203
+Isolation Forest (50),everything,Manus,3,0.4881058502916231,0.05331991951710262
+Isolation Forest (50),none,Skyvern,3,0.9998892866368971,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,3,0.8329458365624731,0.11078717201166181
+Isolation Forest (50),mouse+scroll,Skyvern,3,0.7756270681871303,0.04664723032069971
+Isolation Forest (50),mouse+scroll+keys,Skyvern,3,0.49302813349571295,0.04664723032069971
+Isolation Forest (50),everything,Skyvern,3,0.4909184288543627,0.05150631681243926
+Isolation Forest (84),none,Atlas Agent,3,0.9999554287751828,1.0
+Isolation Forest (84),mouse,Atlas Agent,3,0.9353271527901588,0.2535211267605634
+Isolation Forest (84),mouse+scroll,Atlas Agent,3,0.9357792323561624,0.3158953722334004
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,3,0.5823230522374756,0.08350100603621731
+Isolation Forest (84),everything,Atlas Agent,3,0.49787331584443373,0.043259557344064385
+Isolation Forest (84),none,Browser Use,3,0.9854358142274481,1.0
+Isolation Forest (84),mouse,Browser Use,3,0.8277191851613118,0.03511852502194908
+Isolation Forest (84),mouse+scroll,Browser Use,3,0.7803758571253931,0.048287971905179985
+Isolation Forest (84),mouse+scroll+keys,Browser Use,3,0.5598292972960959,0.06672519754170325
+Isolation Forest (84),everything,Browser Use,3,0.508832420177593,0.05443371378402107
+Isolation Forest (84),none,ChatGPT Agent,3,0.997263943729924,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,3,0.8730939654406257,0.05315947843530592
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,3,0.8645112552848419,0.0712136409227683
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,3,0.5334611429224382,0.06820461384152457
+Isolation Forest (84),everything,ChatGPT Agent,3,0.5173019057171514,0.06018054162487462
+Isolation Forest (84),none,Claude,3,0.9920096515829101,1.0
+Isolation Forest (84),mouse,Claude,3,0.8848505520604362,0.13073852295409183
+Isolation Forest (84),mouse+scroll,Claude,3,0.8848758179842846,0.17564870259481039
+Isolation Forest (84),mouse+scroll+keys,Claude,3,0.6216617398115162,0.08283433133732535
+Isolation Forest (84),everything,Claude,3,0.5042130928017383,0.041916167664670656
+Isolation Forest (84),none,Comet,3,0.9972487477484147,0.99317738791423
+Isolation Forest (84),mouse,Comet,3,0.9226256569694278,0.37037037037037035
+Isolation Forest (84),mouse+scroll,Comet,3,0.9193685691020801,0.26900584795321636
+Isolation Forest (84),mouse+scroll+keys,Comet,3,0.591568583907025,0.07017543859649122
+Isolation Forest (84),everything,Comet,3,0.5005921977940633,0.04483430799220273
+Isolation Forest (84),none,Manus,3,0.9947087588824084,1.0
+Isolation Forest (84),mouse,Manus,3,0.8733858849298323,0.1317907444668008
+Isolation Forest (84),mouse+scroll,Manus,3,0.7846573109543337,0.11670020120724346
+Isolation Forest (84),mouse+scroll+keys,Manus,3,0.5728739525762168,0.06841046277665996
+Isolation Forest (84),everything,Manus,3,0.5058069938619056,0.052313883299798795
+Isolation Forest (84),none,Skyvern,3,0.9784047434525347,0.9990281827016521
+Isolation Forest (84),mouse,Skyvern,3,0.7973084351281201,0.03498542274052478
+Isolation Forest (84),mouse+scroll,Skyvern,3,0.7484407868029672,0.037900874635568516
+Isolation Forest (84),mouse+scroll+keys,Skyvern,3,0.5400290315041024,0.056365403304178816
+Isolation Forest (84),everything,Skyvern,3,0.4991727251479254,0.061224489795918366
+One-Class SVM (84),none,Atlas Agent,4,0.9999539721992083,1.0
+One-Class SVM (84),mouse,Atlas Agent,4,0.9443984166436528,0.48993963782696176
+One-Class SVM (84),mouse+scroll,Atlas Agent,4,0.9526439683854764,0.5764587525150905
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,4,0.5608487526465986,0.08350100603621731
+One-Class SVM (84),everything,Atlas Agent,4,0.49711997475046354,0.059356136820925554
+One-Class SVM (84),none,Browser Use,4,0.999994261678918,1.0
+One-Class SVM (84),mouse,Browser Use,4,0.8885847578715419,0.21334503950834066
+One-Class SVM (84),mouse+scroll,Browser Use,4,0.8383055885509018,0.16593503072870938
+One-Class SVM (84),mouse+scroll+keys,Browser Use,4,0.6471965432353801,0.10623353819139596
+One-Class SVM (84),everything,Browser Use,4,0.5018305244251636,0.046532045654082525
+One-Class SVM (84),none,ChatGPT Agent,4,0.9999868887708879,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,4,0.9214506263889708,0.283851554663992
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,4,0.9207622868605817,0.37011033099297896
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,4,0.5208370208665212,0.08324974924774323
+One-Class SVM (84),everything,ChatGPT Agent,4,0.5024649110730885,0.048144433299899696
+One-Class SVM (84),none,Claude,4,1.0,1.0
+One-Class SVM (84),mouse,Claude,4,0.875771333150692,0.15868263473053892
+One-Class SVM (84),mouse+scroll,Claude,4,0.8886475415182706,0.28642714570858285
+One-Class SVM (84),mouse+scroll+keys,Claude,4,0.6581281880683078,0.12275449101796407
+One-Class SVM (84),everything,Claude,4,0.5173443961749703,0.06387225548902195
+One-Class SVM (84),none,Comet,4,0.9988915644230402,1.0
+One-Class SVM (84),mouse,Comet,4,0.9472601256226987,0.6267056530214425
+One-Class SVM (84),mouse+scroll,Comet,4,0.9464893169743531,0.5350877192982456
+One-Class SVM (84),mouse+scroll+keys,Comet,4,0.6071997349947126,0.10818713450292397
+One-Class SVM (84),everything,Comet,4,0.5135369287416072,0.05555555555555555
+One-Class SVM (84),none,Manus,4,0.9999934245998869,1.0
+One-Class SVM (84),mouse,Manus,4,0.916314882760616,0.45271629778672035
+One-Class SVM (84),mouse+scroll,Manus,4,0.8190844412882523,0.24949698189134809
+One-Class SVM (84),mouse+scroll+keys,Manus,4,0.632073486671664,0.10865191146881288
+One-Class SVM (84),everything,Manus,4,0.49950684499151776,0.04527162977867203
+One-Class SVM (84),none,Skyvern,4,0.9999555377706638,1.0
+One-Class SVM (84),mouse,Skyvern,4,0.8314182815983536,0.10884353741496598
+One-Class SVM (84),mouse+scroll,Skyvern,4,0.8203090760113569,0.14285714285714285
+One-Class SVM (84),mouse+scroll+keys,Skyvern,4,0.6347491377503383,0.11758989310009718
+One-Class SVM (84),everything,Skyvern,4,0.5194871599433424,0.04859086491739553
+Isolation Forest (50),none,Atlas Agent,4,0.9809050380715666,1.0
+Isolation Forest (50),mouse,Atlas Agent,4,0.9075959022106495,0.1851106639839034
+Isolation Forest (50),mouse+scroll,Atlas Agent,4,0.9120342972869899,0.25251509054325955
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,4,0.5025249536434292,0.05130784708249497
+Isolation Forest (50),everything,Atlas Agent,4,0.5048033297826173,0.05331991951710262
+Isolation Forest (50),none,Browser Use,4,0.9810864937136692,1.0
+Isolation Forest (50),mouse,Browser Use,4,0.7433019447170147,0.07901668129938542
+Isolation Forest (50),mouse+scroll,Browser Use,4,0.7522938938525366,0.053555750658472345
+Isolation Forest (50),mouse+scroll+keys,Browser Use,4,0.4952888383916634,0.05004389815627744
+Isolation Forest (50),everything,Browser Use,4,0.492603304125279,0.05706760316066725
+Isolation Forest (50),none,ChatGPT Agent,4,0.9804970466956424,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,4,0.841642574783173,0.10130391173520562
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,4,0.8265908837623982,0.13640922768304914
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,4,0.5118820513829069,0.06619859578736209
+Isolation Forest (50),everything,ChatGPT Agent,4,0.49586340721510935,0.05917753259779338
+Isolation Forest (50),none,Claude,4,0.9806530729390891,1.0
+Isolation Forest (50),mouse,Claude,4,0.8465683013058849,0.10778443113772455
+Isolation Forest (50),mouse+scroll,Claude,4,0.8446636139485735,0.1187624750499002
+Isolation Forest (50),mouse+scroll+keys,Claude,4,0.47993881518009734,0.04790419161676647
+Isolation Forest (50),everything,Claude,4,0.49223448527781044,0.06087824351297405
+Isolation Forest (50),none,Comet,4,0.9827555453630444,1.0
+Isolation Forest (50),mouse,Comet,4,0.9044069869663265,0.2719298245614035
+Isolation Forest (50),mouse+scroll,Comet,4,0.9002662793512466,0.2553606237816764
+Isolation Forest (50),mouse+scroll+keys,Comet,4,0.5036693039789015,0.057504873294346975
+Isolation Forest (50),everything,Comet,4,0.4889474958274408,0.03996101364522417
+Isolation Forest (50),none,Manus,4,0.9805039386646678,1.0
+Isolation Forest (50),mouse,Manus,4,0.7573808866269512,0.08249496981891348
+Isolation Forest (50),mouse+scroll,Manus,4,0.7388316829079049,0.0875251509054326
+Isolation Forest (50),mouse+scroll+keys,Manus,4,0.500575347509896,0.05030181086519115
+Isolation Forest (50),everything,Manus,4,0.500844938914533,0.060362173038229376
+Isolation Forest (50),none,Skyvern,4,0.981109904279172,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,4,0.7862065461105077,0.09037900874635568
+Isolation Forest (50),mouse+scroll,Skyvern,4,0.7333917694061751,0.05539358600583091
+Isolation Forest (50),mouse+scroll+keys,Skyvern,4,0.48350133704275366,0.043731778425655975
+Isolation Forest (50),everything,Skyvern,4,0.5050655182708004,0.057337220602526724
+Isolation Forest (84),none,Atlas Agent,4,0.9866519377704134,1.0
+Isolation Forest (84),mouse,Atlas Agent,4,0.9192014834102655,0.11670020120724346
+Isolation Forest (84),mouse+scroll,Atlas Agent,4,0.9208058810378611,0.14084507042253522
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,4,0.6112228929130337,0.06438631790744467
+Isolation Forest (84),everything,Atlas Agent,4,0.5056285424968109,0.05130784708249497
+Isolation Forest (84),none,Browser Use,4,0.9500077467334608,0.44776119402985076
+Isolation Forest (84),mouse,Browser Use,4,0.7759529916736961,0.046532045654082525
+Isolation Forest (84),mouse+scroll,Browser Use,4,0.7315326481777962,0.03511852502194908
+Isolation Forest (84),mouse+scroll+keys,Browser Use,4,0.5303471110422513,0.0553116769095698
+Isolation Forest (84),everything,Browser Use,4,0.501623944866211,0.053555750658472345
+Isolation Forest (84),none,ChatGPT Agent,4,0.9757835598298162,0.9979939819458375
+Isolation Forest (84),mouse,ChatGPT Agent,4,0.8325958266957736,0.04012036108324975
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,4,0.8300719150916802,0.06820461384152457
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,4,0.5498915045790967,0.04312938816449348
+Isolation Forest (84),everything,ChatGPT Agent,4,0.5004720042480383,0.05616850551654965
+Isolation Forest (84),none,Claude,4,0.9718014950491175,0.8842315369261478
+Isolation Forest (84),mouse,Claude,4,0.8641409990476564,0.11377245508982035
+Isolation Forest (84),mouse+scroll,Claude,4,0.8630386286251028,0.1407185628742515
+Isolation Forest (84),mouse+scroll+keys,Claude,4,0.6407120399723428,0.07285429141716566
+Isolation Forest (84),everything,Claude,4,0.5112324370866111,0.04590818363273453
+Isolation Forest (84),none,Comet,4,0.9816662207443081,0.9902534113060428
+Isolation Forest (84),mouse,Comet,4,0.9031456637235792,0.19005847953216373
+Isolation Forest (84),mouse+scroll,Comet,4,0.9043815056886952,0.1364522417153996
+Isolation Forest (84),mouse+scroll+keys,Comet,4,0.6296869625042999,0.07992202729044834
+Isolation Forest (84),everything,Comet,4,0.5104855457452637,0.04873294346978557
+Isolation Forest (84),none,Manus,4,0.970476453492195,0.9758551307847082
+Isolation Forest (84),mouse,Manus,4,0.8349048539603635,0.09758551307847083
+Isolation Forest (84),mouse+scroll,Manus,4,0.7674543996002158,0.07847082494969819
+Isolation Forest (84),mouse+scroll+keys,Manus,4,0.5708302100182796,0.05030181086519115
+Isolation Forest (84),everything,Manus,4,0.504944700885049,0.059356136820925554
+Isolation Forest (84),none,Skyvern,4,0.9422245088511595,0.06025267249757046
+Isolation Forest (84),mouse,Skyvern,4,0.7609138893652699,0.04956268221574344
+Isolation Forest (84),mouse+scroll,Skyvern,4,0.7097378633993281,0.037900874635568516
+Isolation Forest (84),mouse+scroll+keys,Skyvern,4,0.5131195335276968,0.05150631681243926
+Isolation Forest (84),everything,Skyvern,4,0.49425166892153694,0.05053449951409135
+One-Class SVM (84),none,Atlas Agent,5,1.0,1.0
+One-Class SVM (84),mouse,Atlas Agent,5,0.9916596352307393,0.9788732394366197
+One-Class SVM (84),mouse+scroll,Atlas Agent,5,0.9933796326345168,0.9828973843058351
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,5,0.6676121243590576,0.15090543259557343
+One-Class SVM (84),everything,Atlas Agent,5,0.507723761926397,0.056338028169014086
+One-Class SVM (84),none,Browser Use,5,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,5,0.9254467699453397,0.3810359964881475
+One-Class SVM (84),mouse+scroll,Browser Use,5,0.8864737035883202,0.2598770851624232
+One-Class SVM (84),mouse+scroll+keys,Browser Use,5,0.7076212863575858,0.15452151009657594
+One-Class SVM (84),everything,Browser Use,5,0.5001585997904217,0.053555750658472345
+One-Class SVM (84),none,ChatGPT Agent,5,1.0,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,5,0.9684472773158185,0.7522567703109327
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,5,0.9660594687287669,0.7071213640922769
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,5,0.5928301032128643,0.11835506519558676
+One-Class SVM (84),everything,ChatGPT Agent,5,0.4962468049309218,0.05416248746238716
+One-Class SVM (84),none,Claude,5,1.0,1.0
+One-Class SVM (84),mouse,Claude,5,0.941851780310347,0.6906187624750499
+One-Class SVM (84),mouse+scroll,Claude,5,0.9523469190650956,0.7145708582834331
+One-Class SVM (84),mouse+scroll+keys,Claude,5,0.7744317815980941,0.16666666666666666
+One-Class SVM (84),everything,Claude,5,0.5035091108106368,0.05688622754491018
+One-Class SVM (84),none,Comet,5,1.0,1.0
+One-Class SVM (84),mouse,Comet,5,0.98600264101113,0.8820662768031189
+One-Class SVM (84),mouse+scroll,Comet,5,0.9885053134628686,0.9269005847953217
+One-Class SVM (84),mouse+scroll+keys,Comet,5,0.7035276362950388,0.14132553606237816
+One-Class SVM (84),everything,Comet,5,0.5062818336162987,0.05165692007797271
+One-Class SVM (84),none,Manus,5,1.0,1.0
+One-Class SVM (84),mouse,Manus,5,0.9536574284416175,0.5583501006036218
+One-Class SVM (84),mouse+scroll,Manus,5,0.8786655416369182,0.4164989939637827
+One-Class SVM (84),mouse+scroll+keys,Manus,5,0.7069351593431558,0.14587525150905434
+One-Class SVM (84),everything,Manus,5,0.4941065749334718,0.05130784708249497
+One-Class SVM (84),none,Skyvern,5,0.9999937302109784,1.0
+One-Class SVM (84),mouse,Skyvern,5,0.8905420232609174,0.24198250728862974
+One-Class SVM (84),mouse+scroll,Skyvern,5,0.8787234709552023,0.23615160349854228
+One-Class SVM (84),mouse+scroll+keys,Skyvern,5,0.6781341107871719,0.14285714285714285
+One-Class SVM (84),everything,Skyvern,5,0.50031348945108,0.0456754130223518
+Isolation Forest (50),none,Atlas Agent,5,0.999941584993834,1.0
+Isolation Forest (50),mouse,Atlas Agent,5,0.9158564288959564,0.2605633802816901
+Isolation Forest (50),mouse+scroll,Atlas Agent,5,0.917771142986954,0.23943661971830985
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,5,0.5095021743363406,0.059356136820925554
+Isolation Forest (50),everything,Atlas Agent,5,0.5043551632374894,0.05030181086519115
+Isolation Forest (50),none,Browser Use,5,0.9999886714435413,1.0
+Isolation Forest (50),mouse,Browser Use,5,0.786337760910816,0.05267778753292362
+Isolation Forest (50),mouse+scroll,Browser Use,5,0.8053215893964711,0.03160667251975417
+Isolation Forest (50),mouse+scroll+keys,Browser Use,5,0.503234302868957,0.05970149253731343
+Isolation Forest (50),everything,Browser Use,5,0.5042538729502394,0.05267778753292362
+Isolation Forest (50),none,ChatGPT Agent,5,0.9999741158960753,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,5,0.8417898857863915,0.04212637913741224
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,5,0.8364707024298702,0.0641925777331996
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,5,0.49081761413272074,0.048144433299899696
+Isolation Forest (50),everything,ChatGPT Agent,5,0.4915811951984987,0.05215646940822467
+Isolation Forest (50),none,Claude,5,1.0,1.0
+Isolation Forest (50),mouse,Claude,5,0.8738522954091817,0.10778443113772455
+Isolation Forest (50),mouse+scroll,Claude,5,0.8677226192775739,0.08283433133732535
+Isolation Forest (50),mouse+scroll+keys,Claude,5,0.5010301976691778,0.05688622754491018
+Isolation Forest (50),everything,Claude,5,0.5050157749018094,0.059880239520958084
+Isolation Forest (50),none,Comet,5,0.9999559831478337,1.0
+Isolation Forest (50),mouse,Comet,5,0.9164685908319186,0.2875243664717349
+Isolation Forest (50),mouse+scroll,Comet,5,0.9055398352512104,0.1949317738791423
+Isolation Forest (50),mouse+scroll+keys,Comet,5,0.5046594982078854,0.05263157894736842
+Isolation Forest (50),everything,Comet,5,0.48897063447148326,0.049707602339181284
+Isolation Forest (50),none,Manus,5,0.9999675472187965,1.0
+Isolation Forest (50),mouse,Manus,5,0.7955669500876225,0.04024144869215292
+Isolation Forest (50),mouse+scroll,Manus,5,0.791821899136756,0.0482897384305835
+Isolation Forest (50),mouse+scroll+keys,Manus,5,0.49437917829558,0.05130784708249497
+Isolation Forest (50),everything,Manus,5,0.49737781527876934,0.04627766599597585
+Isolation Forest (50),none,Skyvern,5,0.999874604219568,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,5,0.8244333678171728,0.062196307094266275
+Isolation Forest (50),mouse+scroll,Skyvern,5,0.7759114705790151,0.0184645286686103
+Isolation Forest (50),mouse+scroll+keys,Skyvern,5,0.5110787172011662,0.056365403304178816
+Isolation Forest (50),everything,Skyvern,5,0.487040346092354,0.047619047619047616
+Isolation Forest (84),none,Atlas Agent,5,0.9999805283312779,1.0
+Isolation Forest (84),mouse,Atlas Agent,5,0.9137729603427014,0.2283702213279678
+Isolation Forest (84),mouse+scroll,Atlas Agent,5,0.9133965080807425,0.25553319919517103
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,5,0.5961640812617641,0.09959758551307847
+Isolation Forest (84),everything,Atlas Agent,5,0.4933471798533134,0.056338028169014086
+Isolation Forest (84),none,Browser Use,5,0.9720128012687983,1.0
+Isolation Forest (84),mouse,Browser Use,5,0.802809482001756,0.03511852502194908
+Isolation Forest (84),mouse+scroll,Browser Use,5,0.7678835424396047,0.050921861281826165
+Isolation Forest (84),mouse+scroll+keys,Browser Use,5,0.5414766773343906,0.061457418788410885
+Isolation Forest (84),everything,Browser Use,5,0.5079639751904614,0.050921861281826165
+Isolation Forest (84),none,ChatGPT Agent,5,0.995450868735238,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,5,0.840663927265668,0.05115346038114343
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,5,0.8366648332093054,0.055165496489468405
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,5,0.5697608955899958,0.06720160481444333
+Isolation Forest (84),everything,ChatGPT Agent,5,0.5092988643349403,0.05115346038114343
+Isolation Forest (84),none,Claude,5,0.9890734659712832,1.0
+Isolation Forest (84),mouse,Claude,5,0.8677354967484386,0.1157684630738523
+Isolation Forest (84),mouse+scroll,Claude,5,0.8659841607108364,0.1467065868263473
+Isolation Forest (84),mouse+scroll+keys,Claude,5,0.6247408408988475,0.09081836327345309
+Isolation Forest (84),everything,Claude,5,0.5124718305324835,0.05289421157684631
+Isolation Forest (84),none,Comet,5,0.9949757907313086,0.9824561403508771
+Isolation Forest (84),mouse,Comet,5,0.9053260391121172,0.3079922027290448
+Isolation Forest (84),mouse+scroll,Comet,5,0.8975161919134755,0.19395711500974658
+Isolation Forest (84),mouse+scroll+keys,Comet,5,0.6071936112683142,0.08576998050682261
+Isolation Forest (84),everything,Comet,5,0.4961328051311073,0.05555555555555555
+Isolation Forest (84),none,Manus,5,0.9839813071980268,0.9989939637826962
+Isolation Forest (84),mouse,Manus,5,0.8616213409489193,0.13380281690140844
+Isolation Forest (84),mouse+scroll,Manus,5,0.7917310313493866,0.11569416498993963
+Isolation Forest (84),mouse+scroll+keys,Manus,5,0.585639644317518,0.079476861167002
+Isolation Forest (84),everything,Manus,5,0.4977477769844876,0.04929577464788732
+Isolation Forest (84),none,Skyvern,5,0.9695852534562213,0.9980563654033042
+Isolation Forest (84),mouse,Skyvern,5,0.7847205241543621,0.015549076773566569
+Isolation Forest (84),mouse+scroll,Skyvern,5,0.7502680334806733,0.03304178814382896
+Isolation Forest (84),mouse+scroll+keys,Skyvern,5,0.5224834634314555,0.05830903790087463
+Isolation Forest (84),everything,Skyvern,5,0.4990720712248033,0.062196307094266275
+One-Class SVM (84),none,Atlas Agent,6,0.9999249226703505,1.0
+One-Class SVM (84),mouse,Atlas Agent,6,0.9649614102525602,0.8340040241448692
+One-Class SVM (84),mouse+scroll,Atlas Agent,6,0.965156611309649,0.864185110663984
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,6,0.6183594101924983,0.11167002012072434
+One-Class SVM (84),everything,Atlas Agent,6,0.5129508393645456,0.05734406438631791
+One-Class SVM (84),none,Browser Use,6,0.9999934480363765,1.0
+One-Class SVM (84),mouse,Browser Use,6,0.8973831457287749,0.18964003511852504
+One-Class SVM (84),mouse+scroll,Browser Use,6,0.8608100847824093,0.12818261633011413
+One-Class SVM (84),mouse+scroll+keys,Browser Use,6,0.7099969860967332,0.12467076382791922
+One-Class SVM (84),everything,Browser Use,6,0.49492550417360076,0.04916593503072871
+One-Class SVM (84),none,ChatGPT Agent,6,0.9999775445740207,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,6,0.9419452387011782,0.3901705115346038
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,6,0.9346322549738768,0.316950852557673
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,6,0.5612060060779354,0.1123370110330993
+One-Class SVM (84),everything,ChatGPT Agent,6,0.49181499723049743,0.04914744232698094
+One-Class SVM (84),none,Claude,6,1.0,1.0
+One-Class SVM (84),mouse,Claude,6,0.9070143295498555,0.22055888223552894
+One-Class SVM (84),mouse+scroll,Claude,6,0.9026722674054876,0.22255489021956087
+One-Class SVM (84),mouse+scroll+keys,Claude,6,0.7532546846605297,0.13073852295409183
+One-Class SVM (84),everything,Claude,6,0.4910179640718563,0.04491017964071856
+One-Class SVM (84),none,Comet,6,0.998101597276774,1.0
+One-Class SVM (84),mouse,Comet,6,0.960395391463734,0.7592592592592593
+One-Class SVM (84),mouse+scroll,Comet,6,0.9569186232579792,0.7309941520467836
+One-Class SVM (84),mouse+scroll+keys,Comet,6,0.6750021820720957,0.11598440545808966
+One-Class SVM (84),everything,Comet,6,0.4819760844898315,0.042884990253411304
+One-Class SVM (84),none,Manus,6,0.9999699690681402,1.0
+One-Class SVM (84),mouse,Manus,6,0.9158833598606565,0.41448692152917505
+One-Class SVM (84),mouse+scroll,Manus,6,0.8166086068650711,0.2575452716297787
+One-Class SVM (84),mouse+scroll+keys,Manus,6,0.6718820384996546,0.11770623742454728
+One-Class SVM (84),everything,Manus,6,0.5128307156371061,0.060362173038229376
+One-Class SVM (84),none,Skyvern,6,0.9999564857926113,1.0
+One-Class SVM (84),mouse,Skyvern,6,0.8716911071464832,0.12050534499514091
+One-Class SVM (84),mouse+scroll,Skyvern,6,0.85597522591126,0.1282798833819242
+One-Class SVM (84),mouse+scroll+keys,Skyvern,6,0.6801343138534732,0.11273080660835763
+One-Class SVM (84),everything,Skyvern,6,0.5040359427353032,0.05053449951409135
+Isolation Forest (50),none,Atlas Agent,6,0.9857953692303072,1.0
+Isolation Forest (50),mouse,Atlas Agent,6,0.9211087420042644,0.22334004024144868
+Isolation Forest (50),mouse+scroll,Atlas Agent,6,0.9183909426709511,0.2062374245472837
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,6,0.50691086819424,0.05533199195171026
+Isolation Forest (50),everything,Atlas Agent,6,0.48433136130214127,0.04929577464788732
+Isolation Forest (50),none,Browser Use,6,0.9851794582836476,1.0
+Isolation Forest (50),mouse,Browser Use,6,0.8272902388845939,0.048287971905179985
+Isolation Forest (50),mouse+scroll,Browser Use,6,0.8335604680722813,0.03424056189640035
+Isolation Forest (50),mouse+scroll+keys,Browser Use,6,0.5024962981405527,0.058823529411764705
+Isolation Forest (50),everything,Browser Use,6,0.49074535138180914,0.05443371378402107
+Isolation Forest (50),none,ChatGPT Agent,6,0.9851195377176305,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,6,0.8734936151738799,0.055165496489468405
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,6,0.8663078788604619,0.048144433299899696
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,6,0.5034993038817946,0.04012036108324975
+Isolation Forest (50),everything,ChatGPT Agent,6,0.5051497776912828,0.06018054162487462
+Isolation Forest (50),none,Claude,6,0.9852533738493162,1.0
+Isolation Forest (50),mouse,Claude,6,0.8932657073911878,0.09281437125748503
+Isolation Forest (50),mouse+scroll,Claude,6,0.883434623290732,0.0688622754491018
+Isolation Forest (50),mouse+scroll+keys,Claude,6,0.49096210563946735,0.06187624750499002
+Isolation Forest (50),everything,Claude,6,0.5082893913665207,0.0499001996007984
+Isolation Forest (50),none,Comet,6,0.9872566989613336,1.0
+Isolation Forest (50),mouse,Comet,6,0.9181722964126735,0.2543859649122807
+Isolation Forest (50),mouse+scroll,Comet,6,0.9077565389427134,0.145224171539961
+Isolation Forest (50),mouse+scroll+keys,Comet,6,0.5031567309650578,0.06530214424951267
+Isolation Forest (50),everything,Comet,6,0.5131615315236683,0.05458089668615984
+Isolation Forest (50),none,Manus,6,0.9845791164899846,1.0
+Isolation Forest (50),mouse,Manus,6,0.8235157211928286,0.03822937625754527
+Isolation Forest (50),mouse+scroll,Manus,6,0.8055759932730714,0.04225352112676056
+Isolation Forest (50),mouse+scroll+keys,Manus,6,0.49063410312622,0.04527162977867203
+Isolation Forest (50),everything,Manus,6,0.5108148893360162,0.05533199195171026
+Isolation Forest (50),none,Skyvern,6,0.9854880118358644,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,6,0.8492160190302134,0.06705539358600583
+Isolation Forest (50),mouse+scroll,Skyvern,6,0.8025687887095135,0.02040816326530612
+Isolation Forest (50),mouse+scroll+keys,Skyvern,6,0.501098733736565,0.05150631681243926
+Isolation Forest (50),everything,Skyvern,6,0.5017405682955485,0.06511175898931001
+Isolation Forest (84),none,Atlas Agent,6,0.9848719180756178,1.0
+Isolation Forest (84),mouse,Atlas Agent,6,0.920050151656206,0.1056338028169014
+Isolation Forest (84),mouse+scroll,Atlas Agent,6,0.9163413315715186,0.06740442655935613
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,6,0.6279580467881919,0.0482897384305835
+Isolation Forest (84),everything,Atlas Agent,6,0.5089041712964353,0.06237424547283702
+Isolation Forest (84),none,Browser Use,6,0.9499298939892286,0.4302019315188762
+Isolation Forest (84),mouse,Browser Use,6,0.8474637348813439,0.014047410008779631
+Isolation Forest (84),mouse+scroll,Browser Use,6,0.8281288902284014,0.025460930640913083
+Isolation Forest (84),mouse+scroll+keys,Browser Use,6,0.5710167337150944,0.043898156277436345
+Isolation Forest (84),everything,Browser Use,6,0.49281577188683445,0.05004389815627744
+Isolation Forest (84),none,ChatGPT Agent,6,0.96002185661462,0.9027081243731193
+Isolation Forest (84),mouse,ChatGPT Agent,6,0.8677076004131798,0.029087261785356068
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,6,0.8616521205407266,0.028084252758274825
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,6,0.578339496100241,0.05115346038114343
+Isolation Forest (84),everything,ChatGPT Agent,6,0.4940455695444542,0.04914744232698094
+Isolation Forest (84),none,Claude,6,0.9692033842762237,0.846307385229541
+Isolation Forest (84),mouse,Claude,6,0.8893854082879018,0.06287425149700598
+Isolation Forest (84),mouse+scroll,Claude,6,0.8878437155539668,0.06087824351297405
+Isolation Forest (84),mouse+scroll+keys,Claude,6,0.6833646140554711,0.059880239520958084
+Isolation Forest (84),everything,Claude,6,0.4932895403223404,0.04890219560878244
+Isolation Forest (84),none,Comet,6,0.9772555351895493,0.9385964912280702
+Isolation Forest (84),mouse,Comet,6,0.9111314771173373,0.1189083820662768
+Isolation Forest (84),mouse+scroll,Comet,6,0.9062290884757499,0.07407407407407407
+Isolation Forest (84),mouse+scroll+keys,Comet,6,0.6585057170288907,0.05165692007797271
+Isolation Forest (84),everything,Comet,6,0.5079209217072531,0.05165692007797271
+Isolation Forest (84),none,Manus,6,0.9649313793207003,0.8752515090543259
+Isolation Forest (84),mouse,Manus,6,0.8713099492477251,0.03722334004024145
+Isolation Forest (84),mouse+scroll,Manus,6,0.8377954292921709,0.04225352112676056
+Isolation Forest (84),mouse+scroll+keys,Manus,6,0.6278116459953752,0.05432595573440644
+Isolation Forest (84),everything,Manus,6,0.48964683624132865,0.05432595573440644
+Isolation Forest (84),none,Skyvern,6,0.9435185588094513,0.061224489795918366
+Isolation Forest (84),mouse,Skyvern,6,0.8413326951249583,0.012633624878522837
+Isolation Forest (84),mouse+scroll,Skyvern,6,0.8179075468140348,0.024295432458697766
+Isolation Forest (84),mouse+scroll+keys,Skyvern,6,0.5365700651262637,0.05539358600583091
+Isolation Forest (84),everything,Skyvern,6,0.49666753695081445,0.05928085519922255
+One-Class SVM (84),none,Atlas Agent,7,0.9999864049159823,1.0
+One-Class SVM (84),mouse,Atlas Agent,7,0.9499972809831965,0.5271629778672032
+One-Class SVM (84),mouse+scroll,Atlas Agent,7,0.9598401218119528,0.6539235412474849
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,7,0.6010726521289902,0.08048289738430583
+One-Class SVM (84),everything,Atlas Agent,7,0.49074854532601003,0.05331991951710262
+One-Class SVM (84),none,Browser Use,7,1.0,1.0
+One-Class SVM (84),mouse,Browser Use,7,0.8938287497330518,0.199297629499561
+One-Class SVM (84),mouse+scroll,Browser Use,7,0.8530064304866762,0.12906057945566285
+One-Class SVM (84),mouse+scroll+keys,Browser Use,7,0.6727095840353083,0.07550482879719052
+One-Class SVM (84),everything,Browser Use,7,0.5062198941698502,0.058823529411764705
+One-Class SVM (84),none,ChatGPT Agent,7,0.9999932229119791,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,7,0.9204369866355824,0.2316950852557673
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,7,0.9211146954376643,0.28284854563691075
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,7,0.5600924394806039,0.0732196589769308
+One-Class SVM (84),everything,ChatGPT Agent,7,0.4991155900132831,0.05917753259779338
+One-Class SVM (84),none,Claude,7,1.0,1.0
+One-Class SVM (84),mouse,Claude,7,0.8864500728273182,0.17365269461077845
+One-Class SVM (84),mouse+scroll,Claude,7,0.8945891999784216,0.26147704590818366
+One-Class SVM (84),mouse+scroll+keys,Claude,7,0.7232764201327074,0.1027944111776447
+One-Class SVM (84),everything,Claude,7,0.5041268813723904,0.04590818363273453
+One-Class SVM (84),none,Comet,7,1.0,1.0
+One-Class SVM (84),mouse,Comet,7,0.9593409198672357,0.6793372319688109
+One-Class SVM (84),mouse+scroll,Comet,7,0.9528409988936305,0.5750487329434698
+One-Class SVM (84),mouse+scroll+keys,Comet,7,0.625,0.07115009746588694
+One-Class SVM (84),everything,Comet,7,0.5019361466729888,0.06042884990253411
+One-Class SVM (84),none,Manus,7,1.0,1.0
+One-Class SVM (84),mouse,Manus,7,0.92587960193594,0.4104627766599598
+One-Class SVM (84),mouse+scroll,Manus,7,0.8443294904562509,0.22132796780684105
+One-Class SVM (84),mouse+scroll+keys,Manus,7,0.6671651530806462,0.09456740442655935
+One-Class SVM (84),everything,Manus,7,0.48506580020664525,0.052313883299798795
+One-Class SVM (84),none,Skyvern,7,0.9999803010007092,1.0
+One-Class SVM (84),mouse,Skyvern,7,0.8493420534236861,0.10495626822157435
+One-Class SVM (84),mouse+scroll,Skyvern,7,0.8375883171801539,0.1098153547133139
+One-Class SVM (84),mouse+scroll+keys,Skyvern,7,0.6377748010401072,0.08843537414965986
+One-Class SVM (84),everything,Skyvern,7,0.5041729046831087,0.04859086491739553
+Isolation Forest (50),none,Atlas Agent,7,0.9992454728370221,1.0
+Isolation Forest (50),mouse,Atlas Agent,7,0.9157580618848224,0.20020120724346077
+Isolation Forest (50),mouse+scroll,Atlas Agent,7,0.9232557507205394,0.2625754527162978
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,7,0.5103594540214258,0.04426559356136821
+Isolation Forest (50),everything,Atlas Agent,7,0.5056011746152591,0.0482897384305835
+Isolation Forest (50),none,Browser Use,7,0.9937890041050708,1.0
+Isolation Forest (50),mouse,Browser Use,7,0.7628135158863868,0.08691834942932397
+Isolation Forest (50),mouse+scroll,Browser Use,7,0.7882803787105807,0.053555750658472345
+Isolation Forest (50),mouse+scroll+keys,Browser Use,7,0.5023046532045654,0.050921861281826165
+Isolation Forest (50),everything,Browser Use,7,0.5022809244714425,0.04916593503072871
+Isolation Forest (50),none,ChatGPT Agent,7,0.9934330017078261,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,7,0.8654883569627803,0.08926780341023069
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,7,0.8538859822711378,0.11634904714142427
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,7,0.4841924421914391,0.05215646940822467
+Isolation Forest (50),everything,ChatGPT Agent,7,0.5037714494835859,0.058174523570712136
+Isolation Forest (50),none,Claude,7,0.9964462965959971,1.0
+Isolation Forest (50),mouse,Claude,7,0.8712237686788584,0.10878243512974052
+Isolation Forest (50),mouse+scroll,Claude,7,0.8651211091330852,0.11177644710578842
+Isolation Forest (50),mouse+scroll+keys,Claude,7,0.5047742353131575,0.06187624750499002
+Isolation Forest (50),everything,Claude,7,0.5137023250795705,0.06187624750499002
+Isolation Forest (50),none,Comet,7,0.9976028660239187,1.0
+Isolation Forest (50),mouse,Comet,7,0.9170749697065486,0.2787524366471735
+Isolation Forest (50),mouse+scroll,Comet,7,0.9073613086770982,0.1968810916179337
+Isolation Forest (50),mouse+scroll+keys,Comet,7,0.4961869764501344,0.06530214424951267
+Isolation Forest (50),everything,Comet,7,0.5117946894262684,0.03898635477582846
+Isolation Forest (50),none,Manus,7,0.994541573766926,1.0
+Isolation Forest (50),mouse,Manus,7,0.7685640872260591,0.04124748490945674
+Isolation Forest (50),mouse+scroll,Manus,7,0.7501903311762468,0.07243460764587525
+Isolation Forest (50),mouse+scroll+keys,Manus,7,0.5120520419816194,0.056338028169014086
+Isolation Forest (50),everything,Manus,7,0.496642014247648,0.059356136820925554
+Isolation Forest (50),none,Skyvern,7,0.993499330234024,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,7,0.823037323037323,0.08066083576287658
+Isolation Forest (50),mouse+scroll,Skyvern,7,0.7528235232316864,0.06025267249757046
+Isolation Forest (50),mouse+scroll+keys,Skyvern,7,0.499228455861109,0.04664723032069971
+Isolation Forest (50),everything,Skyvern,7,0.49858495521760826,0.05539358600583091
+Isolation Forest (84),none,Atlas Agent,7,0.9999048344118767,1.0
+Isolation Forest (84),mouse,Atlas Agent,7,0.9597041709717766,0.9195171026156942
+Isolation Forest (84),mouse+scroll,Atlas Agent,7,0.9598469193539616,0.9215291750503019
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,7,0.6286536788297351,0.05030181086519115
+Isolation Forest (84),everything,Atlas Agent,7,0.5095437489803687,0.06539235412474849
+Isolation Forest (84),none,Browser Use,7,0.9893457988278005,1.0
+Isolation Forest (84),mouse,Browser Use,7,0.8363607242009349,0.0553116769095698
+Isolation Forest (84),mouse+scroll,Browser Use,7,0.7940583252260163,0.07023705004389816
+Isolation Forest (84),mouse+scroll+keys,Browser Use,7,0.5470333151413046,0.05267778753292362
+Isolation Forest (84),everything,Browser Use,7,0.5086046318487056,0.0553116769095698
+Isolation Forest (84),none,ChatGPT Agent,7,0.9932364661552224,1.0
+Isolation Forest (84),mouse,ChatGPT Agent,7,0.9023896012361409,0.06920762286860582
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,7,0.8939995662663666,0.08224674022066199
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,7,0.5739109219550543,0.04914744232698094
+Isolation Forest (84),everything,ChatGPT Agent,7,0.48400946081487706,0.05015045135406219
+Isolation Forest (84),none,Claude,7,0.995090899282516,1.0
+Isolation Forest (84),mouse,Claude,7,0.9138951826077575,0.6027944111776448
+Isolation Forest (84),mouse+scroll,Claude,7,0.9100717483951016,0.6227544910179641
+Isolation Forest (84),mouse+scroll+keys,Claude,7,0.6647178615741489,0.06087824351297405
+Isolation Forest (84),everything,Claude,7,0.4989952527377677,0.05888223552894212
+Isolation Forest (84),none,Comet,7,0.9980572677941099,1.0
+Isolation Forest (84),mouse,Comet,7,0.9474342763816448,0.6988304093567251
+Isolation Forest (84),mouse+scroll,Comet,7,0.946071071071071,0.723196881091618
+Isolation Forest (84),mouse+scroll+keys,Comet,7,0.6465215215215215,0.056530214424951264
+Isolation Forest (84),everything,Comet,7,0.5074811653759023,0.04678362573099415
+Isolation Forest (84),none,Manus,7,0.9939977704062212,1.0
+Isolation Forest (84),mouse,Manus,7,0.89481483495568,0.3028169014084507
+Isolation Forest (84),mouse+scroll,Manus,7,0.8241815759421394,0.28169014084507044
+Isolation Forest (84),mouse+scroll+keys,Manus,7,0.6026428843330252,0.052313883299798795
+Isolation Forest (84),everything,Manus,7,0.50770841263799,0.056338028169014086
+Isolation Forest (84),none,Skyvern,7,0.9876749927770336,0.9990281827016521
+Isolation Forest (84),mouse,Skyvern,7,0.8395319517768498,0.06608357628765792
+Isolation Forest (84),mouse+scroll,Skyvern,7,0.7844207180941875,0.057337220602526724
+Isolation Forest (84),mouse+scroll+keys,Skyvern,7,0.5335736611246815,0.056365403304178816
+Isolation Forest (84),everything,Skyvern,7,0.5100957371365533,0.05150631681243926
+One-Class SVM (84),none,Atlas Agent,8,0.9999849094567405,1.0
+One-Class SVM (84),mouse,Atlas Agent,8,0.9918963782696177,0.9869215291750503
+One-Class SVM (84),mouse+scroll,Atlas Agent,8,0.9918008048289739,0.9859154929577465
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,8,0.6623189134808853,0.16700201207243462
+One-Class SVM (84),everything,Atlas Agent,8,0.5191297786720321,0.06841046277665996
+One-Class SVM (84),none,Browser Use,8,0.9999956101843722,1.0
+One-Class SVM (84),mouse,Browser Use,8,0.9363301141352063,0.520632133450395
+One-Class SVM (84),mouse+scroll,Browser Use,8,0.8996707638279192,0.32396839332748023
+One-Class SVM (84),mouse+scroll+keys,Browser Use,8,0.6699165935030729,0.15978928884986832
+One-Class SVM (84),everything,Browser Use,8,0.4975263388937664,0.05004389815627744
+One-Class SVM (84),none,ChatGPT Agent,8,0.9999949849548646,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,8,0.9674072216649949,0.7321965897693079
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,8,0.960591775325978,0.6579739217652959
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,8,0.5736710130391174,0.12637913741223672
+One-Class SVM (84),everything,ChatGPT Agent,8,0.4991750250752257,0.048144433299899696
+One-Class SVM (84),none,Claude,8,1.0,1.0
+One-Class SVM (84),mouse,Claude,8,0.9399550898203592,0.689620758483034
+One-Class SVM (84),mouse+scroll,Claude,8,0.9450149700598802,0.6996007984031936
+One-Class SVM (84),mouse+scroll+keys,Claude,8,0.7485928143712575,0.16467065868263472
+One-Class SVM (84),everything,Claude,8,0.49390219560878246,0.043912175648702596
+One-Class SVM (84),none,Comet,8,0.9995760233918128,1.0
+One-Class SVM (84),mouse,Comet,8,0.9850925925925926,0.9152046783625731
+One-Class SVM (84),mouse+scroll,Comet,8,0.9860672514619884,0.9230019493177388
+One-Class SVM (84),mouse+scroll+keys,Comet,8,0.710682261208577,0.17251461988304093
+One-Class SVM (84),everything,Comet,8,0.49407894736842106,0.03508771929824561
+One-Class SVM (84),none,Manus,8,0.9999748490945674,1.0
+One-Class SVM (84),mouse,Manus,8,0.9302062374245472,0.49295774647887325
+One-Class SVM (84),mouse+scroll,Manus,8,0.8286368209255534,0.40543259557344064
+One-Class SVM (84),mouse+scroll+keys,Manus,8,0.662897384305835,0.14185110663983905
+One-Class SVM (84),everything,Manus,8,0.49841046277666,0.047283702213279676
+One-Class SVM (84),none,Skyvern,8,0.9999902818270165,1.0
+One-Class SVM (84),mouse,Skyvern,8,0.9181292517006803,0.28377065111758987
+One-Class SVM (84),mouse+scroll,Skyvern,8,0.9060495626822157,0.2944606413994169
+One-Class SVM (84),mouse+scroll+keys,Skyvern,8,0.6244800777453838,0.1292517006802721
+One-Class SVM (84),everything,Skyvern,8,0.49833576287657927,0.061224489795918366
+Isolation Forest (50),none,Atlas Agent,8,0.9999849094567405,1.0
+Isolation Forest (50),mouse,Atlas Agent,8,0.9238581488933602,0.2676056338028169
+Isolation Forest (50),mouse+scroll,Atlas Agent,8,0.9254527162977868,0.2062374245472837
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,8,0.5034557344064385,0.04527162977867203
+Isolation Forest (50),everything,Atlas Agent,8,0.4953621730382294,0.0482897384305835
+Isolation Forest (50),none,Browser Use,8,0.9999868305531168,1.0
+Isolation Forest (50),mouse,Browser Use,8,0.7969139596136962,0.04214223002633889
+Isolation Forest (50),mouse+scroll,Browser Use,8,0.8100921861281826,0.03424056189640035
+Isolation Forest (50),mouse+scroll+keys,Browser Use,8,0.5048705004389816,0.050921861281826165
+Isolation Forest (50),everything,Browser Use,8,0.49854916593503074,0.05179982440737489
+Isolation Forest (50),none,ChatGPT Agent,8,1.0,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,8,0.8539117352056168,0.06720160481444333
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,8,0.8524523570712137,0.07522567703109329
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,8,0.5144658976930793,0.05717151454363089
+Isolation Forest (50),everything,ChatGPT Agent,8,0.49069458375125374,0.04714142427281846
+Isolation Forest (50),none,Claude,8,1.0,1.0
+Isolation Forest (50),mouse,Claude,8,0.8721756487025949,0.07884231536926148
+Isolation Forest (50),mouse+scroll,Claude,8,0.8680588822355291,0.09081836327345309
+Isolation Forest (50),mouse+scroll+keys,Claude,8,0.5126097804391219,0.05389221556886228
+Isolation Forest (50),everything,Claude,8,0.49090319361277446,0.05688622754491018
+Isolation Forest (50),none,Comet,8,1.0,1.0
+Isolation Forest (50),mouse,Comet,8,0.9221491228070176,0.27582846003898637
+Isolation Forest (50),mouse+scroll,Comet,8,0.9134892787524366,0.1705653021442495
+Isolation Forest (50),mouse+scroll+keys,Comet,8,0.4965594541910332,0.043859649122807015
+Isolation Forest (50),everything,Comet,8,0.4958966861598441,0.050682261208576995
+Isolation Forest (50),none,Manus,8,0.9999496981891348,1.0
+Isolation Forest (50),mouse,Manus,8,0.7933299798792757,0.028169014084507043
+Isolation Forest (50),mouse+scroll,Manus,8,0.7919969818913482,0.04627766599597585
+Isolation Forest (50),mouse+scroll+keys,Manus,8,0.5118460764587526,0.04426559356136821
+Isolation Forest (50),everything,Manus,8,0.4889587525150906,0.039235412474849095
+Isolation Forest (50),none,Skyvern,8,0.9998542274052478,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,8,0.8204324586977648,0.0641399416909621
+Isolation Forest (50),mouse+scroll,Skyvern,8,0.7841836734693879,0.01749271137026239
+Isolation Forest (50),mouse+scroll+keys,Skyvern,8,0.5144096209912536,0.05928085519922255
+Isolation Forest (50),everything,Skyvern,8,0.48750000000000004,0.047619047619047616
+Isolation Forest (84),none,Atlas Agent,8,0.9999597585513078,1.0
+Isolation Forest (84),mouse,Atlas Agent,8,0.9233752515090543,0.1488933601609658
+Isolation Forest (84),mouse+scroll,Atlas Agent,8,0.9242655935613683,0.19014084507042253
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,8,0.6070472837022132,0.05432595573440644
+Isolation Forest (84),everything,Atlas Agent,8,0.4966549295774647,0.05331991951710262
+Isolation Forest (84),none,Browser Use,8,0.9970632133450394,1.0
+Isolation Forest (84),mouse,Browser Use,8,0.8422695346795435,0.029850746268656716
+Isolation Forest (84),mouse+scroll,Browser Use,8,0.7983933274802458,0.03424056189640035
+Isolation Forest (84),mouse+scroll+keys,Browser Use,8,0.5423441615452151,0.06584723441615452
+Isolation Forest (84),everything,Browser Use,8,0.5209021071115013,0.06233538191395961
+Isolation Forest (84),none,ChatGPT Agent,8,0.9999448345035105,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,8,0.8752256770310933,0.041123370110330994
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,8,0.867492477432297,0.05416248746238716
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,8,0.5669959879638916,0.05015045135406219
+Isolation Forest (84),everything,ChatGPT Agent,8,0.5119433299899698,0.06519558676028084
+Isolation Forest (84),none,Claude,8,0.9990069860279441,1.0
+Isolation Forest (84),mouse,Claude,8,0.8935179640718562,0.11177644710578842
+Isolation Forest (84),mouse+scroll,Claude,8,0.8897255489021956,0.1347305389221557
+Isolation Forest (84),mouse+scroll+keys,Claude,8,0.6373852295409181,0.06487025948103792
+Isolation Forest (84),everything,Claude,8,0.5053692614770459,0.06387225548902195
+Isolation Forest (84),none,Comet,8,0.9992300194931774,0.9961013645224172
+Isolation Forest (84),mouse,Comet,8,0.9185380116959064,0.22612085769980506
+Isolation Forest (84),mouse+scroll,Comet,8,0.91432261208577,0.1695906432748538
+Isolation Forest (84),mouse+scroll+keys,Comet,8,0.6192836257309942,0.05847953216374269
+Isolation Forest (84),everything,Comet,8,0.4964961013645224,0.03898635477582846
+Isolation Forest (84),none,Manus,8,0.9976509054325955,1.0
+Isolation Forest (84),mouse,Manus,8,0.8718259557344065,0.0925553319919517
+Isolation Forest (84),mouse+scroll,Manus,8,0.8108903420523139,0.07344064386317907
+Isolation Forest (84),mouse+scroll+keys,Manus,8,0.5927238430583501,0.05130784708249497
+Isolation Forest (84),everything,Manus,8,0.5066599597585513,0.05533199195171026
+Isolation Forest (84),none,Skyvern,8,0.9958794946550049,0.9980563654033042
+Isolation Forest (84),mouse,Skyvern,8,0.8300680272108844,0.022351797862001945
+Isolation Forest (84),mouse+scroll,Skyvern,8,0.7887463556851313,0.03012633624878523
+Isolation Forest (84),mouse+scroll+keys,Skyvern,8,0.5197084548104957,0.062196307094266275
+Isolation Forest (84),everything,Skyvern,8,0.495745869776482,0.0456754130223518
+One-Class SVM (84),none,Atlas Agent,9,0.9999333750849467,1.0
+One-Class SVM (84),mouse,Atlas Agent,9,0.9713446240356044,0.9678068410462777
+One-Class SVM (84),mouse+scroll,Atlas Agent,9,0.9712913241035618,0.9617706237424547
+One-Class SVM (84),mouse+scroll+keys,Atlas Agent,9,0.6089050861460151,0.11066398390342053
+One-Class SVM (84),everything,Atlas Agent,9,0.4819646354950897,0.0482897384305835
+One-Class SVM (84),none,Browser Use,9,0.9999941856746652,1.0
+One-Class SVM (84),mouse,Browser Use,9,0.8948159475315282,0.26865671641791045
+One-Class SVM (84),mouse+scroll,Browser Use,9,0.8502694939792661,0.19051799824407376
+One-Class SVM (84),mouse+scroll+keys,Browser Use,9,0.6870177743925484,0.1299385425812116
+One-Class SVM (84),everything,Browser Use,9,0.5105530004825889,0.04038630377524144
+One-Class SVM (84),none,ChatGPT Agent,9,0.9999800726683361,1.0
+One-Class SVM (84),mouse,ChatGPT Agent,9,0.9376872338870917,0.5035105315947843
+One-Class SVM (84),mouse+scroll,ChatGPT Agent,9,0.9292181179299488,0.41424272818455365
+One-Class SVM (84),mouse+scroll+keys,ChatGPT Agent,9,0.5362976346257314,0.09628886659979939
+One-Class SVM (84),everything,ChatGPT Agent,9,0.501321846333703,0.05315947843530592
+One-Class SVM (84),none,Claude,9,1.0,1.0
+One-Class SVM (84),mouse,Claude,9,0.9068683824404171,0.3712574850299401
+One-Class SVM (84),mouse+scroll,Claude,9,0.9062206712403009,0.36726546906187624
+One-Class SVM (84),mouse+scroll+keys,Claude,9,0.7351786493238688,0.15568862275449102
+One-Class SVM (84),everything,Claude,9,0.48532735852797715,0.03592814371257485
+One-Class SVM (84),none,Comet,9,0.9983153247356803,1.0
+One-Class SVM (84),mouse,Comet,9,0.9648348243677627,0.8138401559454191
+One-Class SVM (84),mouse+scroll,Comet,9,0.9638149826368718,0.8372319688109162
+One-Class SVM (84),mouse+scroll+keys,Comet,9,0.6549578508449195,0.13157894736842105
+One-Class SVM (84),everything,Comet,9,0.5025689684107251,0.04483430799220273
+One-Class SVM (84),none,Manus,9,0.9999666875424733,1.0
+One-Class SVM (84),mouse,Manus,9,0.9101229895931884,0.46981891348088534
+One-Class SVM (84),mouse+scroll,Manus,9,0.7942555998241103,0.34909456740442657
+One-Class SVM (84),mouse+scroll+keys,Manus,9,0.6509720575106266,0.13782696177062373
+One-Class SVM (84),everything,Manus,9,0.4927645342252188,0.056338028169014086
+One-Class SVM (84),none,Skyvern,9,0.999961384743112,1.0
+One-Class SVM (84),mouse,Skyvern,9,0.8587260826752651,0.17978620019436345
+One-Class SVM (84),mouse+scroll,Skyvern,9,0.8352286988589191,0.15451895043731778
+One-Class SVM (84),mouse+scroll+keys,Skyvern,9,0.6702514496811023,0.1379980563654033
+One-Class SVM (84),everything,Skyvern,9,0.5024391970600918,0.04859086491739553
+Isolation Forest (50),none,Atlas Agent,9,0.9878476154942902,1.0
+Isolation Forest (50),mouse,Atlas Agent,9,0.9222353991498661,0.2062374245472837
+Isolation Forest (50),mouse+scroll,Atlas Agent,9,0.922501898810079,0.2022132796780684
+Isolation Forest (50),mouse+scroll+keys,Atlas Agent,9,0.4930576838514531,0.052313883299798795
+Isolation Forest (50),everything,Atlas Agent,9,0.5148806747771397,0.060362173038229376
+Isolation Forest (50),none,Browser Use,9,0.986638680380722,1.0
+Isolation Forest (50),mouse,Browser Use,9,0.8399548808354022,0.06760316066725197
+Isolation Forest (50),mouse+scroll,Browser Use,9,0.8433940542709126,0.046532045654082525
+Isolation Forest (50),mouse+scroll+keys,Browser Use,9,0.5243387658513045,0.05706760316066725
+Isolation Forest (50),everything,Browser Use,9,0.4972672670926629,0.058823529411764705
+Isolation Forest (50),none,ChatGPT Agent,9,0.9849216523743416,1.0
+Isolation Forest (50),mouse,ChatGPT Agent,9,0.8679814277268892,0.05917753259779338
+Isolation Forest (50),mouse+scroll,ChatGPT Agent,9,0.856297368927976,0.07422266800401203
+Isolation Forest (50),mouse+scroll+keys,ChatGPT Agent,9,0.5036467016944874,0.05717151454363089
+Isolation Forest (50),everything,ChatGPT Agent,9,0.5091566088995463,0.062186559679037114
+Isolation Forest (50),none,Claude,9,0.986821059867021,1.0
+Isolation Forest (50),mouse,Claude,9,0.893206963556331,0.07984031936127745
+Isolation Forest (50),mouse+scroll,Claude,9,0.8879327437839554,0.07884231536926148
+Isolation Forest (50),mouse+scroll+keys,Claude,9,0.5032319467026213,0.054890219560878244
+Isolation Forest (50),everything,Claude,9,0.5037375579965896,0.04890219560878244
+Isolation Forest (50),none,Comet,9,0.9886784658482114,1.0
+Isolation Forest (50),mouse,Comet,9,0.9218465590023623,0.27582846003898637
+Isolation Forest (50),mouse+scroll,Comet,9,0.9141267443811885,0.17153996101364521
+Isolation Forest (50),mouse+scroll+keys,Comet,9,0.4944554174250933,0.04678362573099415
+Isolation Forest (50),everything,Comet,9,0.499186708493087,0.04580896686159844
+Isolation Forest (50),none,Manus,9,0.9845030447586179,1.0
+Isolation Forest (50),mouse,Manus,9,0.8222847015870055,0.052313883299798795
+Isolation Forest (50),mouse+scroll,Manus,9,0.7992657934361135,0.056338028169014086
+Isolation Forest (50),mouse+scroll+keys,Manus,9,0.5005929617439737,0.052313883299798795
+Isolation Forest (50),everything,Manus,9,0.5015057230802031,0.056338028169014086
+Isolation Forest (50),none,Skyvern,9,0.9868193256488973,0.9990281827016521
+Isolation Forest (50),mouse,Skyvern,9,0.8625811724879167,0.08163265306122448
+Isolation Forest (50),mouse+scroll,Skyvern,9,0.8213722575122764,0.038872691933916424
+Isolation Forest (50),mouse+scroll+keys,Skyvern,9,0.49259230655365266,0.05150631681243926
+Isolation Forest (50),everything,Skyvern,9,0.5022943898467618,0.06316812439261418
+Isolation Forest (84),none,Atlas Agent,9,0.9867816168534386,1.0
+Isolation Forest (84),mouse,Atlas Agent,9,0.949331752102016,0.4708249496981891
+Isolation Forest (84),mouse+scroll,Atlas Agent,9,0.9487920902900849,0.4708249496981891
+Isolation Forest (84),mouse+scroll+keys,Atlas Agent,9,0.6382267112609432,0.08048289738430583
+Isolation Forest (84),everything,Atlas Agent,9,0.4963089797060509,0.05331991951710262
+Isolation Forest (84),none,Browser Use,9,0.9733645756414655,0.9394205443371378
+Isolation Forest (84),mouse,Browser Use,9,0.8475658326986029,0.04477611940298507
+Isolation Forest (84),mouse+scroll,Browser Use,9,0.8203664187825965,0.058823529411764705
+Isolation Forest (84),mouse+scroll+keys,Browser Use,9,0.5641930588584154,0.05706760316066725
+Isolation Forest (84),everything,Browser Use,9,0.5021571146991959,0.03950834064969271
+Isolation Forest (84),none,ChatGPT Agent,9,0.9812284535726384,0.9989969909729187
+Isolation Forest (84),mouse,ChatGPT Agent,9,0.8679880701707773,0.03610832497492478
+Isolation Forest (84),mouse+scroll,ChatGPT Agent,9,0.866825642490385,0.0641925777331996
+Isolation Forest (84),mouse+scroll+keys,ChatGPT Agent,9,0.5790816157080513,0.06519558676028084
+Isolation Forest (84),everything,ChatGPT Agent,9,0.5050548997987341,0.04714142427281846
+Isolation Forest (84),none,Claude,9,0.9823994395315329,0.9760479041916168
+Isolation Forest (84),mouse,Claude,9,0.9125722065802171,0.3083832335329341
+Isolation Forest (84),mouse+scroll,Claude,9,0.9091089344489828,0.26447105788423153
+Isolation Forest (84),mouse+scroll+keys,Claude,9,0.6846770036086767,0.0688622754491018
+Isolation Forest (84),everything,Claude,9,0.5001454045551281,0.05688622754491018
+Isolation Forest (84),none,Comet,9,0.9859545847695029,1.0
+Isolation Forest (84),mouse,Comet,9,0.9395388766249693,0.5760233918128655
+Isolation Forest (84),mouse+scroll,Comet,9,0.9334843731846172,0.4142300194931774
+Isolation Forest (84),mouse+scroll+keys,Comet,9,0.6543640189509831,0.07115009746588694
+Isolation Forest (84),everything,Comet,9,0.4802228160541161,0.042884990253411304
+Isolation Forest (84),none,Manus,9,0.9821778352232601,1.0
+Isolation Forest (84),mouse,Manus,9,0.8861380201740243,0.23138832997987926
+Isolation Forest (84),mouse+scroll,Manus,9,0.8274681199781471,0.15392354124748492
+Isolation Forest (84),mouse+scroll+keys,Manus,9,0.6031153810278892,0.06438631790744467
+Isolation Forest (84),everything,Manus,9,0.4882207150185883,0.047283702213279676
+Isolation Forest (84),none,Skyvern,9,0.9624530985525714,0.9037900874635568
+Isolation Forest (84),mouse,Skyvern,9,0.8395729152588187,0.038872691933916424
+Isolation Forest (84),mouse+scroll,Skyvern,9,0.8008675561047505,0.037900874635568516
+Isolation Forest (84),mouse+scroll+keys,Skyvern,9,0.5229503343437659,0.05830903790087463
+Isolation Forest (84),everything,Skyvern,9,0.4872891446077012,0.05830903790087463
