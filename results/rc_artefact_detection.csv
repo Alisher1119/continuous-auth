@@ -1,0 +1,561 @@
+features,held_out_agent,seed,roc_auc,tpr_at_5fpr
+all 84,Atlas Agent,0,0.9999858304758127,1.0
+all 84 - artefacts,Atlas Agent,0,0.999978745713719,1.0
+motor 34,Atlas Agent,0,0.9999716609516253,1.0
+motor - recorder,Atlas Agent,0,0.9999858304758126,1.0
+motor - synthetic input,Atlas Agent,0,0.9998937285685946,0.9989939637826962
+motor - artefacts,Atlas Agent,0,0.9999716609516254,1.0
+artefacts only,Atlas Agent,0,0.9999999999999999,1.0
+pacing only,Atlas Agent,0,0.9380862640632527,0.7364185110663984
+all 84,Browser Use,0,1.0,1.0
+all 84 - artefacts,Browser Use,0,1.0,1.0
+motor 34,Browser Use,0,0.9999999999999999,1.0
+motor - recorder,Browser Use,0,1.0,1.0
+motor - synthetic input,Browser Use,0,1.0,1.0
+motor - artefacts,Browser Use,0,1.0,1.0
+artefacts only,Browser Use,0,0.9999999999999999,1.0
+pacing only,Browser Use,0,0.9984542902719212,0.9982440737489026
+all 84,ChatGPT Agent,0,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,0,1.0,1.0
+motor 34,ChatGPT Agent,0,1.0,1.0
+motor - recorder,ChatGPT Agent,0,0.9999999999999999,1.0
+motor - synthetic input,ChatGPT Agent,0,0.9999999999999999,1.0
+motor - artefacts,ChatGPT Agent,0,1.0,1.0
+artefacts only,ChatGPT Agent,0,0.9999576193368839,1.0
+pacing only,ChatGPT Agent,0,0.9633336629607131,0.6840521564694082
+all 84,Claude,0,1.0,1.0
+all 84 - artefacts,Claude,0,1.0,1.0
+motor 34,Claude,0,1.0,1.0
+motor - recorder,Claude,0,1.0,1.0
+motor - synthetic input,Claude,0,1.0,1.0
+motor - artefacts,Claude,0,1.0,1.0
+artefacts only,Claude,0,1.0,1.0
+pacing only,Claude,0,0.9953754462905176,1.0
+all 84,Comet,0,1.0,1.0
+all 84 - artefacts,Comet,0,0.9999931362051452,1.0
+motor 34,Comet,0,1.0,1.0
+motor - recorder,Comet,0,1.0,1.0
+motor - synthetic input,Comet,0,1.0,1.0
+motor - artefacts,Comet,0,0.9999931362051451,1.0
+artefacts only,Comet,0,1.0,1.0
+pacing only,Comet,0,0.9885168712077533,0.9785575048732943
+all 84,Manus,0,0.9999929152379062,1.0
+all 84 - artefacts,Manus,0,1.0,1.0
+motor 34,Manus,0,1.0,1.0
+motor - recorder,Manus,0,1.0,1.0
+motor - synthetic input,Manus,0,1.0,1.0
+motor - artefacts,Manus,0,1.0,1.0
+artefacts only,Manus,0,0.9999787457137189,1.0
+pacing only,Manus,0,0.9931490350554028,0.9818913480885312
+all 84,Skyvern,0,0.999849436756594,0.9980563654033042
+all 84 - artefacts,Skyvern,0,0.9985354302686869,0.9980563654033042
+motor 34,Skyvern,0,0.9999041870269234,0.9990281827016521
+motor - recorder,Skyvern,0,0.9998973432431323,0.9990281827016521
+motor - synthetic input,Skyvern,0,0.9996372794590673,0.9980563654033042
+motor - artefacts,Skyvern,0,0.9991582145936846,0.9990281827016521
+artefacts only,Skyvern,0,1.0,1.0
+pacing only,Skyvern,0,0.9865724962017,0.9727891156462585
+all 84,Atlas Agent,1,0.9999766038088999,1.0
+all 84 - artefacts,Atlas Agent,1,0.9999766038088999,1.0
+motor 34,Atlas Agent,1,0.9999766038089,1.0
+motor - recorder,Atlas Agent,1,0.9999766038088999,1.0
+motor - synthetic input,Atlas Agent,1,0.9999707547611248,1.0
+motor - artefacts,Atlas Agent,1,0.9999649057133498,1.0
+artefacts only,Atlas Agent,1,0.9999999999999999,1.0
+pacing only,Atlas Agent,1,0.9457383837911187,0.7665995975855131
+all 84,Browser Use,1,1.0,1.0
+all 84 - artefacts,Browser Use,1,1.0,1.0
+motor 34,Browser Use,1,1.0,1.0
+motor - recorder,Browser Use,1,1.0,1.0
+motor - synthetic input,Browser Use,1,1.0,1.0
+motor - artefacts,Browser Use,1,1.0,1.0
+artefacts only,Browser Use,1,1.0,1.0
+pacing only,Browser Use,1,0.9989255160585581,0.9982440737489026
+all 84,ChatGPT Agent,1,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,1,1.0,1.0
+motor 34,ChatGPT Agent,1,1.0,1.0
+motor - recorder,ChatGPT Agent,1,1.0,1.0
+motor - synthetic input,ChatGPT Agent,1,1.0,1.0
+motor - artefacts,ChatGPT Agent,1,1.0,1.0
+artefacts only,ChatGPT Agent,1,0.9999650113130089,1.0
+pacing only,ChatGPT Agent,1,0.9654078514613609,0.8064192577733199
+all 84,Claude,1,0.9999999999999999,1.0
+all 84 - artefacts,Claude,1,1.0,1.0
+motor 34,Claude,1,1.0,1.0
+motor - recorder,Claude,1,1.0,1.0
+motor - synthetic input,Claude,1,1.0,1.0
+motor - artefacts,Claude,1,1.0,1.0
+artefacts only,Claude,1,1.0,1.0
+pacing only,Claude,1,0.9974469665320521,1.0
+all 84,Comet,1,1.0,1.0
+all 84 - artefacts,Comet,1,1.0,1.0
+motor 34,Comet,1,1.0,1.0
+motor - recorder,Comet,1,1.0,1.0
+motor - synthetic input,Comet,1,1.0,1.0
+motor - artefacts,Comet,1,1.0,1.0
+artefacts only,Comet,1,1.0,1.0
+pacing only,Comet,1,0.990531075751394,0.9853801169590644
+all 84,Manus,1,0.999994150952225,1.0
+all 84 - artefacts,Manus,1,1.0,1.0
+motor 34,Manus,1,1.0,1.0
+motor - recorder,Manus,1,1.0,1.0
+motor - synthetic input,Manus,1,1.0,1.0
+motor - artefacts,Manus,1,1.0,1.0
+artefacts only,Manus,1,0.999982452856675,1.0
+pacing only,Manus,1,0.9944317065181788,0.9758551307847082
+all 84,Skyvern,1,0.9999773995977128,1.0
+all 84 - artefacts,Skyvern,1,0.9992146360205211,0.9980563654033042
+motor 34,Skyvern,1,0.9999660993965692,1.0
+motor - recorder,Skyvern,1,0.9999547991954257,1.0
+motor - synthetic input,Skyvern,1,0.9995762424571156,0.9990281827016521
+motor - artefacts,Skyvern,1,0.9992259362216648,0.9990281827016521
+artefacts only,Skyvern,1,0.9999999999999999,1.0
+pacing only,Skyvern,1,0.9935814857504464,0.9766763848396501
+all 84,Atlas Agent,2,0.99998830190445,1.0
+all 84 - artefacts,Atlas Agent,2,0.99998830190445,1.0
+motor 34,Atlas Agent,2,0.9999883019044499,1.0
+motor - recorder,Atlas Agent,2,0.99998830190445,1.0
+motor - synthetic input,Atlas Agent,2,0.9999298114266998,0.9989939637826962
+motor - artefacts,Atlas Agent,2,0.9999883019044499,1.0
+artefacts only,Atlas Agent,2,1.0,1.0
+pacing only,Atlas Agent,2,0.9495461138926582,0.7424547283702213
+all 84,Browser Use,2,0.9999999999999999,1.0
+all 84 - artefacts,Browser Use,2,1.0,1.0
+motor 34,Browser Use,2,1.0,1.0
+motor - recorder,Browser Use,2,1.0,1.0
+motor - synthetic input,Browser Use,2,1.0,1.0
+motor - artefacts,Browser Use,2,1.0,1.0
+artefacts only,Browser Use,2,0.9999591645057884,1.0
+pacing only,Browser Use,2,0.9987009208403944,0.9982440737489026
+all 84,ChatGPT Agent,2,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,2,0.9999999999999999,1.0
+motor 34,ChatGPT Agent,2,1.0,1.0
+motor - recorder,ChatGPT Agent,2,1.0,1.0
+motor - synthetic input,ChatGPT Agent,2,0.999994168552168,1.0
+motor - artefacts,ChatGPT Agent,2,0.999994168552168,1.0
+artefacts only,ChatGPT Agent,2,0.9999708427608407,1.0
+pacing only,ChatGPT Agent,2,0.9486249446012455,0.6148445336008024
+all 84,Claude,2,0.9999999999999999,1.0
+all 84 - artefacts,Claude,2,1.0,1.0
+motor 34,Claude,2,0.9999999999999999,1.0
+motor - recorder,Claude,2,1.0,1.0
+motor - synthetic input,Claude,2,1.0,1.0
+motor - artefacts,Claude,2,1.0,1.0
+artefacts only,Claude,2,1.0,1.0
+pacing only,Claude,2,0.9971104303021864,1.0
+all 84,Comet,2,1.0,1.0
+all 84 - artefacts,Comet,2,0.9999943333786663,1.0
+motor 34,Comet,2,1.0,1.0
+motor - recorder,Comet,2,1.0,1.0
+motor - synthetic input,Comet,2,0.9999999999999999,1.0
+motor - artefacts,Comet,2,0.9999943333786663,1.0
+artefacts only,Comet,2,1.0,1.0
+pacing only,Comet,2,0.9848814542816992,0.9122807017543859
+all 84,Manus,2,0.9999941509522249,1.0
+all 84 - artefacts,Manus,2,1.0,1.0
+motor 34,Manus,2,1.0,1.0
+motor - recorder,Manus,2,1.0,1.0
+motor - synthetic input,Manus,2,1.0,1.0
+motor - artefacts,Manus,2,1.0,1.0
+artefacts only,Manus,2,0.999982452856675,1.0
+pacing only,Manus,2,0.9933788779186749,0.9768611670020121
+all 84,Skyvern,2,0.9999660993965691,1.0
+all 84 - artefacts,Skyvern,2,0.9990507831039391,0.9980563654033042
+motor 34,Skyvern,2,0.9999830496982847,1.0
+motor - recorder,Skyvern,2,0.9999660993965693,1.0
+motor - synthetic input,Skyvern,2,0.9997796460777001,0.9990281827016521
+motor - artefacts,Skyvern,2,0.9992485366239519,0.9990281827016521
+artefacts only,Skyvern,2,1.0,1.0
+pacing only,Skyvern,2,0.9923186882726514,0.9718172983479106
+all 84,Atlas Agent,3,0.9999872653643379,1.0
+all 84 - artefacts,Atlas Agent,3,0.9999745307286758,1.0
+motor 34,Atlas Agent,3,0.9999808980465069,1.0
+motor - recorder,Atlas Agent,3,0.9999808980465069,1.0
+motor - synthetic input,Atlas Agent,3,0.9998726536433792,0.9989939637826962
+motor - artefacts,Atlas Agent,3,0.9999490614573519,1.0
+artefacts only,Atlas Agent,3,1.0,1.0
+pacing only,Atlas Agent,3,0.9598317754629041,0.783702213279678
+all 84,Browser Use,3,1.0,1.0
+all 84 - artefacts,Browser Use,3,1.0,1.0
+motor 34,Browser Use,3,1.0,1.0
+motor - recorder,Browser Use,3,1.0,1.0
+motor - synthetic input,Browser Use,3,0.9999944432713573,1.0
+motor - artefacts,Browser Use,3,1.0,1.0
+artefacts only,Browser Use,3,1.0,1.0
+pacing only,Browser Use,3,0.9990609128593814,0.9982440737489026
+all 84,ChatGPT Agent,3,0.9999999999999999,1.0
+all 84 - artefacts,ChatGPT Agent,3,1.0,1.0
+motor 34,ChatGPT Agent,3,0.9999999999999999,1.0
+motor - recorder,ChatGPT Agent,3,1.0,1.0
+motor - synthetic input,ChatGPT Agent,3,0.9999936518416008,1.0
+motor - artefacts,ChatGPT Agent,3,1.0,1.0
+artefacts only,ChatGPT Agent,3,1.0,1.0
+pacing only,ChatGPT Agent,3,0.9753564490941179,0.8655967903711134
+all 84,Claude,3,1.0,1.0
+all 84 - artefacts,Claude,3,1.0,1.0
+motor 34,Claude,3,1.0,1.0
+motor - recorder,Claude,3,1.0,1.0
+motor - synthetic input,Claude,3,1.0,1.0
+motor - artefacts,Claude,3,1.0,1.0
+artefacts only,Claude,3,1.0,1.0
+pacing only,Claude,3,0.9998610374188333,1.0
+all 84,Comet,3,1.0,1.0
+all 84 - artefacts,Comet,3,1.0,1.0
+motor 34,Comet,3,1.0,1.0
+motor - recorder,Comet,3,1.0,1.0
+motor - synthetic input,Comet,3,1.0,1.0
+motor - artefacts,Comet,3,1.0,1.0
+artefacts only,Comet,3,1.0,1.0
+pacing only,Comet,3,0.9944481456806573,0.9912280701754386
+all 84,Manus,3,1.0,1.0
+all 84 - artefacts,Manus,3,1.0,1.0
+motor 34,Manus,3,1.0,1.0
+motor - recorder,Manus,3,1.0,1.0
+motor - synthetic input,Manus,3,1.0,1.0
+motor - artefacts,Manus,3,1.0,1.0
+artefacts only,Manus,3,1.0,1.0
+pacing only,Manus,3,0.9959567531772915,0.971830985915493
+all 84,Skyvern,3,0.9999815477728162,1.0
+all 84 - artefacts,Skyvern,3,0.9992496094278579,0.9990281827016521
+motor 34,Skyvern,3,0.9999876985152107,1.0
+motor - recorder,Skyvern,3,0.9999876985152109,1.0
+motor - synthetic input,Skyvern,3,0.9998031762433724,0.9990281827016521
+motor - artefacts,Skyvern,3,0.9992619109126472,0.9990281827016521
+artefacts only,Skyvern,3,1.0,1.0
+pacing only,Skyvern,3,0.9961865397153437,0.9766763848396501
+all 84,Atlas Agent,4,0.9999408213989821,1.0
+all 84 - artefacts,Atlas Agent,4,0.9999408213989821,1.0
+motor 34,Atlas Agent,4,0.999934245998869,1.0
+motor - recorder,Atlas Agent,4,0.9999473967990952,1.0
+motor - synthetic input,Atlas Agent,4,0.999855341197512,0.9989939637826962
+motor - artefacts,Atlas Agent,4,0.9999473967990953,1.0
+artefacts only,Atlas Agent,4,1.0,1.0
+pacing only,Atlas Agent,4,0.9415512683946818,0.7253521126760564
+all 84,Browser Use,4,1.0,1.0
+all 84 - artefacts,Browser Use,4,1.0,1.0
+motor 34,Browser Use,4,1.0,1.0
+motor - recorder,Browser Use,4,1.0,1.0
+motor - synthetic input,Browser Use,4,0.999988523357836,1.0
+motor - artefacts,Browser Use,4,0.9999999999999999,1.0
+artefacts only,Browser Use,4,1.0,1.0
+pacing only,Browser Use,4,0.9982039055013283,0.9982440737489026
+all 84,ChatGPT Agent,4,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,4,1.0,1.0
+motor 34,ChatGPT Agent,4,1.0,1.0
+motor - recorder,ChatGPT Agent,4,1.0,1.0
+motor - synthetic input,ChatGPT Agent,4,1.0,1.0
+motor - artefacts,ChatGPT Agent,4,1.0,1.0
+artefacts only,ChatGPT Agent,4,0.999921332625327,1.0
+pacing only,ChatGPT Agent,4,0.968565828203565,0.7352056168505516
+all 84,Claude,4,1.0,1.0
+all 84 - artefacts,Claude,4,0.9999999999999999,1.0
+motor 34,Claude,4,0.9999999999999999,1.0
+motor - recorder,Claude,4,1.0,1.0
+motor - synthetic input,Claude,4,1.0,1.0
+motor - artefacts,Claude,4,1.0,1.0
+artefacts only,Claude,4,0.9999999999999999,1.0
+pacing only,Claude,4,0.9924595253936571,1.0
+all 84,Comet,4,1.0,1.0
+all 84 - artefacts,Comet,4,1.0,1.0
+motor 34,Comet,4,1.0,1.0
+motor - recorder,Comet,4,1.0,1.0
+motor - synthetic input,Comet,4,1.0,1.0
+motor - artefacts,Comet,4,1.0,1.0
+artefacts only,Comet,4,1.0,1.0
+pacing only,Comet,4,0.9899221546968365,0.98635477582846
+all 84,Manus,4,0.9999802737996607,1.0
+all 84 - artefacts,Manus,4,1.0,1.0
+motor 34,Manus,4,1.0,1.0
+motor - recorder,Manus,4,1.0,1.0
+motor - synthetic input,Manus,4,0.9999868491997738,1.0
+motor - artefacts,Manus,4,1.0,1.0
+artefacts only,Manus,4,0.9999309582988124,1.0
+pacing only,Manus,4,0.9926881550742362,0.9788732394366197
+all 84,Skyvern,4,0.9999491860236157,1.0
+all 84 - artefacts,Skyvern,4,0.999288604330621,0.9990281827016521
+motor 34,Skyvern,4,0.9999682412647599,1.0
+motor - recorder,Skyvern,4,0.9999618895177118,1.0
+motor - synthetic input,Skyvern,4,0.9996697091535027,0.9990281827016521
+motor - artefacts,Skyvern,4,0.9993838805363415,0.9990281827016521
+artefacts only,Skyvern,4,1.0,1.0
+pacing only,Skyvern,4,0.9911678957297204,0.9786200194363459
+all 84,Atlas Agent,5,1.0,1.0
+all 84 - artefacts,Atlas Agent,5,1.0,1.0
+motor 34,Atlas Agent,5,0.9999935094437594,1.0
+motor - recorder,Atlas Agent,5,0.9999870188875186,1.0
+motor - synthetic input,Atlas Agent,5,0.9999091322126307,0.9989939637826962
+motor - artefacts,Atlas Agent,5,0.9999870188875186,1.0
+artefacts only,Atlas Agent,5,1.0,1.0
+pacing only,Atlas Agent,5,0.9495781138443564,0.7655935613682092
+all 84,Browser Use,5,0.9999999999999999,1.0
+all 84 - artefacts,Browser Use,5,1.0,1.0
+motor 34,Browser Use,5,1.0,1.0
+motor - recorder,Browser Use,5,1.0,1.0
+motor - synthetic input,Browser Use,5,1.0,1.0
+motor - artefacts,Browser Use,5,0.9999999999999999,1.0
+artefacts only,Browser Use,5,0.9999320286612479,1.0
+pacing only,Browser Use,5,0.9899005919170749,0.9982440737489026
+all 84,ChatGPT Agent,5,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,5,1.0,1.0
+motor 34,ChatGPT Agent,5,1.0,1.0
+motor - recorder,ChatGPT Agent,5,1.0,1.0
+motor - synthetic input,ChatGPT Agent,5,1.0,1.0
+motor - artefacts,ChatGPT Agent,5,1.0,1.0
+artefacts only,ChatGPT Agent,5,0.9999676448700942,1.0
+pacing only,ChatGPT Agent,5,0.953431261526515,0.695085255767302
+all 84,Claude,5,1.0,1.0
+all 84 - artefacts,Claude,5,1.0,1.0
+motor 34,Claude,5,1.0,1.0
+motor - recorder,Claude,5,1.0,1.0
+motor - synthetic input,Claude,5,1.0,1.0
+motor - artefacts,Claude,5,0.9999999999999999,1.0
+artefacts only,Claude,5,1.0,1.0
+pacing only,Claude,5,0.993706136114867,1.0
+all 84,Comet,5,1.0,1.0
+all 84 - artefacts,Comet,5,1.0,1.0
+motor 34,Comet,5,1.0,1.0
+motor - recorder,Comet,5,1.0,1.0
+motor - synthetic input,Comet,5,1.0,1.0
+motor - artefacts,Comet,5,0.9999999999999999,1.0
+artefacts only,Comet,5,0.9999999999999999,1.0
+pacing only,Comet,5,0.9853612525938502,0.9512670565302144
+all 84,Manus,5,1.0,1.0
+all 84 - artefacts,Manus,5,1.0,1.0
+motor 34,Manus,5,1.0,1.0
+motor - recorder,Manus,5,1.0,1.0
+motor - synthetic input,Manus,5,1.0,1.0
+motor - artefacts,Manus,5,1.0,1.0
+artefacts only,Manus,5,1.0,1.0
+pacing only,Manus,5,0.9923735964172129,0.9758551307847082
+all 84,Skyvern,5,0.9999122229536976,0.9990281827016521
+all 84 - artefacts,Skyvern,5,0.9988024702968744,0.9980563654033042
+motor 34,Skyvern,5,0.9999623812658704,1.0
+motor - recorder,Skyvern,5,0.9999561114768488,1.0
+motor - synthetic input,Skyvern,5,0.9998369854854385,0.9990281827016521
+motor - artefacts,Skyvern,5,0.9992915138405591,0.9990281827016521
+artefacts only,Skyvern,5,1.0,1.0
+pacing only,Skyvern,5,0.980654565973855,0.9708454810495627
+all 84,Atlas Agent,6,0.9999624613351752,1.0
+all 84 - artefacts,Atlas Agent,6,0.9999549536022102,1.0
+motor 34,Atlas Agent,6,0.9999624613351752,1.0
+motor - recorder,Atlas Agent,6,0.9999549536022103,1.0
+motor - synthetic input,Atlas Agent,6,0.9999324304033155,1.0
+motor - artefacts,Atlas Agent,6,0.9999549536022103,1.0
+artefacts only,Atlas Agent,6,1.0,1.0
+pacing only,Atlas Agent,6,0.9509369650740264,0.7535211267605634
+all 84,Browser Use,6,0.9999868960727529,1.0
+all 84 - artefacts,Browser Use,6,0.9999999999999999,1.0
+motor 34,Browser Use,6,1.0,1.0
+motor - recorder,Browser Use,6,1.0,1.0
+motor - synthetic input,Browser Use,6,0.9999934480363765,1.0
+motor - artefacts,Browser Use,6,1.0,1.0
+artefacts only,Browser Use,6,0.9999934480363766,1.0
+pacing only,Browser Use,6,0.9990303093837225,0.9982440737489026
+all 84,ChatGPT Agent,6,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,6,1.0,1.0
+motor 34,ChatGPT Agent,6,0.9999850297160137,1.0
+motor - recorder,ChatGPT Agent,6,0.9999850297160137,1.0
+motor - synthetic input,ChatGPT Agent,6,0.9999850297160137,1.0
+motor - artefacts,ChatGPT Agent,6,0.9999850297160138,1.0
+artefacts only,ChatGPT Agent,6,0.9999101782960822,1.0
+pacing only,ChatGPT Agent,6,0.9791987904010538,0.8635907723169508
+all 84,Claude,6,1.0,1.0
+all 84 - artefacts,Claude,6,1.0,1.0
+motor 34,Claude,6,1.0,1.0
+motor - recorder,Claude,6,1.0,1.0
+motor - synthetic input,Claude,6,1.0,1.0
+motor - artefacts,Claude,6,1.0,1.0
+artefacts only,Claude,6,1.0,1.0
+pacing only,Claude,6,0.9999031787171925,1.0
+all 84,Comet,6,0.9999854528526956,1.0
+all 84 - artefacts,Comet,6,0.9999854528526956,1.0
+motor 34,Comet,6,0.9999854528526956,1.0
+motor - recorder,Comet,6,0.9999854528526957,1.0
+motor - synthetic input,Comet,6,0.9999854528526956,1.0
+motor - artefacts,Comet,6,0.9999854528526957,1.0
+artefacts only,Comet,6,1.0,1.0
+pacing only,Comet,6,0.997221494864857,0.9951267056530214
+all 84,Manus,6,0.9999849845340701,1.0
+all 84 - artefacts,Manus,6,1.0,1.0
+motor 34,Manus,6,1.0,1.0
+motor - recorder,Manus,6,1.0,1.0
+motor - synthetic input,Manus,6,0.99998498453407,1.0
+motor - artefacts,Manus,6,1.0,1.0
+artefacts only,Manus,6,0.9999286765368329,1.0
+pacing only,Manus,6,0.9952250818342894,0.9758551307847082
+all 84,Skyvern,6,0.9999709905284075,1.0
+all 84 - artefacts,Skyvern,6,0.9991732300596144,0.9990281827016521
+motor 34,Skyvern,6,0.9999709905284074,1.0
+motor - recorder,Skyvern,6,0.9999709905284077,1.0
+motor - synthetic input,Skyvern,6,0.9998404479062414,0.9990281827016521
+motor - artefacts,Skyvern,6,0.999325529785475,0.9990281827016521
+artefacts only,Skyvern,6,1.0,1.0
+pacing only,Skyvern,6,0.9964971063052086,0.9795918367346939
+all 84,Atlas Agent,7,0.9999524172059383,1.0
+all 84 - artefacts,Atlas Agent,7,0.9999456196639295,1.0
+motor 34,Atlas Agent,7,0.9999456196639295,1.0
+motor - recorder,Atlas Agent,7,0.9999524172059383,1.0
+motor - synthetic input,Atlas Agent,7,0.9998504540758063,0.9989939637826962
+motor - artefacts,Atlas Agent,7,0.9999456196639295,1.0
+artefacts only,Atlas Agent,7,1.0,1.0
+pacing only,Atlas Agent,7,0.9330544075262385,0.7354124748490946
+all 84,Browser Use,7,1.0,1.0
+all 84 - artefacts,Browser Use,7,1.0,1.0
+motor 34,Browser Use,7,1.0,1.0
+motor - recorder,Browser Use,7,1.0,1.0
+motor - synthetic input,Browser Use,7,0.9999940678167193,1.0
+motor - artefacts,Browser Use,7,1.0,1.0
+artefacts only,Browser Use,7,1.0,1.0
+pacing only,Browser Use,7,0.9982262771990602,0.9982440737489026
+all 84,ChatGPT Agent,7,0.9999999999999999,1.0
+all 84 - artefacts,ChatGPT Agent,7,1.0,1.0
+motor 34,ChatGPT Agent,7,1.0,1.0
+motor - recorder,ChatGPT Agent,7,1.0,1.0
+motor - synthetic input,ChatGPT Agent,7,1.0,1.0
+motor - artefacts,ChatGPT Agent,7,1.0,1.0
+artefacts only,ChatGPT Agent,7,1.0,1.0
+pacing only,ChatGPT Agent,7,0.9634172788636179,0.6619859578736209
+all 84,Claude,7,1.0,1.0
+all 84 - artefacts,Claude,7,1.0,1.0
+motor 34,Claude,7,0.9999999999999999,1.0
+motor - recorder,Claude,7,1.0,1.0
+motor - synthetic input,Claude,7,0.9999999999999999,1.0
+motor - artefacts,Claude,7,0.9999999999999999,1.0
+artefacts only,Claude,7,1.0,1.0
+pacing only,Claude,7,0.9973161784539031,1.0
+all 84,Comet,7,1.0,1.0
+all 84 - artefacts,Comet,7,1.0,1.0
+motor 34,Comet,7,1.0,1.0
+motor - recorder,Comet,7,1.0,1.0
+motor - synthetic input,Comet,7,1.0,1.0
+motor - artefacts,Comet,7,1.0,1.0
+artefacts only,Comet,7,1.0,1.0
+pacing only,Comet,7,0.988600442547811,0.9551656920077972
+all 84,Manus,7,0.9999932024579913,1.0
+all 84 - artefacts,Manus,7,1.0,1.0
+motor 34,Manus,7,1.0,1.0
+motor - recorder,Manus,7,1.0,1.0
+motor - synthetic input,Manus,7,1.0,1.0
+motor - artefacts,Manus,7,0.9999999999999999,1.0
+artefacts only,Manus,7,1.0,1.0
+pacing only,Manus,7,0.9933248137473489,0.9748490945674044
+all 84,Skyvern,7,0.9999606020014185,1.0
+all 84 - artefacts,Skyvern,7,0.9991135450319124,0.9990281827016521
+motor 34,Skyvern,7,0.9999540356683213,1.0
+motor - recorder,Skyvern,7,0.9999540356683213,1.0
+motor - synthetic input,Skyvern,7,0.9997964436739948,0.9990281827016521
+motor - artefacts,Skyvern,7,0.9992580043600452,0.9990281827016521
+artefacts only,Skyvern,7,1.0,1.0
+pacing only,Skyvern,7,0.9898878470307041,0.9708454810495627
+all 84,Atlas Agent,8,1.0,1.0
+all 84 - artefacts,Atlas Agent,8,1.0,1.0
+motor 34,Atlas Agent,8,0.9999849094567405,1.0
+motor - recorder,Atlas Agent,8,1.0,1.0
+motor - synthetic input,Atlas Agent,8,0.9999295774647887,0.9989939637826962
+motor - artefacts,Atlas Agent,8,1.0,1.0
+artefacts only,Atlas Agent,8,1.0,1.0
+pacing only,Atlas Agent,8,0.9598013078470824,0.772635814889336
+all 84,Browser Use,8,1.0,1.0
+all 84 - artefacts,Browser Use,8,0.9999999999999999,1.0
+motor 34,Browser Use,8,1.0,1.0
+motor - recorder,Browser Use,8,1.0,1.0
+motor - synthetic input,Browser Use,8,1.0,1.0
+motor - artefacts,Browser Use,8,1.0,1.0
+artefacts only,Browser Use,8,1.0,1.0
+pacing only,Browser Use,8,0.9916132572431957,0.9982440737489026
+all 84,ChatGPT Agent,8,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,8,1.0,1.0
+motor 34,ChatGPT Agent,8,1.0,1.0
+motor - recorder,ChatGPT Agent,8,1.0,1.0
+motor - synthetic input,ChatGPT Agent,8,1.0,1.0
+motor - artefacts,ChatGPT Agent,8,1.0,1.0
+artefacts only,ChatGPT Agent,8,0.9999799398194583,1.0
+pacing only,ChatGPT Agent,8,0.9580867602808426,0.708124373119358
+all 84,Claude,8,1.0,1.0
+all 84 - artefacts,Claude,8,1.0,1.0
+motor 34,Claude,8,1.0,1.0
+motor - recorder,Claude,8,1.0,1.0
+motor - synthetic input,Claude,8,1.0,1.0
+motor - artefacts,Claude,8,1.0,1.0
+artefacts only,Claude,8,1.0,1.0
+pacing only,Claude,8,0.9975723552894212,1.0
+all 84,Comet,8,1.0,1.0
+all 84 - artefacts,Comet,8,1.0,1.0
+motor 34,Comet,8,1.0,1.0
+motor - recorder,Comet,8,1.0,1.0
+motor - synthetic input,Comet,8,1.0,1.0
+motor - artefacts,Comet,8,1.0,1.0
+artefacts only,Comet,8,1.0,1.0
+pacing only,Comet,8,0.9859990253411306,0.928849902534113
+all 84,Manus,8,1.0,1.0
+all 84 - artefacts,Manus,8,0.9999999999999999,1.0
+motor 34,Manus,8,1.0,1.0
+motor - recorder,Manus,8,1.0,1.0
+motor - synthetic input,Manus,8,1.0,1.0
+motor - artefacts,Manus,8,1.0,1.0
+artefacts only,Manus,8,1.0,1.0
+pacing only,Manus,8,0.9878269617706237,0.971830985915493
+all 84,Skyvern,8,0.9999611273080661,1.0
+all 84 - artefacts,Skyvern,8,0.9992031098153547,0.9990281827016521
+motor 34,Skyvern,8,0.9999757045675414,1.0
+motor - recorder,Skyvern,8,0.9999611273080661,1.0
+motor - synthetic input,Skyvern,8,0.9998493683187561,0.9990281827016521
+motor - artefacts,Skyvern,8,0.9993926141885326,0.9990281827016521
+artefacts only,Skyvern,8,1.0,1.0
+pacing only,Skyvern,8,0.985170068027211,0.966958211856171
+all 84,Atlas Agent,9,0.9999733500339787,1.0
+all 84 - artefacts,Atlas Agent,9,0.9999733500339787,1.0
+motor 34,Atlas Agent,9,0.9999733500339788,1.0
+motor - recorder,Atlas Agent,9,0.9999666875424734,1.0
+motor - synthetic input,Atlas Agent,9,0.9999133876104309,0.9989939637826962
+motor - artefacts,Atlas Agent,9,0.9999533625594628,1.0
+artefacts only,Atlas Agent,9,1.0,1.0
+pacing only,Atlas Agent,9,0.9513371620451185,0.7716297786720322
+all 84,Browser Use,9,1.0,1.0
+all 84 - artefacts,Browser Use,9,1.0,1.0
+motor 34,Browser Use,9,1.0,1.0
+motor - recorder,Browser Use,9,1.0,1.0
+motor - synthetic input,Browser Use,9,0.9999941856746652,1.0
+motor - artefacts,Browser Use,9,1.0,1.0
+artefacts only,Browser Use,9,1.0,1.0
+pacing only,Browser Use,9,0.9990028432050888,0.9982440737489026
+all 84,ChatGPT Agent,9,1.0,1.0
+all 84 - artefacts,ChatGPT Agent,9,1.0,1.0
+motor 34,ChatGPT Agent,9,0.9999867151122241,1.0
+motor - recorder,ChatGPT Agent,9,0.999986715112224,1.0
+motor - synthetic input,ChatGPT Agent,9,0.9999867151122241,1.0
+motor - artefacts,ChatGPT Agent,9,0.9999867151122241,1.0
+artefacts only,ChatGPT Agent,9,0.9999070057855687,1.0
+pacing only,ChatGPT Agent,9,0.9735497884381622,0.8345035105315948
+all 84,Claude,9,1.0,1.0
+all 84 - artefacts,Claude,9,1.0,1.0
+motor 34,Claude,9,1.0,1.0
+motor - recorder,Claude,9,1.0,1.0
+motor - synthetic input,Claude,9,1.0,1.0
+motor - artefacts,Claude,9,1.0,1.0
+artefacts only,Claude,9,0.9999999999999999,1.0
+pacing only,Claude,9,0.9998612047428322,1.0
+all 84,Comet,9,1.0,1.0
+all 84 - artefacts,Comet,9,0.9999870906110014,1.0
+motor 34,Comet,9,0.9999870906110013,1.0
+motor - recorder,Comet,9,0.9999999999999999,1.0
+motor - synthetic input,Comet,9,0.9999935453055007,1.0
+motor - artefacts,Comet,9,0.9999870906110013,1.0
+artefacts only,Comet,9,1.0,1.0
+pacing only,Comet,9,0.9976246724242541,0.99317738791423
+all 84,Manus,9,0.9999866750169893,1.0
+all 84 - artefacts,Manus,9,1.0,1.0
+motor 34,Manus,9,1.0,1.0
+motor - recorder,Manus,9,1.0,1.0
+motor - synthetic input,Manus,9,0.9999866750169893,1.0
+motor - artefacts,Manus,9,1.0,1.0
+artefacts only,Manus,9,0.9999367063306994,1.0
+pacing only,Manus,9,0.9954628432848749,0.9788732394366197
+all 84,Skyvern,9,0.99990346185778,0.9990281827016521
+all 84 - artefacts,Skyvern,9,0.9990796697108361,0.9980563654033042
+motor 34,Skyvern,9,0.9999356412385201,1.0
+motor - recorder,Skyvern,9,0.9999227694862239,0.9990281827016521
+motor - synthetic input,Skyvern,9,0.9996009756788241,0.9980563654033042
+motor - artefacts,Skyvern,9,0.999304925376016,0.9980563654033042
+artefacts only,Skyvern,9,1.0,1.0
+pacing only,Skyvern,9,0.9960998590543123,0.9737609329446064

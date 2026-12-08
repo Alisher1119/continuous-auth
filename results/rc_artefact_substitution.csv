@@ -1,0 +1,2101 @@
+features,model,attack,held_out_agent,seed,tpr_at_5fpr
+all 84,naive,none,Atlas Agent,0,1.0
+all 84,naive,mouse,Atlas Agent,0,0.04225352112676056
+all 84,naive,mouse+scroll,Atlas Agent,0,0.04024144869215292
+all 84,naive,mouse+scroll+keys,Atlas Agent,0,0.05835010060362173
+all 84,naive,everything,Atlas Agent,0,0.06438631790744467
+all 84,hardened,none,Atlas Agent,0,1.0
+all 84,hardened,mouse,Atlas Agent,0,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,0,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,0,0.8561368209255533
+all 84,hardened,everything,Atlas Agent,0,0.05432595573440644
+all 84 - artefacts,naive,none,Atlas Agent,0,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,0,0.4104627766599598
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,0,0.24044265593561368
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,0,0.24245472837022133
+all 84 - artefacts,naive,everything,Atlas Agent,0,0.060362173038229376
+all 84 - artefacts,hardened,none,Atlas Agent,0,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,0,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,0,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,0,0.8541247484909457
+all 84 - artefacts,hardened,everything,Atlas Agent,0,0.05432595573440644
+motor - artefacts,naive,none,Atlas Agent,0,1.0
+motor - artefacts,naive,mouse,Atlas Agent,0,0.6629778672032193
+motor - artefacts,naive,mouse+scroll,Atlas Agent,0,0.6589537223340041
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,0,0.4788732394366197
+motor - artefacts,naive,everything,Atlas Agent,0,0.0744466800804829
+motor - artefacts,hardened,none,Atlas Agent,0,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,0,0.993963782696177
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,0,0.9859154929577465
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,0,0.8138832997987927
+motor - artefacts,hardened,everything,Atlas Agent,0,0.05734406438631791
+all 84,naive,none,Browser Use,0,1.0
+all 84,naive,mouse,Browser Use,0,0.10184372256365233
+all 84,naive,mouse+scroll,Browser Use,0,0.1237928007023705
+all 84,naive,mouse+scroll+keys,Browser Use,0,0.12554872695346794
+all 84,naive,everything,Browser Use,0,0.09745390693590869
+all 84,hardened,none,Browser Use,0,0.9991220368744512
+all 84,hardened,mouse,Browser Use,0,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,0,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,0,0.9982440737489026
+all 84,hardened,everything,Browser Use,0,0.0649692712906058
+all 84 - artefacts,naive,none,Browser Use,0,1.0
+all 84 - artefacts,naive,mouse,Browser Use,0,0.06584723441615452
+all 84 - artefacts,naive,mouse+scroll,Browser Use,0,0.14574187884108866
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,0,0.09043020193151888
+all 84 - artefacts,naive,everything,Browser Use,0,0.05004389815627744
+all 84 - artefacts,hardened,none,Browser Use,0,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,0,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,0,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,0,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,0,0.06584723441615452
+motor - artefacts,naive,none,Browser Use,0,1.0
+motor - artefacts,naive,mouse,Browser Use,0,0.12818261633011413
+motor - artefacts,naive,mouse+scroll,Browser Use,0,0.13257243195785778
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,0,0.06233538191395961
+motor - artefacts,naive,everything,Browser Use,0,0.053555750658472345
+motor - artefacts,hardened,none,Browser Use,0,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,0,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,0,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,0,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,0,0.0684811237928007
+all 84,naive,none,ChatGPT Agent,0,1.0
+all 84,naive,mouse,ChatGPT Agent,0,0.11133400200601805
+all 84,naive,mouse+scroll,ChatGPT Agent,0,0.11133400200601805
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,0,0.13239719157472418
+all 84,naive,everything,ChatGPT Agent,0,0.062186559679037114
+all 84,hardened,none,ChatGPT Agent,0,0.9989969909729187
+all 84,hardened,mouse,ChatGPT Agent,0,0.9909729187562688
+all 84,hardened,mouse+scroll,ChatGPT Agent,0,0.9889669007021064
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,0,0.7542627883650953
+all 84,hardened,everything,ChatGPT Agent,0,0.05315947843530592
+all 84 - artefacts,naive,none,ChatGPT Agent,0,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,0,0.22567703109327983
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,0,0.20361083249749248
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,0,0.21664994984954863
+all 84 - artefacts,naive,everything,ChatGPT Agent,0,0.08926780341023069
+all 84 - artefacts,hardened,none,ChatGPT Agent,0,0.9989969909729187
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,0,0.9839518555667001
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,0,0.9859578736208626
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,0,0.7221664994984955
+all 84 - artefacts,hardened,everything,ChatGPT Agent,0,0.05315947843530592
+motor - artefacts,naive,none,ChatGPT Agent,0,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,0,0.2046138415245737
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,0,0.2748244734202608
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,0,0.18956870611835505
+motor - artefacts,naive,everything,ChatGPT Agent,0,0.05315947843530592
+motor - artefacts,hardened,none,ChatGPT Agent,0,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,0,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,0,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,0,0.757271815446339
+motor - artefacts,hardened,everything,ChatGPT Agent,0,0.05416248746238716
+all 84,naive,none,Claude,0,1.0
+all 84,naive,mouse,Claude,0,0.25249500998003993
+all 84,naive,mouse+scroll,Claude,0,0.250499001996008
+all 84,naive,mouse+scroll+keys,Claude,0,0.11776447105788423
+all 84,naive,everything,Claude,0,0.05289421157684631
+all 84,hardened,none,Claude,0,1.0
+all 84,hardened,mouse,Claude,0,1.0
+all 84,hardened,mouse+scroll,Claude,0,1.0
+all 84,hardened,mouse+scroll+keys,Claude,0,1.0
+all 84,hardened,everything,Claude,0,0.06187624750499002
+all 84 - artefacts,naive,none,Claude,0,1.0
+all 84 - artefacts,naive,mouse,Claude,0,0.42714570858283435
+all 84 - artefacts,naive,mouse+scroll,Claude,0,0.41916167664670656
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,0,0.15768463073852296
+all 84 - artefacts,naive,everything,Claude,0,0.05588822355289421
+all 84 - artefacts,hardened,none,Claude,0,1.0
+all 84 - artefacts,hardened,mouse,Claude,0,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,0,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,0,1.0
+all 84 - artefacts,hardened,everything,Claude,0,0.06187624750499002
+motor - artefacts,naive,none,Claude,0,1.0
+motor - artefacts,naive,mouse,Claude,0,0.37524950099800397
+motor - artefacts,naive,mouse+scroll,Claude,0,0.3972055888223553
+motor - artefacts,naive,mouse+scroll+keys,Claude,0,0.07085828343313373
+motor - artefacts,naive,everything,Claude,0,0.054890219560878244
+motor - artefacts,hardened,none,Claude,0,1.0
+motor - artefacts,hardened,mouse,Claude,0,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,0,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,0,0.999001996007984
+motor - artefacts,hardened,everything,Claude,0,0.0658682634730539
+all 84,naive,none,Comet,0,1.0
+all 84,naive,mouse,Comet,0,0.07894736842105263
+all 84,naive,mouse+scroll,Comet,0,0.08771929824561403
+all 84,naive,mouse+scroll+keys,Comet,0,0.06335282651072124
+all 84,naive,everything,Comet,0,0.049707602339181284
+all 84,hardened,none,Comet,0,1.0
+all 84,hardened,mouse,Comet,0,1.0
+all 84,hardened,mouse+scroll,Comet,0,1.0
+all 84,hardened,mouse+scroll+keys,Comet,0,0.9912280701754386
+all 84,hardened,everything,Comet,0,0.06237816764132553
+all 84 - artefacts,naive,none,Comet,0,1.0
+all 84 - artefacts,naive,mouse,Comet,0,0.5769980506822612
+all 84 - artefacts,naive,mouse+scroll,Comet,0,0.46393762183235865
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,0,0.22612085769980506
+all 84 - artefacts,naive,everything,Comet,0,0.06140350877192982
+all 84 - artefacts,hardened,none,Comet,0,1.0
+all 84 - artefacts,hardened,mouse,Comet,0,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,0,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,0,0.9805068226120858
+all 84 - artefacts,hardened,everything,Comet,0,0.0594541910331384
+motor - artefacts,naive,none,Comet,0,1.0
+motor - artefacts,naive,mouse,Comet,0,0.6228070175438597
+motor - artefacts,naive,mouse+scroll,Comet,0,0.6364522417153996
+motor - artefacts,naive,mouse+scroll+keys,Comet,0,0.2378167641325536
+motor - artefacts,naive,everything,Comet,0,0.057504873294346975
+motor - artefacts,hardened,none,Comet,0,1.0
+motor - artefacts,hardened,mouse,Comet,0,0.9990253411306043
+motor - artefacts,hardened,mouse+scroll,Comet,0,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,0,0.9883040935672515
+motor - artefacts,hardened,everything,Comet,0,0.06237816764132553
+all 84,naive,none,Manus,0,1.0
+all 84,naive,mouse,Manus,0,0.06740442655935613
+all 84,naive,mouse+scroll,Manus,0,0.08450704225352113
+all 84,naive,mouse+scroll+keys,Manus,0,0.05835010060362173
+all 84,naive,everything,Manus,0,0.05734406438631791
+all 84,hardened,none,Manus,0,1.0
+all 84,hardened,mouse,Manus,0,1.0
+all 84,hardened,mouse+scroll,Manus,0,1.0
+all 84,hardened,mouse+scroll+keys,Manus,0,0.9869215291750503
+all 84,hardened,everything,Manus,0,0.059356136820925554
+all 84 - artefacts,naive,none,Manus,0,1.0
+all 84 - artefacts,naive,mouse,Manus,0,0.176056338028169
+all 84 - artefacts,naive,mouse+scroll,Manus,0,0.2454728370221328
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,0,0.17806841046277666
+all 84 - artefacts,naive,everything,Manus,0,0.05835010060362173
+all 84 - artefacts,hardened,none,Manus,0,1.0
+all 84 - artefacts,hardened,mouse,Manus,0,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,0,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,0,0.9859154929577465
+all 84 - artefacts,hardened,everything,Manus,0,0.059356136820925554
+motor - artefacts,naive,none,Manus,0,1.0
+motor - artefacts,naive,mouse,Manus,0,0.08953722334004025
+motor - artefacts,naive,mouse+scroll,Manus,0,0.07847082494969819
+motor - artefacts,naive,mouse+scroll+keys,Manus,0,0.07645875251509054
+motor - artefacts,naive,everything,Manus,0,0.06237424547283702
+motor - artefacts,hardened,none,Manus,0,1.0
+motor - artefacts,hardened,mouse,Manus,0,1.0
+motor - artefacts,hardened,mouse+scroll,Manus,0,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Manus,0,0.9859154929577465
+motor - artefacts,hardened,everything,Manus,0,0.056338028169014086
+all 84,naive,none,Skyvern,0,0.9980563654033042
+all 84,naive,mouse,Skyvern,0,0.05344995140913508
+all 84,naive,mouse+scroll,Skyvern,0,0.05150631681243926
+all 84,naive,mouse+scroll+keys,Skyvern,0,0.06025267249757046
+all 84,naive,everything,Skyvern,0,0.04178814382896016
+all 84,hardened,none,Skyvern,0,1.0
+all 84,hardened,mouse,Skyvern,0,1.0
+all 84,hardened,mouse+scroll,Skyvern,0,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,0,0.9805636540330418
+all 84,hardened,everything,Skyvern,0,0.042759961127308066
+all 84 - artefacts,naive,none,Skyvern,0,0.9980563654033042
+all 84 - artefacts,naive,mouse,Skyvern,0,0.05344995140913508
+all 84 - artefacts,naive,mouse+scroll,Skyvern,0,0.043731778425655975
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,0,0.05053449951409135
+all 84 - artefacts,naive,everything,Skyvern,0,0.052478134110787174
+all 84 - artefacts,hardened,none,Skyvern,0,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,0,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,0,0.9990281827016521
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,0,0.9766763848396501
+all 84 - artefacts,hardened,everything,Skyvern,0,0.0456754130223518
+motor - artefacts,naive,none,Skyvern,0,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,0,0.037900874635568516
+motor - artefacts,naive,mouse+scroll,Skyvern,0,0.03304178814382896
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,0,0.05344995140913508
+motor - artefacts,naive,everything,Skyvern,0,0.04664723032069971
+motor - artefacts,hardened,none,Skyvern,0,1.0
+motor - artefacts,hardened,mouse,Skyvern,0,0.9980563654033042
+motor - artefacts,hardened,mouse+scroll,Skyvern,0,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,0,0.9795918367346939
+motor - artefacts,hardened,everything,Skyvern,0,0.0456754130223518
+all 84,naive,none,Atlas Agent,1,1.0
+all 84,naive,mouse,Atlas Agent,1,0.04627766599597585
+all 84,naive,mouse+scroll,Atlas Agent,1,0.052313883299798795
+all 84,naive,mouse+scroll+keys,Atlas Agent,1,0.04929577464788732
+all 84,naive,everything,Atlas Agent,1,0.05130784708249497
+all 84,hardened,none,Atlas Agent,1,1.0
+all 84,hardened,mouse,Atlas Agent,1,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,1,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,1,0.858148893360161
+all 84,hardened,everything,Atlas Agent,1,0.04527162977867203
+all 84 - artefacts,naive,none,Atlas Agent,1,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,1,0.4164989939637827
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,1,0.2987927565392354
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,1,0.2716297786720322
+all 84 - artefacts,naive,everything,Atlas Agent,1,0.047283702213279676
+all 84 - artefacts,hardened,none,Atlas Agent,1,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,1,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,1,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,1,0.8631790744466801
+all 84 - artefacts,hardened,everything,Atlas Agent,1,0.04527162977867203
+motor - artefacts,naive,none,Atlas Agent,1,1.0
+motor - artefacts,naive,mouse,Atlas Agent,1,0.630784708249497
+motor - artefacts,naive,mouse+scroll,Atlas Agent,1,0.630784708249497
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,1,0.31388329979879276
+motor - artefacts,naive,everything,Atlas Agent,1,0.05533199195171026
+motor - artefacts,hardened,none,Atlas Agent,1,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,1,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,1,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,1,0.8480885311871227
+motor - artefacts,hardened,everything,Atlas Agent,1,0.0482897384305835
+all 84,naive,none,Browser Use,1,1.0
+all 84,naive,mouse,Browser Use,1,0.05794556628621598
+all 84,naive,mouse+scroll,Browser Use,1,0.061457418788410885
+all 84,naive,mouse+scroll+keys,Browser Use,1,0.06760316066725197
+all 84,naive,everything,Browser Use,1,0.0553116769095698
+all 84,hardened,none,Browser Use,1,0.9991220368744512
+all 84,hardened,mouse,Browser Use,1,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,1,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,1,0.9991220368744512
+all 84,hardened,everything,Browser Use,1,0.05970149253731343
+all 84 - artefacts,naive,none,Browser Use,1,1.0
+all 84 - artefacts,naive,mouse,Browser Use,1,0.05004389815627744
+all 84 - artefacts,naive,mouse+scroll,Browser Use,1,0.13257243195785778
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,1,0.14135206321334504
+all 84 - artefacts,naive,everything,Browser Use,1,0.08165057067603161
+all 84 - artefacts,hardened,none,Browser Use,1,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,1,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,1,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,1,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,1,0.06057945566286216
+motor - artefacts,naive,none,Browser Use,1,1.0
+motor - artefacts,naive,mouse,Browser Use,1,0.29411764705882354
+motor - artefacts,naive,mouse+scroll,Browser Use,1,0.2835820895522388
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,1,0.06584723441615452
+motor - artefacts,naive,everything,Browser Use,1,0.05794556628621598
+motor - artefacts,hardened,none,Browser Use,1,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,1,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,1,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,1,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,1,0.058823529411764705
+all 84,naive,none,ChatGPT Agent,1,1.0
+all 84,naive,mouse,ChatGPT Agent,1,0.08826479438314945
+all 84,naive,mouse+scroll,ChatGPT Agent,1,0.0802407221664995
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,1,0.06619859578736209
+all 84,naive,everything,ChatGPT Agent,1,0.06720160481444333
+all 84,hardened,none,ChatGPT Agent,1,1.0
+all 84,hardened,mouse,ChatGPT Agent,1,0.9979939819458375
+all 84,hardened,mouse+scroll,ChatGPT Agent,1,0.9979939819458375
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,1,0.7953861584754263
+all 84,hardened,everything,ChatGPT Agent,1,0.04212637913741224
+all 84 - artefacts,naive,none,ChatGPT Agent,1,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,1,0.23470411233701102
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,1,0.2246740220661986
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,1,0.15446339017051153
+all 84 - artefacts,naive,everything,ChatGPT Agent,1,0.08926780341023069
+all 84 - artefacts,hardened,none,ChatGPT Agent,1,0.9989969909729187
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,1,0.995987963891675
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,1,0.9979939819458375
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,1,0.7883650952858575
+all 84 - artefacts,hardened,everything,ChatGPT Agent,1,0.04613841524573721
+motor - artefacts,naive,none,ChatGPT Agent,1,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,1,0.3901705115346038
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,1,0.3881644934804413
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,1,0.1283851554663992
+motor - artefacts,naive,everything,ChatGPT Agent,1,0.062186559679037114
+motor - artefacts,hardened,none,ChatGPT Agent,1,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,1,0.9949849548645938
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,1,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,1,0.7783350050150452
+motor - artefacts,hardened,everything,ChatGPT Agent,1,0.048144433299899696
+all 84,naive,none,Claude,1,1.0
+all 84,naive,mouse,Claude,1,0.22255489021956087
+all 84,naive,mouse+scroll,Claude,1,0.24151696606786427
+all 84,naive,mouse+scroll+keys,Claude,1,0.12375249500998003
+all 84,naive,everything,Claude,1,0.05389221556886228
+all 84,hardened,none,Claude,1,1.0
+all 84,hardened,mouse,Claude,1,1.0
+all 84,hardened,mouse+scroll,Claude,1,1.0
+all 84,hardened,mouse+scroll+keys,Claude,1,1.0
+all 84,hardened,everything,Claude,1,0.05189620758483034
+all 84 - artefacts,naive,none,Claude,1,1.0
+all 84 - artefacts,naive,mouse,Claude,1,0.36726546906187624
+all 84 - artefacts,naive,mouse+scroll,Claude,1,0.3652694610778443
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,1,0.156686626746507
+all 84 - artefacts,naive,everything,Claude,1,0.05289421157684631
+all 84 - artefacts,hardened,none,Claude,1,1.0
+all 84 - artefacts,hardened,mouse,Claude,1,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,1,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,1,1.0
+all 84 - artefacts,hardened,everything,Claude,1,0.05189620758483034
+motor - artefacts,naive,none,Claude,1,1.0
+motor - artefacts,naive,mouse,Claude,1,0.39421157684630737
+motor - artefacts,naive,mouse+scroll,Claude,1,0.43912175648702595
+motor - artefacts,naive,mouse+scroll+keys,Claude,1,0.13572854291417166
+motor - artefacts,naive,everything,Claude,1,0.05788423153692615
+motor - artefacts,hardened,none,Claude,1,1.0
+motor - artefacts,hardened,mouse,Claude,1,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,1,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,1,1.0
+motor - artefacts,hardened,everything,Claude,1,0.05389221556886228
+all 84,naive,none,Comet,1,1.0
+all 84,naive,mouse,Comet,1,0.10038986354775828
+all 84,naive,mouse+scroll,Comet,1,0.10721247563352826
+all 84,naive,mouse+scroll+keys,Comet,1,0.06725146198830409
+all 84,naive,everything,Comet,1,0.05360623781676413
+all 84,hardened,none,Comet,1,1.0
+all 84,hardened,mouse,Comet,1,1.0
+all 84,hardened,mouse+scroll,Comet,1,1.0
+all 84,hardened,mouse+scroll+keys,Comet,1,0.9912280701754386
+all 84,hardened,everything,Comet,1,0.057504873294346975
+all 84 - artefacts,naive,none,Comet,1,1.0
+all 84 - artefacts,naive,mouse,Comet,1,0.5721247563352827
+all 84 - artefacts,naive,mouse+scroll,Comet,1,0.5838206627680312
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,1,0.34405458089668617
+all 84 - artefacts,naive,everything,Comet,1,0.05555555555555555
+all 84 - artefacts,hardened,none,Comet,1,1.0
+all 84 - artefacts,hardened,mouse,Comet,1,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,1,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,1,0.9912280701754386
+all 84 - artefacts,hardened,everything,Comet,1,0.05458089668615984
+motor - artefacts,naive,none,Comet,1,1.0
+motor - artefacts,naive,mouse,Comet,1,0.5740740740740741
+motor - artefacts,naive,mouse+scroll,Comet,1,0.6062378167641326
+motor - artefacts,naive,mouse+scroll+keys,Comet,1,0.15497076023391812
+motor - artefacts,naive,everything,Comet,1,0.05360623781676413
+motor - artefacts,hardened,none,Comet,1,1.0
+motor - artefacts,hardened,mouse,Comet,1,0.9990253411306043
+motor - artefacts,hardened,mouse+scroll,Comet,1,0.9990253411306043
+motor - artefacts,hardened,mouse+scroll+keys,Comet,1,0.97953216374269
+motor - artefacts,hardened,everything,Comet,1,0.05263157894736842
+all 84,naive,none,Manus,1,1.0
+all 84,naive,mouse,Manus,1,0.1267605633802817
+all 84,naive,mouse+scroll,Manus,1,0.11770623742454728
+all 84,naive,mouse+scroll+keys,Manus,1,0.05835010060362173
+all 84,naive,everything,Manus,1,0.04225352112676056
+all 84,hardened,none,Manus,1,1.0
+all 84,hardened,mouse,Manus,1,1.0
+all 84,hardened,mouse+scroll,Manus,1,1.0
+all 84,hardened,mouse+scroll+keys,Manus,1,0.9909456740442656
+all 84,hardened,everything,Manus,1,0.060362173038229376
+all 84 - artefacts,naive,none,Manus,1,1.0
+all 84 - artefacts,naive,mouse,Manus,1,0.176056338028169
+all 84 - artefacts,naive,mouse+scroll,Manus,1,0.2857142857142857
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,1,0.2112676056338028
+all 84 - artefacts,naive,everything,Manus,1,0.052313883299798795
+all 84 - artefacts,hardened,none,Manus,1,1.0
+all 84 - artefacts,hardened,mouse,Manus,1,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,1,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,1,0.9909456740442656
+all 84 - artefacts,hardened,everything,Manus,1,0.05734406438631791
+motor - artefacts,naive,none,Manus,1,1.0
+motor - artefacts,naive,mouse,Manus,1,0.3903420523138833
+motor - artefacts,naive,mouse+scroll,Manus,1,0.3953722334004024
+motor - artefacts,naive,mouse+scroll+keys,Manus,1,0.12072434607645875
+motor - artefacts,naive,everything,Manus,1,0.03319919517102616
+motor - artefacts,hardened,none,Manus,1,1.0
+motor - artefacts,hardened,mouse,Manus,1,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll,Manus,1,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Manus,1,0.9889336016096579
+motor - artefacts,hardened,everything,Manus,1,0.052313883299798795
+all 84,naive,none,Skyvern,1,1.0
+all 84,naive,mouse,Skyvern,1,0.1000971817298348
+all 84,naive,mouse+scroll,Skyvern,1,0.11175898931000972
+all 84,naive,mouse+scroll+keys,Skyvern,1,0.08163265306122448
+all 84,naive,everything,Skyvern,1,0.0456754130223518
+all 84,hardened,none,Skyvern,1,1.0
+all 84,hardened,mouse,Skyvern,1,1.0
+all 84,hardened,mouse+scroll,Skyvern,1,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,1,0.9854227405247813
+all 84,hardened,everything,Skyvern,1,0.05150631681243926
+all 84 - artefacts,naive,none,Skyvern,1,0.9980563654033042
+all 84 - artefacts,naive,mouse,Skyvern,1,0.07774538386783285
+all 84 - artefacts,naive,mouse+scroll,Skyvern,1,0.06997084548104957
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,1,0.07677356656948493
+all 84 - artefacts,naive,everything,Skyvern,1,0.0641399416909621
+all 84 - artefacts,hardened,none,Skyvern,1,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,1,1.0
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,1,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,1,0.9854227405247813
+all 84 - artefacts,hardened,everything,Skyvern,1,0.05053449951409135
+motor - artefacts,naive,none,Skyvern,1,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,1,0.04081632653061224
+motor - artefacts,naive,mouse+scroll,Skyvern,1,0.061224489795918366
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,1,0.06608357628765792
+motor - artefacts,naive,everything,Skyvern,1,0.06511175898931001
+motor - artefacts,hardened,none,Skyvern,1,1.0
+motor - artefacts,hardened,mouse,Skyvern,1,1.0
+motor - artefacts,hardened,mouse+scroll,Skyvern,1,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,1,0.9854227405247813
+motor - artefacts,hardened,everything,Skyvern,1,0.05539358600583091
+all 84,naive,none,Atlas Agent,2,1.0
+all 84,naive,mouse,Atlas Agent,2,0.043259557344064385
+all 84,naive,mouse+scroll,Atlas Agent,2,0.04024144869215292
+all 84,naive,mouse+scroll+keys,Atlas Agent,2,0.05030181086519115
+all 84,naive,everything,Atlas Agent,2,0.06338028169014084
+all 84,hardened,none,Atlas Agent,2,1.0
+all 84,hardened,mouse,Atlas Agent,2,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,2,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,2,0.8812877263581489
+all 84,hardened,everything,Atlas Agent,2,0.052313883299798795
+all 84 - artefacts,naive,none,Atlas Agent,2,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,2,0.3812877263581489
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,2,0.23541247484909456
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,2,0.2545271629778672
+all 84 - artefacts,naive,everything,Atlas Agent,2,0.06539235412474849
+all 84 - artefacts,hardened,none,Atlas Agent,2,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,2,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,2,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,2,0.8963782696177063
+all 84 - artefacts,hardened,everything,Atlas Agent,2,0.05533199195171026
+motor - artefacts,naive,none,Atlas Agent,2,1.0
+motor - artefacts,naive,mouse,Atlas Agent,2,0.6750503018108652
+motor - artefacts,naive,mouse+scroll,Atlas Agent,2,0.6297786720321932
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,2,0.3983903420523139
+motor - artefacts,naive,everything,Atlas Agent,2,0.06639839034205232
+motor - artefacts,hardened,none,Atlas Agent,2,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,2,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,2,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,2,0.8782696177062375
+motor - artefacts,hardened,everything,Atlas Agent,2,0.04929577464788732
+all 84,naive,none,Browser Use,2,1.0
+all 84,naive,mouse,Browser Use,2,0.05794556628621598
+all 84,naive,mouse+scroll,Browser Use,2,0.0456540825285338
+all 84,naive,mouse+scroll+keys,Browser Use,2,0.056189640035118525
+all 84,naive,everything,Browser Use,2,0.053555750658472345
+all 84,hardened,none,Browser Use,2,0.9991220368744512
+all 84,hardened,mouse,Browser Use,2,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,2,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,2,0.9982440737489026
+all 84,hardened,everything,Browser Use,2,0.04916593503072871
+all 84 - artefacts,naive,none,Browser Use,2,1.0
+all 84 - artefacts,naive,mouse,Browser Use,2,0.050921861281826165
+all 84 - artefacts,naive,mouse+scroll,Browser Use,2,0.14047410008779632
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,2,0.12818261633011413
+all 84 - artefacts,naive,everything,Browser Use,2,0.07374890254609306
+all 84 - artefacts,hardened,none,Browser Use,2,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,2,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,2,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,2,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,2,0.05004389815627744
+motor - artefacts,naive,none,Browser Use,2,1.0
+motor - artefacts,naive,mouse,Browser Use,2,0.4354697102721686
+motor - artefacts,naive,mouse+scroll,Browser Use,2,0.4424934152765584
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,2,0.1369622475856014
+motor - artefacts,naive,everything,Browser Use,2,0.050921861281826165
+motor - artefacts,hardened,none,Browser Use,2,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,2,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,2,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,2,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,2,0.0553116769095698
+all 84,naive,none,ChatGPT Agent,2,1.0
+all 84,naive,mouse,ChatGPT Agent,2,0.2176529588766299
+all 84,naive,mouse+scroll,ChatGPT Agent,2,0.19859578736208625
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,2,0.1283851554663992
+all 84,naive,everything,ChatGPT Agent,2,0.05315947843530592
+all 84,hardened,none,ChatGPT Agent,2,0.9989969909729187
+all 84,hardened,mouse,ChatGPT Agent,2,0.9899699097291875
+all 84,hardened,mouse+scroll,ChatGPT Agent,2,0.9889669007021064
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,2,0.7903711133400201
+all 84,hardened,everything,ChatGPT Agent,2,0.05115346038114343
+all 84 - artefacts,naive,none,ChatGPT Agent,2,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,2,0.2657973921765296
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,2,0.20260782347041123
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,2,0.16649949849548645
+all 84 - artefacts,naive,everything,ChatGPT Agent,2,0.05115346038114343
+all 84 - artefacts,hardened,none,ChatGPT Agent,2,0.9979939819458375
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,2,0.9839518555667001
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,2,0.9769307923771314
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,2,0.8014042126379137
+all 84 - artefacts,hardened,everything,ChatGPT Agent,2,0.04714142427281846
+motor - artefacts,naive,none,ChatGPT Agent,2,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,2,0.5075225677031093
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,2,0.5025075225677031
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,2,0.18254764292878636
+motor - artefacts,naive,everything,ChatGPT Agent,2,0.06018054162487462
+motor - artefacts,hardened,none,ChatGPT Agent,2,1.0
+motor - artefacts,hardened,mouse,ChatGPT Agent,2,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,2,0.9979939819458375
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,2,0.7843530591775326
+motor - artefacts,hardened,everything,ChatGPT Agent,2,0.055165496489468405
+all 84,naive,none,Claude,2,1.0
+all 84,naive,mouse,Claude,2,0.18862275449101795
+all 84,naive,mouse+scroll,Claude,2,0.18962075848303392
+all 84,naive,mouse+scroll+keys,Claude,2,0.14171656686626746
+all 84,naive,everything,Claude,2,0.04491017964071856
+all 84,hardened,none,Claude,2,1.0
+all 84,hardened,mouse,Claude,2,1.0
+all 84,hardened,mouse+scroll,Claude,2,1.0
+all 84,hardened,mouse+scroll+keys,Claude,2,1.0
+all 84,hardened,everything,Claude,2,0.06287425149700598
+all 84 - artefacts,naive,none,Claude,2,1.0
+all 84 - artefacts,naive,mouse,Claude,2,0.4411177644710579
+all 84 - artefacts,naive,mouse+scroll,Claude,2,0.4341317365269461
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,2,0.11077844311377245
+all 84 - artefacts,naive,everything,Claude,2,0.05289421157684631
+all 84 - artefacts,hardened,none,Claude,2,1.0
+all 84 - artefacts,hardened,mouse,Claude,2,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,2,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,2,1.0
+all 84 - artefacts,hardened,everything,Claude,2,0.06187624750499002
+motor - artefacts,naive,none,Claude,2,1.0
+motor - artefacts,naive,mouse,Claude,2,0.44011976047904194
+motor - artefacts,naive,mouse+scroll,Claude,2,0.4241516966067864
+motor - artefacts,naive,mouse+scroll+keys,Claude,2,0.1536926147704591
+motor - artefacts,naive,everything,Claude,2,0.04790419161676647
+motor - artefacts,hardened,none,Claude,2,1.0
+motor - artefacts,hardened,mouse,Claude,2,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,2,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,2,1.0
+motor - artefacts,hardened,everything,Claude,2,0.06287425149700598
+all 84,naive,none,Comet,2,1.0
+all 84,naive,mouse,Comet,2,0.11695906432748537
+all 84,naive,mouse+scroll,Comet,2,0.09649122807017543
+all 84,naive,mouse+scroll+keys,Comet,2,0.05360623781676413
+all 84,naive,everything,Comet,2,0.05555555555555555
+all 84,hardened,none,Comet,2,1.0
+all 84,hardened,mouse,Comet,2,1.0
+all 84,hardened,mouse+scroll,Comet,2,1.0
+all 84,hardened,mouse+scroll+keys,Comet,2,0.9805068226120858
+all 84,hardened,everything,Comet,2,0.04873294346978557
+all 84 - artefacts,naive,none,Comet,2,1.0
+all 84 - artefacts,naive,mouse,Comet,2,0.5009746588693957
+all 84 - artefacts,naive,mouse+scroll,Comet,2,0.4824561403508772
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,2,0.2621832358674464
+all 84 - artefacts,naive,everything,Comet,2,0.04775828460038986
+all 84 - artefacts,hardened,none,Comet,2,1.0
+all 84 - artefacts,hardened,mouse,Comet,2,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,2,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,2,0.9775828460038987
+all 84 - artefacts,hardened,everything,Comet,2,0.050682261208576995
+motor - artefacts,naive,none,Comet,2,1.0
+motor - artefacts,naive,mouse,Comet,2,0.6842105263157895
+motor - artefacts,naive,mouse+scroll,Comet,2,0.652046783625731
+motor - artefacts,naive,mouse+scroll+keys,Comet,2,0.20662768031189083
+motor - artefacts,naive,everything,Comet,2,0.05165692007797271
+motor - artefacts,hardened,none,Comet,2,1.0
+motor - artefacts,hardened,mouse,Comet,2,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,2,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,2,0.9746588693957114
+motor - artefacts,hardened,everything,Comet,2,0.056530214424951264
+all 84,naive,none,Manus,2,1.0
+all 84,naive,mouse,Manus,2,0.13682092555331993
+all 84,naive,mouse+scroll,Manus,2,0.14084507042253522
+all 84,naive,mouse+scroll+keys,Manus,2,0.05533199195171026
+all 84,naive,everything,Manus,2,0.04124748490945674
+all 84,hardened,none,Manus,2,1.0
+all 84,hardened,mouse,Manus,2,1.0
+all 84,hardened,mouse+scroll,Manus,2,1.0
+all 84,hardened,mouse+scroll+keys,Manus,2,0.9909456740442656
+all 84,hardened,everything,Manus,2,0.04124748490945674
+all 84 - artefacts,naive,none,Manus,2,1.0
+all 84 - artefacts,naive,mouse,Manus,2,0.12575452716297786
+all 84 - artefacts,naive,mouse+scroll,Manus,2,0.17706237424547283
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,2,0.13078470824949698
+all 84 - artefacts,naive,everything,Manus,2,0.05331991951710262
+all 84 - artefacts,hardened,none,Manus,2,1.0
+all 84 - artefacts,hardened,mouse,Manus,2,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,2,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,2,0.9899396378269618
+all 84 - artefacts,hardened,everything,Manus,2,0.04024144869215292
+motor - artefacts,naive,none,Manus,2,1.0
+motor - artefacts,naive,mouse,Manus,2,0.48893360160965793
+motor - artefacts,naive,mouse+scroll,Manus,2,0.4959758551307847
+motor - artefacts,naive,mouse+scroll+keys,Manus,2,0.13279678068410464
+motor - artefacts,naive,everything,Manus,2,0.052313883299798795
+motor - artefacts,hardened,none,Manus,2,1.0
+motor - artefacts,hardened,mouse,Manus,2,0.9969818913480886
+motor - artefacts,hardened,mouse+scroll,Manus,2,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Manus,2,0.9899396378269618
+motor - artefacts,hardened,everything,Manus,2,0.04124748490945674
+all 84,naive,none,Skyvern,2,1.0
+all 84,naive,mouse,Skyvern,2,0.2371234207968902
+all 84,naive,mouse+scroll,Skyvern,2,0.2478134110787172
+all 84,naive,mouse+scroll+keys,Skyvern,2,0.21282798833819241
+all 84,naive,everything,Skyvern,2,0.057337220602526724
+all 84,hardened,none,Skyvern,2,1.0
+all 84,hardened,mouse,Skyvern,2,1.0
+all 84,hardened,mouse+scroll,Skyvern,2,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,2,0.9854227405247813
+all 84,hardened,everything,Skyvern,2,0.05442176870748299
+all 84 - artefacts,naive,none,Skyvern,2,0.9980563654033042
+all 84 - artefacts,naive,mouse,Skyvern,2,0.057337220602526724
+all 84 - artefacts,naive,mouse+scroll,Skyvern,2,0.042759961127308066
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,2,0.038872691933916424
+all 84 - artefacts,naive,everything,Skyvern,2,0.0641399416909621
+all 84 - artefacts,hardened,none,Skyvern,2,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,2,1.0
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,2,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,2,0.9834791059280855
+all 84 - artefacts,hardened,everything,Skyvern,2,0.05053449951409135
+motor - artefacts,naive,none,Skyvern,2,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,2,0.05928085519922255
+motor - artefacts,naive,mouse+scroll,Skyvern,2,0.07482993197278912
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,2,0.062196307094266275
+motor - artefacts,naive,everything,Skyvern,2,0.07094266277939747
+motor - artefacts,hardened,none,Skyvern,2,1.0
+motor - artefacts,hardened,mouse,Skyvern,2,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll,Skyvern,2,0.9980563654033042
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,2,0.9825072886297376
+motor - artefacts,hardened,everything,Skyvern,2,0.052478134110787174
+all 84,naive,none,Atlas Agent,3,1.0
+all 84,naive,mouse,Atlas Agent,3,0.02414486921529175
+all 84,naive,mouse+scroll,Atlas Agent,3,0.03118712273641851
+all 84,naive,mouse+scroll+keys,Atlas Agent,3,0.052313883299798795
+all 84,naive,everything,Atlas Agent,3,0.04929577464788732
+all 84,hardened,none,Atlas Agent,3,1.0
+all 84,hardened,mouse,Atlas Agent,3,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,3,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,3,0.8822937625754527
+all 84,hardened,everything,Atlas Agent,3,0.04024144869215292
+all 84 - artefacts,naive,none,Atlas Agent,3,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,3,0.540241448692153
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,3,0.4567404426559356
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,3,0.2947686116700201
+all 84 - artefacts,naive,everything,Atlas Agent,3,0.06639839034205232
+all 84 - artefacts,hardened,none,Atlas Agent,3,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,3,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,3,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,3,0.8873239436619719
+all 84 - artefacts,hardened,everything,Atlas Agent,3,0.04024144869215292
+motor - artefacts,naive,none,Atlas Agent,3,1.0
+motor - artefacts,naive,mouse,Atlas Agent,3,0.7002012072434608
+motor - artefacts,naive,mouse+scroll,Atlas Agent,3,0.7464788732394366
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,3,0.3319919517102616
+motor - artefacts,naive,everything,Atlas Agent,3,0.05734406438631791
+motor - artefacts,hardened,none,Atlas Agent,3,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,3,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,3,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,3,0.8802816901408451
+motor - artefacts,hardened,everything,Atlas Agent,3,0.04024144869215292
+all 84,naive,none,Browser Use,3,1.0
+all 84,naive,mouse,Browser Use,3,0.06409130816505706
+all 84,naive,mouse+scroll,Browser Use,3,0.0684811237928007
+all 84,naive,mouse+scroll+keys,Browser Use,3,0.05970149253731343
+all 84,naive,everything,Browser Use,3,0.04214223002633889
+all 84,hardened,none,Browser Use,3,0.9991220368744512
+all 84,hardened,mouse,Browser Use,3,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,3,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,3,0.9982440737489026
+all 84,hardened,everything,Browser Use,3,0.04741000877963126
+all 84 - artefacts,naive,none,Browser Use,3,1.0
+all 84 - artefacts,naive,mouse,Browser Use,3,0.0553116769095698
+all 84 - artefacts,naive,mouse+scroll,Browser Use,3,0.16066725197541704
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,3,0.16066725197541704
+all 84 - artefacts,naive,everything,Browser Use,3,0.06935908691834942
+all 84 - artefacts,hardened,none,Browser Use,3,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,3,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,3,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,3,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,3,0.046532045654082525
+motor - artefacts,naive,none,Browser Use,3,1.0
+motor - artefacts,naive,mouse,Browser Use,3,0.5671641791044776
+motor - artefacts,naive,mouse+scroll,Browser Use,3,0.5654082528533801
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,3,0.17032484635645304
+motor - artefacts,naive,everything,Browser Use,3,0.04214223002633889
+motor - artefacts,hardened,none,Browser Use,3,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,3,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,3,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,3,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,3,0.04741000877963126
+all 84,naive,none,ChatGPT Agent,3,1.0
+all 84,naive,mouse,ChatGPT Agent,3,0.09127382146439318
+all 84,naive,mouse+scroll,ChatGPT Agent,3,0.07522567703109329
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,3,0.06920762286860582
+all 84,naive,everything,ChatGPT Agent,3,0.062186559679037114
+all 84,hardened,none,ChatGPT Agent,3,0.9919759277833501
+all 84,hardened,mouse,ChatGPT Agent,3,0.9689067201604814
+all 84,hardened,mouse+scroll,ChatGPT Agent,3,0.9498495486459378
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,3,0.831494483450351
+all 84,hardened,everything,ChatGPT Agent,3,0.05215646940822467
+all 84 - artefacts,naive,none,ChatGPT Agent,3,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,3,0.2637913741223671
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,3,0.21865596790371114
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,3,0.21263791374122368
+all 84 - artefacts,naive,everything,ChatGPT Agent,3,0.07923771313941826
+all 84 - artefacts,hardened,none,ChatGPT Agent,3,0.9889669007021064
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,3,0.9558676028084253
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,3,0.9398194583751254
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,3,0.8164493480441324
+all 84 - artefacts,hardened,everything,ChatGPT Agent,3,0.04914744232698094
+motor - artefacts,naive,none,ChatGPT Agent,3,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,3,0.15045135406218657
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,3,0.238716148445336
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,3,0.12437311935807423
+motor - artefacts,naive,everything,ChatGPT Agent,3,0.05215646940822467
+motor - artefacts,hardened,none,ChatGPT Agent,3,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,3,0.9949849548645938
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,3,0.9939819458375125
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,3,0.8385155466399198
+motor - artefacts,hardened,everything,ChatGPT Agent,3,0.04613841524573721
+all 84,naive,none,Claude,3,1.0
+all 84,naive,mouse,Claude,3,0.18962075848303392
+all 84,naive,mouse+scroll,Claude,3,0.17764471057884232
+all 84,naive,mouse+scroll+keys,Claude,3,0.1157684630738523
+all 84,naive,everything,Claude,3,0.05788423153692615
+all 84,hardened,none,Claude,3,1.0
+all 84,hardened,mouse,Claude,3,1.0
+all 84,hardened,mouse+scroll,Claude,3,1.0
+all 84,hardened,mouse+scroll+keys,Claude,3,1.0
+all 84,hardened,everything,Claude,3,0.05089820359281437
+all 84 - artefacts,naive,none,Claude,3,1.0
+all 84 - artefacts,naive,mouse,Claude,3,0.29141716566866266
+all 84 - artefacts,naive,mouse+scroll,Claude,3,0.3033932135728543
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,3,0.1686626746506986
+all 84 - artefacts,naive,everything,Claude,3,0.0658682634730539
+all 84 - artefacts,hardened,none,Claude,3,1.0
+all 84 - artefacts,hardened,mouse,Claude,3,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,3,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,3,1.0
+all 84 - artefacts,hardened,everything,Claude,3,0.04590818363273453
+motor - artefacts,naive,none,Claude,3,1.0
+motor - artefacts,naive,mouse,Claude,3,0.5049900199600799
+motor - artefacts,naive,mouse+scroll,Claude,3,0.5089820359281437
+motor - artefacts,naive,mouse+scroll+keys,Claude,3,0.16467065868263472
+motor - artefacts,naive,everything,Claude,3,0.05389221556886228
+motor - artefacts,hardened,none,Claude,3,1.0
+motor - artefacts,hardened,mouse,Claude,3,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,3,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,3,1.0
+motor - artefacts,hardened,everything,Claude,3,0.0499001996007984
+all 84,naive,none,Comet,3,1.0
+all 84,naive,mouse,Comet,3,0.06432748538011696
+all 84,naive,mouse+scroll,Comet,3,0.06237816764132553
+all 84,naive,mouse+scroll+keys,Comet,3,0.0594541910331384
+all 84,naive,everything,Comet,3,0.049707602339181284
+all 84,hardened,none,Comet,3,1.0
+all 84,hardened,mouse,Comet,3,1.0
+all 84,hardened,mouse+scroll,Comet,3,1.0
+all 84,hardened,mouse+scroll+keys,Comet,3,0.98635477582846
+all 84,hardened,everything,Comet,3,0.057504873294346975
+all 84 - artefacts,naive,none,Comet,3,1.0
+all 84 - artefacts,naive,mouse,Comet,3,0.50682261208577
+all 84 - artefacts,naive,mouse+scroll,Comet,3,0.4171539961013645
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,3,0.3128654970760234
+all 84 - artefacts,naive,everything,Comet,3,0.049707602339181284
+all 84 - artefacts,hardened,none,Comet,3,1.0
+all 84 - artefacts,hardened,mouse,Comet,3,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,3,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,3,0.9814814814814815
+all 84 - artefacts,hardened,everything,Comet,3,0.05165692007797271
+motor - artefacts,naive,none,Comet,3,1.0
+motor - artefacts,naive,mouse,Comet,3,0.8060428849902534
+motor - artefacts,naive,mouse+scroll,Comet,3,0.8070175438596491
+motor - artefacts,naive,mouse+scroll+keys,Comet,3,0.23684210526315788
+motor - artefacts,naive,everything,Comet,3,0.05165692007797271
+motor - artefacts,hardened,none,Comet,3,1.0
+motor - artefacts,hardened,mouse,Comet,3,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,3,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,3,0.97953216374269
+motor - artefacts,hardened,everything,Comet,3,0.056530214424951264
+all 84,naive,none,Manus,3,1.0
+all 84,naive,mouse,Manus,3,0.158953722334004
+all 84,naive,mouse+scroll,Manus,3,0.15492957746478872
+all 84,naive,mouse+scroll+keys,Manus,3,0.060362173038229376
+all 84,naive,everything,Manus,3,0.043259557344064385
+all 84,hardened,none,Manus,3,1.0
+all 84,hardened,mouse,Manus,3,0.9989939637826962
+all 84,hardened,mouse+scroll,Manus,3,1.0
+all 84,hardened,mouse+scroll+keys,Manus,3,0.9889336016096579
+all 84,hardened,everything,Manus,3,0.0482897384305835
+all 84 - artefacts,naive,none,Manus,3,1.0
+all 84 - artefacts,naive,mouse,Manus,3,0.17706237424547283
+all 84 - artefacts,naive,mouse+scroll,Manus,3,0.2012072434607646
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,3,0.21629778672032193
+all 84 - artefacts,naive,everything,Manus,3,0.06237424547283702
+all 84 - artefacts,hardened,none,Manus,3,1.0
+all 84 - artefacts,hardened,mouse,Manus,3,0.9989939637826962
+all 84 - artefacts,hardened,mouse+scroll,Manus,3,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,3,0.9889336016096579
+all 84 - artefacts,hardened,everything,Manus,3,0.047283702213279676
+motor - artefacts,naive,none,Manus,3,1.0
+motor - artefacts,naive,mouse,Manus,3,0.5382293762575453
+motor - artefacts,naive,mouse+scroll,Manus,3,0.5774647887323944
+motor - artefacts,naive,mouse+scroll+keys,Manus,3,0.20321931589537223
+motor - artefacts,naive,everything,Manus,3,0.056338028169014086
+motor - artefacts,hardened,none,Manus,3,1.0
+motor - artefacts,hardened,mouse,Manus,3,0.9979879275653923
+motor - artefacts,hardened,mouse+scroll,Manus,3,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll+keys,Manus,3,0.9839034205231388
+motor - artefacts,hardened,everything,Manus,3,0.047283702213279676
+all 84,naive,none,Skyvern,3,1.0
+all 84,naive,mouse,Skyvern,3,0.19630709426627793
+all 84,naive,mouse+scroll,Skyvern,3,0.20505344995140914
+all 84,naive,mouse+scroll+keys,Skyvern,3,0.15743440233236153
+all 84,naive,everything,Skyvern,3,0.04956268221574344
+all 84,hardened,none,Skyvern,3,1.0
+all 84,hardened,mouse,Skyvern,3,1.0
+all 84,hardened,mouse+scroll,Skyvern,3,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,3,0.9805636540330418
+all 84,hardened,everything,Skyvern,3,0.05053449951409135
+all 84 - artefacts,naive,none,Skyvern,3,0.9990281827016521
+all 84 - artefacts,naive,mouse,Skyvern,3,0.06511175898931001
+all 84 - artefacts,naive,mouse+scroll,Skyvern,3,0.07482993197278912
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,3,0.06316812439261418
+all 84 - artefacts,naive,everything,Skyvern,3,0.06316812439261418
+all 84 - artefacts,hardened,none,Skyvern,3,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,3,1.0
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,3,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,3,0.9795918367346939
+all 84 - artefacts,hardened,everything,Skyvern,3,0.05053449951409135
+motor - artefacts,naive,none,Skyvern,3,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,3,0.06899902818270165
+motor - artefacts,naive,mouse+scroll,Skyvern,3,0.07871720116618076
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,3,0.05928085519922255
+motor - artefacts,naive,everything,Skyvern,3,0.06316812439261418
+motor - artefacts,hardened,none,Skyvern,3,1.0
+motor - artefacts,hardened,mouse,Skyvern,3,1.0
+motor - artefacts,hardened,mouse+scroll,Skyvern,3,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,3,0.9795918367346939
+motor - artefacts,hardened,everything,Skyvern,3,0.05344995140913508
+all 84,naive,none,Atlas Agent,4,1.0
+all 84,naive,mouse,Atlas Agent,4,0.06740442655935613
+all 84,naive,mouse+scroll,Atlas Agent,4,0.04627766599597585
+all 84,naive,mouse+scroll+keys,Atlas Agent,4,0.05533199195171026
+all 84,naive,everything,Atlas Agent,4,0.059356136820925554
+all 84,hardened,none,Atlas Agent,4,1.0
+all 84,hardened,mouse,Atlas Agent,4,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,4,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,4,0.8370221327967807
+all 84,hardened,everything,Atlas Agent,4,0.04124748490945674
+all 84 - artefacts,naive,none,Atlas Agent,4,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,4,0.29678068410462777
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,4,0.1891348088531187
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,4,0.31891348088531185
+all 84 - artefacts,naive,everything,Atlas Agent,4,0.056338028169014086
+all 84 - artefacts,hardened,none,Atlas Agent,4,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,4,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,4,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,4,0.8410462776659959
+all 84 - artefacts,hardened,everything,Atlas Agent,4,0.04426559356136821
+motor - artefacts,naive,none,Atlas Agent,4,1.0
+motor - artefacts,naive,mouse,Atlas Agent,4,0.4426559356136821
+motor - artefacts,naive,mouse+scroll,Atlas Agent,4,0.4939637826961771
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,4,0.3611670020120724
+motor - artefacts,naive,everything,Atlas Agent,4,0.05835010060362173
+motor - artefacts,hardened,none,Atlas Agent,4,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,4,0.9909456740442656
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,4,0.9869215291750503
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,4,0.8289738430583501
+motor - artefacts,hardened,everything,Atlas Agent,4,0.03722334004024145
+all 84,naive,none,Browser Use,4,1.0
+all 84,naive,mouse,Browser Use,4,0.04741000877963126
+all 84,naive,mouse+scroll,Browser Use,4,0.046532045654082525
+all 84,naive,mouse+scroll+keys,Browser Use,4,0.056189640035118525
+all 84,naive,everything,Browser Use,4,0.0553116769095698
+all 84,hardened,none,Browser Use,4,0.9991220368744512
+all 84,hardened,mouse,Browser Use,4,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,4,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,4,0.9982440737489026
+all 84,hardened,everything,Browser Use,4,0.053555750658472345
+all 84 - artefacts,naive,none,Browser Use,4,1.0
+all 84 - artefacts,naive,mouse,Browser Use,4,0.0553116769095698
+all 84 - artefacts,naive,mouse+scroll,Browser Use,4,0.10184372256365233
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,4,0.10184372256365233
+all 84 - artefacts,naive,everything,Browser Use,4,0.056189640035118525
+all 84 - artefacts,hardened,none,Browser Use,4,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,4,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,4,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,4,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,4,0.05443371378402107
+motor - artefacts,naive,none,Browser Use,4,1.0
+motor - artefacts,naive,mouse,Browser Use,4,0.3845478489903424
+motor - artefacts,naive,mouse+scroll,Browser Use,4,0.3555750658472344
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,4,0.1009657594381036
+motor - artefacts,naive,everything,Browser Use,4,0.05004389815627744
+motor - artefacts,hardened,none,Browser Use,4,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,4,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,4,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,4,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,4,0.05267778753292362
+all 84,naive,none,ChatGPT Agent,4,1.0
+all 84,naive,mouse,ChatGPT Agent,4,0.13139418254764293
+all 84,naive,mouse+scroll,ChatGPT Agent,4,0.1283851554663992
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,4,0.07221664994984955
+all 84,naive,everything,ChatGPT Agent,4,0.05315947843530592
+all 84,hardened,none,ChatGPT Agent,4,0.9989969909729187
+all 84,hardened,mouse,ChatGPT Agent,4,0.9929789368104313
+all 84,hardened,mouse+scroll,ChatGPT Agent,4,0.9949849548645938
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,4,0.7552657973921765
+all 84,hardened,everything,ChatGPT Agent,4,0.05616850551654965
+all 84 - artefacts,naive,none,ChatGPT Agent,4,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,4,0.2688064192577733
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,4,0.2296890672016048
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,4,0.18254764292878636
+all 84 - artefacts,naive,everything,ChatGPT Agent,4,0.04513540621865597
+all 84 - artefacts,hardened,none,ChatGPT Agent,4,0.9989969909729187
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,4,0.9929789368104313
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,4,0.9949849548645938
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,4,0.7662988966900702
+all 84 - artefacts,hardened,everything,ChatGPT Agent,4,0.05416248746238716
+motor - artefacts,naive,none,ChatGPT Agent,4,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,4,0.2958876629889669
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,4,0.35005015045135407
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,4,0.25576730190571717
+motor - artefacts,naive,everything,ChatGPT Agent,4,0.03911735205616851
+motor - artefacts,hardened,none,ChatGPT Agent,4,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,4,0.9949849548645938
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,4,0.995987963891675
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,4,0.7833500501504513
+motor - artefacts,hardened,everything,ChatGPT Agent,4,0.05717151454363089
+all 84,naive,none,Claude,4,1.0
+all 84,naive,mouse,Claude,4,0.2315369261477046
+all 84,naive,mouse+scroll,Claude,4,0.21157684630738524
+all 84,naive,mouse+scroll+keys,Claude,4,0.06986027944111776
+all 84,naive,everything,Claude,4,0.04790419161676647
+all 84,hardened,none,Claude,4,1.0
+all 84,hardened,mouse,Claude,4,1.0
+all 84,hardened,mouse+scroll,Claude,4,1.0
+all 84,hardened,mouse+scroll+keys,Claude,4,1.0
+all 84,hardened,everything,Claude,4,0.046906187624750496
+all 84 - artefacts,naive,none,Claude,4,1.0
+all 84 - artefacts,naive,mouse,Claude,4,0.19560878243512975
+all 84 - artefacts,naive,mouse+scroll,Claude,4,0.1187624750499002
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,4,0.15568862275449102
+all 84 - artefacts,naive,everything,Claude,4,0.046906187624750496
+all 84 - artefacts,hardened,none,Claude,4,1.0
+all 84 - artefacts,hardened,mouse,Claude,4,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,4,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,4,1.0
+all 84 - artefacts,hardened,everything,Claude,4,0.0499001996007984
+motor - artefacts,naive,none,Claude,4,1.0
+motor - artefacts,naive,mouse,Claude,4,0.40219560878243515
+motor - artefacts,naive,mouse+scroll,Claude,4,0.39520958083832336
+motor - artefacts,naive,mouse+scroll+keys,Claude,4,0.14171656686626746
+motor - artefacts,naive,everything,Claude,4,0.04091816367265469
+motor - artefacts,hardened,none,Claude,4,1.0
+motor - artefacts,hardened,mouse,Claude,4,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,4,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,4,1.0
+motor - artefacts,hardened,everything,Claude,4,0.0499001996007984
+all 84,naive,none,Comet,4,1.0
+all 84,naive,mouse,Comet,4,0.18908382066276802
+all 84,naive,mouse+scroll,Comet,4,0.1793372319688109
+all 84,naive,mouse+scroll+keys,Comet,4,0.056530214424951264
+all 84,naive,everything,Comet,4,0.04483430799220273
+all 84,hardened,none,Comet,4,1.0
+all 84,hardened,mouse,Comet,4,1.0
+all 84,hardened,mouse+scroll,Comet,4,1.0
+all 84,hardened,mouse+scroll+keys,Comet,4,0.9746588693957114
+all 84,hardened,everything,Comet,4,0.050682261208576995
+all 84 - artefacts,naive,none,Comet,4,1.0
+all 84 - artefacts,naive,mouse,Comet,4,0.5214424951267057
+all 84 - artefacts,naive,mouse+scroll,Comet,4,0.3489278752436647
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,4,0.34307992202729043
+all 84 - artefacts,naive,everything,Comet,4,0.038011695906432746
+all 84 - artefacts,hardened,none,Comet,4,1.0
+all 84 - artefacts,hardened,mouse,Comet,4,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,4,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,4,0.9805068226120858
+all 84 - artefacts,hardened,everything,Comet,4,0.056530214424951264
+motor - artefacts,naive,none,Comet,4,1.0
+motor - artefacts,naive,mouse,Comet,4,0.5653021442495126
+motor - artefacts,naive,mouse+scroll,Comet,4,0.5623781676413255
+motor - artefacts,naive,mouse+scroll+keys,Comet,4,0.31189083820662766
+motor - artefacts,naive,everything,Comet,4,0.04775828460038986
+motor - artefacts,hardened,none,Comet,4,1.0
+motor - artefacts,hardened,mouse,Comet,4,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,4,0.9990253411306043
+motor - artefacts,hardened,mouse+scroll+keys,Comet,4,0.9658869395711501
+motor - artefacts,hardened,everything,Comet,4,0.05360623781676413
+all 84,naive,none,Manus,4,1.0
+all 84,naive,mouse,Manus,4,0.08048289738430583
+all 84,naive,mouse+scroll,Manus,4,0.09054325955734406
+all 84,naive,mouse+scroll+keys,Manus,4,0.06841046277665996
+all 84,naive,everything,Manus,4,0.05130784708249497
+all 84,hardened,none,Manus,4,1.0
+all 84,hardened,mouse,Manus,4,1.0
+all 84,hardened,mouse+scroll,Manus,4,0.9989939637826962
+all 84,hardened,mouse+scroll+keys,Manus,4,0.9879275653923542
+all 84,hardened,everything,Manus,4,0.059356136820925554
+all 84 - artefacts,naive,none,Manus,4,1.0
+all 84 - artefacts,naive,mouse,Manus,4,0.24949698189134809
+all 84 - artefacts,naive,mouse+scroll,Manus,4,0.31287726358148893
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,4,0.22334004024144868
+all 84 - artefacts,naive,everything,Manus,4,0.05130784708249497
+all 84 - artefacts,hardened,none,Manus,4,1.0
+all 84 - artefacts,hardened,mouse,Manus,4,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,4,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,4,0.9889336016096579
+all 84 - artefacts,hardened,everything,Manus,4,0.06438631790744467
+motor - artefacts,naive,none,Manus,4,1.0
+motor - artefacts,naive,mouse,Manus,4,0.4124748490945674
+motor - artefacts,naive,mouse+scroll,Manus,4,0.4949698189134809
+motor - artefacts,naive,mouse+scroll+keys,Manus,4,0.24446680080482897
+motor - artefacts,naive,everything,Manus,4,0.04929577464788732
+motor - artefacts,hardened,none,Manus,4,1.0
+motor - artefacts,hardened,mouse,Manus,4,0.9969818913480886
+motor - artefacts,hardened,mouse+scroll,Manus,4,0.9959758551307847
+motor - artefacts,hardened,mouse+scroll+keys,Manus,4,0.9849094567404426
+motor - artefacts,hardened,everything,Manus,4,0.06639839034205232
+all 84,naive,none,Skyvern,4,1.0
+all 84,naive,mouse,Skyvern,4,0.1098153547133139
+all 84,naive,mouse+scroll,Skyvern,4,0.13119533527696792
+all 84,naive,mouse+scroll+keys,Skyvern,4,0.08843537414965986
+all 84,naive,everything,Skyvern,4,0.04470359572400389
+all 84,hardened,none,Skyvern,4,1.0
+all 84,hardened,mouse,Skyvern,4,1.0
+all 84,hardened,mouse+scroll,Skyvern,4,0.9980563654033042
+all 84,hardened,mouse+scroll+keys,Skyvern,4,0.9776482021379981
+all 84,hardened,everything,Skyvern,4,0.047619047619047616
+all 84 - artefacts,naive,none,Skyvern,4,0.9990281827016521
+all 84 - artefacts,naive,mouse,Skyvern,4,0.08454810495626822
+all 84 - artefacts,naive,mouse+scroll,Skyvern,4,0.08163265306122448
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,4,0.07580174927113703
+all 84 - artefacts,naive,everything,Skyvern,4,0.043731778425655975
+all 84 - artefacts,hardened,none,Skyvern,4,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,4,0.9990281827016521
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,4,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,4,0.9786200194363459
+all 84 - artefacts,hardened,everything,Skyvern,4,0.043731778425655975
+motor - artefacts,naive,none,Skyvern,4,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,4,0.14382896015549076
+motor - artefacts,naive,mouse+scroll,Skyvern,4,0.13411078717201166
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,4,0.08649173955296405
+motor - artefacts,naive,everything,Skyvern,4,0.03984450923226433
+motor - artefacts,hardened,none,Skyvern,4,1.0
+motor - artefacts,hardened,mouse,Skyvern,4,0.9980563654033042
+motor - artefacts,hardened,mouse+scroll,Skyvern,4,0.9980563654033042
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,4,0.9766763848396501
+motor - artefacts,hardened,everything,Skyvern,4,0.042759961127308066
+all 84,naive,none,Atlas Agent,5,1.0
+all 84,naive,mouse,Atlas Agent,5,0.05130784708249497
+all 84,naive,mouse+scroll,Atlas Agent,5,0.04124748490945674
+all 84,naive,mouse+scroll+keys,Atlas Agent,5,0.04527162977867203
+all 84,naive,everything,Atlas Agent,5,0.052313883299798795
+all 84,hardened,none,Atlas Agent,5,1.0
+all 84,hardened,mouse,Atlas Agent,5,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,5,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,5,0.8672032193158954
+all 84,hardened,everything,Atlas Agent,5,0.04024144869215292
+all 84 - artefacts,naive,none,Atlas Agent,5,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,5,0.9336016096579477
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,5,0.6659959758551308
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,5,0.5191146881287726
+all 84 - artefacts,naive,everything,Atlas Agent,5,0.05130784708249497
+all 84 - artefacts,hardened,none,Atlas Agent,5,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,5,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,5,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,5,0.8762575452716298
+all 84 - artefacts,hardened,everything,Atlas Agent,5,0.04124748490945674
+motor - artefacts,naive,none,Atlas Agent,5,1.0
+motor - artefacts,naive,mouse,Atlas Agent,5,0.9859154929577465
+motor - artefacts,naive,mouse+scroll,Atlas Agent,5,0.9839034205231388
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,5,0.5201207243460765
+motor - artefacts,naive,everything,Atlas Agent,5,0.060362173038229376
+motor - artefacts,hardened,none,Atlas Agent,5,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,5,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,5,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,5,0.8601609657947686
+motor - artefacts,hardened,everything,Atlas Agent,5,0.04527162977867203
+all 84,naive,none,Browser Use,5,1.0
+all 84,naive,mouse,Browser Use,5,0.08165057067603161
+all 84,naive,mouse+scroll,Browser Use,5,0.08252853380158033
+all 84,naive,mouse+scroll+keys,Browser Use,5,0.07374890254609306
+all 84,naive,everything,Browser Use,5,0.05706760316066725
+all 84,hardened,none,Browser Use,5,0.9991220368744512
+all 84,hardened,mouse,Browser Use,5,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,5,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,5,0.9991220368744512
+all 84,hardened,everything,Browser Use,5,0.06672519754170325
+all 84 - artefacts,naive,none,Browser Use,5,1.0
+all 84 - artefacts,naive,mouse,Browser Use,5,0.14223002633889376
+all 84 - artefacts,naive,mouse+scroll,Browser Use,5,0.21949078138718173
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,5,0.1202809482001756
+all 84 - artefacts,naive,everything,Browser Use,5,0.05970149253731343
+all 84 - artefacts,hardened,none,Browser Use,5,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,5,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,5,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,5,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,5,0.061457418788410885
+motor - artefacts,naive,none,Browser Use,5,1.0
+motor - artefacts,naive,mouse,Browser Use,5,0.4196663740122915
+motor - artefacts,naive,mouse+scroll,Browser Use,5,0.4302019315188762
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,5,0.13169446883230904
+motor - artefacts,naive,everything,Browser Use,5,0.048287971905179985
+motor - artefacts,hardened,none,Browser Use,5,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,5,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,5,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,5,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,5,0.06760316066725197
+all 84,naive,none,ChatGPT Agent,5,1.0
+all 84,naive,mouse,ChatGPT Agent,5,0.06920762286860582
+all 84,naive,mouse+scroll,ChatGPT Agent,5,0.05215646940822467
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,5,0.06018054162487462
+all 84,naive,everything,ChatGPT Agent,5,0.04714142427281846
+all 84,hardened,none,ChatGPT Agent,5,0.9989969909729187
+all 84,hardened,mouse,ChatGPT Agent,5,0.9979939819458375
+all 84,hardened,mouse+scroll,ChatGPT Agent,5,0.9979939819458375
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,5,0.7953861584754263
+all 84,hardened,everything,ChatGPT Agent,5,0.04212637913741224
+all 84 - artefacts,naive,none,ChatGPT Agent,5,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,5,0.2567703109327984
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,5,0.1514543630892678
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,5,0.17051153460381144
+all 84 - artefacts,naive,everything,ChatGPT Agent,5,0.048144433299899696
+all 84 - artefacts,hardened,none,ChatGPT Agent,5,0.9989969909729187
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,5,0.9929789368104313
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,5,0.9969909729187563
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,5,0.7753259779338014
+all 84 - artefacts,hardened,everything,ChatGPT Agent,5,0.048144433299899696
+motor - artefacts,naive,none,ChatGPT Agent,5,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,5,0.3530591775325978
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,5,0.399197592778335
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,5,0.27382146439317956
+motor - artefacts,naive,everything,ChatGPT Agent,5,0.05315947843530592
+motor - artefacts,hardened,none,ChatGPT Agent,5,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,5,0.9979939819458375
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,5,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,5,0.7913741223671013
+motor - artefacts,hardened,everything,ChatGPT Agent,5,0.048144433299899696
+all 84,naive,none,Claude,5,1.0
+all 84,naive,mouse,Claude,5,0.19760479041916168
+all 84,naive,mouse+scroll,Claude,5,0.23253493013972057
+all 84,naive,mouse+scroll+keys,Claude,5,0.09780439121756487
+all 84,naive,everything,Claude,5,0.05089820359281437
+all 84,hardened,none,Claude,5,1.0
+all 84,hardened,mouse,Claude,5,1.0
+all 84,hardened,mouse+scroll,Claude,5,1.0
+all 84,hardened,mouse+scroll+keys,Claude,5,1.0
+all 84,hardened,everything,Claude,5,0.05289421157684631
+all 84 - artefacts,naive,none,Claude,5,1.0
+all 84 - artefacts,naive,mouse,Claude,5,0.4231536926147705
+all 84 - artefacts,naive,mouse+scroll,Claude,5,0.4550898203592814
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,5,0.2025948103792415
+all 84 - artefacts,naive,everything,Claude,5,0.0499001996007984
+all 84 - artefacts,hardened,none,Claude,5,1.0
+all 84 - artefacts,hardened,mouse,Claude,5,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,5,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,5,1.0
+all 84 - artefacts,hardened,everything,Claude,5,0.05588822355289421
+motor - artefacts,naive,none,Claude,5,1.0
+motor - artefacts,naive,mouse,Claude,5,0.3852295409181637
+motor - artefacts,naive,mouse+scroll,Claude,5,0.40818363273453095
+motor - artefacts,naive,mouse+scroll+keys,Claude,5,0.218562874251497
+motor - artefacts,naive,everything,Claude,5,0.04890219560878244
+motor - artefacts,hardened,none,Claude,5,1.0
+motor - artefacts,hardened,mouse,Claude,5,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,5,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,5,1.0
+motor - artefacts,hardened,everything,Claude,5,0.054890219560878244
+all 84,naive,none,Comet,5,1.0
+all 84,naive,mouse,Comet,5,0.07602339181286549
+all 84,naive,mouse+scroll,Comet,5,0.08771929824561403
+all 84,naive,mouse+scroll+keys,Comet,5,0.07115009746588694
+all 84,naive,everything,Comet,5,0.05555555555555555
+all 84,hardened,none,Comet,5,1.0
+all 84,hardened,mouse,Comet,5,1.0
+all 84,hardened,mouse+scroll,Comet,5,1.0
+all 84,hardened,mouse+scroll+keys,Comet,5,0.9873294346978557
+all 84,hardened,everything,Comet,5,0.04191033138401559
+all 84 - artefacts,naive,none,Comet,5,1.0
+all 84 - artefacts,naive,mouse,Comet,5,0.5964912280701754
+all 84 - artefacts,naive,mouse+scroll,Comet,5,0.5155945419103314
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,5,0.24171539961013644
+all 84 - artefacts,naive,everything,Comet,5,0.04580896686159844
+all 84 - artefacts,hardened,none,Comet,5,1.0
+all 84 - artefacts,hardened,mouse,Comet,5,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,5,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,5,0.9912280701754386
+all 84 - artefacts,hardened,everything,Comet,5,0.04580896686159844
+motor - artefacts,naive,none,Comet,5,1.0
+motor - artefacts,naive,mouse,Comet,5,0.6900584795321637
+motor - artefacts,naive,mouse+scroll,Comet,5,0.7115009746588694
+motor - artefacts,naive,mouse+scroll+keys,Comet,5,0.34405458089668617
+motor - artefacts,naive,everything,Comet,5,0.0594541910331384
+motor - artefacts,hardened,none,Comet,5,1.0
+motor - artefacts,hardened,mouse,Comet,5,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,5,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,5,0.9922027290448343
+motor - artefacts,hardened,everything,Comet,5,0.04580896686159844
+all 84,naive,none,Manus,5,1.0
+all 84,naive,mouse,Manus,5,0.10261569416498995
+all 84,naive,mouse+scroll,Manus,5,0.10462776659959759
+all 84,naive,mouse+scroll+keys,Manus,5,0.09054325955734406
+all 84,naive,everything,Manus,5,0.05331991951710262
+all 84,hardened,none,Manus,5,1.0
+all 84,hardened,mouse,Manus,5,1.0
+all 84,hardened,mouse+scroll,Manus,5,1.0
+all 84,hardened,mouse+scroll+keys,Manus,5,0.9869215291750503
+all 84,hardened,everything,Manus,5,0.05533199195171026
+all 84 - artefacts,naive,none,Manus,5,1.0
+all 84 - artefacts,naive,mouse,Manus,5,0.28672032193158953
+all 84 - artefacts,naive,mouse+scroll,Manus,5,0.31287726358148893
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,5,0.19919517102615694
+all 84 - artefacts,naive,everything,Manus,5,0.05331991951710262
+all 84 - artefacts,hardened,none,Manus,5,1.0
+all 84 - artefacts,hardened,mouse,Manus,5,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,5,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,5,0.9859154929577465
+all 84 - artefacts,hardened,everything,Manus,5,0.059356136820925554
+motor - artefacts,naive,none,Manus,5,1.0
+motor - artefacts,naive,mouse,Manus,5,0.4507042253521127
+motor - artefacts,naive,mouse+scroll,Manus,5,0.46378269617706236
+motor - artefacts,naive,mouse+scroll+keys,Manus,5,0.33903420523138833
+motor - artefacts,naive,everything,Manus,5,0.06438631790744467
+motor - artefacts,hardened,none,Manus,5,1.0
+motor - artefacts,hardened,mouse,Manus,5,1.0
+motor - artefacts,hardened,mouse+scroll,Manus,5,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Manus,5,0.9859154929577465
+motor - artefacts,hardened,everything,Manus,5,0.05331991951710262
+all 84,naive,none,Skyvern,5,0.9990281827016521
+all 84,naive,mouse,Skyvern,5,0.05442176870748299
+all 84,naive,mouse+scroll,Skyvern,5,0.03984450923226433
+all 84,naive,mouse+scroll+keys,Skyvern,5,0.0456754130223518
+all 84,naive,everything,Skyvern,5,0.052478134110787174
+all 84,hardened,none,Skyvern,5,1.0
+all 84,hardened,mouse,Skyvern,5,1.0
+all 84,hardened,mouse+scroll,Skyvern,5,0.9990281827016521
+all 84,hardened,mouse+scroll+keys,Skyvern,5,0.9815354713313897
+all 84,hardened,everything,Skyvern,5,0.0456754130223518
+all 84 - artefacts,naive,none,Skyvern,5,0.9980563654033042
+all 84 - artefacts,naive,mouse,Skyvern,5,0.09037900874635568
+all 84 - artefacts,naive,mouse+scroll,Skyvern,5,0.0826044703595724
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,5,0.07191448007774538
+all 84 - artefacts,naive,everything,Skyvern,5,0.06511175898931001
+all 84 - artefacts,hardened,none,Skyvern,5,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,5,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,5,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,5,0.9786200194363459
+all 84 - artefacts,hardened,everything,Skyvern,5,0.047619047619047616
+motor - artefacts,naive,none,Skyvern,5,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,5,0.12342079689018465
+motor - artefacts,naive,mouse+scroll,Skyvern,5,0.13022351797862003
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,5,0.07580174927113703
+motor - artefacts,naive,everything,Skyvern,5,0.06025267249757046
+motor - artefacts,hardened,none,Skyvern,5,1.0
+motor - artefacts,hardened,mouse,Skyvern,5,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll,Skyvern,5,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,5,0.9805636540330418
+motor - artefacts,hardened,everything,Skyvern,5,0.04664723032069971
+all 84,naive,none,Atlas Agent,6,1.0
+all 84,naive,mouse,Atlas Agent,6,0.04124748490945674
+all 84,naive,mouse+scroll,Atlas Agent,6,0.05331991951710262
+all 84,naive,mouse+scroll+keys,Atlas Agent,6,0.08853118712273642
+all 84,naive,everything,Atlas Agent,6,0.059356136820925554
+all 84,hardened,none,Atlas Agent,6,1.0
+all 84,hardened,mouse,Atlas Agent,6,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,6,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,6,0.892354124748491
+all 84,hardened,everything,Atlas Agent,6,0.03722334004024145
+all 84 - artefacts,naive,none,Atlas Agent,6,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,6,0.3501006036217304
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,6,0.34004024144869216
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,6,0.44969818913480886
+all 84 - artefacts,naive,everything,Atlas Agent,6,0.05030181086519115
+all 84 - artefacts,hardened,none,Atlas Agent,6,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,6,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,6,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,6,0.8832997987927566
+all 84 - artefacts,hardened,everything,Atlas Agent,6,0.03722334004024145
+motor - artefacts,naive,none,Atlas Agent,6,1.0
+motor - artefacts,naive,mouse,Atlas Agent,6,0.7364185110663984
+motor - artefacts,naive,mouse+scroll,Atlas Agent,6,0.7997987927565392
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,6,0.47585513078470826
+motor - artefacts,naive,everything,Atlas Agent,6,0.04627766599597585
+motor - artefacts,hardened,none,Atlas Agent,6,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,6,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,6,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,6,0.8702213279678068
+motor - artefacts,hardened,everything,Atlas Agent,6,0.047283702213279676
+all 84,naive,none,Browser Use,6,1.0
+all 84,naive,mouse,Browser Use,6,0.12467076382791922
+all 84,naive,mouse+scroll,Browser Use,6,0.14135206321334504
+all 84,naive,mouse+scroll+keys,Browser Use,6,0.1299385425812116
+all 84,naive,everything,Browser Use,6,0.12291483757682177
+all 84,hardened,none,Browser Use,6,0.9991220368744512
+all 84,hardened,mouse,Browser Use,6,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,6,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,6,0.9982440737489026
+all 84,hardened,everything,Browser Use,6,0.05004389815627744
+all 84 - artefacts,naive,none,Browser Use,6,1.0
+all 84 - artefacts,naive,mouse,Browser Use,6,0.15013169446883232
+all 84 - artefacts,naive,mouse+scroll,Browser Use,6,0.20105355575065847
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,6,0.07199297629499561
+all 84 - artefacts,naive,everything,Browser Use,6,0.05794556628621598
+all 84 - artefacts,hardened,none,Browser Use,6,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,6,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,6,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,6,0.9991220368744512
+all 84 - artefacts,hardened,everything,Browser Use,6,0.04214223002633889
+motor - artefacts,naive,none,Browser Use,6,1.0
+motor - artefacts,naive,mouse,Browser Use,6,0.6189640035118525
+motor - artefacts,naive,mouse+scroll,Browser Use,6,0.5935030728709394
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,6,0.07374890254609306
+motor - artefacts,naive,everything,Browser Use,6,0.056189640035118525
+motor - artefacts,hardened,none,Browser Use,6,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,6,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,6,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,6,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,6,0.05267778753292362
+all 84,naive,none,ChatGPT Agent,6,1.0
+all 84,naive,mouse,ChatGPT Agent,6,0.40220661985957873
+all 84,naive,mouse+scroll,ChatGPT Agent,6,0.40320962888665995
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,6,0.12036108324974924
+all 84,naive,everything,ChatGPT Agent,6,0.04914744232698094
+all 84,hardened,none,ChatGPT Agent,6,1.0
+all 84,hardened,mouse,ChatGPT Agent,6,0.9919759277833501
+all 84,hardened,mouse+scroll,ChatGPT Agent,6,0.9879638916750251
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,6,0.8946840521564694
+all 84,hardened,everything,ChatGPT Agent,6,0.04714142427281846
+all 84 - artefacts,naive,none,ChatGPT Agent,6,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,6,0.28786359077231694
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,6,0.283851554663992
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,6,0.25576730190571717
+all 84 - artefacts,naive,everything,ChatGPT Agent,6,0.044132397191574725
+all 84 - artefacts,hardened,none,ChatGPT Agent,6,1.0
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,6,0.9989969909729187
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,6,0.9989969909729187
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,6,0.9277833500501504
+all 84 - artefacts,hardened,everything,ChatGPT Agent,6,0.05015045135406219
+motor - artefacts,naive,none,ChatGPT Agent,6,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,6,0.2337011033099298
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,6,0.2868605817452357
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,6,0.18254764292878636
+motor - artefacts,naive,everything,ChatGPT Agent,6,0.04212637913741224
+motor - artefacts,hardened,none,ChatGPT Agent,6,1.0
+motor - artefacts,hardened,mouse,ChatGPT Agent,6,0.9979939819458375
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,6,0.9969909729187563
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,6,0.9007021063189569
+motor - artefacts,hardened,everything,ChatGPT Agent,6,0.05917753259779338
+all 84,naive,none,Claude,6,1.0
+all 84,naive,mouse,Claude,6,0.4221556886227545
+all 84,naive,mouse+scroll,Claude,6,0.43313373253493015
+all 84,naive,mouse+scroll+keys,Claude,6,0.10379241516966067
+all 84,naive,everything,Claude,6,0.04590818363273453
+all 84,hardened,none,Claude,6,1.0
+all 84,hardened,mouse,Claude,6,1.0
+all 84,hardened,mouse+scroll,Claude,6,1.0
+all 84,hardened,mouse+scroll+keys,Claude,6,1.0
+all 84,hardened,everything,Claude,6,0.054890219560878244
+all 84 - artefacts,naive,none,Claude,6,1.0
+all 84 - artefacts,naive,mouse,Claude,6,0.3812375249500998
+all 84 - artefacts,naive,mouse+scroll,Claude,6,0.3842315369261477
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,6,0.21656686626746507
+all 84 - artefacts,naive,everything,Claude,6,0.041916167664670656
+all 84 - artefacts,hardened,none,Claude,6,1.0
+all 84 - artefacts,hardened,mouse,Claude,6,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,6,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,6,1.0
+all 84 - artefacts,hardened,everything,Claude,6,0.04890219560878244
+motor - artefacts,naive,none,Claude,6,1.0
+motor - artefacts,naive,mouse,Claude,6,0.37524950099800397
+motor - artefacts,naive,mouse+scroll,Claude,6,0.3992015968063872
+motor - artefacts,naive,mouse+scroll+keys,Claude,6,0.24550898203592814
+motor - artefacts,naive,everything,Claude,6,0.04890219560878244
+motor - artefacts,hardened,none,Claude,6,1.0
+motor - artefacts,hardened,mouse,Claude,6,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,6,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,6,1.0
+motor - artefacts,hardened,everything,Claude,6,0.05189620758483034
+all 84,naive,none,Comet,6,1.0
+all 84,naive,mouse,Comet,6,0.24951267056530213
+all 84,naive,mouse+scroll,Comet,6,0.2378167641325536
+all 84,naive,mouse+scroll+keys,Comet,6,0.11500974658869395
+all 84,naive,everything,Comet,6,0.05555555555555555
+all 84,hardened,none,Comet,6,1.0
+all 84,hardened,mouse,Comet,6,1.0
+all 84,hardened,mouse+scroll,Comet,6,1.0
+all 84,hardened,mouse+scroll+keys,Comet,6,0.9941520467836257
+all 84,hardened,everything,Comet,6,0.043859649122807015
+all 84 - artefacts,naive,none,Comet,6,1.0
+all 84 - artefacts,naive,mouse,Comet,6,0.48830409356725146
+all 84 - artefacts,naive,mouse+scroll,Comet,6,0.5087719298245614
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,6,0.43762183235867447
+all 84 - artefacts,naive,everything,Comet,6,0.043859649122807015
+all 84 - artefacts,hardened,none,Comet,6,1.0
+all 84 - artefacts,hardened,mouse,Comet,6,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,6,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,6,0.9970760233918129
+all 84 - artefacts,hardened,everything,Comet,6,0.049707602339181284
+motor - artefacts,naive,none,Comet,6,1.0
+motor - artefacts,naive,mouse,Comet,6,0.9298245614035088
+motor - artefacts,naive,mouse+scroll,Comet,6,0.9230019493177388
+motor - artefacts,naive,mouse+scroll+keys,Comet,6,0.5633528265107213
+motor - artefacts,naive,everything,Comet,6,0.04093567251461988
+motor - artefacts,hardened,none,Comet,6,1.0
+motor - artefacts,hardened,mouse,Comet,6,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,6,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,6,0.9970760233918129
+motor - artefacts,hardened,everything,Comet,6,0.049707602339181284
+all 84,naive,none,Manus,6,1.0
+all 84,naive,mouse,Manus,6,0.14084507042253522
+all 84,naive,mouse+scroll,Manus,6,0.1619718309859155
+all 84,naive,mouse+scroll+keys,Manus,6,0.08249496981891348
+all 84,naive,everything,Manus,6,0.05533199195171026
+all 84,hardened,none,Manus,6,0.9979879275653923
+all 84,hardened,mouse,Manus,6,0.9989939637826962
+all 84,hardened,mouse+scroll,Manus,6,0.9979879275653923
+all 84,hardened,mouse+scroll+keys,Manus,6,0.9899396378269618
+all 84,hardened,everything,Manus,6,0.047283702213279676
+all 84 - artefacts,naive,none,Manus,6,1.0
+all 84 - artefacts,naive,mouse,Manus,6,0.42052313883299797
+all 84 - artefacts,naive,mouse+scroll,Manus,6,0.4426559356136821
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,6,0.2776659959758551
+all 84 - artefacts,naive,everything,Manus,6,0.05432595573440644
+all 84 - artefacts,hardened,none,Manus,6,1.0
+all 84 - artefacts,hardened,mouse,Manus,6,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,6,0.9989939637826962
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,6,0.9889336016096579
+all 84 - artefacts,hardened,everything,Manus,6,0.04929577464788732
+motor - artefacts,naive,none,Manus,6,1.0
+motor - artefacts,naive,mouse,Manus,6,0.31891348088531185
+motor - artefacts,naive,mouse+scroll,Manus,6,0.34507042253521125
+motor - artefacts,naive,mouse+scroll+keys,Manus,6,0.29275653923541245
+motor - artefacts,naive,everything,Manus,6,0.05533199195171026
+motor - artefacts,hardened,none,Manus,6,1.0
+motor - artefacts,hardened,mouse,Manus,6,1.0
+motor - artefacts,hardened,mouse+scroll,Manus,6,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll+keys,Manus,6,0.9879275653923542
+motor - artefacts,hardened,everything,Manus,6,0.05130784708249497
+all 84,naive,none,Skyvern,6,1.0
+all 84,naive,mouse,Skyvern,6,0.2925170068027211
+all 84,naive,mouse+scroll,Skyvern,6,0.30612244897959184
+all 84,naive,mouse+scroll+keys,Skyvern,6,0.09523809523809523
+all 84,naive,everything,Skyvern,6,0.04664723032069971
+all 84,hardened,none,Skyvern,6,1.0
+all 84,hardened,mouse,Skyvern,6,1.0
+all 84,hardened,mouse+scroll,Skyvern,6,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,6,0.9805636540330418
+all 84,hardened,everything,Skyvern,6,0.07094266277939747
+all 84 - artefacts,naive,none,Skyvern,6,0.9990281827016521
+all 84 - artefacts,naive,mouse,Skyvern,6,0.08163265306122448
+all 84 - artefacts,naive,mouse+scroll,Skyvern,6,0.12342079689018465
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,6,0.06316812439261418
+all 84 - artefacts,naive,everything,Skyvern,6,0.0456754130223518
+all 84 - artefacts,hardened,none,Skyvern,6,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,6,1.0
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,6,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,6,0.9815354713313897
+all 84 - artefacts,hardened,everything,Skyvern,6,0.05830903790087463
+motor - artefacts,naive,none,Skyvern,6,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,6,0.11175898931000972
+motor - artefacts,naive,mouse+scroll,Skyvern,6,0.2653061224489796
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,6,0.10592808551992225
+motor - artefacts,naive,everything,Skyvern,6,0.037900874635568516
+motor - artefacts,hardened,none,Skyvern,6,1.0
+motor - artefacts,hardened,mouse,Skyvern,6,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll,Skyvern,6,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,6,0.9834791059280855
+motor - artefacts,hardened,everything,Skyvern,6,0.05830903790087463
+all 84,naive,none,Atlas Agent,7,1.0
+all 84,naive,mouse,Atlas Agent,7,0.04527162977867203
+all 84,naive,mouse+scroll,Atlas Agent,7,0.052313883299798795
+all 84,naive,mouse+scroll+keys,Atlas Agent,7,0.0482897384305835
+all 84,naive,everything,Atlas Agent,7,0.0482897384305835
+all 84,hardened,none,Atlas Agent,7,1.0
+all 84,hardened,mouse,Atlas Agent,7,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,7,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,7,0.8712273641851107
+all 84,hardened,everything,Atlas Agent,7,0.060362173038229376
+all 84 - artefacts,naive,none,Atlas Agent,7,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,7,0.44466800804828976
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,7,0.26961770623742454
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,7,0.22233400402414488
+all 84 - artefacts,naive,everything,Atlas Agent,7,0.04225352112676056
+all 84 - artefacts,hardened,none,Atlas Agent,7,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,7,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,7,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,7,0.864185110663984
+all 84 - artefacts,hardened,everything,Atlas Agent,7,0.0613682092555332
+motor - artefacts,naive,none,Atlas Agent,7,1.0
+motor - artefacts,naive,mouse,Atlas Agent,7,0.6851106639839034
+motor - artefacts,naive,mouse+scroll,Atlas Agent,7,0.7052313883299799
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,7,0.3470824949698189
+motor - artefacts,naive,everything,Atlas Agent,7,0.04627766599597585
+motor - artefacts,hardened,none,Atlas Agent,7,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,7,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,7,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,7,0.8651911468812877
+motor - artefacts,hardened,everything,Atlas Agent,7,0.060362173038229376
+all 84,naive,none,Browser Use,7,1.0
+all 84,naive,mouse,Browser Use,7,0.0553116769095698
+all 84,naive,mouse+scroll,Browser Use,7,0.08077260755048288
+all 84,naive,mouse+scroll+keys,Browser Use,7,0.05706760316066725
+all 84,naive,everything,Browser Use,7,0.05970149253731343
+all 84,hardened,none,Browser Use,7,0.9991220368744512
+all 84,hardened,mouse,Browser Use,7,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,7,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,7,0.9982440737489026
+all 84,hardened,everything,Browser Use,7,0.053555750658472345
+all 84 - artefacts,naive,none,Browser Use,7,1.0
+all 84 - artefacts,naive,mouse,Browser Use,7,0.0456540825285338
+all 84 - artefacts,naive,mouse+scroll,Browser Use,7,0.11237928007023705
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,7,0.05004389815627744
+all 84 - artefacts,naive,everything,Browser Use,7,0.05179982440737489
+all 84 - artefacts,hardened,none,Browser Use,7,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,7,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,7,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,7,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,7,0.05267778753292362
+motor - artefacts,naive,none,Browser Use,7,1.0
+motor - artefacts,naive,mouse,Browser Use,7,0.2906057945566286
+motor - artefacts,naive,mouse+scroll,Browser Use,7,0.28182616330114135
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,7,0.0649692712906058
+motor - artefacts,naive,everything,Browser Use,7,0.056189640035118525
+motor - artefacts,hardened,none,Browser Use,7,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,7,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,7,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,7,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,7,0.05267778753292362
+all 84,naive,none,ChatGPT Agent,7,1.0
+all 84,naive,mouse,ChatGPT Agent,7,0.07622868605817452
+all 84,naive,mouse+scroll,ChatGPT Agent,7,0.0641925777331996
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,7,0.06018054162487462
+all 84,naive,everything,ChatGPT Agent,7,0.05315947843530592
+all 84,hardened,none,ChatGPT Agent,7,0.9969909729187563
+all 84,hardened,mouse,ChatGPT Agent,7,0.9518555667001003
+all 84,hardened,mouse+scroll,ChatGPT Agent,7,0.9608826479438315
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,7,0.7311935807422267
+all 84,hardened,everything,ChatGPT Agent,7,0.055165496489468405
+all 84 - artefacts,naive,none,ChatGPT Agent,7,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,7,0.2577733199598796
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,7,0.2688064192577733
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,7,0.25376128385155466
+all 84 - artefacts,naive,everything,ChatGPT Agent,7,0.11434302908726178
+all 84 - artefacts,hardened,none,ChatGPT Agent,7,0.9979939819458375
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,7,0.9749247743229689
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,7,0.9759277833500501
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,7,0.7923771313941825
+all 84 - artefacts,hardened,everything,ChatGPT Agent,7,0.06018054162487462
+motor - artefacts,naive,none,ChatGPT Agent,7,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,7,0.25175526579739216
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,7,0.2948846539618857
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,7,0.21464393179538616
+motor - artefacts,naive,everything,ChatGPT Agent,7,0.06519558676028084
+motor - artefacts,hardened,none,ChatGPT Agent,7,0.9989969909729187
+motor - artefacts,hardened,mouse,ChatGPT Agent,7,0.995987963891675
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,7,0.9939819458375125
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,7,0.7703109327983951
+motor - artefacts,hardened,everything,ChatGPT Agent,7,0.058174523570712136
+all 84,naive,none,Claude,7,1.0
+all 84,naive,mouse,Claude,7,0.08283433133732535
+all 84,naive,mouse+scroll,Claude,7,0.08183632734530938
+all 84,naive,mouse+scroll+keys,Claude,7,0.07784431137724551
+all 84,naive,everything,Claude,7,0.06487025948103792
+all 84,hardened,none,Claude,7,1.0
+all 84,hardened,mouse,Claude,7,1.0
+all 84,hardened,mouse+scroll,Claude,7,1.0
+all 84,hardened,mouse+scroll+keys,Claude,7,1.0
+all 84,hardened,everything,Claude,7,0.04790419161676647
+all 84 - artefacts,naive,none,Claude,7,1.0
+all 84 - artefacts,naive,mouse,Claude,7,0.07684630738522955
+all 84 - artefacts,naive,mouse+scroll,Claude,7,0.07684630738522955
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,7,0.08982035928143713
+all 84 - artefacts,naive,everything,Claude,7,0.046906187624750496
+all 84 - artefacts,hardened,none,Claude,7,1.0
+all 84 - artefacts,hardened,mouse,Claude,7,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,7,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,7,1.0
+all 84 - artefacts,hardened,everything,Claude,7,0.0499001996007984
+motor - artefacts,naive,none,Claude,7,1.0
+motor - artefacts,naive,mouse,Claude,7,0.43313373253493015
+motor - artefacts,naive,mouse+scroll,Claude,7,0.4231536926147705
+motor - artefacts,naive,mouse+scroll+keys,Claude,7,0.05089820359281437
+motor - artefacts,naive,everything,Claude,7,0.04890219560878244
+motor - artefacts,hardened,none,Claude,7,1.0
+motor - artefacts,hardened,mouse,Claude,7,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,7,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,7,1.0
+motor - artefacts,hardened,everything,Claude,7,0.04890219560878244
+all 84,naive,none,Comet,7,1.0
+all 84,naive,mouse,Comet,7,0.06140350877192982
+all 84,naive,mouse+scroll,Comet,7,0.049707602339181284
+all 84,naive,mouse+scroll+keys,Comet,7,0.03508771929824561
+all 84,naive,everything,Comet,7,0.04093567251461988
+all 84,hardened,none,Comet,7,1.0
+all 84,hardened,mouse,Comet,7,1.0
+all 84,hardened,mouse+scroll,Comet,7,1.0
+all 84,hardened,mouse+scroll+keys,Comet,7,0.9746588693957114
+all 84,hardened,everything,Comet,7,0.06140350877192982
+all 84 - artefacts,naive,none,Comet,7,1.0
+all 84 - artefacts,naive,mouse,Comet,7,0.449317738791423
+all 84 - artefacts,naive,mouse+scroll,Comet,7,0.3226120857699805
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,7,0.246588693957115
+all 84 - artefacts,naive,everything,Comet,7,0.04775828460038986
+all 84 - artefacts,hardened,none,Comet,7,1.0
+all 84 - artefacts,hardened,mouse,Comet,7,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,7,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,7,0.9766081871345029
+all 84 - artefacts,hardened,everything,Comet,7,0.06432748538011696
+motor - artefacts,naive,none,Comet,7,1.0
+motor - artefacts,naive,mouse,Comet,7,0.6900584795321637
+motor - artefacts,naive,mouse+scroll,Comet,7,0.6491228070175439
+motor - artefacts,naive,mouse+scroll+keys,Comet,7,0.14814814814814814
+motor - artefacts,naive,everything,Comet,7,0.043859649122807015
+motor - artefacts,hardened,none,Comet,7,1.0
+motor - artefacts,hardened,mouse,Comet,7,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,7,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,7,0.9844054580896686
+motor - artefacts,hardened,everything,Comet,7,0.05847953216374269
+all 84,naive,none,Manus,7,1.0
+all 84,naive,mouse,Manus,7,0.13078470824949698
+all 84,naive,mouse+scroll,Manus,7,0.14688128772635814
+all 84,naive,mouse+scroll+keys,Manus,7,0.04225352112676056
+all 84,naive,everything,Manus,7,0.05432595573440644
+all 84,hardened,none,Manus,7,1.0
+all 84,hardened,mouse,Manus,7,1.0
+all 84,hardened,mouse+scroll,Manus,7,1.0
+all 84,hardened,mouse+scroll+keys,Manus,7,0.9879275653923542
+all 84,hardened,everything,Manus,7,0.059356136820925554
+all 84 - artefacts,naive,none,Manus,7,1.0
+all 84 - artefacts,naive,mouse,Manus,7,0.16901408450704225
+all 84 - artefacts,naive,mouse+scroll,Manus,7,0.23843058350100604
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,7,0.1579476861167002
+all 84 - artefacts,naive,everything,Manus,7,0.047283702213279676
+all 84 - artefacts,hardened,none,Manus,7,1.0
+all 84 - artefacts,hardened,mouse,Manus,7,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,7,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,7,0.9869215291750503
+all 84 - artefacts,hardened,everything,Manus,7,0.0613682092555332
+motor - artefacts,naive,none,Manus,7,1.0
+motor - artefacts,naive,mouse,Manus,7,0.3702213279678068
+motor - artefacts,naive,mouse+scroll,Manus,7,0.40543259557344064
+motor - artefacts,naive,mouse+scroll+keys,Manus,7,0.079476861167002
+motor - artefacts,naive,everything,Manus,7,0.04225352112676056
+motor - artefacts,hardened,none,Manus,7,1.0
+motor - artefacts,hardened,mouse,Manus,7,1.0
+motor - artefacts,hardened,mouse+scroll,Manus,7,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Manus,7,0.9869215291750503
+motor - artefacts,hardened,everything,Manus,7,0.06438631790744467
+all 84,naive,none,Skyvern,7,1.0
+all 84,naive,mouse,Skyvern,7,0.06316812439261418
+all 84,naive,mouse+scroll,Skyvern,7,0.05442176870748299
+all 84,naive,mouse+scroll+keys,Skyvern,7,0.057337220602526724
+all 84,naive,everything,Skyvern,7,0.05442176870748299
+all 84,hardened,none,Skyvern,7,1.0
+all 84,hardened,mouse,Skyvern,7,0.9990281827016521
+all 84,hardened,mouse+scroll,Skyvern,7,0.9990281827016521
+all 84,hardened,mouse+scroll+keys,Skyvern,7,0.9766763848396501
+all 84,hardened,everything,Skyvern,7,0.05539358600583091
+all 84 - artefacts,naive,none,Skyvern,7,0.9990281827016521
+all 84 - artefacts,naive,mouse,Skyvern,7,0.09912536443148688
+all 84 - artefacts,naive,mouse+scroll,Skyvern,7,0.07968901846452867
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,7,0.05442176870748299
+all 84 - artefacts,naive,everything,Skyvern,7,0.047619047619047616
+all 84 - artefacts,hardened,none,Skyvern,7,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,7,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,7,0.9990281827016521
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,7,0.9805636540330418
+all 84 - artefacts,hardened,everything,Skyvern,7,0.05539358600583091
+motor - artefacts,naive,none,Skyvern,7,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,7,0.05539358600583091
+motor - artefacts,naive,mouse+scroll,Skyvern,7,0.05344995140913508
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,7,0.05150631681243926
+motor - artefacts,naive,everything,Skyvern,7,0.05053449951409135
+motor - artefacts,hardened,none,Skyvern,7,1.0
+motor - artefacts,hardened,mouse,Skyvern,7,1.0
+motor - artefacts,hardened,mouse+scroll,Skyvern,7,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,7,0.9825072886297376
+motor - artefacts,hardened,everything,Skyvern,7,0.056365403304178816
+all 84,naive,none,Atlas Agent,8,1.0
+all 84,naive,mouse,Atlas Agent,8,0.05835010060362173
+all 84,naive,mouse+scroll,Atlas Agent,8,0.047283702213279676
+all 84,naive,mouse+scroll+keys,Atlas Agent,8,0.043259557344064385
+all 84,naive,everything,Atlas Agent,8,0.052313883299798795
+all 84,hardened,none,Atlas Agent,8,1.0
+all 84,hardened,mouse,Atlas Agent,8,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,8,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,8,0.8420523138832998
+all 84,hardened,everything,Atlas Agent,8,0.03621730382293763
+all 84 - artefacts,naive,none,Atlas Agent,8,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,8,0.46277665995975853
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,8,0.4024144869215292
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,8,0.35110663983903423
+all 84 - artefacts,naive,everything,Atlas Agent,8,0.047283702213279676
+all 84 - artefacts,hardened,none,Atlas Agent,8,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,8,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,8,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,8,0.8511066398390342
+all 84 - artefacts,hardened,everything,Atlas Agent,8,0.03722334004024145
+motor - artefacts,naive,none,Atlas Agent,8,1.0
+motor - artefacts,naive,mouse,Atlas Agent,8,0.6378269617706237
+motor - artefacts,naive,mouse+scroll,Atlas Agent,8,0.6317907444668008
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,8,0.39134808853118713
+motor - artefacts,naive,everything,Atlas Agent,8,0.052313883299798795
+motor - artefacts,hardened,none,Atlas Agent,8,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,8,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,8,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,8,0.8360160965794768
+motor - artefacts,hardened,everything,Atlas Agent,8,0.04024144869215292
+all 84,naive,none,Browser Use,8,1.0
+all 84,naive,mouse,Browser Use,8,0.04916593503072871
+all 84,naive,mouse+scroll,Browser Use,8,0.0649692712906058
+all 84,naive,mouse+scroll+keys,Browser Use,8,0.05004389815627744
+all 84,naive,everything,Browser Use,8,0.05443371378402107
+all 84,hardened,none,Browser Use,8,0.9991220368744512
+all 84,hardened,mouse,Browser Use,8,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,8,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,8,0.9991220368744512
+all 84,hardened,everything,Browser Use,8,0.053555750658472345
+all 84 - artefacts,naive,none,Browser Use,8,1.0
+all 84 - artefacts,naive,mouse,Browser Use,8,0.04916593503072871
+all 84 - artefacts,naive,mouse+scroll,Browser Use,8,0.17295873573309922
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,8,0.1141352063213345
+all 84 - artefacts,naive,everything,Browser Use,8,0.05004389815627744
+all 84 - artefacts,hardened,none,Browser Use,8,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,8,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,8,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,8,0.9982440737489026
+all 84 - artefacts,hardened,everything,Browser Use,8,0.05179982440737489
+motor - artefacts,naive,none,Browser Use,8,1.0
+motor - artefacts,naive,mouse,Browser Use,8,0.37576821773485514
+motor - artefacts,naive,mouse+scroll,Browser Use,8,0.3845478489903424
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,8,0.13081650570676032
+motor - artefacts,naive,everything,Browser Use,8,0.04477611940298507
+motor - artefacts,hardened,none,Browser Use,8,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,8,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,8,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,8,0.9982440737489026
+motor - artefacts,hardened,everything,Browser Use,8,0.05267778753292362
+all 84,naive,none,ChatGPT Agent,8,1.0
+all 84,naive,mouse,ChatGPT Agent,8,0.07723169508525576
+all 84,naive,mouse+scroll,ChatGPT Agent,8,0.04012036108324975
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,8,0.05416248746238716
+all 84,naive,everything,ChatGPT Agent,8,0.04012036108324975
+all 84,hardened,none,ChatGPT Agent,8,0.9929789368104313
+all 84,hardened,mouse,ChatGPT Agent,8,0.9558676028084253
+all 84,hardened,mouse+scroll,ChatGPT Agent,8,0.9488465396188566
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,8,0.7753259779338014
+all 84,hardened,everything,ChatGPT Agent,8,0.04714142427281846
+all 84 - artefacts,naive,none,ChatGPT Agent,8,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,8,0.23671013039117353
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,8,0.1624874623871615
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,8,0.16649949849548645
+all 84 - artefacts,naive,everything,ChatGPT Agent,8,0.05315947843530592
+all 84 - artefacts,hardened,none,ChatGPT Agent,8,0.9899699097291875
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,8,0.9578736208625878
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,8,0.9438314944834504
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,8,0.7602808425275828
+all 84 - artefacts,hardened,everything,ChatGPT Agent,8,0.04914744232698094
+motor - artefacts,naive,none,ChatGPT Agent,8,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,8,0.2958876629889669
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,8,0.2728184553660983
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,8,0.17753259779338015
+motor - artefacts,naive,everything,ChatGPT Agent,8,0.05315947843530592
+motor - artefacts,hardened,none,ChatGPT Agent,8,0.9979939819458375
+motor - artefacts,hardened,mouse,ChatGPT Agent,8,0.9739217652958877
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,8,0.9779338014042126
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,8,0.7141424272818455
+motor - artefacts,hardened,everything,ChatGPT Agent,8,0.04714142427281846
+all 84,naive,none,Claude,8,1.0
+all 84,naive,mouse,Claude,8,0.1686626746506986
+all 84,naive,mouse+scroll,Claude,8,0.17165668662674652
+all 84,naive,mouse+scroll+keys,Claude,8,0.07784431137724551
+all 84,naive,everything,Claude,8,0.04790419161676647
+all 84,hardened,none,Claude,8,1.0
+all 84,hardened,mouse,Claude,8,1.0
+all 84,hardened,mouse+scroll,Claude,8,1.0
+all 84,hardened,mouse+scroll+keys,Claude,8,1.0
+all 84,hardened,everything,Claude,8,0.04291417165668663
+all 84 - artefacts,naive,none,Claude,8,1.0
+all 84 - artefacts,naive,mouse,Claude,8,0.3592814371257485
+all 84 - artefacts,naive,mouse+scroll,Claude,8,0.3772455089820359
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,8,0.21756487025948104
+all 84 - artefacts,naive,everything,Claude,8,0.04890219560878244
+all 84 - artefacts,hardened,none,Claude,8,1.0
+all 84 - artefacts,hardened,mouse,Claude,8,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,8,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,8,1.0
+all 84 - artefacts,hardened,everything,Claude,8,0.04790419161676647
+motor - artefacts,naive,none,Claude,8,1.0
+motor - artefacts,naive,mouse,Claude,8,0.3473053892215569
+motor - artefacts,naive,mouse+scroll,Claude,8,0.35429141716566864
+motor - artefacts,naive,mouse+scroll+keys,Claude,8,0.1656686626746507
+motor - artefacts,naive,everything,Claude,8,0.046906187624750496
+motor - artefacts,hardened,none,Claude,8,1.0
+motor - artefacts,hardened,mouse,Claude,8,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,8,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,8,1.0
+motor - artefacts,hardened,everything,Claude,8,0.041916167664670656
+all 84,naive,none,Comet,8,1.0
+all 84,naive,mouse,Comet,8,0.07017543859649122
+all 84,naive,mouse+scroll,Comet,8,0.06042884990253411
+all 84,naive,mouse+scroll+keys,Comet,8,0.07407407407407407
+all 84,naive,everything,Comet,8,0.05360623781676413
+all 84,hardened,none,Comet,8,1.0
+all 84,hardened,mouse,Comet,8,1.0
+all 84,hardened,mouse+scroll,Comet,8,1.0
+all 84,hardened,mouse+scroll+keys,Comet,8,0.9834307992202729
+all 84,hardened,everything,Comet,8,0.037037037037037035
+all 84 - artefacts,naive,none,Comet,8,1.0
+all 84 - artefacts,naive,mouse,Comet,8,0.43079922027290446
+all 84 - artefacts,naive,mouse+scroll,Comet,8,0.3157894736842105
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,8,0.2378167641325536
+all 84 - artefacts,naive,everything,Comet,8,0.03898635477582846
+all 84 - artefacts,hardened,none,Comet,8,1.0
+all 84 - artefacts,hardened,mouse,Comet,8,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,8,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,8,0.9883040935672515
+all 84 - artefacts,hardened,everything,Comet,8,0.036062378167641324
+motor - artefacts,naive,none,Comet,8,1.0
+motor - artefacts,naive,mouse,Comet,8,0.7290448343079922
+motor - artefacts,naive,mouse+scroll,Comet,8,0.7348927875243665
+motor - artefacts,naive,mouse+scroll+keys,Comet,8,0.29239766081871343
+motor - artefacts,naive,everything,Comet,8,0.04093567251461988
+motor - artefacts,hardened,none,Comet,8,1.0
+motor - artefacts,hardened,mouse,Comet,8,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,8,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,8,0.9727095516569201
+motor - artefacts,hardened,everything,Comet,8,0.03996101364522417
+all 84,naive,none,Manus,8,1.0
+all 84,naive,mouse,Manus,8,0.05734406438631791
+all 84,naive,mouse+scroll,Manus,8,0.05130784708249497
+all 84,naive,mouse+scroll+keys,Manus,8,0.06237424547283702
+all 84,naive,everything,Manus,8,0.04024144869215292
+all 84,hardened,none,Manus,8,1.0
+all 84,hardened,mouse,Manus,8,1.0
+all 84,hardened,mouse+scroll,Manus,8,0.9989939637826962
+all 84,hardened,mouse+scroll+keys,Manus,8,0.9879275653923542
+all 84,hardened,everything,Manus,8,0.05130784708249497
+all 84 - artefacts,naive,none,Manus,8,1.0
+all 84 - artefacts,naive,mouse,Manus,8,0.1529175050301811
+all 84 - artefacts,naive,mouse+scroll,Manus,8,0.18712273641851107
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,8,0.1790744466800805
+all 84 - artefacts,naive,everything,Manus,8,0.04627766599597585
+all 84 - artefacts,hardened,none,Manus,8,1.0
+all 84 - artefacts,hardened,mouse,Manus,8,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,8,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,8,0.9879275653923542
+all 84 - artefacts,hardened,everything,Manus,8,0.052313883299798795
+motor - artefacts,naive,none,Manus,8,1.0
+motor - artefacts,naive,mouse,Manus,8,0.4044265593561368
+motor - artefacts,naive,mouse+scroll,Manus,8,0.4154929577464789
+motor - artefacts,naive,mouse+scroll+keys,Manus,8,0.21026156941649898
+motor - artefacts,naive,everything,Manus,8,0.04627766599597585
+motor - artefacts,hardened,none,Manus,8,1.0
+motor - artefacts,hardened,mouse,Manus,8,0.9969818913480886
+motor - artefacts,hardened,mouse+scroll,Manus,8,0.9969818913480886
+motor - artefacts,hardened,mouse+scroll+keys,Manus,8,0.9828973843058351
+motor - artefacts,hardened,everything,Manus,8,0.05030181086519115
+all 84,naive,none,Skyvern,8,1.0
+all 84,naive,mouse,Skyvern,8,0.09815354713313897
+all 84,naive,mouse+scroll,Skyvern,8,0.1098153547133139
+all 84,naive,mouse+scroll+keys,Skyvern,8,0.08746355685131195
+all 84,naive,everything,Skyvern,8,0.038872691933916424
+all 84,hardened,none,Skyvern,8,1.0
+all 84,hardened,mouse,Skyvern,8,0.9990281827016521
+all 84,hardened,mouse+scroll,Skyvern,8,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,8,0.9786200194363459
+all 84,hardened,everything,Skyvern,8,0.06608357628765792
+all 84 - artefacts,naive,none,Skyvern,8,0.9990281827016521
+all 84 - artefacts,naive,mouse,Skyvern,8,0.06316812439261418
+all 84 - artefacts,naive,mouse+scroll,Skyvern,8,0.05928085519922255
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,8,0.0641399416909621
+all 84 - artefacts,naive,everything,Skyvern,8,0.04859086491739553
+all 84 - artefacts,hardened,none,Skyvern,8,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,8,0.9990281827016521
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,8,0.9980563654033042
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,8,0.9795918367346939
+all 84 - artefacts,hardened,everything,Skyvern,8,0.06316812439261418
+motor - artefacts,naive,none,Skyvern,8,0.9990281827016521
+motor - artefacts,naive,mouse,Skyvern,8,0.10592808551992225
+motor - artefacts,naive,mouse+scroll,Skyvern,8,0.11758989310009718
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,8,0.06511175898931001
+motor - artefacts,naive,everything,Skyvern,8,0.052478134110787174
+motor - artefacts,hardened,none,Skyvern,8,1.0
+motor - artefacts,hardened,mouse,Skyvern,8,0.9990281827016521
+motor - artefacts,hardened,mouse+scroll,Skyvern,8,0.9980563654033042
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,8,0.967930029154519
+motor - artefacts,hardened,everything,Skyvern,8,0.05442176870748299
+all 84,naive,none,Atlas Agent,9,1.0
+all 84,naive,mouse,Atlas Agent,9,0.04929577464788732
+all 84,naive,mouse+scroll,Atlas Agent,9,0.05030181086519115
+all 84,naive,mouse+scroll+keys,Atlas Agent,9,0.05734406438631791
+all 84,naive,everything,Atlas Agent,9,0.05130784708249497
+all 84,hardened,none,Atlas Agent,9,1.0
+all 84,hardened,mouse,Atlas Agent,9,1.0
+all 84,hardened,mouse+scroll,Atlas Agent,9,1.0
+all 84,hardened,mouse+scroll+keys,Atlas Agent,9,0.886317907444668
+all 84,hardened,everything,Atlas Agent,9,0.047283702213279676
+all 84 - artefacts,naive,none,Atlas Agent,9,1.0
+all 84 - artefacts,naive,mouse,Atlas Agent,9,0.34305835010060365
+all 84 - artefacts,naive,mouse+scroll,Atlas Agent,9,0.358148893360161
+all 84 - artefacts,naive,mouse+scroll+keys,Atlas Agent,9,0.4426559356136821
+all 84 - artefacts,naive,everything,Atlas Agent,9,0.04527162977867203
+all 84 - artefacts,hardened,none,Atlas Agent,9,1.0
+all 84 - artefacts,hardened,mouse,Atlas Agent,9,1.0
+all 84 - artefacts,hardened,mouse+scroll,Atlas Agent,9,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Atlas Agent,9,0.8782696177062375
+all 84 - artefacts,hardened,everything,Atlas Agent,9,0.04225352112676056
+motor - artefacts,naive,none,Atlas Agent,9,1.0
+motor - artefacts,naive,mouse,Atlas Agent,9,0.31891348088531185
+motor - artefacts,naive,mouse+scroll,Atlas Agent,9,0.3631790744466801
+motor - artefacts,naive,mouse+scroll+keys,Atlas Agent,9,0.32696177062374243
+motor - artefacts,naive,everything,Atlas Agent,9,0.05734406438631791
+motor - artefacts,hardened,none,Atlas Agent,9,1.0
+motor - artefacts,hardened,mouse,Atlas Agent,9,1.0
+motor - artefacts,hardened,mouse+scroll,Atlas Agent,9,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Atlas Agent,9,0.8812877263581489
+motor - artefacts,hardened,everything,Atlas Agent,9,0.047283702213279676
+all 84,naive,none,Browser Use,9,1.0
+all 84,naive,mouse,Browser Use,9,0.05443371378402107
+all 84,naive,mouse+scroll,Browser Use,9,0.053555750658472345
+all 84,naive,mouse+scroll+keys,Browser Use,9,0.046532045654082525
+all 84,naive,everything,Browser Use,9,0.056189640035118525
+all 84,hardened,none,Browser Use,9,0.9991220368744512
+all 84,hardened,mouse,Browser Use,9,0.9991220368744512
+all 84,hardened,mouse+scroll,Browser Use,9,0.9991220368744512
+all 84,hardened,mouse+scroll+keys,Browser Use,9,0.9991220368744512
+all 84,hardened,everything,Browser Use,9,0.050921861281826165
+all 84 - artefacts,naive,none,Browser Use,9,1.0
+all 84 - artefacts,naive,mouse,Browser Use,9,0.07374890254609306
+all 84 - artefacts,naive,mouse+scroll,Browser Use,9,0.199297629499561
+all 84 - artefacts,naive,mouse+scroll+keys,Browser Use,9,0.07462686567164178
+all 84 - artefacts,naive,everything,Browser Use,9,0.056189640035118525
+all 84 - artefacts,hardened,none,Browser Use,9,0.9991220368744512
+all 84 - artefacts,hardened,mouse,Browser Use,9,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll,Browser Use,9,0.9991220368744512
+all 84 - artefacts,hardened,mouse+scroll+keys,Browser Use,9,0.9991220368744512
+all 84 - artefacts,hardened,everything,Browser Use,9,0.056189640035118525
+motor - artefacts,naive,none,Browser Use,9,1.0
+motor - artefacts,naive,mouse,Browser Use,9,0.3801580333625988
+motor - artefacts,naive,mouse+scroll,Browser Use,9,0.4108867427568042
+motor - artefacts,naive,mouse+scroll+keys,Browser Use,9,0.05970149253731343
+motor - artefacts,naive,everything,Browser Use,9,0.053555750658472345
+motor - artefacts,hardened,none,Browser Use,9,0.9991220368744512
+motor - artefacts,hardened,mouse,Browser Use,9,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll,Browser Use,9,0.9991220368744512
+motor - artefacts,hardened,mouse+scroll+keys,Browser Use,9,0.9991220368744512
+motor - artefacts,hardened,everything,Browser Use,9,0.06057945566286216
+all 84,naive,none,ChatGPT Agent,9,1.0
+all 84,naive,mouse,ChatGPT Agent,9,0.06820461384152457
+all 84,naive,mouse+scroll,ChatGPT Agent,9,0.06920762286860582
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,9,0.06018054162487462
+all 84,naive,everything,ChatGPT Agent,9,0.04513540621865597
+all 84,hardened,none,ChatGPT Agent,9,0.9869608826479438
+all 84,hardened,mouse,ChatGPT Agent,9,0.9247743229689067
+all 84,hardened,mouse+scroll,ChatGPT Agent,9,0.9317953861584755
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,9,0.9087261785356068
+all 84,hardened,everything,ChatGPT Agent,9,0.04012036108324975
+all 84 - artefacts,naive,none,ChatGPT Agent,9,1.0
+all 84 - artefacts,naive,mouse,ChatGPT Agent,9,0.20260782347041123
+all 84 - artefacts,naive,mouse+scroll,ChatGPT Agent,9,0.2156469408224674
+all 84 - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,9,0.19157472417251756
+all 84 - artefacts,naive,everything,ChatGPT Agent,9,0.04312938816449348
+all 84 - artefacts,hardened,none,ChatGPT Agent,9,0.9969909729187563
+all 84 - artefacts,hardened,mouse,ChatGPT Agent,9,0.9699097291875627
+all 84 - artefacts,hardened,mouse+scroll,ChatGPT Agent,9,0.9749247743229689
+all 84 - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,9,0.9428284854563691
+all 84 - artefacts,hardened,everything,ChatGPT Agent,9,0.04012036108324975
+motor - artefacts,naive,none,ChatGPT Agent,9,1.0
+motor - artefacts,naive,mouse,ChatGPT Agent,9,0.19759277833500502
+motor - artefacts,naive,mouse+scroll,ChatGPT Agent,9,0.2938816449348044
+motor - artefacts,naive,mouse+scroll+keys,ChatGPT Agent,9,0.1464393179538616
+motor - artefacts,naive,everything,ChatGPT Agent,9,0.04613841524573721
+motor - artefacts,hardened,none,ChatGPT Agent,9,1.0
+motor - artefacts,hardened,mouse,ChatGPT Agent,9,1.0
+motor - artefacts,hardened,mouse+scroll,ChatGPT Agent,9,0.9979939819458375
+motor - artefacts,hardened,mouse+scroll+keys,ChatGPT Agent,9,0.9227683049147443
+motor - artefacts,hardened,everything,ChatGPT Agent,9,0.04312938816449348
+all 84,naive,none,Claude,9,1.0
+all 84,naive,mouse,Claude,9,0.1347305389221557
+all 84,naive,mouse+scroll,Claude,9,0.16367265469061876
+all 84,naive,mouse+scroll+keys,Claude,9,0.09880239520958084
+all 84,naive,everything,Claude,9,0.05588822355289421
+all 84,hardened,none,Claude,9,1.0
+all 84,hardened,mouse,Claude,9,1.0
+all 84,hardened,mouse+scroll,Claude,9,1.0
+all 84,hardened,mouse+scroll+keys,Claude,9,1.0
+all 84,hardened,everything,Claude,9,0.05688622754491018
+all 84 - artefacts,naive,none,Claude,9,1.0
+all 84 - artefacts,naive,mouse,Claude,9,0.3522954091816367
+all 84 - artefacts,naive,mouse+scroll,Claude,9,0.3343313373253493
+all 84 - artefacts,naive,mouse+scroll+keys,Claude,9,0.16167664670658682
+all 84 - artefacts,naive,everything,Claude,9,0.043912175648702596
+all 84 - artefacts,hardened,none,Claude,9,1.0
+all 84 - artefacts,hardened,mouse,Claude,9,1.0
+all 84 - artefacts,hardened,mouse+scroll,Claude,9,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Claude,9,1.0
+all 84 - artefacts,hardened,everything,Claude,9,0.05089820359281437
+motor - artefacts,naive,none,Claude,9,1.0
+motor - artefacts,naive,mouse,Claude,9,0.38323353293413176
+motor - artefacts,naive,mouse+scroll,Claude,9,0.38023952095808383
+motor - artefacts,naive,mouse+scroll+keys,Claude,9,0.20159680638722555
+motor - artefacts,naive,everything,Claude,9,0.05189620758483034
+motor - artefacts,hardened,none,Claude,9,1.0
+motor - artefacts,hardened,mouse,Claude,9,1.0
+motor - artefacts,hardened,mouse+scroll,Claude,9,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Claude,9,1.0
+motor - artefacts,hardened,everything,Claude,9,0.05089820359281437
+all 84,naive,none,Comet,9,1.0
+all 84,naive,mouse,Comet,9,0.10038986354775828
+all 84,naive,mouse+scroll,Comet,9,0.08576998050682261
+all 84,naive,mouse+scroll+keys,Comet,9,0.07992202729044834
+all 84,naive,everything,Comet,9,0.05360623781676413
+all 84,hardened,none,Comet,9,1.0
+all 84,hardened,mouse,Comet,9,1.0
+all 84,hardened,mouse+scroll,Comet,9,1.0
+all 84,hardened,mouse+scroll+keys,Comet,9,0.9951267056530214
+all 84,hardened,everything,Comet,9,0.04873294346978557
+all 84 - artefacts,naive,none,Comet,9,1.0
+all 84 - artefacts,naive,mouse,Comet,9,0.5175438596491229
+all 84 - artefacts,naive,mouse+scroll,Comet,9,0.3810916179337232
+all 84 - artefacts,naive,mouse+scroll+keys,Comet,9,0.25925925925925924
+all 84 - artefacts,naive,everything,Comet,9,0.04873294346978557
+all 84 - artefacts,hardened,none,Comet,9,1.0
+all 84 - artefacts,hardened,mouse,Comet,9,1.0
+all 84 - artefacts,hardened,mouse+scroll,Comet,9,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Comet,9,0.9970760233918129
+all 84 - artefacts,hardened,everything,Comet,9,0.04873294346978557
+motor - artefacts,naive,none,Comet,9,1.0
+motor - artefacts,naive,mouse,Comet,9,0.5604288499025342
+motor - artefacts,naive,mouse+scroll,Comet,9,0.5380116959064327
+motor - artefacts,naive,mouse+scroll+keys,Comet,9,0.22807017543859648
+motor - artefacts,naive,everything,Comet,9,0.04873294346978557
+motor - artefacts,hardened,none,Comet,9,1.0
+motor - artefacts,hardened,mouse,Comet,9,1.0
+motor - artefacts,hardened,mouse+scroll,Comet,9,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Comet,9,0.9951267056530214
+motor - artefacts,hardened,everything,Comet,9,0.049707602339181284
+all 84,naive,none,Manus,9,1.0
+all 84,naive,mouse,Manus,9,0.08853118712273642
+all 84,naive,mouse+scroll,Manus,9,0.10462776659959759
+all 84,naive,mouse+scroll+keys,Manus,9,0.05030181086519115
+all 84,naive,everything,Manus,9,0.04426559356136821
+all 84,hardened,none,Manus,9,1.0
+all 84,hardened,mouse,Manus,9,1.0
+all 84,hardened,mouse+scroll,Manus,9,0.9979879275653923
+all 84,hardened,mouse+scroll+keys,Manus,9,0.9919517102615694
+all 84,hardened,everything,Manus,9,0.06639839034205232
+all 84 - artefacts,naive,none,Manus,9,1.0
+all 84 - artefacts,naive,mouse,Manus,9,0.3983903420523139
+all 84 - artefacts,naive,mouse+scroll,Manus,9,0.5080482897384306
+all 84 - artefacts,naive,mouse+scroll+keys,Manus,9,0.2454728370221328
+all 84 - artefacts,naive,everything,Manus,9,0.05130784708249497
+all 84 - artefacts,hardened,none,Manus,9,1.0
+all 84 - artefacts,hardened,mouse,Manus,9,1.0
+all 84 - artefacts,hardened,mouse+scroll,Manus,9,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Manus,9,0.9919517102615694
+all 84 - artefacts,hardened,everything,Manus,9,0.052313883299798795
+motor - artefacts,naive,none,Manus,9,1.0
+motor - artefacts,naive,mouse,Manus,9,0.3470824949698189
+motor - artefacts,naive,mouse+scroll,Manus,9,0.5070422535211268
+motor - artefacts,naive,mouse+scroll+keys,Manus,9,0.17303822937625754
+motor - artefacts,naive,everything,Manus,9,0.05130784708249497
+motor - artefacts,hardened,none,Manus,9,1.0
+motor - artefacts,hardened,mouse,Manus,9,0.9979879275653923
+motor - artefacts,hardened,mouse+scroll,Manus,9,0.9989939637826962
+motor - artefacts,hardened,mouse+scroll+keys,Manus,9,0.9859154929577465
+motor - artefacts,hardened,everything,Manus,9,0.06237424547283702
+all 84,naive,none,Skyvern,9,0.9990281827016521
+all 84,naive,mouse,Skyvern,9,0.05442176870748299
+all 84,naive,mouse+scroll,Skyvern,9,0.056365403304178816
+all 84,naive,mouse+scroll+keys,Skyvern,9,0.05442176870748299
+all 84,naive,everything,Skyvern,9,0.05928085519922255
+all 84,hardened,none,Skyvern,9,1.0
+all 84,hardened,mouse,Skyvern,9,1.0
+all 84,hardened,mouse+scroll,Skyvern,9,1.0
+all 84,hardened,mouse+scroll+keys,Skyvern,9,0.9854227405247813
+all 84,hardened,everything,Skyvern,9,0.05344995140913508
+all 84 - artefacts,naive,none,Skyvern,9,0.9980563654033042
+all 84 - artefacts,naive,mouse,Skyvern,9,0.09620991253644315
+all 84 - artefacts,naive,mouse+scroll,Skyvern,9,0.07968901846452867
+all 84 - artefacts,naive,mouse+scroll+keys,Skyvern,9,0.062196307094266275
+all 84 - artefacts,naive,everything,Skyvern,9,0.06511175898931001
+all 84 - artefacts,hardened,none,Skyvern,9,1.0
+all 84 - artefacts,hardened,mouse,Skyvern,9,1.0
+all 84 - artefacts,hardened,mouse+scroll,Skyvern,9,1.0
+all 84 - artefacts,hardened,mouse+scroll+keys,Skyvern,9,0.9834791059280855
+all 84 - artefacts,hardened,everything,Skyvern,9,0.05053449951409135
+motor - artefacts,naive,none,Skyvern,9,0.9980563654033042
+motor - artefacts,naive,mouse,Skyvern,9,0.119533527696793
+motor - artefacts,naive,mouse+scroll,Skyvern,9,0.12147716229348883
+motor - artefacts,naive,mouse+scroll+keys,Skyvern,9,0.09523809523809523
+motor - artefacts,naive,everything,Skyvern,9,0.05539358600583091
+motor - artefacts,hardened,none,Skyvern,9,1.0
+motor - artefacts,hardened,mouse,Skyvern,9,1.0
+motor - artefacts,hardened,mouse+scroll,Skyvern,9,1.0
+motor - artefacts,hardened,mouse+scroll+keys,Skyvern,9,0.9854227405247813
+motor - artefacts,hardened,everything,Skyvern,9,0.05053449951409135
