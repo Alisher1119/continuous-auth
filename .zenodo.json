@@ -1,0 +1,19 @@
+{
+  "title": "Dependence of Behavioural Detectors of AI Browser Agents on Mouse Movement: code and results",
+  "description": "Code and results for \"Dependence of Behavioural Detectors of AI Browser Agents on Mouse Movement: A Feature-Substitution Study\" (ICAIIT, Vol. 15, Iss. 2): FP-Agent feature extraction, five evaluation protocols, the feature-substitution test, one-class detectors, the defence by training on substituted sessions, the external check on public mouse datasets, and the checks requested by the reviewers. Raw datasets are not included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Alimova, Fotima",
+      "affiliation": "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+      "orcid": "0000-0002-5445-3107"
+    },
+    {
+      "name": "Khayrillaev, Alisher",
+      "affiliation": "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi",
+      "orcid": "0009-0003-7969-6134"
+    }
+  ],
+  "keywords": ["AI agent", "browser agent", "bot detection", "mouse dynamics", "behavioural biometrics", "shortcut learning", "robustness evaluation"]
+}
