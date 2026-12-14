@@ -19,3 +19,4 @@ results/ks_blocks_*.csv
 
 # Secrets
 .env
+results/et_blocks_*.csv
