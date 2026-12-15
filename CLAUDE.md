@@ -71,13 +71,15 @@ Mendeley `3rfsbcmgfw` v1: `data/etesting/dataset.csv`, 1.6 GB, semicolon-separat
 Results, 400 of 1,065 cohort users, 10 seeds (`results/et_*.csv`):
 - Unseen-user verification: EER 0.235 [0.230–0.240] with all features; click timing alone 0.263, movement alone 0.327. 400-event blocks: EER 0.212.
 - Substitution (8 blocks of another user inserted after a 10-block warm-up, threshold at 1% of calibration users' genuine blocks): best is a single block with all or click features, 20–21% detected vs 3–4% from false alarms alone (margin about 0.17–0.18 [0.14–0.20]). Pooling over 4–8 blocks and per-user normalisation did not help at 400 users (they did at 120). CUSUM was dropped: without resets it never fired in the insertion window.
-- Section 6 (FP-Agent agents as impostors) has not run: needs `results/features_full.csv`.
+- Agents as impostors (section 6, run 2026-12-15, `et_agent_impostors.csv`): at 5% false rejections the verifier rejects 23.5% of other
+  E-Testing users, 37.2% of FP-Agent humans and 67.0% (64.2–69.6%) of FP-Agent agent blocks (57% Comet – 85% Claude). Only the
+  click-hold features are shared, so this is a weak check, not a claim.
 
 ## Open tasks
 
 Run on the machine with the full setup (all datasets in `data/`, `results/features_full.csv` and the block caches present).
 
-1. **Agents as impostors on E-Testing.** Make sure `results/features_full.csv` exists (else run `agent_detection_experiments.ipynb` sections 1–2), then run `ca_etesting.ipynb`; section 6 writes `et_agent_impostors.csv`. Only `mf_click_hold_med` / `mf_click_hold_cv` are shared, so treat it as a weak check, not a claim.
+1. Done 2026-12-15 (see results above). **Agents as impostors on E-Testing.** Make sure `results/features_full.csv` exists (else run `agent_detection_experiments.ipynb` sections 1–2), then run `ca_etesting.ipynb`; section 6 writes `et_agent_impostors.csv`. Only `mf_click_hold_med` / `mf_click_hold_cv` are shared, so treat it as a weak check, not a claim.
 2. **Stronger substitution detector.** Current margin is about 0.18 at 1% false alarms. Try, in `ca_etesting.ipynb` section 5:
    - a per-user model trained on the user's own earlier sessions (one-class or user-vs-others) instead of the shared pairwise verifier;
    - 200- or 400-event blocks in the stream (better EER, fewer blocks per insertion: keep the inserted duration fixed, not the block count);
