@@ -79,6 +79,11 @@ Full cohort (1,065 users, 10 seeds, run 2026-12-15, 29 min; `results/et_full/`, 
 EER 0.230 (0.227–0.232), 400-event blocks 0.207. Substitution margin, single block: all features 0.219 (0.197–0.235), click 0.199;
 per-user normalisation helps again (all 0.135, click 0.137; at 400 users it did not). Agents as impostors 63.0% vs FP-Agent humans 34.2%.
 
+Session-gap sensitivity (full cohort, 10 seeds, run 2026-12-15; `results/et_gap10/`, `results/et_gap60/`, `ET_GAP_MIN` env var):
+cohort 1,122 / 1,065 / 1,037 users for 10 / 30 / 60 min. EER all features 0.230 / 0.230 / 0.229, 400-event blocks 0.207 / 0.207 / 0.205.
+Substitution margin, single block, all features: 0.221 / 0.219 / 0.230 (intervals overlap). Per-user normalisation depends on the gap
+(all 0.117 / 0.135 / 0.097): do not claim it helps. Agents as impostors 62.4 / 63.0 / 64.5%.
+
 ## KMT payment-form dataset (added Dec 2026, `ca_kmt.ipynb`)
 
 Mendeley `fnf8b85kr6` v1 (Nnamoko et al., CC BY 4.0): `data/kmt/raw_kmt_dataset/raw_kmt_user_*.json`, 88 people, one sitting each,
@@ -105,7 +110,7 @@ Run on the machine with the full setup (all datasets in `data/`, `results/featur
    - a distribution distance (Wasserstein between the recent window and the enrolment events), the method of the original study.
    Report `detected − null` with the bootstrap interval, never raw detection.
 3. Done 2026-12-15 (see above). **Full cohort.** `ET_MAX_USERS=1065` (env var or config cell). First run about 2–3 h (features are cached after).
-4. **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
+4. Done 2026-12-15 (see above). **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
 5. **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
 6. **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
 7. **Own data:** a collector (one script tag with a site token) deployed on 2–3 platforms, and a harness that records real pointer-moving LLM agents there (removes the "simulated attack" objection).
