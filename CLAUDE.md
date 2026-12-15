@@ -1,14 +1,26 @@
 # Behavioural detection of AI browsing agents and continuous authentication
 
-Research project (paper at ICAIIT, reviewed in two rounds). Question: can mouse and keystroke behaviour tell AI browsing agents from humans, and does a continuous-authentication (CA) system built on human data reject agents?
+PhD project (TUIT). Question: behavioural detectors of LLM browser agents report ~100% accuracy, but do they rely on agents
+not moving the mouse? The work shows this dependence (feature-substitution test), proposes substitution-augmented training
+(robust because of pacing features), finds its limit (agents that also fake pacing), and studies agents as impostors in
+behavioural continuous authentication (CA). Paper at ICAIIT (accepted after three review rounds).
+
+## Rules
+- Never estimate, simulate or invent a result: every number in a paper comes from a CSV in `results/` produced by the notebooks.
+  When a paper number changes, say which file it comes from.
+- Keep each notebook runnable top to bottom (`nbconvert --execute`). `N_SEEDS = 10` for paper numbers.
+- Results and figures go to `results/`. Never overwrite raw data in `data/`, and never send anything from `data/` to external services.
+- Don't rerun notebooks or start long jobs (> a few minutes) without asking. Don't commit or push without asking.
+- The repo is public: `paper/` and `CLAUDE.local.md` stay local (`.git/info/exclude`).
+- Answers short and directly executable; the user often follows from a phone.
 
 ## Layout
 
 | Notebook | What it does | Main outputs in `results/` |
 |---|---|---|
-| `agent_detection_experiments.ipynb` | Main notebook: FP-Agent sessions, FP-Agent (50) + motor (34) features, 5 protocols, substitution stress test, takeover, DELBOT, ClawBench | `features_full.csv` (gitignored), `results_*.csv` |
-| `ca_public_mouse.ipynb` | Mouse CA on Balabit, SapiMouse, Bogazici; FP-Agent agents as impostors | `ca_*.csv` |
-| `ca_public_keystrokes.ipynb` | Keystroke CA on Aalto, CMU | `ks_*.csv` |
+| `agent_detection_experiments.ipynb` | Main notebook: FP-Agent sessions (7,712; 7 agents, 64 humans, 3 tasks), FP-Agent (50 `fp_*`) + motor (34 `mf_*`) features, 5 protocols (random, LOTO, LOUO, LOAO, LOTO+LOAO), substitution test, one-class substitution, agent identification, CA and takeover, ablation (~65 min), pacing attacks, DELBOT, ClawBench, CIs and Holm-corrected tests. Full run 2–3 h | `features_full.csv` (gitignored), `results_*.csv` |
+| `ca_public_mouse.ipynb` | Mouse CA on Balabit, SapiMouse, Bogazici, DELBOT-Mouse; FP-Agent agents as impostors | `ca_*.csv` |
+| `ca_public_keystrokes.ipynb` | Keystroke CA on Aalto 136M, CMU | `ks_*.csv` |
 | `ca_etesting.ipynb` | Mouse CA and substitution on the E-Testing dataset | `et_*.csv` |
 | `review_checks.ipynb`, `robustness_checks.ipynb`, `takeover_scores.ipynb` | Reviewer requests; read code from the main notebook at run time | `rv_*.csv`, `rc_*.csv` |
 
@@ -16,6 +28,37 @@ Research project (paper at ICAIIT, reviewed in two rounds). Question: can mouse 
 - Block-feature caches (`ca_blocks_*`, `ks_blocks_*`, `et_blocks_*`) and `features_full.csv` are gitignored. A fresh clone has only the final result CSVs.
 - Notebooks are committed **without outputs**; executed copies go to `executed/` (gitignored).
 - Later notebooks reuse code from earlier ones at run time (`ca_etesting.ipynb` reads the verifier, enrolment, metrics and bootstrap from `ca_public_mouse.ipynb`). Change shared code there, not in a copy.
+
+## Machines
+- Windows: `E:\research\continuous-auth\`, notebooks at the repo root. Python `.venv\Scripts\python.exe`; shared env
+  `E:\research\.shared\venv` (kernel `research-shared`). Git needs a `safe.directory` exception. `data/bogazici/` holds the split
+  archive and its extracted contents (19 users, 33.8 GB; no 7-Zip, extracted with a Python script).
+- Linux: `~/research/continuous-auth/`, notebooks in `src/`, `data` and `runs` on `/run/media/s1/SSD/research/continuous-auth/`.
+  i9-14900K, 61 GB RAM, RTX 4080 SUPER. If runs are slow, check `powerprofilesctl get`.
+- If the XGBoost ablation kernel crashes, set `n_jobs=8` in `make_xgb`.
+
+## Main results (run of 2026-12-07, 10 seeds)
+- Naive XGBoost (84 features): 100% of unseen agents → 11.7% with mouse features replaced, 7.4% with mouse+scroll+keys, 5.4% control.
+- One-class SVM: 51.1% with mouse replaced, 11.8% with three groups. Isolation forests 13.7% / 19.7%.
+- Substitution-augmented training: 99.7% (mouse), 94.7% (three groups); 6.0% when pacing is faked too; 70.8% with pacing in training.
+- Ablation: robustness comes from 3 pacing features (without them 5.3%; pacing alone 92.3%).
+- CA (FP-Agent): verifier catches 76.2% of other humans, 93.4% of agents, 6.0% of agents with the victim's mouse;
+  fusion with the agent detector 70.6% / 100% / 99.9%; takeover in the first 30 s window 95.1% (standard detector 17.5%).
+- External check (mouse-only detector): flags 2.5% Balabit, 4.5% SapiMouse, 4.4% (2.8–6.2%) Bogazici humans; 1.5% GAN mouse bots.
+  Bogazici verifier EER 0.29; it rejects 48% of agents with a mouse path, the human model 100% (`ca_agent_impostors.csv`).
+- ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
+
+Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
+3 groups faked: 94.8%). Held-out agent as unit (n=7): effects hold, bootstrap CIs exclude 0, exact Wilcoxon min p=0.0156 (Holm
+over 6: 0.094), so report effect sizes and agent-cluster CIs. 5% false alarms per 30 s window = 64% of 10-min and 99.8% of 1-h
+genuine sessions with ≥1 alarm. Takeover (`rc_takeover_*.csv`, hardened, first window): 96.1% at 5%/window (6.1 false alarms/h),
+87.7% at 1% (1.3/h), 77.7% at 0.5%, 61.2% at 0.1% (indicative); naive 13.4% → 1.6%.
+
+Recorded human-like agent (github.com/Alisher1119/ca-agent-harness, v1.1 DOI 10.5281/zenodo.25079035): the standard detector flags
+0–6.4% of sessions (pooled 62 sessions: 2.3%, 0.1–9.7%). Augmented detector with LLM-like waits: fill typing 100% caught; key-by-key
+0% Forums, 65% Shopping; human waits 0% (key presses dilute the pacing features).
+
+Archive of this repo for the ICAIIT paper: tag `icaiit-2026`, DOI 10.5281/zenodo.25012360.
 
 ## E-Testing dataset (added Dec 2026)
 
@@ -44,6 +87,15 @@ Run on the machine with the full setup (all datasets in `data/`, `results/featur
 4. **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
 5. **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
 6. **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
+7. **Own data:** a collector (one script tag with a site token) deployed on 2–3 platforms, and a harness that records real pointer-moving LLM agents there (removes the "simulated attack" objection).
+
+## Known threats to validity
+- Recorder/platform confound: sampling-regularity and ~1 ms hold features may detect synthetic input events, not behaviour
+  (checked: detection holds without `mf_mm_dt_*`, `mf_click_hold_*`, `mf_key_hold_*`).
+- The hardened detector is tested on the same transplant it was trained on; real human-like LLM agents are missing (DELBOT AUC 0.67–0.80).
+- Mouse CA-vs-agent rests on 93 sessions, 87 of them Comet. Takeover alarms are per 30 s window; report per hour.
+- Wilcoxon pairs (agent×seed) are not independent; use the held-out agent or user as the unit.
+- FP-Agent does not state agent model versions or recording dates.
 
 ## Running
 
