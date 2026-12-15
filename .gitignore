@@ -20,3 +20,5 @@ results/ks_blocks_*.csv
 # Secrets
 .env
 results/et_blocks_*.csv
+results/kmt_features.csv
+results/*/et_blocks_*.csv

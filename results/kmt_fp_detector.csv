@@ -1,0 +1,161 @@
+features,seed,target,n,alarm_rate,alarm_rate_at_0_5
+shape,0,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+shape,0,FP-Agent held-out humans,142,0.04225352112676056,0.007042253521126761
+shape,0,"KMT, genuine entries",880,0.0,0.0
+shape,0,"KMT, all entries",1760,0.0,0.0
+shape+click,0,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape+click,0,FP-Agent held-out humans,142,0.056338028169014086,0.0
+shape+click,0,"KMT, genuine entries",880,0.0011363636363636363,0.0
+shape+click,0,"KMT, all entries",1760,0.0011363636363636363,0.0
+all mouse,0,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+all mouse,0,FP-Agent held-out humans,142,0.056338028169014086,0.0
+all mouse,0,"KMT, genuine entries",880,0.03068181818181818,0.0
+all mouse,0,"KMT, all entries",1760,0.03238636363636364,0.0
+mouse+keys+pacing,0,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+mouse+keys+pacing,0,FP-Agent held-out humans,142,0.056338028169014086,0.0
+mouse+keys+pacing,0,"KMT, genuine entries",880,0.004545454545454545,0.0
+mouse+keys+pacing,0,"KMT, all entries",1760,0.003977272727272727,0.0
+shape,1,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape,1,FP-Agent held-out humans,172,0.046511627906976744,0.005813953488372093
+shape,1,"KMT, genuine entries",880,0.0,0.0
+shape,1,"KMT, all entries",1760,0.0,0.0
+shape+click,1,FP-Agent held-out agents,2155,1.0,0.9976798143851509
+shape+click,1,FP-Agent held-out humans,172,0.05232558139534884,0.0
+shape+click,1,"KMT, genuine entries",880,0.005681818181818182,0.0
+shape+click,1,"KMT, all entries",1760,0.00625,0.0
+all mouse,1,FP-Agent held-out agents,2155,1.0,0.9976798143851509
+all mouse,1,FP-Agent held-out humans,172,0.05232558139534884,0.0
+all mouse,1,"KMT, genuine entries",880,0.0,0.0
+all mouse,1,"KMT, all entries",1760,0.0,0.0
+mouse+keys+pacing,1,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,1,FP-Agent held-out humans,172,0.05232558139534884,0.0
+mouse+keys+pacing,1,"KMT, genuine entries",880,0.003409090909090909,0.0
+mouse+keys+pacing,1,"KMT, all entries",1760,0.003409090909090909,0.0
+shape,2,FP-Agent held-out agents,2155,0.9995359628770302,0.9990719257540603
+shape,2,FP-Agent held-out humans,172,0.03488372093023256,0.005813953488372093
+shape,2,"KMT, genuine entries",880,0.0,0.0
+shape,2,"KMT, all entries",1760,0.0,0.0
+shape+click,2,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape+click,2,FP-Agent held-out humans,172,0.040697674418604654,0.0
+shape+click,2,"KMT, genuine entries",880,0.0011363636363636363,0.0
+shape+click,2,"KMT, all entries",1760,0.003977272727272727,0.0
+all mouse,2,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+all mouse,2,FP-Agent held-out humans,172,0.05232558139534884,0.0
+all mouse,2,"KMT, genuine entries",880,0.03068181818181818,0.0
+all mouse,2,"KMT, all entries",1760,0.033522727272727273,0.0
+mouse+keys+pacing,2,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,2,FP-Agent held-out humans,172,0.05232558139534884,0.0
+mouse+keys+pacing,2,"KMT, genuine entries",880,0.03068181818181818,0.0
+mouse+keys+pacing,2,"KMT, all entries",1760,0.025,0.0
+shape,3,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape,3,FP-Agent held-out humans,158,0.04430379746835443,0.006329113924050633
+shape,3,"KMT, genuine entries",880,0.0011363636363636363,0.0
+shape,3,"KMT, all entries",1760,0.0005681818181818182,0.0
+shape+click,3,FP-Agent held-out agents,2155,1.0,0.997215777262181
+shape+click,3,FP-Agent held-out humans,158,0.04430379746835443,0.0
+shape+click,3,"KMT, genuine entries",880,0.022727272727272728,0.0
+shape+click,3,"KMT, all entries",1760,0.02727272727272727,0.0
+all mouse,3,FP-Agent held-out agents,2155,1.0,0.997215777262181
+all mouse,3,FP-Agent held-out humans,158,0.04430379746835443,0.0
+all mouse,3,"KMT, genuine entries",880,0.07386363636363637,0.0
+all mouse,3,"KMT, all entries",1760,0.07840909090909091,0.0
+mouse+keys+pacing,3,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,3,FP-Agent held-out humans,158,0.05063291139240506,0.0
+mouse+keys+pacing,3,"KMT, genuine entries",880,0.05454545454545454,0.0
+mouse+keys+pacing,3,"KMT, all entries",1760,0.05568181818181818,0.0
+shape,4,FP-Agent held-out agents,2155,0.9995359628770302,0.9995359628770302
+shape,4,FP-Agent held-out humans,153,0.0392156862745098,0.026143790849673203
+shape,4,"KMT, genuine entries",880,0.0,0.0
+shape,4,"KMT, all entries",1760,0.0,0.0
+shape+click,4,FP-Agent held-out agents,2155,1.0,0.9981438515081207
+shape+click,4,FP-Agent held-out humans,153,0.05228758169934641,0.0
+shape+click,4,"KMT, genuine entries",880,0.01818181818181818,0.0
+shape+click,4,"KMT, all entries",1760,0.019318181818181818,0.0
+all mouse,4,FP-Agent held-out agents,2155,1.0,0.9981438515081207
+all mouse,4,FP-Agent held-out humans,153,0.05228758169934641,0.0
+all mouse,4,"KMT, genuine entries",880,0.04772727272727273,0.0
+all mouse,4,"KMT, all entries",1760,0.04659090909090909,0.0
+mouse+keys+pacing,4,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+mouse+keys+pacing,4,FP-Agent held-out humans,153,0.05228758169934641,0.0
+mouse+keys+pacing,4,"KMT, genuine entries",880,0.06477272727272727,0.0
+mouse+keys+pacing,4,"KMT, all entries",1760,0.0625,0.0
+shape,5,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+shape,5,FP-Agent held-out humans,155,0.04516129032258064,0.012903225806451613
+shape,5,"KMT, genuine entries",880,0.045454545454545456,0.0
+shape,5,"KMT, all entries",1760,0.05,0.0
+shape+click,5,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape+click,5,FP-Agent held-out humans,155,0.05161290322580645,0.0
+shape+click,5,"KMT, genuine entries",880,0.0,0.0
+shape+click,5,"KMT, all entries",1760,0.0,0.0
+all mouse,5,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+all mouse,5,FP-Agent held-out humans,155,0.05161290322580645,0.0
+all mouse,5,"KMT, genuine entries",880,0.0,0.0
+all mouse,5,"KMT, all entries",1760,0.0,0.0
+mouse+keys+pacing,5,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,5,FP-Agent held-out humans,155,0.05161290322580645,0.0
+mouse+keys+pacing,5,"KMT, genuine entries",880,0.0,0.0
+mouse+keys+pacing,5,"KMT, all entries",1760,0.0,0.0
+shape,6,FP-Agent held-out agents,2155,1.0,0.9986078886310905
+shape,6,FP-Agent held-out humans,134,0.05223880597014925,0.014925373134328358
+shape,6,"KMT, genuine entries",880,0.045454545454545456,0.0
+shape,6,"KMT, all entries",1760,0.05,0.0
+shape+click,6,FP-Agent held-out agents,2155,1.0,0.9986078886310905
+shape+click,6,FP-Agent held-out humans,134,0.04477611940298507,0.0
+shape+click,6,"KMT, genuine entries",880,0.026136363636363635,0.0
+shape+click,6,"KMT, all entries",1760,0.02556818181818182,0.0
+all mouse,6,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+all mouse,6,FP-Agent held-out humans,134,0.05223880597014925,0.0
+all mouse,6,"KMT, genuine entries",880,0.07727272727272727,0.0
+all mouse,6,"KMT, all entries",1760,0.07556818181818181,0.0
+mouse+keys+pacing,6,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+mouse+keys+pacing,6,FP-Agent held-out humans,134,0.05223880597014925,0.0
+mouse+keys+pacing,6,"KMT, genuine entries",880,0.05795454545454545,0.0
+mouse+keys+pacing,6,"KMT, all entries",1760,0.05568181818181818,0.0
+shape,7,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape,7,FP-Agent held-out humans,148,0.0472972972972973,0.006756756756756757
+shape,7,"KMT, genuine entries",880,0.0,0.0
+shape,7,"KMT, all entries",1760,0.0,0.0
+shape+click,7,FP-Agent held-out agents,2155,1.0,0.9986078886310905
+shape+click,7,FP-Agent held-out humans,148,0.05405405405405406,0.0
+shape+click,7,"KMT, genuine entries",880,0.013636363636363636,0.0
+shape+click,7,"KMT, all entries",1760,0.017613636363636363,0.0
+all mouse,7,FP-Agent held-out agents,2155,1.0,0.9981438515081207
+all mouse,7,FP-Agent held-out humans,148,0.05405405405405406,0.0
+all mouse,7,"KMT, genuine entries",880,0.05454545454545454,0.0
+all mouse,7,"KMT, all entries",1760,0.05909090909090909,0.0
+mouse+keys+pacing,7,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,7,FP-Agent held-out humans,148,0.05405405405405406,0.0
+mouse+keys+pacing,7,"KMT, genuine entries",880,0.007954545454545454,0.0
+mouse+keys+pacing,7,"KMT, all entries",1760,0.007386363636363636,0.0
+shape,8,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+shape,8,FP-Agent held-out humans,200,0.045,0.0
+shape,8,"KMT, genuine entries",880,0.08068181818181819,0.0
+shape,8,"KMT, all entries",1760,0.07840909090909091,0.0
+shape+click,8,FP-Agent held-out agents,2155,1.0,0.9976798143851509
+shape+click,8,FP-Agent held-out humans,200,0.045,0.0
+shape+click,8,"KMT, genuine entries",880,0.006818181818181818,0.0
+shape+click,8,"KMT, all entries",1760,0.00909090909090909,0.0
+all mouse,8,FP-Agent held-out agents,2155,1.0,0.9976798143851509
+all mouse,8,FP-Agent held-out humans,200,0.05,0.0
+all mouse,8,"KMT, genuine entries",880,0.07272727272727272,0.0
+all mouse,8,"KMT, all entries",1760,0.07954545454545454,0.0
+mouse+keys+pacing,8,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+mouse+keys+pacing,8,FP-Agent held-out humans,200,0.05,0.0
+mouse+keys+pacing,8,"KMT, genuine entries",880,0.07840909090909091,0.0
+mouse+keys+pacing,8,"KMT, all entries",1760,0.07556818181818181,0.0
+shape,9,FP-Agent held-out agents,2155,0.9995359628770302,0.9990719257540603
+shape,9,FP-Agent held-out humans,151,0.046357615894039736,0.013245033112582781
+shape,9,"KMT, genuine entries",880,0.0,0.0
+shape,9,"KMT, all entries",1760,0.0,0.0
+shape+click,9,FP-Agent held-out agents,2155,1.0,0.9981438515081207
+shape+click,9,FP-Agent held-out humans,151,0.039735099337748346,0.0
+shape+click,9,"KMT, genuine entries",880,0.0,0.0
+shape+click,9,"KMT, all entries",1760,0.0,0.0
+all mouse,9,FP-Agent held-out agents,2155,1.0,0.9986078886310905
+all mouse,9,FP-Agent held-out humans,151,0.052980132450331126,0.0
+all mouse,9,"KMT, genuine entries",880,0.0375,0.0
+all mouse,9,"KMT, all entries",1760,0.03636363636363636,0.0
+mouse+keys+pacing,9,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+mouse+keys+pacing,9,FP-Agent held-out humans,151,0.052980132450331126,0.0
+mouse+keys+pacing,9,"KMT, genuine entries",880,0.0,0.0
+mouse+keys+pacing,9,"KMT, all entries",1760,0.0,0.0

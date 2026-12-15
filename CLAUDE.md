@@ -75,6 +75,21 @@ Results, 400 of 1,065 cohort users, 10 seeds (`results/et_*.csv`):
   E-Testing users, 37.2% of FP-Agent humans and 67.0% (64.2–69.6%) of FP-Agent agent blocks (57% Comet – 85% Claude). Only the
   click-hold features are shared, so this is a weak check, not a claim.
 
+## KMT payment-form dataset (added Dec 2026, `ca_kmt.ipynb`)
+
+Mendeley `fnf8b85kr6` v1 (Nnamoko et al., CC BY 4.0): `data/kmt/raw_kmt_dataset/raw_kmt_user_*.json`, 88 people, one sitting each,
+20 card-form entries (10 own card = genuine, 10 others' cards; each card's impostor entries are stored with it, typist unknown).
+Mouse with coordinates (~12 ms), keys with field names; entry ~41 s. Entries are converted to FP-Agent event tuples and featurised by the
+main notebook's own `motor_features`: 29 of 34 motor features (no scroll / input events in KMT; no `fp_*` features). Runs in ~1 min.
+
+Results, 10 seeds (`results/kmt_*.csv`, `kmt_ci.csv`):
+- Verification (enrol 5 entries, verifier trained on the other 44 people): all features EER 0.114 for same card / other typist (76% caught
+  at 5% FRR), 0.080 for other person's own card; mouse 0.178, keys 0.156, pacing 0.287.
+- Substitution on recorded people (impostor entry with the owner's groups): none 75.8%, mouse 41.7%, keys 44.5%, pacing 71.8%,
+  mouse+keys 6.0% (5.5–6.5%), control 5.0%.
+- FP-Agent detector false alarms on KMT humans: 1.0–1.8% (shape features), 4.4% (all mouse), 3.0% (mouse+keys+pacing).
+- Agents as impostors: 100% rejected but FP-Agent humans 98.1% too (other site and unit): not evidence of catching agents.
+
 ## Open tasks
 
 Run on the machine with the full setup (all datasets in `data/`, `results/features_full.csv` and the block caches present).
