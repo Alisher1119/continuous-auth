@@ -75,6 +75,10 @@ Results, 400 of 1,065 cohort users, 10 seeds (`results/et_*.csv`):
   E-Testing users, 37.2% of FP-Agent humans and 67.0% (64.2–69.6%) of FP-Agent agent blocks (57% Comet – 85% Claude). Only the
   click-hold features are shared, so this is a weak check, not a claim.
 
+Full cohort (1,065 users, 10 seeds, run 2026-12-15, 29 min; `results/et_full/`, `ET_OUT=results/et_full ET_MAX_USERS=1065`):
+EER 0.230 (0.227–0.232), 400-event blocks 0.207. Substitution margin, single block: all features 0.219 (0.197–0.235), click 0.199;
+per-user normalisation helps again (all 0.135, click 0.137; at 400 users it did not). Agents as impostors 63.0% vs FP-Agent humans 34.2%.
+
 ## KMT payment-form dataset (added Dec 2026, `ca_kmt.ipynb`)
 
 Mendeley `fnf8b85kr6` v1 (Nnamoko et al., CC BY 4.0): `data/kmt/raw_kmt_dataset/raw_kmt_user_*.json`, 88 people, one sitting each,
@@ -100,7 +104,7 @@ Run on the machine with the full setup (all datasets in `data/`, `results/featur
    - 200- or 400-event blocks in the stream (better EER, fewer blocks per insertion: keep the inserted duration fixed, not the block count);
    - a distribution distance (Wasserstein between the recent window and the enrolment events), the method of the original study.
    Report `detected − null` with the bootstrap interval, never raw detection.
-3. **Full cohort.** `ET_MAX_USERS=1065` (env var or config cell). First run about 2–3 h (features are cached after).
+3. Done 2026-12-15 (see above). **Full cohort.** `ET_MAX_USERS=1065` (env var or config cell). First run about 2–3 h (features are cached after).
 4. **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
 5. **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
 6. **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
