@@ -58,6 +58,13 @@ Recorded human-like agent (github.com/Alisher1119/ca-agent-harness, v1.1 DOI 10.
 0–6.4% of sessions (pooled 62 sessions: 2.3%, 0.1–9.7%). Augmented detector with LLM-like waits: fill typing 100% caught; key-by-key
 0% Forums, 65% Shopping; human waits 0% (key presses dilute the pacing features).
 
+Real LLM agents in the harness (run 2026-12-16, harness commit e7936fa, `ca-agent-harness/results/llm_v1/`): the model reads the page as
+text and picks one action per step; the harness moves the mouse and types key by key; pauses are the model's inference time.
+Claude Opus 5.5 (API), gemma3:12b, qwen3:14b (Ollama) × Shopping/Forums × 10, CDP. Task success 20/20, 19/20, 0/20 (qwen loops;
+`task_success.csv`). Flagged at 5% FPR (`detection_rates.csv`, 10 seeds): naive 0–2% in all cells; hardened 30–35% Shopping, 0% Forums;
+pacing-aware 99–100% in all cells except qwen Shopping 31% (irregular gaps from failed steps). At 1% FPR pacing-aware 37–96%
+(qwen Shopping 2%). 10 sessions per cell, one machine and site: indicative, not yet in a paper.
+
 Archive of this repo for the ICAIIT paper: tag `icaiit-2026`, DOI 10.5281/zenodo.25012360.
 
 ## E-Testing dataset (added Dec 2026)
@@ -113,9 +120,9 @@ Run on the machine with the full setup (all datasets in `data/`, `results/featur
 2. Done 2026-12-15 (see above). **Stronger substitution detector** (`ca_etesting.ipynb` section 5b).
 3. Done 2026-12-15 (see above). **Full cohort.** `ET_MAX_USERS=1065` (env var or config cell). First run about 2–3 h (features are cached after).
 4. Done 2026-12-15 (see above). **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
-5. Done 2026-12-15 (section 8; Paper 2 §4.8/§5.7 gap and no-coordinates sentences; 5b not yet in the paper). **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
-6. **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
-7. **Own data:** a collector (one script tag with a site token) deployed on 2–3 platforms, and a harness that records real pointer-moving LLM agents there (removes the "simulated attack" objection).
+5. Done 2026-12-15 (section 8; Paper 2 abstract, §4.8/§5.7: gap, no-coordinates and 5b sentences). **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
+6. Done 2026-12-15 (d2f56e0). **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
+7. **Own data:** a collector (one script tag with a site token) deployed on 2–3 platforms, and a harness that records real pointer-moving LLM agents there (removes the "simulated attack" objection). Harness part started 2026-12-16 on the local honey site (see real LLM agents above); collector (`E:\research\ca-collector`) built, not deployed (ethics approval, platform agreements, hosting in Uzbekistan).
 
 ## Known threats to validity
 - Recorder/platform confound: sampling-regularity and ~1 ms hold features may detect synthetic input events, not behaviour
