@@ -84,6 +84,12 @@ cohort 1,122 / 1,065 / 1,037 users for 10 / 30 / 60 min. EER all features 0.230 
 Substitution margin, single block, all features: 0.221 / 0.219 / 0.230 (intervals overlap). Per-user normalisation depends on the gap
 (all 0.117 / 0.135 / 0.097): do not claim it helps. Agents as impostors 62.4 / 63.0 / 64.5%.
 
+Stronger substitution detectors (section 5b, full cohort, 10 seeds, run 2026-12-15; `results/et_full/et_substitution_v2.csv`): same insertions
+and threshold for all; 800 inserted events whatever the block length. Single block, 100 events: pairwise verifier 0.219 (0.197–0.235);
+**verifier enrolled on enrolment + the 10 warm-up blocks of the session 0.318 (0.296–0.340)** (35.1% vs 3.3% null); per-user logistic 0.233;
+Wasserstein distance 0.146; one-class SVM 0.061. Longer blocks do not help (best 0.270 at 200, 0.242 at 400 events). Gain assumes the first
+1,000 events of the session are genuine.
+
 ## KMT payment-form dataset (added Dec 2026, `ca_kmt.ipynb`)
 
 Mendeley `fnf8b85kr6` v1 (Nnamoko et al., CC BY 4.0): `data/kmt/raw_kmt_dataset/raw_kmt_user_*.json`, 88 people, one sitting each,
@@ -104,14 +110,10 @@ Results, 10 seeds (`results/kmt_*.csv`, `kmt_ci.csv`):
 Run on the machine with the full setup (all datasets in `data/`, `results/features_full.csv` and the block caches present).
 
 1. Done 2026-12-15 (see results above). **Agents as impostors on E-Testing.** Make sure `results/features_full.csv` exists (else run `agent_detection_experiments.ipynb` sections 1–2), then run `ca_etesting.ipynb`; section 6 writes `et_agent_impostors.csv`. Only `mf_click_hold_med` / `mf_click_hold_cv` are shared, so treat it as a weak check, not a claim.
-2. **Stronger substitution detector.** Current margin is about 0.18 at 1% false alarms. Try, in `ca_etesting.ipynb` section 5:
-   - a per-user model trained on the user's own earlier sessions (one-class or user-vs-others) instead of the shared pairwise verifier;
-   - 200- or 400-event blocks in the stream (better EER, fewer blocks per insertion: keep the inserted duration fixed, not the block count);
-   - a distribution distance (Wasserstein between the recent window and the enrolment events), the method of the original study.
-   Report `detected − null` with the bootstrap interval, never raw detection.
+2. Done 2026-12-15 (see above). **Stronger substitution detector** (`ca_etesting.ipynb` section 5b).
 3. Done 2026-12-15 (see above). **Full cohort.** `ET_MAX_USERS=1065` (env var or config cell). First run about 2–3 h (features are cached after).
 4. Done 2026-12-15 (see above). **Session-gap sensitivity.** Rerun with `SESSION_GAP_MIN` 10 and 60 and check the EER and substitution margin do not depend on the 30-minute choice. Cache files carry the gap in their name.
-5. **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
+5. Done 2026-12-15 (section 8; Paper 2 §4.8/§5.7 gap and no-coordinates sentences; 5b not yet in the paper). **Update `ca_etesting.ipynb` section 8 and the paper** with the final numbers; state that E-Testing has no cursor coordinates and that cross-dataset tests with Balabit / SapiMouse / Bogazici are not possible for that reason.
 6. **Commit** the new `et_*.csv` files and the notebook (without outputs) to `main`.
 7. **Own data:** a collector (one script tag with a site token) deployed on 2–3 platforms, and a harness that records real pointer-moving LLM agents there (removes the "simulated attack" objection).
 
