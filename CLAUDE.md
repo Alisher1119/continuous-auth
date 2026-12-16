@@ -63,7 +63,10 @@ text and picks one action per step; the harness moves the mouse and types key by
 Claude Opus 5.5 (API), gemma3:12b, qwen3:14b (Ollama) × Shopping/Forums × 10, CDP. Task success 20/20, 19/20, 0/20 (qwen loops;
 `task_success.csv`). Flagged at 5% FPR (`detection_rates.csv`, 10 seeds): naive 0–2% in all cells; hardened 30–35% Shopping, 0% Forums;
 pacing-aware 99–100% in all cells except qwen Shopping 31% (irregular gaps from failed steps). At 1% FPR pacing-aware 37–96%
-(qwen Shopping 2%). 10 sessions per cell, one machine and site: indicative, not yet in a paper.
+(qwen Shopping 2%). Caveat: pacing-aware also flags the scripted agent with human waits via CDP (87% Forums / 100% Shopping) but
+1.8% via OS input (harness `results/detection_rates.csv`), so its LLM rate may reflect CDP input, not pauses; all LLM runs are CDP.
+10 sessions per cell, one machine and site: indicative. In Paper 1 (2026-12-16): abstract, contribution 4, §4.10, §5.8 + Table 11
+(KMT table renumbered 12), §6.3, conclusion, data availability.
 
 Archive of this repo for the ICAIIT paper: tag `icaiit-2026`, DOI 10.5281/zenodo.25012360.
 
