@@ -65,6 +65,9 @@ Claude Opus 5.5 (API), gemma3:12b, qwen3:14b (Ollama) × Shopping/Forums × 10, 
 pacing-aware 99–100% in all cells except qwen Shopping 31% (irregular gaps from failed steps). At 1% FPR pacing-aware 37–96%
 (qwen Shopping 2%). Caveat: pacing-aware also flags the scripted agent with human waits via CDP (87% Forums / 100% Shopping) but
 1.8% via OS input (harness `results/detection_rates.csv`), so its LLM rate may reflect CDP input, not pauses; all LLM runs are CDP.
+OS-input LLM runs (2026-12-16, `results/llm_os_v1/`, Opus only): pacing-aware Forums 100% (OS) vs 100% (CDP), Shopping 59% vs 100%;
+hardened Shopping 83% vs 30%. So on Forums it catches the pauses; on Shopping part was CDP. Pending (user decision): gemma3 OS, and qwen4
+(LAN SGLang, backend `oai`) OS + CDP; then qwen4 replaces qwen3:14b everywhere incl. Paper 1 (no qwen3 mention).
 10 sessions per cell, one machine and site: indicative. In Paper 1 (2026-12-16): abstract, contribution 4, §4.10, §5.8 + Table 11
 (KMT table renumbered 12), §6.3, conclusion, data availability.
 
