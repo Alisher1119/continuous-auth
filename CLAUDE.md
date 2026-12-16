@@ -72,7 +72,7 @@ pacing-aware 99–100% in all cells except qwen Shopping 31% (irregular gaps fro
 OS-input LLM runs (2026-12-16, `results/llm_os_v1/`, Opus only): pacing-aware Forums 100% (OS) vs 100% (CDP), Shopping 59% vs 100%;
 hardened Shopping 83% vs 30%. So on Forums it catches the pauses; on Shopping part was CDP. Pending (user decision): gemma3 OS, and qwen4
 (LAN SGLang, backend `oai`) OS + CDP; then qwen4 replaces qwen3:14b everywhere incl. Paper 1 (no qwen3 mention).
-qwen4 done 2026-12-16 (~0.7 s/step; tasks CDP 6+9/20, OS 8+10/20). 5% FPR Shop/Forums: CDP pacing-aware 92/95%, OS 13/4%;
+qwen4 = Qwen4-35B-A3B FP8, SGLang 0.5.24, speculative decoding, 1 GPU (size from draft model; Paper 1 §4.10 says so). qwen4 done 2026-12-16 (~0.7 s/step; tasks CDP 6+9/20, OS 8+10/20). 5% FPR Shop/Forums: CDP pacing-aware 92/95%, OS 13/4%;
 naive and hardened ≤11% (OS). A fast agent with OS input escapes all detectors. gemma3 OS dropped (user, 2026-12-16).
 Paper 1 updated 2026-12-16 (abstract, contribution 4, §4.10, §5.8, Table 11 with auto./OS rows, §6.3, conclusion): qwen4 replaces
 qwen3:14b, no qwen3 mention; 100 LLM sessions (60 CDP: Opus, gemma3, qwen4; 40 OS: Opus, qwen4).
