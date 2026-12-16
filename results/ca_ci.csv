@@ -84,6 +84,27 @@ experiment,setting,metric,mean,ci_low,ci_high,n_seeds
 7 agents as impostors,balabit | agent: Comet | CA,caught_at_5frr,0.9846666666666668,0.9566666666666667,1.0,10
 7 agents as impostors,balabit | agent: Comet | human model,caught_at_5frr,0.9993333333333332,0.998,1.0,10
 7 agents as impostors,balabit | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,"balabit | LLM agent, auto. | CA",caught_at_5frr,0.7173333333333334,0.5433333333333333,0.8526666666666666,10
+7 agents as impostors,"balabit | LLM agent, auto. | human model",caught_at_5frr,0.40533333333333327,0.3013333333333333,0.49466666666666664,10
+7 agents as impostors,"balabit | LLM agent, auto. | fusion",caught_at_5frr,0.7413333333333333,0.616,0.8253333333333333,10
+7 agents as impostors,"balabit | LLM agent, OS | CA",caught_at_5frr,0.762,0.5913333333333334,0.892,10
+7 agents as impostors,"balabit | LLM agent, OS | human model",caught_at_5frr,0.38,0.2846666666666667,0.454,10
+7 agents as impostors,"balabit | LLM agent, OS | fusion",caught_at_5frr,0.5526666666666668,0.46266666666666667,0.6173333333333333,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, auto. | CA",caught_at_5frr,0.7310000000000001,0.546,0.8800000000000001,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, auto. | human model",caught_at_5frr,0.4,0.275,0.52,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, auto. | fusion",caught_at_5frr,0.8320000000000001,0.671,0.937,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, OS | CA",caught_at_5frr,0.708,0.55,0.8380249999999997,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, OS | human model",caught_at_5frr,0.085,0.06000000000000001,0.11499999999999999,10
+7 agents as impostors,"balabit | LLM: Claude Opus 5.5, OS | fusion",caught_at_5frr,0.24300000000000002,0.17397500000000002,0.312,10
+7 agents as impostors,"balabit | LLM: Qwen4, auto. | CA",caught_at_5frr,0.741,0.577,0.8630000000000001,10
+7 agents as impostors,"balabit | LLM: Qwen4, auto. | human model",caught_at_5frr,0.64,0.47000000000000003,0.7799999999999999,10
+7 agents as impostors,"balabit | LLM: Qwen4, auto. | fusion",caught_at_5frr,0.8150000000000001,0.6799999999999999,0.913,10
+7 agents as impostors,"balabit | LLM: Qwen4, OS | CA",caught_at_5frr,0.825,0.6380000000000001,0.9559999999999998,10
+7 agents as impostors,"balabit | LLM: Qwen4, OS | human model",caught_at_5frr,0.655,0.48,0.79,10
+7 agents as impostors,"balabit | LLM: Qwen4, OS | fusion",caught_at_5frr,0.85,0.709,0.9390000000000001,10
+7 agents as impostors,"balabit | LLM: Gemma 3 12B, auto. | CA",caught_at_5frr,0.684,0.497,0.841,10
+7 agents as impostors,"balabit | LLM: Gemma 3 12B, auto. | human model",caught_at_5frr,0.14500000000000002,0.10500000000000001,0.19,10
+7 agents as impostors,"balabit | LLM: Gemma 3 12B, auto. | fusion",caught_at_5frr,0.5650000000000001,0.43800000000000006,0.681,10
 7 agents as impostors,sapimouse | other human | CA,caught_at_5frr,0.7975555555555556,0.7571666666666668,0.836111111111111,10
 7 agents as impostors,sapimouse | other human | human model,caught_at_5frr,0.043388888888888894,0.03788888888888889,0.049444444444444444,10
 7 agents as impostors,sapimouse | other human | fusion,caught_at_5frr,0.183,0.16194444444444445,0.20366805555555553,10
@@ -99,6 +120,27 @@ experiment,setting,metric,mean,ci_low,ci_high,n_seeds
 7 agents as impostors,sapimouse | agent: Comet | CA,caught_at_5frr,1.0,1.0,1.0,10
 7 agents as impostors,sapimouse | agent: Comet | human model,caught_at_5frr,1.0,1.0,1.0,10
 7 agents as impostors,sapimouse | agent: Comet | fusion,caught_at_5frr,1.0,1.0,1.0,10
+7 agents as impostors,"sapimouse | LLM agent, auto. | CA",caught_at_5frr,0.9674444444444446,0.9540000000000001,0.9796666666666667,10
+7 agents as impostors,"sapimouse | LLM agent, auto. | human model",caught_at_5frr,0.4019444444444445,0.3435,0.4691680555555556,10
+7 agents as impostors,"sapimouse | LLM agent, auto. | fusion",caught_at_5frr,0.8779444444444444,0.8546666666666665,0.9000555555555554,10
+7 agents as impostors,"sapimouse | LLM agent, OS | CA",caught_at_5frr,0.9576666666666668,0.9388333333333334,0.9757777777777777,10
+7 agents as impostors,"sapimouse | LLM agent, OS | human model",caught_at_5frr,0.29122222222222216,0.21966527777777778,0.3688930555555555,10
+7 agents as impostors,"sapimouse | LLM agent, OS | fusion",caught_at_5frr,0.7399444444444445,0.701498611111111,0.7825013888888889,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, auto. | CA",caught_at_5frr,0.9825833333333334,0.9708333333333332,0.9932500000000001,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, auto. | human model",caught_at_5frr,0.4749999999999999,0.40499999999999997,0.5449999999999999,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, auto. | fusion",caught_at_5frr,0.8706666666666667,0.8488333333333333,0.8904166666666666,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, OS | CA",caught_at_5frr,0.9566666666666667,0.9279166666666667,0.9805833333333334,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, OS | human model",caught_at_5frr,0.22000000000000003,0.125,0.32,10
+7 agents as impostors,"sapimouse | LLM: Claude Opus 5.5, OS | fusion",caught_at_5frr,0.5615833333333333,0.50225,0.6294187499999999,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, auto. | CA",caught_at_5frr,0.9328333333333333,0.9070833333333335,0.9550854166666668,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, auto. | human model",caught_at_5frr,0.38,0.30999999999999994,0.4600000000000001,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, auto. | fusion",caught_at_5frr,0.9625833333333332,0.9349166666666667,0.9844166666666666,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, OS | CA",caught_at_5frr,0.9608333333333334,0.94383125,0.9764999999999999,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, OS | human model",caught_at_5frr,0.38,0.31999999999999995,0.445,10
+7 agents as impostors,"sapimouse | LLM: Qwen4, OS | fusion",caught_at_5frr,0.9261666666666668,0.9002500000000001,0.9552520833333333,10
+7 agents as impostors,"sapimouse | LLM: Gemma 3 12B, auto. | CA",caught_at_5frr,0.9861666666666666,0.9759166666666665,0.9953333333333333,10
+7 agents as impostors,"sapimouse | LLM: Gemma 3 12B, auto. | human model",caught_at_5frr,0.36,0.27,0.45499999999999996,10
+7 agents as impostors,"sapimouse | LLM: Gemma 3 12B, auto. | fusion",caught_at_5frr,0.8058333333333334,0.7664166666666666,0.8459166666666667,10
 7 agents as impostors,bogazici | other human | CA,caught_at_5frr,0.26466666666666666,0.21799999999999997,0.3083333333333333,10
 7 agents as impostors,bogazici | other human | human model,caught_at_5frr,0.05299999999999999,0.04533333333333334,0.061,10
 7 agents as impostors,bogazici | other human | fusion,caught_at_5frr,0.10666666666666666,0.089,0.12500833333333325,10
@@ -114,6 +156,27 @@ experiment,setting,metric,mean,ci_low,ci_high,n_seeds
 7 agents as impostors,bogazici | agent: Comet | CA,caught_at_5frr,0.4613333333333333,0.250325,0.6783416666666665,10
 7 agents as impostors,bogazici | agent: Comet | human model,caught_at_5frr,1.0,1.0,1.0,10
 7 agents as impostors,bogazici | agent: Comet | fusion,caught_at_5frr,0.7300000000000001,0.5226666666666666,0.9116666666666665,10
+7 agents as impostors,"bogazici | LLM agent, auto. | CA",caught_at_5frr,0.6373333333333334,0.5376666666666666,0.7226666666666667,10
+7 agents as impostors,"bogazici | LLM agent, auto. | human model",caught_at_5frr,0.007666666666666667,0.0,0.01566666666666667,10
+7 agents as impostors,"bogazici | LLM agent, auto. | fusion",caught_at_5frr,0.12933333333333336,0.073325,0.19334166666666658,10
+7 agents as impostors,"bogazici | LLM agent, OS | CA",caught_at_5frr,0.38333333333333336,0.308,0.457,10
+7 agents as impostors,"bogazici | LLM agent, OS | human model",caught_at_5frr,0.020999999999999998,0.003,0.041999999999999996,10
+7 agents as impostors,"bogazici | LLM agent, OS | fusion",caught_at_5frr,0.15166666666666667,0.10966666666666666,0.19366666666666665,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, auto. | CA",caught_at_5frr,0.765,0.6345000000000001,0.8725124999999998,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, auto. | human model",caught_at_5frr,0.005,0.0,0.015000000000000003,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, auto. | fusion",caught_at_5frr,0.125,0.05650000000000001,0.20299999999999999,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, OS | CA",caught_at_5frr,0.4405,0.3405,0.5355000000000001,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, OS | human model",caught_at_5frr,0.034999999999999996,0.005,0.06999999999999999,10
+7 agents as impostors,"bogazici | LLM: Claude Opus 5.5, OS | fusion",caught_at_5frr,0.185,0.137,0.23200000000000004,10
+7 agents as impostors,"bogazici | LLM: Qwen4, auto. | CA",caught_at_5frr,0.4265,0.32699999999999996,0.5140124999999999,10
+7 agents as impostors,"bogazici | LLM: Qwen4, auto. | human model",caught_at_5frr,0.01,0.0,0.025,10
+7 agents as impostors,"bogazici | LLM: Qwen4, auto. | fusion",caught_at_5frr,0.1385,0.085,0.19250000000000003,10
+7 agents as impostors,"bogazici | LLM: Qwen4, OS | CA",caught_at_5frr,0.3375,0.276,0.40301249999999983,10
+7 agents as impostors,"bogazici | LLM: Qwen4, OS | human model",caught_at_5frr,0.005,0.0,0.015000000000000003,10
+7 agents as impostors,"bogazici | LLM: Qwen4, OS | fusion",caught_at_5frr,0.1295,0.091,0.171,10
+7 agents as impostors,"bogazici | LLM: Gemma 3 12B, auto. | CA",caught_at_5frr,0.791,0.708,0.866,10
+7 agents as impostors,"bogazici | LLM: Gemma 3 12B, auto. | human model",caught_at_5frr,0.005,0.0,0.015000000000000003,10
+7 agents as impostors,"bogazici | LLM: Gemma 3 12B, auto. | fusion",caught_at_5frr,0.131,0.0685,0.211,10
 8a humans-only model,balabit | shape | sapimouse human,alarm_rate,0.16474953617810764,0.13116419294990722,0.1957374768089053,10
 8a humans-only model,balabit | shape | bogazici human,alarm_rate,0.2225751855227184,0.19227965108709805,0.2564554311504579,10
 8a humans-only model,balabit | shape | FP-Agent human,alarm_rate,0.28229755178907723,0.2489642184557439,0.3205273069679849,10

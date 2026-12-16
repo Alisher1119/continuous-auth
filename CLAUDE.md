@@ -46,6 +46,10 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   fusion with the agent detector 70.6% / 100% / 99.9%; takeover in the first 30 s window 95.1% (standard detector 17.5%).
 - External check (mouse-only detector): flags 2.5% Balabit, 4.5% SapiMouse, 4.4% (2.8–6.2%) Bogazici humans; 1.5% GAN mouse bots.
   Bogazici verifier EER 0.29; it rejects 48% of agents with a mouse path, the human model 100% (`ca_agent_impostors.csv`).
+  Harness LLM agents as impostors (run 2026-12-16, `ca_public_mouse.ipynb` §7 reads `../ca-agent-harness/results/llm_{v1,os_v1}`;
+  `ca_ci.csv`): Bogazici human model rejects 0.8% (CDP) / 2.1% (OS) vs FP-Agent humans 12.0%; verifier 63.7% / 38.3% vs 38.2%.
+  Balabit/SapiMouse verifiers ≈ FP-Agent humans (72–76 vs 69; 96–97 vs 92). Human-like LLM agents = just another stranger.
+  In Paper 2 (2026-12-16): abstract, contribution 4, §4.6, §5.5 + new Table 6 (KMT tables renumbered 7, 8), limitations, conclusion, data availability.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
