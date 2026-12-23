@@ -41,6 +41,22 @@ agent + victim's mouse,CA,roc_auc,0.5968205020443913,0.5511370685875802,0.640179
 "LLM: Qwen4, OS + victim's mouse",CA,roc_auc,0.48772358873495864,0.45740039864487775,0.5200617888566241,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",CA,caught_at_5frr,0.01730769230769231,0.005,0.035,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",CA,roc_auc,0.4714661264004573,0.4360331229865868,0.5101314777363446,10,20.0
+agent + victim's mouse (held-out session),CA,caught_at_5frr,0.18038461538461542,0.12653846153846154,0.2450048076923076,10,
+agent + victim's mouse (held-out session),CA,roc_auc,0.6803714001874298,0.6421178378917597,0.7157553802073316,10,
+"LLM agent, auto. + victim's mouse (held-out session)",CA,caught_at_5frr,0.07410256410256409,0.05429326923076923,0.09602564102564103,10,60.0
+"LLM agent, auto. + victim's mouse (held-out session)",CA,roc_auc,0.5515345099137249,0.5217560119267608,0.5811593670218534,10,60.0
+"LLM agent, OS + victim's mouse (held-out session)",CA,caught_at_5frr,0.08509615384615385,0.06865384615384616,0.10269230769230768,10,40.0
+"LLM agent, OS + victim's mouse (held-out session)",CA,roc_auc,0.5606488641113572,0.5353244451215577,0.5859746383279362,10,40.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",CA,caught_at_5frr,0.07365384615384615,0.05730288461538461,0.09096153846153845,10,20.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",CA,roc_auc,0.5490636230006273,0.5241019076738108,0.5733273770748899,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",CA,caught_at_5frr,0.07865384615384616,0.06384615384615384,0.0923076923076923,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",CA,roc_auc,0.5446301829136994,0.5214891714367128,0.5665707318607196,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",CA,caught_at_5frr,0.07807692307692309,0.05846153846153847,0.10019230769230769,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",CA,roc_auc,0.5639725069035302,0.5327168592283902,0.5961375417884959,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",CA,caught_at_5frr,0.09461538461538462,0.07365384615384615,0.11750000000000001,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",CA,roc_auc,0.5763240116075352,0.5502597914938424,0.6036290805836739,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",CA,caught_at_5frr,0.07596153846153846,0.05423076923076923,0.10115384615384615,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",CA,roc_auc,0.5487484125270397,0.5190931576729976,0.5798178977772622,10,20.0
 other human,agent detector,caught_at_5frr,0.06384615384615386,0.04076923076923077,0.09269230769230768,10,
 other human,agent detector,roc_auc,0.4974014543793171,0.4719220224286897,0.5205921992139159,10,
 agent,agent detector,caught_at_5frr,1.0,1.0,1.0,10,
@@ -83,6 +99,22 @@ agent + victim's mouse,agent detector,roc_auc,0.9997901744021671,0.9995561146548
 "LLM: Qwen4, OS + victim's mouse",agent detector,roc_auc,0.37186855877888775,0.3602113893644519,0.3821574574633097,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",agent detector,caught_at_5frr,0.24865384615384617,0.1719230769230769,0.3230769230769231,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",agent detector,roc_auc,0.6096380641452872,0.5915949160170854,0.6313677119029176,10,20.0
+agent + victim's mouse (held-out session),agent detector,caught_at_5frr,1.0,1.0,1.0,10,
+agent + victim's mouse (held-out session),agent detector,roc_auc,0.9998230125794058,0.9996368018448696,0.9999625044710255,10,
+"LLM agent, auto. + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.2085897435897436,0.15499679487179488,0.2681442307692307,10,60.0
+"LLM agent, auto. + victim's mouse (held-out session)",agent detector,roc_auc,0.5737893645013304,0.5579691361280598,0.5905287949975103,10,60.0
+"LLM agent, OS + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.1910576923076923,0.14980769230769234,0.23298557692307684,10,40.0
+"LLM agent, OS + victim's mouse (held-out session)",agent detector,roc_auc,0.5099005529168839,0.49314199202421194,0.5262628164777973,10,40.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.2994230769230769,0.23596153846153842,0.3605769230769231,10,20.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",agent detector,roc_auc,0.6695109281970602,0.6507502479481063,0.687992316632822,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.32596153846153847,0.26211538461538464,0.3853846153846154,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",agent detector,roc_auc,0.6506489483689895,0.6283792167391761,0.6723851741114848,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.1051923076923077,0.07653846153846153,0.1471153846153846,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",agent detector,roc_auc,0.4453271662162422,0.43427762573488166,0.45722231081980985,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.054038461538461535,0.029038461538461534,0.08365384615384615,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",agent detector,roc_auc,0.36840239962259347,0.3515634339734956,0.38614145119352133,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",agent detector,caught_at_5frr,0.23692307692307693,0.16095673076923078,0.315,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",agent detector,roc_auc,0.6067236274882125,0.5855025652848213,0.6308076317485748,10,20.0
 other human,fusion,caught_at_5frr,0.7059615384615385,0.6792307692307693,0.7311538461538462,10,
 other human,fusion,roc_auc,0.9071421522547191,0.898026235690132,0.9160197546700807,10,
 agent,fusion,caught_at_5frr,1.0,1.0,1.0,10,
@@ -125,3 +157,19 @@ agent + victim's mouse,fusion,roc_auc,0.9940590289202035,0.9906525913785258,0.99
 "LLM: Qwen4, OS + victim's mouse",fusion,roc_auc,0.4861256148764224,0.45842290828072707,0.5162071214968114,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",fusion,caught_at_5frr,0.10615384615384615,0.05923076923076924,0.1605769230769231,10,20.0
 "LLM: Gemma 3 12B, auto. + victim's mouse",fusion,roc_auc,0.5945143039901863,0.5542767062697866,0.6363945326998711,10,20.0
+agent + victim's mouse (held-out session),fusion,caught_at_5frr,0.9996153846153846,0.9988461538461539,1.0,10,
+agent + victim's mouse (held-out session),fusion,roc_auc,0.9956290141384052,0.9932206568614745,0.997834648332679,10,
+"LLM agent, auto. + victim's mouse (held-out session)",fusion,caught_at_5frr,0.14621794871794874,0.11301121794871795,0.18557852564102562,10,60.0
+"LLM agent, auto. + victim's mouse (held-out session)",fusion,roc_auc,0.6312161636121036,0.599939529190024,0.6618925474802694,10,60.0
+"LLM agent, OS + victim's mouse (held-out session)",fusion,caught_at_5frr,0.14240384615384616,0.11721153846153846,0.16923076923076924,10,40.0
+"LLM agent, OS + victim's mouse (held-out session)",fusion,roc_auc,0.6199051475715882,0.594676784595236,0.6447830723986802,10,40.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",fusion,caught_at_5frr,0.19134615384615386,0.15307692307692305,0.23653846153846153,10,20.0
+"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",fusion,roc_auc,0.6625469563258262,0.6351680971300413,0.6870204087931491,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",fusion,caught_at_5frr,0.22000000000000003,0.17903846153846154,0.26404326923076915,10,20.0
+"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",fusion,roc_auc,0.6728830162537529,0.6491318960996331,0.695736288948906,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",fusion,caught_at_5frr,0.11000000000000001,0.09192307692307691,0.13038461538461538,10,20.0
+"LLM: Qwen4, auto. + victim's mouse (held-out session)",fusion,roc_auc,0.588581855972177,0.5563327902974333,0.6218171852521789,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",fusion,caught_at_5frr,0.06807692307692308,0.04980769230769231,0.08865865384615379,10,20.0
+"LLM: Qwen4, OS + victim's mouse (held-out session)",fusion,roc_auc,0.565777267102545,0.5416639600131719,0.5914925595243352,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",fusion,caught_at_5frr,0.14807692307692308,0.10615384615384618,0.197889423076923,10,20.0
+"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",fusion,roc_auc,0.6465024094354306,0.6091785639890857,0.6835396472589457,10,20.0

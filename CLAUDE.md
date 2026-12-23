@@ -54,6 +54,8 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   now takes `extra` / `extra_mimic`; `ca_llm_agents_ci.csv`; original rows reproduce `results_continuous_auth.csv` exactly): agent detector
   7.7% (CDP) / 13.8% (OS) vs 6.4% of humans; verifier 93.4 / 86.5%; fusion 90.4 / 84.6%. With the victim's mouse (simulated): verifier
   1.5 / 1.3%, detector 22.2 / 19.7%, fusion 10.4 / 9.2% (FP-Agent agents: 99.9%). In Paper 2 as §4.6, §5.5, Table 7 (KMT tables now 8, 9).
+  Held-out donor (`heldout_mimic=True`: mouse from a genuine session outside the enrolment): verifier 18.0% (12.7–24.5) instead of 6.0% for
+  FP-Agent agents, fusion 100%; LLM agents verifier 7.4 / 8.5%, fusion 14.6 / 14.2%. In Paper 2: abstract, §4.3, §5.1, Table 7, limitations, conclusion.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
