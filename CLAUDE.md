@@ -72,7 +72,7 @@ over 6: 0.094), so report effect sizes and agent-cluster CIs. 5% false alarms pe
 genuine sessions with ≥1 alarm. Takeover (`rc_takeover_*.csv`, hardened, first window): 96.1% at 5%/window (6.1 false alarms/h),
 87.7% at 1% (1.3/h), 77.7% at 0.5%, 61.2% at 0.1% (indicative); naive 13.4% → 1.6%.
 
-Recorded human-like agent (github.com/Alisher1119/ca-agent-harness, v1.1 DOI 10.5281/zenodo.25079035): the standard detector flags
+Recorded human-like agent (github.com/Alisher1119/ca-agent-harness, v1.1 DOI 10.5281/zenodo.25079035, the ICAIIT version; v1.2 with the LLM agents, 2026-12-23, DOI 10.5281/zenodo.25558887): the standard detector flags
 0–6.4% of sessions (pooled 62 sessions: 2.3%, 0.1–9.7%). Augmented detector with LLM-like waits: fill typing 100% caught; key-by-key
 0% Forums, 65% Shopping; human waits 0% (key presses dilute the pacing features).
 
