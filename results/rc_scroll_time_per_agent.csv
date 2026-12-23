@@ -1,0 +1,631 @@
+features,model,attack,held_out_agent,tpr_at_5fpr
+all 84,naive,none,Atlas Agent,1.0
+all 84,naive,pacing,Atlas Agent,1.0
+all 84,naive,mouse+pacing,Atlas Agent,0.057847082494969816
+all 84,naive,mouse+scroll+keys,Atlas Agent,0.05201207243460765
+all 84,naive,mouse+keys+pacing,Atlas Agent,0.057444668008048295
+all 84,naive,everything,Atlas Agent,0.05613682092555332
+all 84,hardened,none,Atlas Agent,1.0
+all 84,hardened,pacing,Atlas Agent,0.9308853118712273
+all 84,hardened,mouse+pacing,Atlas Agent,0.8779678068410461
+all 84,hardened,mouse+scroll+keys,Atlas Agent,0.8688128772635816
+all 84,hardened,mouse+keys+pacing,Atlas Agent,0.05875251509054326
+all 84,hardened,everything,Atlas Agent,0.05331991951710262
+all 84,hardened + pacing,none,Atlas Agent,1.0
+all 84,hardened + pacing,pacing,Atlas Agent,1.0
+all 84,hardened + pacing,mouse+pacing,Atlas Agent,1.0
+all 84,hardened + pacing,mouse+scroll+keys,Atlas Agent,0.7859154929577465
+all 84,hardened + pacing,mouse+keys+pacing,Atlas Agent,0.9988933601609657
+all 84,hardened + pacing,everything,Atlas Agent,0.052213279678068415
+without scroll duration (80),naive,none,Atlas Agent,1.0
+without scroll duration (80),naive,pacing,Atlas Agent,1.0
+without scroll duration (80),naive,mouse+pacing,Atlas Agent,0.05181086519114688
+without scroll duration (80),naive,mouse+scroll+keys,Atlas Agent,0.05352112676056338
+without scroll duration (80),naive,mouse+keys+pacing,Atlas Agent,0.059657947686116694
+without scroll duration (80),naive,everything,Atlas Agent,0.05855130784708249
+without scroll duration (80),hardened,none,Atlas Agent,1.0
+without scroll duration (80),hardened,pacing,Atlas Agent,0.9335010060362172
+without scroll duration (80),hardened,mouse+pacing,Atlas Agent,0.8983903420523139
+without scroll duration (80),hardened,mouse+scroll+keys,Atlas Agent,0.8722334004024145
+without scroll duration (80),hardened,mouse+keys+pacing,Atlas Agent,0.056841046277665994
+without scroll duration (80),hardened,everything,Atlas Agent,0.05331991951710262
+without scroll duration (80),hardened + pacing,none,Atlas Agent,1.0
+without scroll duration (80),hardened + pacing,pacing,Atlas Agent,1.0
+without scroll duration (80),hardened + pacing,mouse+pacing,Atlas Agent,0.9949698189134809
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Atlas Agent,0.7244466800804829
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Atlas Agent,0.7736418511066399
+without scroll duration (80),hardened + pacing,everything,Atlas Agent,0.050804828973843065
+without scroll duration and the ten (70),naive,none,Atlas Agent,1.0
+without scroll duration and the ten (70),naive,pacing,Atlas Agent,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,Atlas Agent,0.14698189134808853
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Atlas Agent,0.35995975855130785
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Atlas Agent,0.07645875251509054
+without scroll duration and the ten (70),naive,everything,Atlas Agent,0.05462776659959758
+without scroll duration and the ten (70),hardened,none,Atlas Agent,1.0
+without scroll duration and the ten (70),hardened,pacing,Atlas Agent,0.9351106639839035
+without scroll duration and the ten (70),hardened,mouse+pacing,Atlas Agent,0.8758551307847082
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Atlas Agent,0.870824949698189
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Atlas Agent,0.05674044265593562
+without scroll duration and the ten (70),hardened,everything,Atlas Agent,0.05472837022132797
+without scroll duration and the ten (70),hardened + pacing,none,Atlas Agent,1.0
+without scroll duration and the ten (70),hardened + pacing,pacing,Atlas Agent,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Atlas Agent,0.9968812877263582
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Atlas Agent,0.7318913480885312
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Atlas Agent,0.8241448692152918
+without scroll duration and the ten (70),hardened + pacing,everything,Atlas Agent,0.05160965794768611
+scroll only (14),naive,none,Atlas Agent,0.9998993963782696
+scroll only (14),naive,pacing,Atlas Agent,0.9998993963782696
+scroll only (14),naive,mouse+pacing,Atlas Agent,0.9998993963782696
+scroll only (14),naive,mouse+scroll+keys,Atlas Agent,0.05241448692152918
+scroll only (14),naive,mouse+keys+pacing,Atlas Agent,0.9998993963782696
+scroll only (14),naive,everything,Atlas Agent,0.052615694164989936
+scroll only (14),hardened,none,Atlas Agent,1.0
+scroll only (14),hardened,pacing,Atlas Agent,1.0
+scroll only (14),hardened,mouse+pacing,Atlas Agent,1.0
+scroll only (14),hardened,mouse+scroll+keys,Atlas Agent,0.055331991951710256
+scroll only (14),hardened,mouse+keys+pacing,Atlas Agent,1.0
+scroll only (14),hardened,everything,Atlas Agent,0.05231388329979879
+scroll only (14),hardened + pacing,none,Atlas Agent,1.0
+scroll only (14),hardened + pacing,pacing,Atlas Agent,1.0
+scroll only (14),hardened + pacing,mouse+pacing,Atlas Agent,1.0
+scroll only (14),hardened + pacing,mouse+scroll+keys,Atlas Agent,0.05331991951710262
+scroll only (14),hardened + pacing,mouse+keys+pacing,Atlas Agent,1.0
+scroll only (14),hardened + pacing,everything,Atlas Agent,0.051710261569416494
+"scroll only, without duration (10)",naive,none,Atlas Agent,0.9482897384305835
+"scroll only, without duration (10)",naive,pacing,Atlas Agent,0.9482897384305835
+"scroll only, without duration (10)",naive,mouse+pacing,Atlas Agent,0.9482897384305835
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Atlas Agent,0.05261569416498994
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Atlas Agent,0.9482897384305835
+"scroll only, without duration (10)",naive,everything,Atlas Agent,0.05100603621730382
+"scroll only, without duration (10)",hardened,none,Atlas Agent,0.9536217303822937
+"scroll only, without duration (10)",hardened,pacing,Atlas Agent,0.9536217303822937
+"scroll only, without duration (10)",hardened,mouse+pacing,Atlas Agent,0.9536217303822937
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Atlas Agent,0.049798792756539235
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Atlas Agent,0.9536217303822937
+"scroll only, without duration (10)",hardened,everything,Atlas Agent,0.053420523138833
+"scroll only, without duration (10)",hardened + pacing,none,Atlas Agent,0.903420523138833
+"scroll only, without duration (10)",hardened + pacing,pacing,Atlas Agent,0.903420523138833
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Atlas Agent,0.903420523138833
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Atlas Agent,0.05372233400402414
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Atlas Agent,0.903420523138833
+"scroll only, without duration (10)",hardened + pacing,everything,Atlas Agent,0.05462776659959758
+all 84,naive,none,Browser Use,1.0
+all 84,naive,pacing,Browser Use,1.0
+all 84,naive,mouse+pacing,Browser Use,0.059789288849868304
+all 84,naive,mouse+scroll+keys,Browser Use,0.0636523266022827
+all 84,naive,mouse+keys+pacing,Browser Use,0.0530289727831431
+all 84,naive,everything,Browser Use,0.05654082528533801
+all 84,hardened,none,Browser Use,0.9991220368744512
+all 84,hardened,pacing,Browser Use,0.9045654082528534
+all 84,hardened,mouse+pacing,Browser Use,0.7993854258121159
+all 84,hardened,mouse+scroll+keys,Browser Use,0.9985074626865671
+all 84,hardened,mouse+keys+pacing,Browser Use,0.06505706760316067
+all 84,hardened,everything,Browser Use,0.05460930640913082
+all 84,hardened + pacing,none,Browser Use,0.9991220368744512
+all 84,hardened + pacing,pacing,Browser Use,1.0
+all 84,hardened + pacing,mouse+pacing,Browser Use,0.9967515364354697
+all 84,hardened + pacing,mouse+scroll+keys,Browser Use,0.9982440737489024
+all 84,hardened + pacing,mouse+keys+pacing,Browser Use,0.844776119402985
+all 84,hardened + pacing,everything,Browser Use,0.053467954345917466
+without scroll duration (80),naive,none,Browser Use,1.0
+without scroll duration (80),naive,pacing,Browser Use,1.0
+without scroll duration (80),naive,mouse+pacing,Browser Use,0.05803336259877086
+without scroll duration (80),naive,mouse+scroll+keys,Browser Use,0.06540825285338016
+without scroll duration (80),naive,mouse+keys+pacing,Browser Use,0.05539947322212467
+without scroll duration (80),naive,everything,Browser Use,0.0568920105355575
+without scroll duration (80),hardened,none,Browser Use,0.9991220368744512
+without scroll duration (80),hardened,pacing,Browser Use,0.8812115891132573
+without scroll duration (80),hardened,mouse+pacing,Browser Use,0.7805970149253731
+without scroll duration (80),hardened,mouse+scroll+keys,Browser Use,0.9983318700614575
+without scroll duration (80),hardened,mouse+keys+pacing,Browser Use,0.05987708516242318
+without scroll duration (80),hardened,everything,Browser Use,0.05469710272168569
+without scroll duration (80),hardened + pacing,none,Browser Use,0.9991220368744512
+without scroll duration (80),hardened + pacing,pacing,Browser Use,0.9999122036874452
+without scroll duration (80),hardened + pacing,mouse+pacing,Browser Use,0.9878841088674276
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Browser Use,0.9925373134328359
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Browser Use,0.6350307287093943
+without scroll duration (80),hardened + pacing,everything,Browser Use,0.05206321334503951
+without scroll duration and the ten (70),naive,none,Browser Use,1.0
+without scroll duration and the ten (70),naive,pacing,Browser Use,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,Browser Use,0.059789288849868304
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Browser Use,0.10395083406496927
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Browser Use,0.03467954345917472
+without scroll duration and the ten (70),naive,everything,Browser Use,0.06215978928884987
+without scroll duration and the ten (70),hardened,none,Browser Use,0.9991220368744512
+without scroll duration and the ten (70),hardened,pacing,Browser Use,0.9053555750658472
+without scroll duration and the ten (70),hardened,mouse+pacing,Browser Use,0.7877963125548727
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Browser Use,0.9983318700614575
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Browser Use,0.06470588235294117
+without scroll duration and the ten (70),hardened,everything,Browser Use,0.055662862159789286
+without scroll duration and the ten (70),hardened + pacing,none,Browser Use,0.9991220368744512
+without scroll duration and the ten (70),hardened + pacing,pacing,Browser Use,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Browser Use,0.9938542581211589
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Browser Use,0.9892888498683055
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Browser Use,0.6601404741000878
+without scroll duration and the ten (70),hardened + pacing,everything,Browser Use,0.05118525021949079
+scroll only (14),naive,none,Browser Use,0.8906057945566286
+scroll only (14),naive,pacing,Browser Use,0.8906057945566286
+scroll only (14),naive,mouse+pacing,Browser Use,0.8906057945566286
+scroll only (14),naive,mouse+scroll+keys,Browser Use,0.052941176470588235
+scroll only (14),naive,mouse+keys+pacing,Browser Use,0.8906057945566286
+scroll only (14),naive,everything,Browser Use,0.048200175592625114
+scroll only (14),hardened,none,Browser Use,0.9349429323968395
+scroll only (14),hardened,pacing,Browser Use,0.9349429323968395
+scroll only (14),hardened,mouse+pacing,Browser Use,0.9349429323968395
+scroll only (14),hardened,mouse+scroll+keys,Browser Use,0.05302897278314311
+scroll only (14),hardened,mouse+keys+pacing,Browser Use,0.9349429323968395
+scroll only (14),hardened,everything,Browser Use,0.0495171202809482
+scroll only (14),hardened + pacing,none,Browser Use,0.9348551360842844
+scroll only (14),hardened + pacing,pacing,Browser Use,0.9348551360842844
+scroll only (14),hardened + pacing,mouse+pacing,Browser Use,0.9348551360842844
+scroll only (14),hardened + pacing,mouse+scroll+keys,Browser Use,0.053643546971027224
+scroll only (14),hardened + pacing,mouse+keys+pacing,Browser Use,0.9348551360842844
+scroll only (14),hardened + pacing,everything,Browser Use,0.04960491659350307
+"scroll only, without duration (10)",naive,none,Browser Use,0.8082528533801581
+"scroll only, without duration (10)",naive,pacing,Browser Use,0.8082528533801581
+"scroll only, without duration (10)",naive,mouse+pacing,Browser Use,0.8082528533801581
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Browser Use,0.05390693590869183
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Browser Use,0.8082528533801581
+"scroll only, without duration (10)",naive,everything,Browser Use,0.05302897278314311
+"scroll only, without duration (10)",hardened,none,Browser Use,0.7848112379280071
+"scroll only, without duration (10)",hardened,pacing,Browser Use,0.7848112379280071
+"scroll only, without duration (10)",hardened,mouse+pacing,Browser Use,0.7848112379280071
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Browser Use,0.05425812115891132
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Browser Use,0.7848112379280071
+"scroll only, without duration (10)",hardened,everything,Browser Use,0.05320456540825286
+"scroll only, without duration (10)",hardened + pacing,none,Browser Use,0.7696224758560141
+"scroll only, without duration (10)",hardened + pacing,pacing,Browser Use,0.7696224758560141
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Browser Use,0.7696224758560141
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Browser Use,0.051536435469710276
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Browser Use,0.7696224758560141
+"scroll only, without duration (10)",hardened + pacing,everything,Browser Use,0.051887620719929764
+all 84,naive,none,ChatGPT Agent,1.0
+all 84,naive,pacing,ChatGPT Agent,1.0
+all 84,naive,mouse+pacing,ChatGPT Agent,0.06288866599799399
+all 84,naive,mouse+scroll+keys,ChatGPT Agent,0.08635907723169509
+all 84,naive,mouse+keys+pacing,ChatGPT Agent,0.0485456369107322
+all 84,naive,everything,ChatGPT Agent,0.05305917753259779
+all 84,hardened,none,ChatGPT Agent,0.9966900702106318
+all 84,hardened,pacing,ChatGPT Agent,0.5756268806419258
+all 84,hardened,mouse+pacing,ChatGPT Agent,0.3223671013039117
+all 84,hardened,mouse+scroll+keys,ChatGPT Agent,0.811334002006018
+all 84,hardened,mouse+keys+pacing,ChatGPT Agent,0.06098294884653962
+all 84,hardened,everything,ChatGPT Agent,0.05366098294884654
+all 84,hardened + pacing,none,ChatGPT Agent,1.0
+all 84,hardened + pacing,pacing,ChatGPT Agent,1.0
+all 84,hardened + pacing,mouse+pacing,ChatGPT Agent,0.11534603811434303
+all 84,hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0.6568706118355065
+all 84,hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0.026178535606820465
+all 84,hardened + pacing,everything,ChatGPT Agent,0.0555667001003009
+without scroll duration (80),naive,none,ChatGPT Agent,1.0
+without scroll duration (80),naive,pacing,ChatGPT Agent,1.0
+without scroll duration (80),naive,mouse+pacing,ChatGPT Agent,0.06569709127382146
+without scroll duration (80),naive,mouse+scroll+keys,ChatGPT Agent,0.08545636910732197
+without scroll duration (80),naive,mouse+keys+pacing,ChatGPT Agent,0.050852557673019064
+without scroll duration (80),naive,everything,ChatGPT Agent,0.054964894684052155
+without scroll duration (80),hardened,none,ChatGPT Agent,0.9939819458375124
+without scroll duration (80),hardened,pacing,ChatGPT Agent,0.5559679037111334
+without scroll duration (80),hardened,mouse+pacing,ChatGPT Agent,0.3051153460381143
+without scroll duration (80),hardened,mouse+scroll+keys,ChatGPT Agent,0.8001003009027082
+without scroll duration (80),hardened,mouse+keys+pacing,ChatGPT Agent,0.058074222668004015
+without scroll duration (80),hardened,everything,ChatGPT Agent,0.05346038114343029
+without scroll duration (80),hardened + pacing,none,ChatGPT Agent,1.0
+without scroll duration (80),hardened + pacing,pacing,ChatGPT Agent,1.0
+without scroll duration (80),hardened + pacing,mouse+pacing,ChatGPT Agent,0.1477432296890672
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0.5302908726178536
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0.021464393179538615
+without scroll duration (80),hardened + pacing,everything,ChatGPT Agent,0.05356068204613842
+without scroll duration and the ten (70),naive,none,ChatGPT Agent,1.0
+without scroll duration and the ten (70),naive,pacing,ChatGPT Agent,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,ChatGPT Agent,0.09448345035105317
+without scroll duration and the ten (70),naive,mouse+scroll+keys,ChatGPT Agent,0.195987963891675
+without scroll duration and the ten (70),naive,mouse+keys+pacing,ChatGPT Agent,0.07763289869608828
+without scroll duration and the ten (70),naive,everything,ChatGPT Agent,0.06579739217652959
+without scroll duration and the ten (70),hardened,none,ChatGPT Agent,0.9972918756268806
+without scroll duration and the ten (70),hardened,pacing,ChatGPT Agent,0.5720160481444333
+without scroll duration and the ten (70),hardened,mouse+pacing,ChatGPT Agent,0.3164493480441324
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,ChatGPT Agent,0.8062186559679038
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,ChatGPT Agent,0.05566700100300903
+without scroll duration and the ten (70),hardened,everything,ChatGPT Agent,0.05456369107321966
+without scroll duration and the ten (70),hardened + pacing,none,ChatGPT Agent,1.0
+without scroll duration and the ten (70),hardened + pacing,pacing,ChatGPT Agent,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,ChatGPT Agent,0.10932798395185557
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0.5226680040120362
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0.02156469408224674
+without scroll duration and the ten (70),hardened + pacing,everything,ChatGPT Agent,0.053861584754262795
+scroll only (14),naive,none,ChatGPT Agent,0.0012036108324974923
+scroll only (14),naive,pacing,ChatGPT Agent,0.0012036108324974923
+scroll only (14),naive,mouse+pacing,ChatGPT Agent,0.0012036108324974923
+scroll only (14),naive,mouse+scroll+keys,ChatGPT Agent,0.08605817452357072
+scroll only (14),naive,mouse+keys+pacing,ChatGPT Agent,0.0012036108324974923
+scroll only (14),naive,everything,ChatGPT Agent,0.08084252758274825
+scroll only (14),hardened,none,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened,pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened,mouse+pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened,mouse+scroll+keys,ChatGPT Agent,0.05255767301905717
+scroll only (14),hardened,mouse+keys+pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened,everything,ChatGPT Agent,0.051654964894684054
+scroll only (14),hardened + pacing,none,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened + pacing,pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened + pacing,mouse+pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0.051955867602808424
+scroll only (14),hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0.0006018054162487463
+scroll only (14),hardened + pacing,everything,ChatGPT Agent,0.05285857572718154
+"scroll only, without duration (10)",naive,none,ChatGPT Agent,0.002808425275827482
+"scroll only, without duration (10)",naive,pacing,ChatGPT Agent,0.002808425275827482
+"scroll only, without duration (10)",naive,mouse+pacing,ChatGPT Agent,0.002808425275827482
+"scroll only, without duration (10)",naive,mouse+scroll+keys,ChatGPT Agent,0.050551654964894686
+"scroll only, without duration (10)",naive,mouse+keys+pacing,ChatGPT Agent,0.002808425275827482
+"scroll only, without duration (10)",naive,everything,ChatGPT Agent,0.055065195586760284
+"scroll only, without duration (10)",hardened,none,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened,pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened,mouse+pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,ChatGPT Agent,0.051354062186559676
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened,everything,ChatGPT Agent,0.051855566700100296
+"scroll only, without duration (10)",hardened + pacing,none,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened + pacing,pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,ChatGPT Agent,0.05045135406218656
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,ChatGPT Agent,0.0017051153460381143
+"scroll only, without duration (10)",hardened + pacing,everything,ChatGPT Agent,0.0526579739217653
+all 84,naive,none,Claude,1.0
+all 84,naive,pacing,Claude,1.0
+all 84,naive,mouse+pacing,Claude,0.1406187624750499
+all 84,naive,mouse+scroll+keys,Claude,0.10069860279441119
+all 84,naive,mouse+keys+pacing,Claude,0.05728542914171657
+all 84,naive,everything,Claude,0.058383233532934134
+all 84,hardened,none,Claude,1.0
+all 84,hardened,pacing,Claude,0.849500998003992
+all 84,hardened,mouse+pacing,Claude,0.7435129740518962
+all 84,hardened,mouse+scroll+keys,Claude,1.0
+all 84,hardened,mouse+keys+pacing,Claude,0.05808383233532934
+all 84,hardened,everything,Claude,0.05409181636726547
+all 84,hardened + pacing,none,Claude,1.0
+all 84,hardened + pacing,pacing,Claude,1.0
+all 84,hardened + pacing,mouse+pacing,Claude,0.975249500998004
+all 84,hardened + pacing,mouse+scroll+keys,Claude,1.0
+all 84,hardened + pacing,mouse+keys+pacing,Claude,0.7889221556886228
+all 84,hardened + pacing,everything,Claude,0.056686626746506985
+without scroll duration (80),naive,none,Claude,1.0
+without scroll duration (80),naive,pacing,Claude,1.0
+without scroll duration (80),naive,mouse+pacing,Claude,0.11606786427145707
+without scroll duration (80),naive,mouse+scroll+keys,Claude,0.09760479041916167
+without scroll duration (80),naive,mouse+keys+pacing,Claude,0.055489021956087826
+without scroll duration (80),naive,everything,Claude,0.0560878243512974
+without scroll duration (80),hardened,none,Claude,1.0
+without scroll duration (80),hardened,pacing,Claude,0.8665668662674652
+without scroll duration (80),hardened,mouse+pacing,Claude,0.7544910179640719
+without scroll duration (80),hardened,mouse+scroll+keys,Claude,1.0
+without scroll duration (80),hardened,mouse+keys+pacing,Claude,0.05738522954091816
+without scroll duration (80),hardened,everything,Claude,0.053992015968063876
+without scroll duration (80),hardened + pacing,none,Claude,1.0
+without scroll duration (80),hardened + pacing,pacing,Claude,1.0
+without scroll duration (80),hardened + pacing,mouse+pacing,Claude,0.9071856287425148
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Claude,0.9957085828343313
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Claude,0.47774451097804393
+without scroll duration (80),hardened + pacing,everything,Claude,0.0530938123752495
+without scroll duration and the ten (70),naive,none,Claude,1.0
+without scroll duration and the ten (70),naive,pacing,Claude,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,Claude,0.3097804391217565
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Claude,0.16756487025948102
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Claude,0.07425149700598802
+without scroll duration and the ten (70),naive,everything,Claude,0.05588822355289421
+without scroll duration and the ten (70),hardened,none,Claude,1.0
+without scroll duration and the ten (70),hardened,pacing,Claude,0.8966067864271456
+without scroll duration and the ten (70),hardened,mouse+pacing,Claude,0.8112774451097804
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Claude,1.0
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Claude,0.055489021956087826
+without scroll duration and the ten (70),hardened,everything,Claude,0.05129740518962076
+without scroll duration and the ten (70),hardened + pacing,none,Claude,1.0
+without scroll duration and the ten (70),hardened + pacing,pacing,Claude,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Claude,0.9279441117764471
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Claude,0.9955089820359282
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Claude,0.48522954091816367
+without scroll duration and the ten (70),hardened + pacing,everything,Claude,0.05419161676646707
+scroll only (14),naive,none,Claude,0.8239520958083831
+scroll only (14),naive,pacing,Claude,0.8239520958083831
+scroll only (14),naive,mouse+pacing,Claude,0.8239520958083831
+scroll only (14),naive,mouse+scroll+keys,Claude,0.05189620758483034
+scroll only (14),naive,mouse+keys+pacing,Claude,0.8239520958083831
+scroll only (14),naive,everything,Claude,0.056686626746506985
+scroll only (14),hardened,none,Claude,0.8209580838323353
+scroll only (14),hardened,pacing,Claude,0.8209580838323353
+scroll only (14),hardened,mouse+pacing,Claude,0.8209580838323353
+scroll only (14),hardened,mouse+scroll+keys,Claude,0.05459081836327345
+scroll only (14),hardened,mouse+keys+pacing,Claude,0.8209580838323353
+scroll only (14),hardened,everything,Claude,0.0562874251497006
+scroll only (14),hardened + pacing,none,Claude,0.8119760479041916
+scroll only (14),hardened + pacing,pacing,Claude,0.8119760479041916
+scroll only (14),hardened + pacing,mouse+pacing,Claude,0.8119760479041916
+scroll only (14),hardened + pacing,mouse+scroll+keys,Claude,0.05249500998003992
+scroll only (14),hardened + pacing,mouse+keys+pacing,Claude,0.8119760479041916
+scroll only (14),hardened + pacing,everything,Claude,0.055489021956087826
+"scroll only, without duration (10)",naive,none,Claude,0.6021956087824352
+"scroll only, without duration (10)",naive,pacing,Claude,0.6021956087824352
+"scroll only, without duration (10)",naive,mouse+pacing,Claude,0.6021956087824352
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Claude,0.05538922155688623
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Claude,0.6021956087824352
+"scroll only, without duration (10)",naive,everything,Claude,0.051796407185628744
+"scroll only, without duration (10)",hardened,none,Claude,0.5731536926147704
+"scroll only, without duration (10)",hardened,pacing,Claude,0.5731536926147704
+"scroll only, without duration (10)",hardened,mouse+pacing,Claude,0.5731536926147704
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Claude,0.057884231536926144
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Claude,0.5731536926147704
+"scroll only, without duration (10)",hardened,everything,Claude,0.05079840319361277
+"scroll only, without duration (10)",hardened + pacing,none,Claude,0.5754491017964072
+"scroll only, without duration (10)",hardened + pacing,pacing,Claude,0.5754491017964072
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Claude,0.5754491017964072
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Claude,0.056686626746506985
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Claude,0.5754491017964072
+"scroll only, without duration (10)",hardened + pacing,everything,Claude,0.0501996007984032
+all 84,naive,none,Comet,1.0
+all 84,naive,pacing,Comet,1.0
+all 84,naive,mouse+pacing,Comet,0.09970760233918127
+all 84,naive,mouse+scroll+keys,Comet,0.061988304093567245
+all 84,naive,mouse+keys+pacing,Comet,0.055750487329434696
+all 84,naive,everything,Comet,0.056530214424951264
+all 84,hardened,none,Comet,1.0
+all 84,hardened,pacing,Comet,0.9244639376218323
+all 84,hardened,mouse+pacing,Comet,0.8745614035087719
+all 84,hardened,mouse+scroll+keys,Comet,0.9859649122807017
+all 84,hardened,mouse+keys+pacing,Comet,0.06208576998050682
+all 84,hardened,everything,Comet,0.0537037037037037
+all 84,hardened + pacing,none,Comet,1.0
+all 84,hardened + pacing,pacing,Comet,1.0
+all 84,hardened + pacing,mouse+pacing,Comet,0.9983430799220272
+all 84,hardened + pacing,mouse+scroll+keys,Comet,0.9205653021442496
+all 84,hardened + pacing,mouse+keys+pacing,Comet,0.8705653021442495
+all 84,hardened + pacing,everything,Comet,0.05214424951267056
+without scroll duration (80),naive,none,Comet,1.0
+without scroll duration (80),naive,pacing,Comet,1.0
+without scroll duration (80),naive,mouse+pacing,Comet,0.0854775828460039
+without scroll duration (80),naive,mouse+scroll+keys,Comet,0.06374269005847952
+without scroll duration (80),naive,mouse+keys+pacing,Comet,0.051949317738791426
+without scroll duration (80),naive,everything,Comet,0.05623781676413255
+without scroll duration (80),hardened,none,Comet,1.0
+without scroll duration (80),hardened,pacing,Comet,0.9181286549707602
+without scroll duration (80),hardened,mouse+pacing,Comet,0.8764132553606239
+without scroll duration (80),hardened,mouse+scroll+keys,Comet,0.9865497076023392
+without scroll duration (80),hardened,mouse+keys+pacing,Comet,0.05799220272904483
+without scroll duration (80),hardened,everything,Comet,0.05458089668615984
+without scroll duration (80),hardened + pacing,none,Comet,1.0
+without scroll duration (80),hardened + pacing,pacing,Comet,1.0
+without scroll duration (80),hardened + pacing,mouse+pacing,Comet,0.9973684210526315
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Comet,0.891812865497076
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Comet,0.6574074074074074
+without scroll duration (80),hardened + pacing,everything,Comet,0.05380116959064327
+without scroll duration and the ten (70),naive,none,Comet,1.0
+without scroll duration and the ten (70),naive,pacing,Comet,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,Comet,0.30292397660818715
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Comet,0.2682261208576998
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Comet,0.09200779727095516
+without scroll duration and the ten (70),naive,everything,Comet,0.05643274853801169
+without scroll duration and the ten (70),hardened,none,Comet,1.0
+without scroll duration and the ten (70),hardened,pacing,Comet,0.9216374269005847
+without scroll duration and the ten (70),hardened,mouse+pacing,Comet,0.8685185185185185
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Comet,0.9848927875243664
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Comet,0.05867446393762184
+without scroll duration and the ten (70),hardened,everything,Comet,0.05321637426900585
+without scroll duration and the ten (70),hardened + pacing,none,Comet,1.0
+without scroll duration and the ten (70),hardened + pacing,pacing,Comet,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Comet,0.9946393762183237
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Comet,0.8833333333333334
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Comet,0.5432748538011696
+without scroll duration and the ten (70),hardened + pacing,everything,Comet,0.05428849902534113
+scroll only (14),naive,none,Comet,0.9729044834307992
+scroll only (14),naive,pacing,Comet,0.9729044834307992
+scroll only (14),naive,mouse+pacing,Comet,0.9729044834307992
+scroll only (14),naive,mouse+scroll+keys,Comet,0.05116959064327485
+scroll only (14),naive,mouse+keys+pacing,Comet,0.9729044834307992
+scroll only (14),naive,everything,Comet,0.04922027290448343
+scroll only (14),hardened,none,Comet,0.9516569200779728
+scroll only (14),hardened,pacing,Comet,0.9516569200779728
+scroll only (14),hardened,mouse+pacing,Comet,0.9516569200779728
+scroll only (14),hardened,mouse+scroll+keys,Comet,0.05224171539961013
+scroll only (14),hardened,mouse+keys+pacing,Comet,0.9516569200779728
+scroll only (14),hardened,everything,Comet,0.049415204678362565
+scroll only (14),hardened + pacing,none,Comet,0.953606237816764
+scroll only (14),hardened + pacing,pacing,Comet,0.953606237816764
+scroll only (14),hardened + pacing,mouse+pacing,Comet,0.953606237816764
+scroll only (14),hardened + pacing,mouse+scroll+keys,Comet,0.05077972709551657
+scroll only (14),hardened + pacing,mouse+keys+pacing,Comet,0.953606237816764
+scroll only (14),hardened + pacing,everything,Comet,0.049415204678362565
+"scroll only, without duration (10)",naive,none,Comet,0.8567251461988304
+"scroll only, without duration (10)",naive,pacing,Comet,0.8567251461988304
+"scroll only, without duration (10)",naive,mouse+pacing,Comet,0.8567251461988304
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Comet,0.04756335282651072
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Comet,0.8567251461988304
+"scroll only, without duration (10)",naive,everything,Comet,0.04990253411306043
+"scroll only, without duration (10)",hardened,none,Comet,0.7347953216374269
+"scroll only, without duration (10)",hardened,pacing,Comet,0.7347953216374269
+"scroll only, without duration (10)",hardened,mouse+pacing,Comet,0.7347953216374269
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Comet,0.04873294346978557
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Comet,0.7347953216374269
+"scroll only, without duration (10)",hardened,everything,Comet,0.051656920077972714
+"scroll only, without duration (10)",hardened + pacing,none,Comet,0.7521442495126707
+"scroll only, without duration (10)",hardened + pacing,pacing,Comet,0.7521442495126707
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Comet,0.7521442495126707
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Comet,0.04766081871345029
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Comet,0.7521442495126707
+"scroll only, without duration (10)",hardened + pacing,everything,Comet,0.04990253411306043
+all 84,naive,none,Manus,1.0
+all 84,naive,pacing,Manus,1.0
+all 84,naive,mouse+pacing,Manus,0.10593561368209256
+all 84,naive,mouse+scroll+keys,Manus,0.0682092555331992
+all 84,naive,mouse+keys+pacing,Manus,0.053420523138833
+all 84,naive,everything,Manus,0.05472837022132797
+all 84,hardened,none,Manus,1.0
+all 84,hardened,pacing,Manus,0.5227364185110664
+all 84,hardened,mouse+pacing,Manus,0.4007042253521127
+all 84,hardened,mouse+scroll+keys,Manus,0.988933601609658
+all 84,hardened,mouse+keys+pacing,Manus,0.0687122736418511
+all 84,hardened,everything,Manus,0.05241448692152918
+all 84,hardened + pacing,none,Manus,0.9997987927565392
+all 84,hardened + pacing,pacing,Manus,0.9992957746478874
+all 84,hardened + pacing,mouse+pacing,Manus,0.9098591549295774
+all 84,hardened + pacing,mouse+scroll+keys,Manus,0.9813883299798792
+all 84,hardened + pacing,mouse+keys+pacing,Manus,0.8398390342052314
+all 84,hardened + pacing,everything,Manus,0.051207243460764586
+without scroll duration (80),naive,none,Manus,1.0
+without scroll duration (80),naive,pacing,Manus,1.0
+without scroll duration (80),naive,mouse+pacing,Manus,0.11891348088531188
+without scroll duration (80),naive,mouse+scroll+keys,Manus,0.06549295774647887
+without scroll duration (80),naive,mouse+keys+pacing,Manus,0.058249496981891344
+without scroll duration (80),naive,everything,Manus,0.05613682092555332
+without scroll duration (80),hardened,none,Manus,0.9997987927565392
+without scroll duration (80),hardened,pacing,Manus,0.5312877263581489
+without scroll duration (80),hardened,mouse+pacing,Manus,0.40663983903420525
+without scroll duration (80),hardened,mouse+scroll+keys,Manus,0.9882293762575453
+without scroll duration (80),hardened,mouse+keys+pacing,Manus,0.06498993963782697
+without scroll duration (80),hardened,everything,Manus,0.050804828973843065
+without scroll duration (80),hardened + pacing,none,Manus,0.9995975855130783
+without scroll duration (80),hardened + pacing,pacing,Manus,0.9986921529175051
+without scroll duration (80),hardened + pacing,mouse+pacing,Manus,0.8844064386317907
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Manus,0.9712273641851107
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Manus,0.6994969818913481
+without scroll duration (80),hardened + pacing,everything,Manus,0.053621730382293765
+without scroll duration and the ten (70),naive,none,Manus,1.0
+without scroll duration and the ten (70),naive,pacing,Manus,1.0
+without scroll duration and the ten (70),naive,mouse+pacing,Manus,0.15
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Manus,0.20362173038229375
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Manus,0.056338028169014086
+without scroll duration and the ten (70),naive,everything,Manus,0.05663983903420523
+without scroll duration and the ten (70),hardened,none,Manus,1.0
+without scroll duration and the ten (70),hardened,pacing,Manus,0.5605633802816901
+without scroll duration and the ten (70),hardened,mouse+pacing,Manus,0.41599597585513076
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Manus,0.988933601609658
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Manus,0.0682092555331992
+without scroll duration and the ten (70),hardened,everything,Manus,0.05160965794768611
+without scroll duration and the ten (70),hardened + pacing,none,Manus,0.9995975855130785
+without scroll duration and the ten (70),hardened + pacing,pacing,Manus,0.9991951710261568
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Manus,0.8824949698189135
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Manus,0.9652917505030182
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Manus,0.6877263581488934
+without scroll duration and the ten (70),hardened + pacing,everything,Manus,0.05372233400402414
+scroll only (14),naive,none,Manus,0.8458752515090543
+scroll only (14),naive,pacing,Manus,0.8458752515090543
+scroll only (14),naive,mouse+pacing,Manus,0.8458752515090543
+scroll only (14),naive,mouse+scroll+keys,Manus,0.053420523138833
+scroll only (14),naive,mouse+keys+pacing,Manus,0.8458752515090543
+scroll only (14),naive,everything,Manus,0.05432595573440644
+scroll only (14),hardened,none,Manus,0.8179074446680079
+scroll only (14),hardened,pacing,Manus,0.8179074446680079
+scroll only (14),hardened,mouse+pacing,Manus,0.8179074446680079
+scroll only (14),hardened,mouse+scroll+keys,Manus,0.052213279678068415
+scroll only (14),hardened,mouse+keys+pacing,Manus,0.8179074446680079
+scroll only (14),hardened,everything,Manus,0.052213279678068415
+scroll only (14),hardened + pacing,none,Manus,0.8289738430583501
+scroll only (14),hardened + pacing,pacing,Manus,0.8289738430583501
+scroll only (14),hardened + pacing,mouse+pacing,Manus,0.8289738430583501
+scroll only (14),hardened + pacing,mouse+scroll+keys,Manus,0.05321931589537223
+scroll only (14),hardened + pacing,mouse+keys+pacing,Manus,0.8289738430583501
+scroll only (14),hardened + pacing,everything,Manus,0.054225352112676053
+"scroll only, without duration (10)",naive,none,Manus,0.7724346076458752
+"scroll only, without duration (10)",naive,pacing,Manus,0.7724346076458752
+"scroll only, without duration (10)",naive,mouse+pacing,Manus,0.7724346076458752
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Manus,0.05150905432595574
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Manus,0.7724346076458752
+"scroll only, without duration (10)",naive,everything,Manus,0.05372233400402414
+"scroll only, without duration (10)",hardened,none,Manus,0.7502012072434608
+"scroll only, without duration (10)",hardened,pacing,Manus,0.7502012072434608
+"scroll only, without duration (10)",hardened,mouse+pacing,Manus,0.7502012072434608
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Manus,0.05140845070422535
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Manus,0.7502012072434608
+"scroll only, without duration (10)",hardened,everything,Manus,0.0528169014084507
+"scroll only, without duration (10)",hardened + pacing,none,Manus,0.7522132796780684
+"scroll only, without duration (10)",hardened + pacing,pacing,Manus,0.7522132796780684
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Manus,0.7522132796780684
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Manus,0.05191146881287727
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Manus,0.7522132796780684
+"scroll only, without duration (10)",hardened + pacing,everything,Manus,0.053923541247484906
+all 84,naive,none,Skyvern,1.0
+all 84,naive,pacing,Skyvern,1.0
+all 84,naive,mouse+pacing,Skyvern,0.07687074829931972
+all 84,naive,mouse+scroll+keys,Skyvern,0.09504373177842565
+all 84,naive,mouse+keys+pacing,Skyvern,0.04849368318756074
+all 84,naive,everything,Skyvern,0.050923226433430516
+all 84,hardened,none,Skyvern,1.0
+all 84,hardened,pacing,Skyvern,0.8950437317784257
+all 84,hardened,mouse+pacing,Skyvern,0.8119533527696794
+all 84,hardened,mouse+scroll+keys,Skyvern,0.9825072886297376
+all 84,hardened,mouse+keys+pacing,Skyvern,0.04431486880466472
+all 84,hardened,everything,Skyvern,0.05218658892128279
+all 84,hardened + pacing,none,Skyvern,1.0
+all 84,hardened + pacing,pacing,Skyvern,1.0
+all 84,hardened + pacing,mouse+pacing,Skyvern,0.9997084548104956
+all 84,hardened + pacing,mouse+scroll+keys,Skyvern,0.9735665694849368
+all 84,hardened + pacing,mouse+keys+pacing,Skyvern,0.5845481049562682
+all 84,hardened + pacing,everything,Skyvern,0.048688046647230324
+without scroll duration (80),naive,none,Skyvern,1.0
+without scroll duration (80),naive,pacing,Skyvern,1.0
+without scroll duration (80),naive,mouse+pacing,Skyvern,0.061807580174927115
+without scroll duration (80),naive,mouse+scroll+keys,Skyvern,0.09096209912536443
+without scroll duration (80),naive,mouse+keys+pacing,Skyvern,0.051409135082604474
+without scroll duration (80),naive,everything,Skyvern,0.05451895043731778
+without scroll duration (80),hardened,none,Skyvern,1.0
+without scroll duration (80),hardened,pacing,Skyvern,0.8696793002915453
+without scroll duration (80),hardened,mouse+pacing,Skyvern,0.7735665694849369
+without scroll duration (80),hardened,mouse+scroll+keys,Skyvern,0.9811467444120506
+without scroll duration (80),hardened,mouse+keys+pacing,Skyvern,0.042759961127308066
+without scroll duration (80),hardened,everything,Skyvern,0.051992225461613216
+without scroll duration (80),hardened + pacing,none,Skyvern,1.0
+without scroll duration (80),hardened + pacing,pacing,Skyvern,1.0
+without scroll duration (80),hardened + pacing,mouse+pacing,Skyvern,0.7758989310009718
+without scroll duration (80),hardened + pacing,mouse+scroll+keys,Skyvern,0.9618075801749271
+without scroll duration (80),hardened + pacing,mouse+keys+pacing,Skyvern,0.053547133138969874
+without scroll duration (80),hardened + pacing,everything,Skyvern,0.05247813411078717
+without scroll duration and the ten (70),naive,none,Skyvern,0.9983479105928085
+without scroll duration and the ten (70),naive,pacing,Skyvern,0.9985422740524781
+without scroll duration and the ten (70),naive,mouse+pacing,Skyvern,0.07784256559766764
+without scroll duration and the ten (70),naive,mouse+scroll+keys,Skyvern,0.05558794946550048
+without scroll duration and the ten (70),naive,mouse+keys+pacing,Skyvern,0.05082604470359572
+without scroll duration and the ten (70),naive,everything,Skyvern,0.0511175898931001
+without scroll duration and the ten (70),hardened,none,Skyvern,1.0
+without scroll duration and the ten (70),hardened,pacing,Skyvern,0.8807580174927114
+without scroll duration and the ten (70),hardened,mouse+pacing,Skyvern,0.7672497570456753
+without scroll duration and the ten (70),hardened,mouse+scroll+keys,Skyvern,0.9810495626822157
+without scroll duration and the ten (70),hardened,mouse+keys+pacing,Skyvern,0.04480077745383868
+without scroll duration and the ten (70),hardened,everything,Skyvern,0.0511175898931001
+without scroll duration and the ten (70),hardened + pacing,none,Skyvern,1.0
+without scroll duration and the ten (70),hardened + pacing,pacing,Skyvern,1.0
+without scroll duration and the ten (70),hardened + pacing,mouse+pacing,Skyvern,0.8870748299319727
+without scroll duration and the ten (70),hardened + pacing,mouse+scroll+keys,Skyvern,0.9613216715257531
+without scroll duration and the ten (70),hardened + pacing,mouse+keys+pacing,Skyvern,0.13906705539358602
+without scroll duration and the ten (70),hardened + pacing,everything,Skyvern,0.05218658892128279
+scroll only (14),naive,none,Skyvern,0.9649173955296405
+scroll only (14),naive,pacing,Skyvern,0.9649173955296405
+scroll only (14),naive,mouse+pacing,Skyvern,0.9649173955296405
+scroll only (14),naive,mouse+scroll+keys,Skyvern,0.05500485908649174
+scroll only (14),naive,mouse+keys+pacing,Skyvern,0.9649173955296405
+scroll only (14),naive,everything,Skyvern,0.05587949465500486
+scroll only (14),hardened,none,Skyvern,0.9964042759961128
+scroll only (14),hardened,pacing,Skyvern,0.9964042759961128
+scroll only (14),hardened,mouse+pacing,Skyvern,0.9964042759961128
+scroll only (14),hardened,mouse+scroll+keys,Skyvern,0.05617103984450923
+scroll only (14),hardened,mouse+keys+pacing,Skyvern,0.9964042759961128
+scroll only (14),hardened,everything,Skyvern,0.05228377065111759
+scroll only (14),hardened + pacing,none,Skyvern,0.9968901846452868
+scroll only (14),hardened + pacing,pacing,Skyvern,0.9968901846452868
+scroll only (14),hardened + pacing,mouse+pacing,Skyvern,0.9968901846452868
+scroll only (14),hardened + pacing,mouse+scroll+keys,Skyvern,0.05519922254616132
+scroll only (14),hardened + pacing,mouse+keys+pacing,Skyvern,0.9968901846452868
+scroll only (14),hardened + pacing,everything,Skyvern,0.05315840621963071
+"scroll only, without duration (10)",naive,none,Skyvern,0.1499514091350826
+"scroll only, without duration (10)",naive,pacing,Skyvern,0.1499514091350826
+"scroll only, without duration (10)",naive,mouse+pacing,Skyvern,0.1499514091350826
+"scroll only, without duration (10)",naive,mouse+scroll+keys,Skyvern,0.051797862001943626
+"scroll only, without duration (10)",naive,mouse+keys+pacing,Skyvern,0.1499514091350826
+"scroll only, without duration (10)",naive,everything,Skyvern,0.05432458697764821
+"scroll only, without duration (10)",hardened,none,Skyvern,0.15364431486880464
+"scroll only, without duration (10)",hardened,pacing,Skyvern,0.15364431486880464
+"scroll only, without duration (10)",hardened,mouse+pacing,Skyvern,0.15364431486880464
+"scroll only, without duration (10)",hardened,mouse+scroll+keys,Skyvern,0.051992225461613216
+"scroll only, without duration (10)",hardened,mouse+keys+pacing,Skyvern,0.15364431486880464
+"scroll only, without duration (10)",hardened,everything,Skyvern,0.05276967930029155
+"scroll only, without duration (10)",hardened + pacing,none,Skyvern,0.1217687074829932
+"scroll only, without duration (10)",hardened + pacing,pacing,Skyvern,0.1217687074829932
+"scroll only, without duration (10)",hardened + pacing,mouse+pacing,Skyvern,0.1217687074829932
+"scroll only, without duration (10)",hardened + pacing,mouse+scroll+keys,Skyvern,0.05160349854227405
+"scroll only, without duration (10)",hardened + pacing,mouse+keys+pacing,Skyvern,0.1217687074829932
+"scroll only, without duration (10)",hardened + pacing,everything,Skyvern,0.05344995140913509

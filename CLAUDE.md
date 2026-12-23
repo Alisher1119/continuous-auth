@@ -64,6 +64,12 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   `swap_input_test.csv`): the pacing-aware variant catches CDP input through the scroll group, mainly fp_30–33 (≈0.1 via CDP, 650–730 via OS,
   FP-Agent humans 429). Scroll from an OS scripted donor: scripted CDP 93.6→2.7%, Qwen4 93.5→8.0%, Gemma 99.5→20.5%, Claude 100→24.0%;
   CDP scroll into OS sessions: scripted 1.8→82.3%, Qwen4 8.5→78.0%. In Paper 1: abstract, §5.8, §6.3 (19 pages).
+  fp_30–33 = FP-Agent scroll_time mean / median / range / stdev: duration in ms of a scroll burst (first `scroll` to `scrollend`; −1 if none).
+  Inside FP-Agent (run 2026-12-23, `rc_scroll_time.ipynb`, 5.5 min, reads the main notebook's code; `rc_scroll_time_{by_agent,ci,per_agent,pacing_attack}.csv`;
+  all-84 rows reproduce `results_pacing_attack.csv` exactly): median burst 0.1 ms Manus / Skyvern, 22 ms Atlas, 674 ms ChatGPT Agent, 562 ms humans.
+  Without fp_30–33: pacing-aware under mouse+keys+pacing 47.4% (44.7–50.2) instead of 70.8% (48.0% also without the ten artefact features;
+  Skyvern 59→5%, Atlas 99.9→77%, Claude 79→48%); scroll-only detector 56.5% instead of 78.9%; hardened unchanged (94.7% three groups).
+  In Paper 1: abstract, §5.4, §6.3, conclusion.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
