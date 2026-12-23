@@ -56,6 +56,10 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   1.5 / 1.3%, detector 22.2 / 19.7%, fusion 10.4 / 9.2% (FP-Agent agents: 99.9%). In Paper 2 as §4.6, §5.5, Table 7 (KMT tables now 8, 9).
   Held-out donor (`heldout_mimic=True`: mouse from a genuine session outside the enrolment): verifier 18.0% (12.7–24.5) instead of 6.0% for
   FP-Agent agents, fusion 100%; LLM agents verifier 7.4 / 8.5%, fusion 14.6 / 14.2%. In Paper 2: abstract, §4.3, §5.1, Table 7, limitations, conclusion.
+  Binomial (Clopper–Pearson) intervals over sessions (2026-12-23): `ca_llm_agents.ipynb` §3 → `ca_llm_binom.csv` (Paper 2 Tables 6, 7, square brackets);
+  harness `scripts/rate_intervals.py` → `results/{,llm_v1/,llm_os_v1/}detection_rates_binom.csv` (Paper 1 §5.8, captions of Tables 10, 11).
+  Pooled over tasks, 5% FPR: CDP LLM (60) naive 0% (0–6.0), hardened 11.8% (4.9–22.8), pacing-aware 97.7% (90.0–99.9); OS pacing-aware
+  Claude 79.5% (55.8–94.0) vs Qwen4 8.5% (0.8–29.7). Claude OS Shopping hardened 83% (47.5–98.4) vs CDP 30% (6.7–65.2): overlap.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,

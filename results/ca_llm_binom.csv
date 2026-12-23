@@ -1,0 +1,139 @@
+source,dataset,probe,detector,n_sessions,rate,cp_low,cp_high
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto.",CA,60,0.9335897435897437,0.8383558884355602,0.9816712256515912
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS",CA,40,0.8651923076923078,0.7199566212713666,0.9522988821630702
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto.",CA,20,0.9467307692307692,0.7465382030159692,0.9983621286396833
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS",CA,20,0.7717307692307693,0.5322540504883939,0.9265587029931623
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto.",CA,20,0.945,0.7440527556318173,0.9981429160306337
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS",CA,20,0.9586538461538462,0.7640174193507707,0.9994642253724031
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto.",CA,20,0.9090384615384615,0.6947985656475512,0.9904198186801957
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Forums",CA,30,0.9135897435897435,0.7525036878430811,0.9846677307467375
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Shopping",CA,30,0.9535897435897436,0.808151875171613,0.9971426938895399
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Forums",CA,20,0.8663461538461539,0.6407872581577617,0.9750954198140604
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Shopping",CA,20,0.8640384615384615,0.6379751606173216,0.9741217241613844
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse",CA,60,0.015064102564102563,0.0002720188305362635,0.086759553018529
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse",CA,40,0.013173076923076923,1.8059480216174186e-05,0.11210598882699135
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse",CA,20,0.015384615384615385,2.1394922449666367e-07,0.19519218893779364
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse",CA,20,0.010961538461538464,1.5966702810990288e-09,0.18774837480654813
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse",CA,20,0.015961538461538465,3.325019128584125e-07,0.1961503604964699
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse",CA,20,0.015,1.5653008528944196e-07,0.19455182800116233
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse",CA,20,0.01730769230769231,8.311837413078799e-07,0.19837524418826827
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse (held-out session)",CA,60,0.07410256410256409,0.02242736729445634,0.1718381795634311
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse (held-out session)",CA,40,0.08509615384615385,0.02041175557640246,0.2172918876394634
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",CA,20,0.07365384615384615,0.005148989024688985,0.28201807250574684
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",CA,20,0.07865384615384616,0.006302932638525682,0.28880600145110424
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse (held-out session)",CA,20,0.07807692307692309,0.006164324112351967,0.28802670969956684
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse (held-out session)",CA,20,0.09461538461538462,0.010664420259834228,0.3099891293744457
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",CA,20,0.07596153846153846,0.005668188723400892,0.2851606100866906
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto.",agent detector,60,0.07666666666666667,0.023840401384254164,0.175199074621412
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS",agent detector,40,0.1375,0.0493370956378567,0.2833133595732522
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto.",agent detector,20,0.095,0.010781351374057545,0.3104910882568748
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS",agent detector,20,0.255,0.08967730050541436,0.4963341733830271
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto.",agent detector,20,0.05500000000000001,0.00185708396936632,0.25594724436818256
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS",agent detector,20,0.02,3.609698992024551e-06,0.20278111084308734
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto.",agent detector,20,0.08,0.006631776971901609,0.2906204548303762
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Forums",agent detector,30,0.03333333333333333,0.0008435709266304789,0.17216945563341265
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Shopping",agent detector,30,0.12000000000000002,0.03064239135530743,0.2907083344312287
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Forums",agent detector,20,0.0,0.0,0.16843347098308528
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Shopping",agent detector,20,0.275,0.1023984856830451,0.5172282485669721
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse",agent detector,60,0.22211538461538463,0.1249795750179972,0.34800462891665146
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse",agent detector,40,0.19701923076923078,0.08843819124369559,0.3530934966554996
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse",agent detector,20,0.31442307692307697,0.12876928637359136,0.5572681585645416
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse",agent detector,20,0.33634615384615385,0.14411835045809757,0.5789173166798226
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse",agent detector,20,0.10999999999999999,0.015732005133606675,0.3297859945043954
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse",agent detector,20,0.05442307692307692,0.0017823343910788251,0.2551201288899556
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse",agent detector,20,0.24865384615384617,0.0857405474598934,0.4896175517163567
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,60,0.2085897435897436,0.1144445539434203,0.33294504363052424
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse (held-out session)",agent detector,40,0.1910576923076923,0.08430169245188636,0.3462960724311438
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",agent detector,20,0.2994230769230769,0.11854252717178979,0.5422060253264158
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",agent detector,20,0.32596153846153847,0.1367895678260691,0.5687155045005906
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse (held-out session)",agent detector,20,0.1051923076923077,0.014065268680697476,0.323659621063013
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse (held-out session)",agent detector,20,0.054038461538461535,0.0017334334827415236,0.2545679619446317
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",agent detector,20,0.23692307692307693,0.07859654424119397,0.4770875174762693
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto.",fusion,60,0.9036538461538461,0.7995398640715449,0.9646565595979426
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS",fusion,40,0.8457692307692308,0.696607818903036,0.9402097678164721
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto.",fusion,20,0.9117307692307692,0.6983489307441422,0.9911872016501584
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS",fusion,20,0.7642307692307693,0.5241531410372396,0.9220965653826734
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto.",fusion,20,0.9226923076923077,0.7130139191872407,0.9940182978472379
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS",fusion,20,0.9273076923076925,0.7192963116592199,0.9950604373296662
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto.",fusion,20,0.8765384615384614,0.6533282329520227,0.9792350030044241
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Forums",fusion,30,0.8511538461538463,0.6739570996429121,0.9539251910461748
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto., Shopping",fusion,30,0.9561538461538459,0.8119373730986066,0.9976346265255899
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Forums",fusion,20,0.7978846153846154,0.5610222120943058,0.9415018459815285
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS, Shopping",fusion,20,0.8936538461538461,0.6748652332364073,0.9855413400972328
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse",fusion,60,0.1042948717948718,0.040272734989195584,0.21042892489010082
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse",fusion,40,0.0923076923076923,0.02396265012919024,0.2267184602945557
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse",fusion,20,0.1346153846153846,0.02530870323526558,0.3603856452481014
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse",fusion,20,0.16230769230769232,0.03785355236374588,0.39347245660454666
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse",fusion,20,0.07134615384615385,0.004653292122723539,0.2788585262712801
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse",fusion,20,0.02076923076923077,5.127818790953134e-06,0.20402958147108913
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse",fusion,20,0.10615384615384615,0.014392800443380892,0.32488912271085896
+ca_llm_agents.csv,FP-Agent,"LLM agent, auto. + victim's mouse (held-out session)",fusion,60,0.14621794871794874,0.06829042640269817,0.2612745407054233
+ca_llm_agents.csv,FP-Agent,"LLM agent, OS + victim's mouse (held-out session)",fusion,40,0.14240384615384616,0.05235091239968119,0.289240859152252
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, auto. + victim's mouse (held-out session)",fusion,20,0.19134615384615386,0.05264550726004146,0.4268833220955003
+ca_llm_agents.csv,FP-Agent,"LLM: Claude Opus 5.5, OS + victim's mouse (held-out session)",fusion,20,0.22000000000000003,0.06861030543709655,0.4587390670305569
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, auto. + victim's mouse (held-out session)",fusion,20,0.11000000000000001,0.015732005133606685,0.32978599450439533
+ca_llm_agents.csv,FP-Agent,"LLM: Qwen4, OS + victim's mouse (held-out session)",fusion,20,0.06807692307692308,0.003992289474698087,0.2743524664250467
+ca_llm_agents.csv,FP-Agent,"LLM: Gemma 3 12B, auto. + victim's mouse (held-out session)",fusion,20,0.14807692307692308,0.031196312387506,0.3766316476655243
+ca_ci.csv,balabit,"LLM agent, auto.",CA,60,0.7173333333333334,0.5862734710544693,0.8260487345822566
+ca_ci.csv,balabit,"LLM agent, auto.",human model,60,0.40533333333333327,0.2804249082225531,0.5399115185290203
+ca_ci.csv,balabit,"LLM agent, auto.",fusion,60,0.7413333333333333,0.6120122254398987,0.8457880556311573
+ca_ci.csv,balabit,"LLM agent, OS",CA,40,0.762,0.6011451048380744,0.8820495516775628
+ca_ci.csv,balabit,"LLM agent, OS",human model,40,0.38,0.23150815946508796,0.546965804244244
+ca_ci.csv,balabit,"LLM agent, OS",fusion,40,0.5526666666666668,0.38744856604499517,0.7097931554887402
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, auto.",CA,20,0.7310000000000001,0.4889972435509784,0.9014667335257015
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, auto.",human model,20,0.4,0.1911900607253072,0.6394574126925103
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, auto.",fusion,20,0.8320000000000001,0.5998809414937841,0.9593688186973053
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, OS",CA,20,0.708,0.46532515845809086,0.8864322449453247
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, OS",human model,20,0.085,0.007918152909631193,0.2973133049763974
+ca_ci.csv,balabit,"LLM: Claude Opus 5.5, OS",fusion,20,0.24300000000000002,0.08227546086604409,0.4835972742482933
+ca_ci.csv,balabit,"LLM: Qwen4, auto.",CA,20,0.741,0.49945413974860614,0.9078161532221222
+ca_ci.csv,balabit,"LLM: Qwen4, auto.",human model,20,0.64,0.3981923611803573,0.8388112085839858
+ca_ci.csv,balabit,"LLM: Qwen4, auto.",fusion,20,0.8150000000000001,0.5803160946507588,0.9507146671878519
+ca_ci.csv,balabit,"LLM: Qwen4, OS",CA,20,0.825,0.5917742374830746,0.9558686580248441
+ca_ci.csv,balabit,"LLM: Qwen4, OS",human model,20,0.655,0.41265279067235966,0.8496962993360815
+ca_ci.csv,balabit,"LLM: Qwen4, OS",fusion,20,0.85,0.621073173454686,0.9679290628145363
+ca_ci.csv,balabit,"LLM: Gemma 3 12B, auto.",CA,20,0.684,0.4411603252991503,0.870142367575221
+ca_ci.csv,balabit,"LLM: Gemma 3 12B, auto.",human model,20,0.14500000000000002,0.02981387922518837,0.3729463051273755
+ca_ci.csv,balabit,"LLM: Gemma 3 12B, auto.",fusion,20,0.5650000000000001,0.32865172633600853,0.7814515218632976
+ca_ci.csv,sapimouse,"LLM agent, auto.",CA,60,0.9674444444444446,0.8858762000570983,0.9961793452617645
+ca_ci.csv,sapimouse,"LLM agent, auto.",human model,60,0.4019444444444445,0.2773710838956099,0.53653471391902
+ca_ci.csv,sapimouse,"LLM agent, auto.",fusion,60,0.8779444444444444,0.7677045783997953,0.9482330593125419
+ca_ci.csv,sapimouse,"LLM agent, OS",CA,40,0.9576666666666668,0.8419496490353322,0.9961125176880339
+ca_ci.csv,sapimouse,"LLM agent, OS",human model,40,0.29122222222222216,0.1586820788362849,0.45608855591553743
+ca_ci.csv,sapimouse,"LLM agent, OS",fusion,40,0.7399444444444445,0.5771487672688208,0.8654711191253244
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, auto.",CA,20,0.9825833333333334,0.8014452997762684,0.9999991102617601
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, auto.",human model,20,0.4749999999999999,0.25102344317389275,0.7066235152668059
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, auto.",fusion,20,0.8706666666666667,0.6460789202384137,0.976882835731156
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, OS",CA,20,0.9566666666666667,0.7610582087849205,0.9993290741137463
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, OS",human model,20,0.22000000000000003,0.06861030543709655,0.4587390670305569
+ca_ci.csv,sapimouse,"LLM: Claude Opus 5.5, OS",fusion,20,0.5615833333333333,0.32559011571406105,0.7787273365375778
+ca_ci.csv,sapimouse,"LLM: Qwen4, auto.",CA,20,0.9328333333333333,0.7269085953666872,0.996182981641743
+ca_ci.csv,sapimouse,"LLM: Qwen4, auto.",human model,20,0.38,0.17601599638288454,0.6207958152282794
+ca_ci.csv,sapimouse,"LLM: Qwen4, auto.",fusion,20,0.9625833333333332,0.7699280561347089,0.9996781105635331
+ca_ci.csv,sapimouse,"LLM: Qwen4, OS",CA,20,0.9608333333333334,0.7672858325999733,0.9995913531492436
+ca_ci.csv,sapimouse,"LLM: Qwen4, OS",human model,20,0.38,0.17601599638288454,0.6207958152282794
+ca_ci.csv,sapimouse,"LLM: Qwen4, OS",fusion,20,0.9261666666666668,0.7177369037952932,0.9948114650011024
+ca_ci.csv,sapimouse,"LLM: Gemma 3 12B, auto.",CA,20,0.9861666666666666,0.8073984719293056,0.9999999453678919
+ca_ci.csv,sapimouse,"LLM: Gemma 3 12B, auto.",human model,20,0.36,0.1611887914160141,0.6018076388196427
+ca_ci.csv,sapimouse,"LLM: Gemma 3 12B, auto.",fusion,20,0.8058333333333334,0.5699343613605355,0.9458396461822377
+ca_ci.csv,bogazici,"LLM agent, auto.",CA,60,0.6373333333333334,0.5030362521648652,0.7575808540521025
+ca_ci.csv,bogazici,"LLM agent, auto.",human model,60,0.007666666666666667,4.193086299701891e-06,0.07406651104374358
+ca_ci.csv,bogazici,"LLM agent, auto.",fusion,60,0.12933333333333336,0.05664548159615896,0.24111025255214713
+ca_ci.csv,bogazici,"LLM agent, OS",CA,40,0.38333333333333336,0.2343474213664555,0.5502774991702435
+ca_ci.csv,bogazici,"LLM agent, OS",human model,40,0.020999999999999998,0.0002897170642175608,0.12515757229303956
+ca_ci.csv,bogazici,"LLM agent, OS",fusion,40,0.15166666666666667,0.05815768956251353,0.3003408887898006
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, auto.",CA,20,0.765,0.5249810749693791,0.9225576664869677
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, auto.",human model,20,0.005,2.8318529280204573e-18,0.1774129143346223
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, auto.",fusion,20,0.125,0.021372488022474788,0.348577710858454
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, OS",CA,20,0.4405,0.22293835402693674,0.6762722544740964
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, OS",human model,20,0.034999999999999996,0.00022320509175468634,0.22639598202496528
+ca_ci.csv,bogazici,"LLM: Claude Opus 5.5, OS",fusion,20,0.185,0.04928533281214814,0.419683905349241
+ca_ci.csv,bogazici,"LLM: Qwen4, auto.",CA,20,0.4265,0.21181210543606863,0.6636920184421118
+ca_ci.csv,bogazici,"LLM: Qwen4, auto.",human model,20,0.01,3.1234939669769443e-10,0.18610602437528048
+ca_ci.csv,bogazici,"LLM: Qwen4, auto.",fusion,20,0.1385,0.02696422988243804,0.365106879135444
+ca_ci.csv,bogazici,"LLM: Qwen4, OS",CA,20,0.3375,0.14493900196673404,0.580045039217701
+ca_ci.csv,bogazici,"LLM: Qwen4, OS",human model,20,0.005,2.8318529280204573e-18,0.1774129143346223
+ca_ci.csv,bogazici,"LLM: Qwen4, OS",fusion,20,0.1295,0.023185239559561255,0.3541258666985039
+ca_ci.csv,bogazici,"LLM: Gemma 3 12B, auto.",CA,20,0.791,0.5533684654715052,0.9376654245625671
+ca_ci.csv,bogazici,"LLM: Gemma 3 12B, auto.",human model,20,0.005,2.8318529280204573e-18,0.1774129143346223
+ca_ci.csv,bogazici,"LLM: Gemma 3 12B, auto.",fusion,20,0.131,0.023801102521631153,0.35596655977161185
