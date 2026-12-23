@@ -69,7 +69,7 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   all-84 rows reproduce `results_pacing_attack.csv` exactly): median burst 0.1 ms Manus / Skyvern, 22 ms Atlas, 674 ms ChatGPT Agent, 562 ms humans.
   Without fp_30–33: pacing-aware under mouse+keys+pacing 47.4% (44.7–50.2) instead of 70.8% (48.0% also without the ten artefact features;
   Skyvern 59→5%, Atlas 99.9→77%, Claude 79→48%); scroll-only detector 56.5% instead of 78.9%; hardened unchanged (94.7% three groups).
-  In Paper 1: abstract, §5.4, §6.3, conclusion.
+  In Paper 1: abstract, §5.4, Table 5 (last column), Figure 4 (third bar, `rc_scroll_time_per_agent.png` from section 3 of the notebook), §6.3, conclusion (20 pages).
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
