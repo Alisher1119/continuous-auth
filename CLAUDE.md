@@ -60,6 +60,10 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   harness `scripts/rate_intervals.py` → `results/{,llm_v1/,llm_os_v1/}detection_rates_binom.csv` (Paper 1 §5.8, captions of Tables 10, 11).
   Pooled over tasks, 5% FPR: CDP LLM (60) naive 0% (0–6.0), hardened 11.8% (4.9–22.8), pacing-aware 97.7% (90.0–99.9); OS pacing-aware
   Claude 79.5% (55.8–94.0) vs Qwen4 8.5% (0.8–29.7). Claude OS Shopping hardened 83% (47.5–98.4) vs CDP 30% (6.7–65.2): overlap.
+  CDP feature test (2026-12-23, harness `scripts/swap_llm_scroll.py` → `results/swap_llm_scroll.csv`; scripted pairs already in
+  `swap_input_test.csv`): the pacing-aware variant catches CDP input through the scroll group, mainly fp_30–33 (≈0.1 via CDP, 650–730 via OS,
+  FP-Agent humans 429). Scroll from an OS scripted donor: scripted CDP 93.6→2.7%, Qwen4 93.5→8.0%, Gemma 99.5→20.5%, Claude 100→24.0%;
+  CDP scroll into OS sessions: scripted 1.8→82.3%, Qwen4 8.5→78.0%. In Paper 1: abstract, §5.8, §6.3 (19 pages).
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
