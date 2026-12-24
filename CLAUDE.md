@@ -22,7 +22,7 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
 | `ca_public_mouse.ipynb` | Mouse CA on Balabit, SapiMouse, Bogazici, DELBOT-Mouse; FP-Agent agents as impostors | `ca_*.csv` |
 | `ca_public_keystrokes.ipynb` | Keystroke CA on Aalto 136M, CMU | `ks_*.csv` |
 | `ca_etesting.ipynb` | Mouse CA and substitution on the E-Testing dataset | `et_*.csv` |
-| `review_checks.ipynb`, `robustness_checks.ipynb`, `takeover_scores.ipynb`, `rc_scroll_time.ipynb`, `rc_reviewer_runs.ipynb` | Reviewer requests; read code from the main notebook at run time | `rv_*.csv`, `rc_*.csv`, `rv2_*.csv` |
+| `review_checks.ipynb`, `robustness_checks.ipynb`, `takeover_scores.ipynb`, `rc_scroll_time.ipynb`, `rc_reviewer_runs.ipynb`, `rc_baselines_pacing.ipynb` | Reviewer requests; read code from the main notebook at run time | `rv_*.csv`, `rc_*.csv`, `rv2_*.csv` |
 
 - Datasets live in `data/` and are gitignored. Balabit, DELBOT, CMU download automatically; SapiMouse, Bogazici, Aalto, FP-Agent and E-Testing are manual (links in each notebook's first cell).
 - Block-feature caches (`ca_blocks_*`, `ks_blocks_*`, `et_blocks_*`) and `features_full.csv` are gitignored. A fresh clone has only the final result CSVs.
@@ -78,6 +78,13 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   false rejections 6.5–8.1%. Leave one agent out: detector 99.3%, fusion 97.4% with the victim's mouse (ChatGPT Agent 95.0 / 85.1%).
   Takeover, calibration-half thresholds (`rv2_takeover_calib_ci.csv`): 95.2% at 5%, 86.5% at 1% (realised 1.6%), 81.1% at 0.5% (realised 1.3%).
   In Paper 1: abstract, §4.4, §4.5, §5.1, §5.3, conclusion (21 pages). In Paper 2: abstract, §4.2, §5.1, §5.3, §6.3, conclusion (20 pages).
+  Two further checks (run 2026-12-24, 10 seeds). Baselines under the pacing attacks (`rc_baselines_pacing.ipynb`, reads `Fitted` / `Combined` from
+  `rc_reviewer_runs.ipynb`; saves each finished seed and continues on a rerun, because the kernel can die with all threads; `n_jobs=8` does not
+  reproduce `results_pacing_attack.csv`, all threads does, exactly; `rv2_baselines_pacing_ci.csv`): mouse+keys+pacing faked: pacing-aware 70.8%,
+  one detector per group 71.1 / 70.9% (max / mean), masking with pacing sets 55.3%, augmented 6.0%, masking 5.4%; mouse+pacing: 85.6% vs 86.9 / 87.7%.
+  Human control for the CA experiment (`rc_reviewer_runs.ipynb` section 4, `rv2_ca_human_control_ci.csv`; 28 sessions of 12 participants outside
+  the experiment): detector 4.6% as recorded, 5.6% with the victim's mouse; verifier 80.9 / 2.3%, fusion 75.0 / 4.2% (held-out donor 10.2 / 8.6%).
+  In Paper 1: abstract, §4.5, §5.4, conclusion (22 pages). In Paper 2: abstract, §5.1, §6.1, §6.3, conclusion (21 pages).
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,

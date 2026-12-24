@@ -1,0 +1,211 @@
+detector,impostor,seed,n_test_users,roc_auc,caught_at_5frr
+CA,other human,0,26,0.918178519593614,0.7134615384615385
+CA,agent,0,26,0.9705491049830673,0.7961538461538461
+CA,agent + victim's mouse,0,26,0.47135945815191105,0.0
+CA,human outside the experiment,0,26,0.9417375077752437,0.7445054945054945
+CA,human outside the experiment + victim's mouse,0,26,0.48551212938005395,0.0
+CA,agent + victim's mouse (held-out session),0,26,0.5608974358974359,0.057692307692307696
+CA,human outside the experiment + victim's mouse (held-out session),0,26,0.5732946298984035,0.07005494505494506
+agent detector,other human,0,26,0.4521347363328495,0.057692307692307696
+agent detector,agent,0,26,1.0,1.0
+agent detector,agent + victim's mouse,0,26,0.9993952588292211,1.0
+agent detector,human outside the experiment,0,26,0.596136567834681,0.03571428571428571
+agent detector,human outside the experiment + victim's mouse,0,26,0.6010436104775726,0.0521978021978022
+agent detector,agent + victim's mouse (held-out session),0,26,0.9994194484760522,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),0,26,0.5744954730803787,0.04532967032967033
+fusion,other human,0,26,0.8948234155781325,0.7076923076923077
+fusion,agent,0,26,1.0,1.0
+fusion,agent + victim's mouse,0,26,0.9941702951136914,1.0
+fusion,human outside the experiment,0,26,0.9177552007740687,0.7307692307692307
+fusion,human outside the experiment + victim's mouse,0,26,0.47559437417927986,0.04807692307692308
+fusion,agent + victim's mouse (held-out session),0,26,0.9956942428640542,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),0,26,0.5470315847674339,0.09478021978021978
+CA,other human,1,26,0.9340034965034965,0.7942307692307692
+CA,agent,1,26,0.9972416472416472,0.9846153846153847
+CA,agent + victim's mouse,1,26,0.5440170940170941,0.007692307692307693
+CA,human outside the experiment,1,26,0.9432026307026308,0.8008241758241759
+CA,human outside the experiment + victim's mouse,1,26,0.47424103674103674,0.016483516483516484
+CA,agent + victim's mouse (held-out session),1,26,0.6382867132867133,0.12884615384615383
+CA,human outside the experiment + victim's mouse (held-out session),1,26,0.5658334720834721,0.11401098901098901
+agent detector,other human,1,26,0.4345668220668221,0.023076923076923078
+agent detector,agent,1,26,1.0,1.0
+agent detector,agent + victim's mouse,1,26,0.9997474747474747,1.0
+agent detector,human outside the experiment,1,26,0.5324675324675325,0.10714285714285714
+agent detector,human outside the experiment + victim's mouse,1,26,0.5477855477855478,0.07005494505494506
+agent detector,agent + victim's mouse (held-out session),1,26,0.9997766122766123,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),1,26,0.5264423076923077,0.07005494505494506
+fusion,other human,1,26,0.9004467754467753,0.676923076923077
+fusion,agent,1,26,1.0,1.0
+fusion,agent + victim's mouse,1,26,0.9852175602175601,0.9980769230769231
+fusion,human outside the experiment,1,26,0.9136835386835387,0.7348901098901099
+fusion,human outside the experiment + victim's mouse,1,26,0.4849109224109225,0.04532967032967033
+fusion,agent + victim's mouse (held-out session),1,26,0.9886655011655011,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),1,26,0.5631347818847818,0.08928571428571429
+CA,other human,2,26,0.9386260798025504,0.7615384615384615
+CA,agent,2,26,0.9928733031674208,1.0
+CA,agent + victim's mouse,2,26,0.599454956807898,0.0038461538461538464
+CA,human outside the experiment,2,26,0.926948051948052,0.7912087912087912
+CA,human outside the experiment + victim's mouse,2,26,0.5153816771463829,0.0013736263736263737
+CA,agent + victim's mouse (held-out session),2,26,0.6856437679967092,0.16538461538461538
+CA,human outside the experiment + victim's mouse (held-out session),2,26,0.5906262854792266,0.07280219780219781
+agent detector,other human,2,26,0.5463955162484574,0.08461538461538462
+agent detector,agent,2,26,1.0,1.0
+agent detector,agent + victim's mouse,2,26,1.0,1.0
+agent detector,human outside the experiment,2,26,0.5987394957983193,0.07142857142857142
+agent detector,human outside the experiment + victim's mouse,2,26,0.570789504613034,0.08379120879120878
+agent detector,agent + victim's mouse (held-out session),2,26,1.0,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),2,26,0.5777678204148793,0.09615384615384616
+fusion,other human,2,26,0.9263883175647882,0.7596153846153846
+fusion,agent,2,26,1.0,1.0
+fusion,agent + victim's mouse,2,26,0.9965446318387495,1.0
+fusion,human outside the experiment,2,26,0.9148572016219074,0.7994505494505495
+fusion,human outside the experiment + victim's mouse,2,26,0.5218604924487278,0.03296703296703297
+fusion,agent + victim's mouse (held-out session),2,26,0.9974907445495681,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),2,26,0.5904132632073809,0.10851648351648352
+CA,other human,3,26,0.919396551724138,0.7711538461538462
+CA,agent,3,26,0.9832338638373121,0.9288461538461539
+CA,agent + victim's mouse,3,26,0.6615053050397879,0.03653846153846154
+CA,human outside the experiment,3,26,0.9413998357963876,0.8282967032967034
+CA,human outside the experiment + victim's mouse,3,26,0.501413098395857,0.005494505494505495
+CA,agent + victim's mouse (held-out session),3,26,0.7737400530503978,0.24615384615384617
+CA,human outside the experiment + victim's mouse (held-out session),3,26,0.6013246810660604,0.10851648351648352
+agent detector,other human,3,26,0.4425066312997348,0.032692307692307694
+agent detector,agent,3,26,1.0,1.0
+agent detector,agent + victim's mouse,3,26,0.9999889478337753,1.0
+agent detector,human outside the experiment,3,26,0.5810755336617406,0.0
+agent detector,human outside the experiment + victim's mouse,3,26,0.5905409245926486,0.03159340659340659
+agent detector,agent + victim's mouse (held-out session),3,26,0.9999889478337753,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),3,26,0.5781427624100038,0.027472527472527472
+fusion,other human,3,26,0.8838527851458886,0.6211538461538462
+fusion,agent,3,26,0.9997126436781609,1.0
+fusion,agent + victim's mouse,3,26,0.9848364279398762,1.0
+fusion,human outside the experiment,3,26,0.9050618921308575,0.6607142857142857
+fusion,human outside the experiment + victim's mouse,3,26,0.49286345838069984,0.023351648351648352
+fusion,agent + victim's mouse (held-out session),3,26,0.9902188328912467,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),3,26,0.5746810660603764,0.034340659340659344
+CA,other human,4,26,0.9257252747252747,0.7230769230769231
+CA,agent,4,26,0.9779010989010989,0.7423076923076923
+CA,agent + victim's mouse,4,26,0.6312087912087913,0.0
+CA,human outside the experiment,4,26,0.930486656200942,0.7252747252747253
+CA,human outside the experiment + victim's mouse,4,26,0.48605965463108325,0.0
+CA,agent + victim's mouse (held-out session),4,26,0.6988131868131867,0.14615384615384616
+CA,human outside the experiment + victim's mouse (held-out session),4,26,0.5451020408163265,0.04395604395604396
+agent detector,other human,4,26,0.5275824175824175,0.026923076923076925
+agent detector,agent,4,26,1.0,1.0
+agent detector,agent + victim's mouse,4,26,0.998934065934066,1.0
+agent detector,human outside the experiment,4,26,0.5822448979591837,0.03571428571428571
+agent detector,human outside the experiment + victim's mouse,4,26,0.52925431711146,0.03571428571428571
+agent detector,agent + victim's mouse (held-out session),4,26,0.9993186813186813,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),4,26,0.5918328100470958,0.03296703296703297
+fusion,other human,4,26,0.8968791208791209,0.7076923076923077
+fusion,agent,4,26,1.0,1.0
+fusion,agent + victim's mouse,4,26,0.990934065934066,0.9884615384615385
+fusion,human outside the experiment,4,26,0.895054945054945,0.6703296703296703
+fusion,human outside the experiment + victim's mouse,4,26,0.4577708006279435,0.024725274725274724
+fusion,agent + victim's mouse (held-out session),4,26,0.9922967032967033,0.9961538461538462
+fusion,human outside the experiment + victim's mouse (held-out session),4,26,0.515259026687598,0.05631868131868132
+CA,other human,5,26,0.9460707502374169,0.8096153846153846
+CA,agent,5,26,1.0,1.0
+CA,agent + victim's mouse,5,26,0.5934710351377018,0.05384615384615385
+CA,human outside the experiment,5,26,0.9747574955908289,0.8956043956043956
+CA,human outside the experiment + victim's mouse,5,26,0.5363332654999322,0.02197802197802198
+CA,agent + victim's mouse (held-out session),5,26,0.6950735992402659,0.20192307692307693
+CA,human outside the experiment + victim's mouse (held-out session),5,26,0.6265050535883869,0.1304945054945055
+agent detector,other human,5,26,0.5221747388414055,0.08461538461538462
+agent detector,agent,5,26,1.0,1.0
+agent detector,agent + victim's mouse,5,26,1.0,1.0
+agent detector,human outside the experiment,5,26,0.6009700176366842,0.07142857142857142
+agent detector,human outside the experiment + victim's mouse,5,26,0.6579331162664497,0.0673076923076923
+agent detector,agent + victim's mouse (held-out session),5,26,1.0,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),5,26,0.6415555894722562,0.0673076923076923
+fusion,other human,5,26,0.9253205128205128,0.7711538461538462
+fusion,agent,5,26,1.0,1.0
+fusion,agent + victim's mouse,5,26,0.9928774928774929,1.0
+fusion,human outside the experiment,5,26,0.9571123321123322,0.8626373626373627
+fusion,human outside the experiment + victim's mouse,5,26,0.5460504002170669,0.06318681318681318
+fusion,agent + victim's mouse (held-out session),5,26,0.9950379867046534,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),5,26,0.6203067765567765,0.12362637362637363
+CA,other human,6,26,0.9390669515669516,0.7711538461538462
+CA,agent,6,26,0.9843660968660968,0.9019230769230769
+CA,agent + victim's mouse,6,26,0.588698955365622,0.007692307692307693
+CA,human outside the experiment,6,26,0.9581213539546873,0.8159340659340659
+CA,human outside the experiment + victim's mouse,6,26,0.5336538461538461,0.006868131868131868
+CA,agent + victim's mouse (held-out session),6,26,0.6826329534662868,0.14807692307692308
+CA,human outside the experiment + victim's mouse (held-out session),6,26,0.6501365147198481,0.10714285714285714
+agent detector,other human,6,26,0.4840099715099715,0.03076923076923077
+agent detector,agent,6,26,1.0,1.0
+agent detector,agent + victim's mouse,6,26,0.9999881291547958,1.0
+agent detector,human outside the experiment,6,26,0.5222663139329806,0.0
+agent detector,human outside the experiment + victim's mouse,6,26,0.5647300230633564,0.05357142857142857
+agent detector,agent + victim's mouse (held-out session),6,26,0.9999762583095916,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),6,26,0.5350317121150454,0.046703296703296704
+fusion,other human,6,26,0.9216405508072175,0.7173076923076923
+fusion,agent,6,26,1.0,1.0
+fusion,agent + victim's mouse,6,26,1.0,1.0
+fusion,human outside the experiment,6,26,0.9415954415954415,0.7472527472527473
+fusion,human outside the experiment + victim's mouse,6,26,0.5011192511192512,0.03708791208791209
+fusion,agent + victim's mouse (held-out session),6,26,1.0,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),6,26,0.6098604327770994,0.09340659340659341
+CA,other human,7,26,0.923997105045492,0.7538461538461538
+CA,agent,7,26,0.9999069478908189,1.0
+CA,agent + victim's mouse,7,26,0.4972291149710504,0.013461538461538462
+CA,human outside the experiment,7,26,0.9427286423254165,0.8228021978021978
+CA,human outside the experiment + victim's mouse,7,26,0.45215939974004493,0.013736263736263736
+CA,agent + victim's mouse (held-out session),7,26,0.5954714640198512,0.09423076923076923
+CA,human outside the experiment + victim's mouse (held-out session),7,26,0.5401748788845564,0.07417582417582418
+agent detector,other human,7,26,0.5245554177005789,0.04038461538461539
+agent detector,agent,7,26,1.0,1.0
+agent detector,agent + victim's mouse,7,26,1.0,1.0
+agent detector,human outside the experiment,7,26,0.5526113671274961,0.03571428571428571
+agent detector,human outside the experiment + victim's mouse,7,26,0.5731123714994684,0.061813186813186816
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),7,26,0.5701583362873686,0.054945054945054944
+fusion,other human,7,26,0.9195822994210091,0.7365384615384616
+fusion,agent,7,26,1.0,1.0
+fusion,agent + victim's mouse,7,26,0.9996588089330025,1.0
+fusion,human outside the experiment,7,26,0.9390287132222617,0.8035714285714286
+fusion,human outside the experiment + victim's mouse,7,26,0.4625206782464847,0.04395604395604396
+fusion,agent + victim's mouse (held-out session),7,26,0.99982423490488,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),7,26,0.5383803024932058,0.0782967032967033
+CA,other human,8,26,0.9127600387034349,0.7692307692307693
+CA,agent,8,26,0.9959119496855346,0.9884615384615385
+CA,agent + victim's mouse,8,26,0.7086236090953072,0.3769230769230769
+CA,human outside the experiment,8,26,0.9389038634321654,0.8255494505494505
+CA,human outside the experiment + victim's mouse,8,26,0.5689577717879605,0.13186813186813187
+CA,agent + victim's mouse (held-out session),8,26,0.746069182389937,0.40384615384615385
+CA,human outside the experiment + victim's mouse (held-out session),8,26,0.6170001382265533,0.18406593406593408
+agent detector,other human,8,26,0.5045113691340106,0.09038461538461538
+agent detector,agent,8,26,1.0,1.0
+agent detector,agent + victim's mouse,8,26,0.9999637155297533,1.0
+agent detector,human outside the experiment,8,26,0.5178571428571428,0.03571428571428571
+agent detector,human outside the experiment + victim's mouse,8,26,0.561908217568595,0.038461538461538464
+agent detector,agent + victim's mouse (held-out session),8,26,0.9999758103531688,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),8,26,0.5597829843112861,0.03708791208791209
+fusion,other human,8,26,0.8952588292210933,0.676923076923077
+fusion,agent,8,26,0.9999879051765844,1.0
+fusion,agent + victim's mouse,8,26,0.997532656023222,1.0
+fusion,human outside the experiment,8,26,0.9137898265256755,0.7184065934065934
+fusion,human outside the experiment + victim's mouse,8,26,0.5359043472251019,0.04945054945054945
+fusion,agent + victim's mouse (held-out session),8,26,0.9978592162554427,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),8,26,0.583437003248324,0.08791208791208792
+CA,other human,9,26,0.9174003707136237,0.7480769230769231
+CA,agent,9,26,0.9999420759962928,1.0
+CA,agent + victim's mouse,9,26,0.6726367006487488,0.09807692307692308
+CA,human outside the experiment,9,26,0.9556302131603336,0.8365384615384616
+CA,human outside the experiment + victim's mouse,9,26,0.5340096650337615,0.03159340659340659
+CA,agent + victim's mouse (held-out session),9,26,0.7322057460611677,0.2403846153846154
+CA,human outside the experiment + victim's mouse (held-out session),9,26,0.617982920693764,0.11263736263736264
+agent detector,other human,9,26,0.5355769230769231,0.1673076923076923
+agent detector,agent,9,26,1.0,1.0
+agent detector,agent + victim's mouse,9,26,0.9998841519925857,1.0
+agent detector,human outside the experiment,9,26,0.5335628227194492,0.07142857142857142
+agent detector,human outside the experiment + victim's mouse,9,26,0.563848801800609,0.061813186813186816
+agent detector,agent + victim's mouse (held-out session),9,26,0.9998957367933272,1.0
+agent detector,human outside the experiment + victim's mouse (held-out session),9,26,0.5707500330994307,0.06868131868131869
+fusion,other human,9,26,0.9072289156626505,0.6846153846153846
+fusion,agent,9,26,1.0,1.0
+fusion,agent + victim's mouse,9,26,0.9988183503243745,1.0
+fusion,human outside the experiment,9,26,0.9441529855686484,0.7678571428571429
+fusion,human outside the experiment + victim's mouse,9,26,0.5299880842049517,0.04807692307692308
+fusion,agent + victim's mouse (held-out session),9,26,0.9990732159406859,1.0
+fusion,human outside the experiment + victim's mouse (held-out session),9,26,0.6096749635906262,0.09478021978021978
