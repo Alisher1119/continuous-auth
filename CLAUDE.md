@@ -22,7 +22,7 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
 | `ca_public_mouse.ipynb` | Mouse CA on Balabit, SapiMouse, Bogazici, DELBOT-Mouse; FP-Agent agents as impostors | `ca_*.csv` |
 | `ca_public_keystrokes.ipynb` | Keystroke CA on Aalto 136M, CMU | `ks_*.csv` |
 | `ca_etesting.ipynb` | Mouse CA and substitution on the E-Testing dataset | `et_*.csv` |
-| `review_checks.ipynb`, `robustness_checks.ipynb`, `takeover_scores.ipynb` | Reviewer requests; read code from the main notebook at run time | `rv_*.csv`, `rc_*.csv` |
+| `review_checks.ipynb`, `robustness_checks.ipynb`, `takeover_scores.ipynb`, `rc_scroll_time.ipynb`, `rc_reviewer_runs.ipynb` | Reviewer requests; read code from the main notebook at run time | `rv_*.csv`, `rc_*.csv`, `rv2_*.csv` |
 
 - Datasets live in `data/` and are gitignored. Balabit, DELBOT, CMU download automatically; SapiMouse, Bogazici, Aalto, FP-Agent and E-Testing are manual (links in each notebook's first cell).
 - Block-feature caches (`ca_blocks_*`, `ks_blocks_*`, `et_blocks_*`) and `features_full.csv` are gitignored. A fresh clone has only the final result CSVs.
@@ -70,6 +70,14 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   Without fp_30–33: pacing-aware under mouse+keys+pacing 47.4% (44.7–50.2) instead of 70.8% (48.0% also without the ten artefact features;
   Skyvern 59→5%, Atlas 99.9→77%, Claude 79→48%); scroll-only detector 56.5% instead of 78.9%; hardened unchanged (94.7% three groups).
   In Paper 1: abstract, §5.4, Table 5 (last column), Figure 4 (third bar, `rc_scroll_time_per_agent.png` from section 3 of the notebook), §6.3, conclusion (20 pages).
+- Reviewer checks (run 2026-12-24, `rc_reviewer_runs.ipynb`, 5 min, 10 seeds, `results/rv2_*.csv`; `ca_experiment` takes `held_out_agent` / `calib`,
+  defaults reproduce the old CSVs exactly). Baselines, three groups faked (`rv2_baselines_ci.csv`): augmented 94.7%; one detector per group
+  max / mean 87.4 / 87.7%; group masking 82.2% (74.9–87.7); standard without mouse 25.3%; random forest 48.4 → 89.7%; logistic regression
+  8.3 → 69.1%. Threshold from a calibration half of the test participants: augmented 95.1%, realised FPR 7.2%.
+  CA (`rv2_ca_ci.csv`): calibration-half thresholds: verifier 95.2 / 7.1 / 20.6% (agent / victim's mouse / held-out donor), fusion 100%, realised
+  false rejections 6.5–8.1%. Leave one agent out: detector 99.3%, fusion 97.4% with the victim's mouse (ChatGPT Agent 95.0 / 85.1%).
+  Takeover, calibration-half thresholds (`rv2_takeover_calib_ci.csv`): 95.2% at 5%, 86.5% at 1% (realised 1.6%), 81.1% at 0.5% (realised 1.3%).
+  In Paper 1: abstract, §4.4, §4.5, §5.1, §5.3, conclusion (21 pages). In Paper 2: abstract, §4.2, §5.1, §5.3, §6.3, conclusion (20 pages).
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,

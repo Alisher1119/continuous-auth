@@ -1,0 +1,1681 @@
+detector,impostor,seed,n_test_users,roc_auc,caught_at_5frr,threshold,frr_eval,held_out_agent,n_agent_sessions
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Atlas Agent,994
+CA,agent,0,26,0.9617077890662797,0.7711538461538462,test users,,Atlas Agent,994
+CA,agent + victim's mouse,0,26,0.38913884857281084,0.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),0,26,0.4734639574262216,0.021153846153846155,test users,,Atlas Agent,994
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Atlas Agent,994
+CA,agent,0,13,,0.6423076923076924,calibration users,0.0,Atlas Agent,994
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),0,13,,0.0,calibration users,0.0,Atlas Agent,994
+agent detector,other human,0,26,0.4871976294146106,0.05961538461538462,test users,,Atlas Agent,994
+agent detector,agent,0,26,0.9981132075471698,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,0,26,0.9951015965166908,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),0,26,0.9944847605224963,1.0,test users,,Atlas Agent,994
+agent detector,other human,0,13,,0.046153846153846156,calibration users,0.05405405405405406,Atlas Agent,994
+agent detector,agent,0,13,,1.0,calibration users,0.05405405405405406,Atlas Agent,994
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.05405405405405406,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.05405405405405406,Atlas Agent,994
+fusion,other human,0,26,0.9013667150459603,0.7038461538461539,test users,,Atlas Agent,994
+fusion,agent,0,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,0,26,0.9922230285437833,0.9634615384615385,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),0,26,0.994895984518626,0.9807692307692307,test users,,Atlas Agent,994
+fusion,other human,0,13,,0.6423076923076924,calibration users,0.05405405405405406,Atlas Agent,994
+fusion,agent,0,13,,1.0,calibration users,0.05405405405405406,Atlas Agent,994
+fusion,agent + victim's mouse,0,13,,0.9692307692307692,calibration users,0.05405405405405406,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),0,13,,0.9769230769230769,calibration users,0.05405405405405406,Atlas Agent,994
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Atlas Agent,994
+CA,agent,1,26,0.9990093240093241,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,1,26,0.44393939393939397,0.015384615384615385,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),1,26,0.5366550116550116,0.057692307692307696,test users,,Atlas Agent,994
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Atlas Agent,994
+CA,agent,1,13,,1.0,calibration users,0.07692307692307693,Atlas Agent,994
+CA,agent + victim's mouse,1,13,,0.03076923076923077,calibration users,0.07692307692307693,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),1,13,,0.03461538461538462,calibration users,0.07692307692307693,Atlas Agent,994
+agent detector,other human,1,26,0.4337898212898213,0.025,test users,,Atlas Agent,994
+agent detector,agent,1,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,1,26,0.9993104118104118,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),1,26,0.9993104118104118,1.0,test users,,Atlas Agent,994
+agent detector,other human,1,13,,0.08076923076923077,calibration users,0.15384615384615385,Atlas Agent,994
+agent detector,agent,1,13,,1.0,calibration users,0.15384615384615385,Atlas Agent,994
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.15384615384615385,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.15384615384615385,Atlas Agent,994
+fusion,other human,1,26,0.9122086247086247,0.6884615384615385,test users,,Atlas Agent,994
+fusion,agent,1,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,1,26,0.9871600621600621,0.9615384615384616,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),1,26,0.9894619269619269,0.975,test users,,Atlas Agent,994
+fusion,other human,1,13,,0.8115384615384615,calibration users,0.1111111111111111,Atlas Agent,994
+fusion,agent,1,13,,1.0,calibration users,0.1111111111111111,Atlas Agent,994
+fusion,agent + victim's mouse,1,13,,0.9923076923076923,calibration users,0.1111111111111111,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),1,13,,0.9884615384615385,calibration users,0.1111111111111111,Atlas Agent,994
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Atlas Agent,994
+CA,agent,2,26,0.9887494858083093,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,2,26,0.432702591526121,0.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),2,26,0.4958144796380091,0.051923076923076926,test users,,Atlas Agent,994
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Atlas Agent,994
+CA,agent,2,13,,0.9884615384615385,calibration users,0.03488372093023256,Atlas Agent,994
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),2,13,,0.04230769230769231,calibration users,0.03488372093023256,Atlas Agent,994
+agent detector,other human,2,26,0.5393922254216372,0.051923076923076926,test users,,Atlas Agent,994
+agent detector,agent,2,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,2,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),2,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,other human,2,13,,0.046153846153846156,calibration users,0.023255813953488372,Atlas Agent,994
+agent detector,agent,2,13,,1.0,calibration users,0.023255813953488372,Atlas Agent,994
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.023255813953488372,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.023255813953488372,Atlas Agent,994
+fusion,other human,2,26,0.937566844919786,0.7557692307692307,test users,,Atlas Agent,994
+fusion,agent,2,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,2,26,0.9965240641711229,0.9942307692307693,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),2,26,0.9975215960510078,0.9961538461538462,test users,,Atlas Agent,994
+fusion,other human,2,13,,0.7192307692307692,calibration users,0.03488372093023256,Atlas Agent,994
+fusion,agent,2,13,,1.0,calibration users,0.03488372093023256,Atlas Agent,994
+fusion,agent + victim's mouse,2,13,,0.9846153846153847,calibration users,0.03488372093023256,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),2,13,,0.9884615384615385,calibration users,0.03488372093023256,Atlas Agent,994
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Atlas Agent,994
+CA,agent,3,26,0.9795424403183024,0.9153846153846154,test users,,Atlas Agent,994
+CA,agent + victim's mouse,3,26,0.5762378426171529,0.051923076923076926,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),3,26,0.7102343059239612,0.16153846153846155,test users,,Atlas Agent,994
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Atlas Agent,994
+CA,agent,3,13,,0.9461538461538461,calibration users,0.1875,Atlas Agent,994
+CA,agent + victim's mouse,3,13,,0.1346153846153846,calibration users,0.1875,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),3,13,,0.28076923076923077,calibration users,0.1875,Atlas Agent,994
+agent detector,other human,3,26,0.4779951370468612,0.023076923076923078,test users,,Atlas Agent,994
+agent detector,agent,3,26,0.9979885057471264,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,3,26,0.9957007073386384,0.9865384615384616,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),3,26,0.9954686118479222,0.9788461538461538,test users,,Atlas Agent,994
+agent detector,other human,3,13,,0.046153846153846156,calibration users,0.0625,Atlas Agent,994
+agent detector,agent,3,13,,1.0,calibration users,0.0625,Atlas Agent,994
+agent detector,agent + victim's mouse,3,13,,0.9961538461538462,calibration users,0.0625,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),3,13,,0.9846153846153847,calibration users,0.0625,Atlas Agent,994
+fusion,other human,3,26,0.8774314765694076,0.6019230769230769,test users,,Atlas Agent,994
+fusion,agent,3,26,0.9992705570291778,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,3,26,0.97065649867374,0.9403846153846154,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),3,26,0.9802608311229001,0.975,test users,,Atlas Agent,994
+fusion,other human,3,13,,0.6,calibration users,0.052083333333333336,Atlas Agent,994
+fusion,agent,3,13,,1.0,calibration users,0.052083333333333336,Atlas Agent,994
+fusion,agent + victim's mouse,3,13,,0.9576923076923077,calibration users,0.052083333333333336,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),3,13,,0.9769230769230769,calibration users,0.052083333333333336,Atlas Agent,994
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Atlas Agent,994
+CA,agent,4,26,0.9696043956043957,0.7192307692307692,test users,,Atlas Agent,994
+CA,agent + victim's mouse,4,26,0.45582417582417584,0.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),4,26,0.5074065934065934,0.03653846153846154,test users,,Atlas Agent,994
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Atlas Agent,994
+CA,agent,4,13,,0.9384615384615385,calibration users,0.13131313131313133,Atlas Agent,994
+CA,agent + victim's mouse,4,13,,0.03461538461538462,calibration users,0.13131313131313133,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),4,13,,0.06923076923076923,calibration users,0.13131313131313133,Atlas Agent,994
+agent detector,other human,4,26,0.5465604395604395,0.03461538461538462,test users,,Atlas Agent,994
+agent detector,agent,4,26,0.9982857142857142,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,4,26,0.9954285714285714,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),4,26,0.9964945054945056,1.0,test users,,Atlas Agent,994
+agent detector,other human,4,13,,0.046153846153846156,calibration users,0.050505050505050504,Atlas Agent,994
+agent detector,agent,4,13,,1.0,calibration users,0.050505050505050504,Atlas Agent,994
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.050505050505050504,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.050505050505050504,Atlas Agent,994
+fusion,other human,4,26,0.8927582417582418,0.6480769230769231,test users,,Atlas Agent,994
+fusion,agent,4,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,4,26,0.9824175824175825,0.9384615384615385,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),4,26,0.9868241758241758,0.9653846153846154,test users,,Atlas Agent,994
+fusion,other human,4,13,,0.7576923076923077,calibration users,0.18181818181818182,Atlas Agent,994
+fusion,agent,4,13,,1.0,calibration users,0.18181818181818182,Atlas Agent,994
+fusion,agent + victim's mouse,4,13,,1.0,calibration users,0.18181818181818182,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.18181818181818182,Atlas Agent,994
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Atlas Agent,994
+CA,agent,5,26,1.0,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,5,26,0.5003323836657171,0.009615384615384616,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),5,26,0.611111111111111,0.08076923076923077,test users,,Atlas Agent,994
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Atlas Agent,994
+CA,agent,5,13,,1.0,calibration users,0.0,Atlas Agent,994
+CA,agent + victim's mouse,5,13,,0.019230769230769232,calibration users,0.0,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),5,13,,0.05,calibration users,0.0,Atlas Agent,994
+agent detector,other human,5,26,0.5150522317188984,0.08653846153846154,test users,,Atlas Agent,994
+agent detector,agent,5,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,5,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),5,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,other human,5,13,,0.07307692307692308,calibration users,0.0975609756097561,Atlas Agent,994
+agent detector,agent,5,13,,1.0,calibration users,0.0975609756097561,Atlas Agent,994
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.0975609756097561,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.0975609756097561,Atlas Agent,994
+fusion,other human,5,26,0.9391025641025641,0.7903846153846154,test users,,Atlas Agent,994
+fusion,agent,5,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,5,26,0.9999881291547958,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),5,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,other human,5,13,,0.7423076923076923,calibration users,0.012195121951219513,Atlas Agent,994
+fusion,agent,5,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+fusion,agent + victim's mouse,5,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Atlas Agent,994
+CA,agent,6,26,0.9797483380816714,0.8769230769230769,test users,,Atlas Agent,994
+CA,agent + victim's mouse,6,26,0.4450498575498575,0.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),6,26,0.5539648622981956,0.028846153846153848,test users,,Atlas Agent,994
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Atlas Agent,994
+CA,agent,6,13,,0.9923076923076923,calibration users,0.06493506493506493,Atlas Agent,994
+CA,agent + victim's mouse,6,13,,0.0038461538461538464,calibration users,0.06493506493506493,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),6,13,,0.06153846153846154,calibration users,0.06493506493506493,Atlas Agent,994
+agent detector,other human,6,26,0.46236942070275405,0.03461538461538462,test users,,Atlas Agent,994
+agent detector,agent,6,26,0.9996913580246913,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,6,26,0.9991096866096867,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),6,26,0.9990384615384615,1.0,test users,,Atlas Agent,994
+agent detector,other human,6,13,,0.04230769230769231,calibration users,0.11688311688311688,Atlas Agent,994
+agent detector,agent,6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+fusion,other human,6,26,0.920548433048433,0.7096153846153846,test users,,Atlas Agent,994
+fusion,agent,6,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,6,26,0.9992402659069326,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),6,26,0.9996438746438747,1.0,test users,,Atlas Agent,994
+fusion,other human,6,13,,0.7615384615384615,calibration users,0.11688311688311688,Atlas Agent,994
+fusion,agent,6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+fusion,agent + victim's mouse,6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.11688311688311688,Atlas Agent,994
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Atlas Agent,994
+CA,agent,7,26,0.9998345740281224,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,7,26,0.35738213399503715,0.019230769230769232,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),7,26,0.4273056244830439,0.04038461538461539,test users,,Atlas Agent,994
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Atlas Agent,994
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,Atlas Agent,994
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),7,13,,0.05384615384615385,calibration users,0.07142857142857142,Atlas Agent,994
+agent detector,other human,7,26,0.50308105872622,0.05,test users,,Atlas Agent,994
+agent detector,agent,7,26,1.0,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,7,26,0.9996277915632754,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),7,26,0.9995657568238213,1.0,test users,,Atlas Agent,994
+agent detector,other human,7,13,,0.057692307692307696,calibration users,0.08333333333333333,Atlas Agent,994
+agent detector,agent,7,13,,1.0,calibration users,0.08333333333333333,Atlas Agent,994
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.08333333333333333,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.08333333333333333,Atlas Agent,994
+fusion,other human,7,26,0.9167183622828784,0.725,test users,,Atlas Agent,994
+fusion,agent,7,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,7,26,0.9936827956989247,0.9846153846153847,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),7,26,0.99383788254756,0.9807692307692307,test users,,Atlas Agent,994
+fusion,other human,7,13,,0.7423076923076923,calibration users,0.09523809523809523,Atlas Agent,994
+fusion,agent,7,13,,1.0,calibration users,0.09523809523809523,Atlas Agent,994
+fusion,agent + victim's mouse,7,13,,0.9923076923076923,calibration users,0.09523809523809523,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),7,13,,0.9846153846153847,calibration users,0.09523809523809523,Atlas Agent,994
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Atlas Agent,994
+CA,agent,8,26,0.9988872762457668,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,8,26,0.4324866956942429,0.019230769230769232,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),8,26,0.49991533623609097,0.038461538461538464,test users,,Atlas Agent,994
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Atlas Agent,994
+CA,agent,8,13,,1.0,calibration users,0.036585365853658534,Atlas Agent,994
+CA,agent + victim's mouse,8,13,,0.0,calibration users,0.036585365853658534,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),8,13,,0.04230769230769231,calibration users,0.036585365853658534,Atlas Agent,994
+agent detector,other human,8,26,0.5189042089985486,0.08076923076923077,test users,,Atlas Agent,994
+agent detector,agent,8,26,0.9993710691823899,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,8,26,0.9987300435413643,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),8,26,0.9985607160135462,1.0,test users,,Atlas Agent,994
+agent detector,other human,8,13,,0.05,calibration users,0.012195121951219513,Atlas Agent,994
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Atlas Agent,994
+fusion,other human,8,26,0.8940977261731979,0.7057692307692308,test users,,Atlas Agent,994
+fusion,agent,8,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,8,26,0.9931301402999516,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),8,26,0.9941340106434446,1.0,test users,,Atlas Agent,994
+fusion,other human,8,13,,0.6576923076923077,calibration users,0.024390243902439025,Atlas Agent,994
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,Atlas Agent,994
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.024390243902439025,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.024390243902439025,Atlas Agent,994
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Atlas Agent,994
+CA,agent,9,26,1.0,1.0,test users,,Atlas Agent,994
+CA,agent + victim's mouse,9,26,0.469983781278962,0.009615384615384616,test users,,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),9,26,0.5493280815569972,0.05,test users,,Atlas Agent,994
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Atlas Agent,994
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,Atlas Agent,994
+CA,agent + victim's mouse,9,13,,0.0,calibration users,0.04225352112676056,Atlas Agent,994
+CA,agent + victim's mouse (held-out session),9,13,,0.011538461538461539,calibration users,0.04225352112676056,Atlas Agent,994
+agent detector,other human,9,26,0.5309777571825764,0.12884615384615383,test users,,Atlas Agent,994
+agent detector,agent,9,26,0.9987951807228915,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse,9,26,0.9976251158480074,1.0,test users,,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),9,26,0.9978683966635774,1.0,test users,,Atlas Agent,994
+agent detector,other human,9,13,,0.11923076923076924,calibration users,0.07042253521126761,Atlas Agent,994
+agent detector,agent,9,13,,1.0,calibration users,0.07042253521126761,Atlas Agent,994
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.07042253521126761,Atlas Agent,994
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.07042253521126761,Atlas Agent,994
+fusion,other human,9,26,0.9007530120481928,0.676923076923077,test users,,Atlas Agent,994
+fusion,agent,9,26,1.0,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse,9,26,0.9942075996292864,1.0,test users,,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),9,26,0.9951923076923077,0.9980769230769231,test users,,Atlas Agent,994
+fusion,other human,9,13,,0.7692307692307693,calibration users,0.1267605633802817,Atlas Agent,994
+fusion,agent,9,13,,1.0,calibration users,0.1267605633802817,Atlas Agent,994
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.1267605633802817,Atlas Agent,994
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.1267605633802817,Atlas Agent,994
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Browser Use,1139
+CA,agent,0,26,0.9829221093372038,0.8846153846153846,test users,,Browser Use,1139
+CA,agent + victim's mouse,0,26,0.6069908079342041,0.0,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),0,26,0.7165094339622642,0.1346153846153846,test users,,Browser Use,1139
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Browser Use,1139
+CA,agent,0,13,,0.7846153846153846,calibration users,0.0,Browser Use,1139
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Browser Use,1139
+CA,agent + victim's mouse (held-out session),0,13,,0.09230769230769231,calibration users,0.0,Browser Use,1139
+agent detector,other human,0,26,0.4471153846153846,0.057692307692307696,test users,,Browser Use,1139
+agent detector,agent,0,26,0.999685534591195,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,0,26,0.999685534591195,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),0,26,0.999685534591195,1.0,test users,,Browser Use,1139
+agent detector,other human,0,13,,0.038461538461538464,calibration users,0.08108108108108109,Browser Use,1139
+agent detector,agent,0,13,,1.0,calibration users,0.08108108108108109,Browser Use,1139
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.08108108108108109,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.08108108108108109,Browser Use,1139
+fusion,other human,0,26,0.8939646831156265,0.7057692307692308,test users,,Browser Use,1139
+fusion,agent,0,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,0,26,0.9964199322689888,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),0,26,0.9976294146105467,1.0,test users,,Browser Use,1139
+fusion,other human,0,13,,0.65,calibration users,0.06756756756756757,Browser Use,1139
+fusion,agent,0,13,,1.0,calibration users,0.06756756756756757,Browser Use,1139
+fusion,agent + victim's mouse,0,13,,1.0,calibration users,0.06756756756756757,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.06756756756756757,Browser Use,1139
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Browser Use,1139
+CA,agent,1,26,0.9999514374514374,1.0,test users,,Browser Use,1139
+CA,agent + victim's mouse,1,26,0.6391996891996892,0.021153846153846155,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),1,26,0.7648892773892775,0.22115384615384615,test users,,Browser Use,1139
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Browser Use,1139
+CA,agent,1,13,,1.0,calibration users,0.07692307692307693,Browser Use,1139
+CA,agent + victim's mouse,1,13,,0.04230769230769231,calibration users,0.07692307692307693,Browser Use,1139
+CA,agent + victim's mouse (held-out session),1,13,,0.25384615384615383,calibration users,0.07692307692307693,Browser Use,1139
+agent detector,other human,1,26,0.43005050505050507,0.023076923076923078,test users,,Browser Use,1139
+agent detector,agent,1,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,1,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),1,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,1,13,,0.046153846153846156,calibration users,0.11965811965811966,Browser Use,1139
+agent detector,agent,1,13,,1.0,calibration users,0.11965811965811966,Browser Use,1139
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.11965811965811966,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.11965811965811966,Browser Use,1139
+fusion,other human,1,26,0.8892968142968144,0.4442307692307692,test users,,Browser Use,1139
+fusion,agent,1,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,1,26,0.9896950271950272,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),1,26,0.9946969696969696,1.0,test users,,Browser Use,1139
+fusion,other human,1,13,,0.8,calibration users,0.13675213675213677,Browser Use,1139
+fusion,agent,1,13,,1.0,calibration users,0.13675213675213677,Browser Use,1139
+fusion,agent + victim's mouse,1,13,,1.0,calibration users,0.13675213675213677,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.13675213675213677,Browser Use,1139
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Browser Use,1139
+CA,agent,2,26,0.9924310983134512,0.9961538461538462,test users,,Browser Use,1139
+CA,agent + victim's mouse,2,26,0.7361579596873714,0.011538461538461539,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),2,26,0.8214726450020567,0.24423076923076922,test users,,Browser Use,1139
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Browser Use,1139
+CA,agent,2,13,,0.9923076923076923,calibration users,0.03488372093023256,Browser Use,1139
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Browser Use,1139
+CA,agent + victim's mouse (held-out session),2,13,,0.2230769230769231,calibration users,0.03488372093023256,Browser Use,1139
+agent detector,other human,2,26,0.5111013986013986,0.03461538461538462,test users,,Browser Use,1139
+agent detector,agent,2,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,2,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),2,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,2,13,,0.0,calibration users,0.023255813953488372,Browser Use,1139
+agent detector,agent,2,13,,1.0,calibration users,0.023255813953488372,Browser Use,1139
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.023255813953488372,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.023255813953488372,Browser Use,1139
+fusion,other human,2,26,0.9241670094611271,0.7461538461538462,test users,,Browser Use,1139
+fusion,agent,2,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,2,26,0.9980974907445496,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),2,26,0.9989407651172357,1.0,test users,,Browser Use,1139
+fusion,other human,2,13,,0.7230769230769231,calibration users,0.046511627906976744,Browser Use,1139
+fusion,agent,2,13,,1.0,calibration users,0.046511627906976744,Browser Use,1139
+fusion,agent + victim's mouse,2,13,,1.0,calibration users,0.046511627906976744,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.046511627906976744,Browser Use,1139
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Browser Use,1139
+CA,agent,3,26,0.9932250221043324,0.9634615384615385,test users,,Browser Use,1139
+CA,agent + victim's mouse,3,26,0.7326259946949601,0.06923076923076923,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),3,26,0.8403404067197171,0.3326923076923077,test users,,Browser Use,1139
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Browser Use,1139
+CA,agent,3,13,,1.0,calibration users,0.1875,Browser Use,1139
+CA,agent + victim's mouse,3,13,,0.16923076923076924,calibration users,0.1875,Browser Use,1139
+CA,agent + victim's mouse (held-out session),3,13,,0.5346153846153846,calibration users,0.1875,Browser Use,1139
+agent detector,other human,3,26,0.4484526967285588,0.03653846153846154,test users,,Browser Use,1139
+agent detector,agent,3,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,3,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),3,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,3,13,,0.057692307692307696,calibration users,0.08333333333333333,Browser Use,1139
+agent detector,agent,3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+fusion,other human,3,26,0.8742595048629531,0.5365384615384615,test users,,Browser Use,1139
+fusion,agent,3,26,0.9997458001768346,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,3,26,0.9853558797524316,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),3,26,0.9915340406719717,1.0,test users,,Browser Use,1139
+fusion,other human,3,13,,0.6038461538461538,calibration users,0.08333333333333333,Browser Use,1139
+fusion,agent,3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+fusion,agent + victim's mouse,3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.08333333333333333,Browser Use,1139
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Browser Use,1139
+CA,agent,4,26,0.9850549450549451,0.8153846153846154,test users,,Browser Use,1139
+CA,agent + victim's mouse,4,26,0.7001098901098901,0.0,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),4,26,0.8090439560439561,0.18846153846153846,test users,,Browser Use,1139
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Browser Use,1139
+CA,agent,4,13,,0.9961538461538462,calibration users,0.13131313131313133,Browser Use,1139
+CA,agent + victim's mouse,4,13,,0.06923076923076923,calibration users,0.13131313131313133,Browser Use,1139
+CA,agent + victim's mouse (held-out session),4,13,,0.31153846153846154,calibration users,0.13131313131313133,Browser Use,1139
+agent detector,other human,4,26,0.5197692307692308,0.06153846153846154,test users,,Browser Use,1139
+agent detector,agent,4,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,4,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),4,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,4,13,,0.09230769230769231,calibration users,0.0707070707070707,Browser Use,1139
+agent detector,agent,4,13,,1.0,calibration users,0.0707070707070707,Browser Use,1139
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.0707070707070707,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.0707070707070707,Browser Use,1139
+fusion,other human,4,26,0.8963076923076924,0.7,test users,,Browser Use,1139
+fusion,agent,4,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,4,26,0.9957582417582418,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),4,26,0.9977032967032967,1.0,test users,,Browser Use,1139
+fusion,other human,4,13,,0.7692307692307693,calibration users,0.16161616161616163,Browser Use,1139
+fusion,agent,4,13,,1.0,calibration users,0.16161616161616163,Browser Use,1139
+fusion,agent + victim's mouse,4,13,,1.0,calibration users,0.16161616161616163,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.16161616161616163,Browser Use,1139
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Browser Use,1139
+CA,agent,5,26,1.0,1.0,test users,,Browser Use,1139
+CA,agent + victim's mouse,5,26,0.7298670465337134,0.09038461538461538,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),5,26,0.8356244064577398,0.3230769230769231,test users,,Browser Use,1139
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Browser Use,1139
+CA,agent,5,13,,1.0,calibration users,0.0,Browser Use,1139
+CA,agent + victim's mouse,5,13,,0.05384615384615385,calibration users,0.0,Browser Use,1139
+CA,agent + victim's mouse (held-out session),5,13,,0.3038461538461538,calibration users,0.0,Browser Use,1139
+agent detector,other human,5,26,0.5119895536562203,0.08269230769230769,test users,,Browser Use,1139
+agent detector,agent,5,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,5,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),5,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,5,13,,0.07307692307692308,calibration users,0.0975609756097561,Browser Use,1139
+agent detector,agent,5,13,,1.0,calibration users,0.0975609756097561,Browser Use,1139
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.0975609756097561,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.0975609756097561,Browser Use,1139
+fusion,other human,5,26,0.9239078822412156,0.7903846153846154,test users,,Browser Use,1139
+fusion,agent,5,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,5,26,0.9957264957264957,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),5,26,0.9977801519468187,1.0,test users,,Browser Use,1139
+fusion,other human,5,13,,0.7384615384615385,calibration users,0.012195121951219513,Browser Use,1139
+fusion,agent,5,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+fusion,agent + victim's mouse,5,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Browser Use,1139
+CA,agent,6,26,0.9919040835707502,0.9730769230769231,test users,,Browser Use,1139
+CA,agent + victim's mouse,6,26,0.7440408357075025,0.019230769230769232,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),6,26,0.8354938271604939,0.2980769230769231,test users,,Browser Use,1139
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Browser Use,1139
+CA,agent,6,13,,1.0,calibration users,0.06493506493506493,Browser Use,1139
+CA,agent + victim's mouse,6,13,,0.08846153846153847,calibration users,0.06493506493506493,Browser Use,1139
+CA,agent + victim's mouse (held-out session),6,13,,0.45,calibration users,0.06493506493506493,Browser Use,1139
+agent detector,other human,6,26,0.4729938271604938,0.026923076923076925,test users,,Browser Use,1139
+agent detector,agent,6,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,6,26,0.9999881291547958,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),6,26,0.9999762583095916,1.0,test users,,Browser Use,1139
+agent detector,other human,6,13,,0.026923076923076925,calibration users,0.07792207792207792,Browser Use,1139
+agent detector,agent,6,13,,1.0,calibration users,0.07792207792207792,Browser Use,1139
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.07792207792207792,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.07792207792207792,Browser Use,1139
+fusion,other human,6,26,0.9183048433048434,0.7134615384615385,test users,,Browser Use,1139
+fusion,agent,6,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,6,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),6,26,1.0,1.0,test users,,Browser Use,1139
+fusion,other human,6,13,,0.7384615384615385,calibration users,0.11688311688311688,Browser Use,1139
+fusion,agent,6,13,,1.0,calibration users,0.11688311688311688,Browser Use,1139
+fusion,agent + victim's mouse,6,13,,1.0,calibration users,0.11688311688311688,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.11688311688311688,Browser Use,1139
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Browser Use,1139
+CA,agent,7,26,0.9996484698097602,1.0,test users,,Browser Use,1139
+CA,agent + victim's mouse,7,26,0.5626861042183623,0.0057692307692307696,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),7,26,0.6586124896608767,0.10576923076923077,test users,,Browser Use,1139
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Browser Use,1139
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,Browser Use,1139
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Browser Use,1139
+CA,agent + victim's mouse (held-out session),7,13,,0.17307692307692307,calibration users,0.07142857142857142,Browser Use,1139
+agent detector,other human,7,26,0.5029052936311001,0.06538461538461539,test users,,Browser Use,1139
+agent detector,agent,7,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,7,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,7,13,,0.07307692307692308,calibration users,0.07142857142857142,Browser Use,1139
+agent detector,agent,7,13,,1.0,calibration users,0.07142857142857142,Browser Use,1139
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.07142857142857142,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.07142857142857142,Browser Use,1139
+fusion,other human,7,26,0.9154673283705542,0.7057692307692308,test users,,Browser Use,1139
+fusion,agent,7,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,7,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Browser Use,1139
+fusion,other human,7,13,,0.6884615384615385,calibration users,0.05952380952380952,Browser Use,1139
+fusion,agent,7,13,,1.0,calibration users,0.05952380952380952,Browser Use,1139
+fusion,agent + victim's mouse,7,13,,1.0,calibration users,0.05952380952380952,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.05952380952380952,Browser Use,1139
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Browser Use,1139
+CA,agent,8,26,0.9997581035316885,1.0,test users,,Browser Use,1139
+CA,agent + victim's mouse,8,26,0.9636187711659411,0.8307692307692308,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),8,26,0.9699080793420416,0.8769230769230769,test users,,Browser Use,1139
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Browser Use,1139
+CA,agent,8,13,,1.0,calibration users,0.036585365853658534,Browser Use,1139
+CA,agent + victim's mouse,8,13,,0.9,calibration users,0.036585365853658534,Browser Use,1139
+CA,agent + victim's mouse (held-out session),8,13,,0.9346153846153846,calibration users,0.036585365853658534,Browser Use,1139
+agent detector,other human,8,26,0.525749879051766,0.09615384615384616,test users,,Browser Use,1139
+agent detector,agent,8,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,8,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),8,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,8,13,,0.06538461538461539,calibration users,0.012195121951219513,Browser Use,1139
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Browser Use,1139
+fusion,other human,8,26,0.894013062409289,0.6923076923076923,test users,,Browser Use,1139
+fusion,agent,8,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,8,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),8,26,0.9999274310595065,1.0,test users,,Browser Use,1139
+fusion,other human,8,13,,0.6153846153846154,calibration users,0.024390243902439025,Browser Use,1139
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,Browser Use,1139
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.024390243902439025,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.024390243902439025,Browser Use,1139
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Browser Use,1139
+CA,agent,9,26,1.0,1.0,test users,,Browser Use,1139
+CA,agent + victim's mouse,9,26,0.8252316960148285,0.2173076923076923,test users,,Browser Use,1139
+CA,agent + victim's mouse (held-out session),9,26,0.8719300278035218,0.43653846153846154,test users,,Browser Use,1139
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Browser Use,1139
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,Browser Use,1139
+CA,agent + victim's mouse,9,13,,0.10384615384615385,calibration users,0.04225352112676056,Browser Use,1139
+CA,agent + victim's mouse (held-out session),9,13,,0.2692307692307692,calibration users,0.04225352112676056,Browser Use,1139
+agent detector,other human,9,26,0.5409291010194625,0.15384615384615385,test users,,Browser Use,1139
+agent detector,agent,9,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse,9,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),9,26,1.0,1.0,test users,,Browser Use,1139
+agent detector,other human,9,13,,0.1346153846153846,calibration users,0.09859154929577464,Browser Use,1139
+agent detector,agent,9,13,,1.0,calibration users,0.09859154929577464,Browser Use,1139
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.09859154929577464,Browser Use,1139
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.09859154929577464,Browser Use,1139
+fusion,other human,9,26,0.9040083410565338,0.676923076923077,test users,,Browser Use,1139
+fusion,agent,9,26,1.0,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse,9,26,0.9996061167747914,1.0,test users,,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),9,26,0.9998146431881372,1.0,test users,,Browser Use,1139
+fusion,other human,9,13,,0.7653846153846153,calibration users,0.11267605633802817,Browser Use,1139
+fusion,agent,9,13,,1.0,calibration users,0.11267605633802817,Browser Use,1139
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.11267605633802817,Browser Use,1139
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.11267605633802817,Browser Use,1139
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,ChatGPT Agent,997
+CA,agent,0,26,0.9902757619738752,0.9461538461538461,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,0,26,0.4723512336719884,0.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),0,26,0.5688437348814708,0.07692307692307693,test users,,ChatGPT Agent,997
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,ChatGPT Agent,997
+CA,agent,0,13,,0.8884615384615384,calibration users,0.0,ChatGPT Agent,997
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),0,13,,0.057692307692307696,calibration users,0.0,ChatGPT Agent,997
+agent detector,other human,0,26,0.44376511852926953,0.05961538461538462,test users,,ChatGPT Agent,997
+agent detector,agent,0,26,0.9987421383647799,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,0,26,0.990021770682148,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),0,26,0.9894291243347847,1.0,test users,,ChatGPT Agent,997
+agent detector,other human,0,13,,0.046153846153846156,calibration users,0.06756756756756757,ChatGPT Agent,997
+agent detector,agent,0,13,,1.0,calibration users,0.06756756756756757,ChatGPT Agent,997
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.06756756756756757,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.06756756756756757,ChatGPT Agent,997
+fusion,other human,0,26,0.8992985002418965,0.7038461538461539,test users,,ChatGPT Agent,997
+fusion,agent,0,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,0,26,0.9903241412675375,0.9846153846153847,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),0,26,0.9926584421867441,0.9903846153846154,test users,,ChatGPT Agent,997
+fusion,other human,0,13,,0.6423076923076924,calibration users,0.04054054054054054,ChatGPT Agent,997
+fusion,agent,0,13,,1.0,calibration users,0.04054054054054054,ChatGPT Agent,997
+fusion,agent + victim's mouse,0,13,,0.9846153846153847,calibration users,0.04054054054054054,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),0,13,,0.9923076923076923,calibration users,0.04054054054054054,ChatGPT Agent,997
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,ChatGPT Agent,997
+CA,agent,1,26,0.9998154623154623,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,1,26,0.4670260295260295,0.007692307692307693,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),1,26,0.5817113442113442,0.1326923076923077,test users,,ChatGPT Agent,997
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,ChatGPT Agent,997
+CA,agent,1,13,,1.0,calibration users,0.07692307692307693,ChatGPT Agent,997
+CA,agent + victim's mouse,1,13,,0.015384615384615385,calibration users,0.07692307692307693,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),1,13,,0.12692307692307692,calibration users,0.07692307692307693,ChatGPT Agent,997
+agent detector,other human,1,26,0.4106351981351981,0.025,test users,,ChatGPT Agent,997
+agent detector,agent,1,26,0.9949494949494949,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,1,26,0.9833721833721835,0.9384615384615385,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),1,26,0.9805167055167054,0.9,test users,,ChatGPT Agent,997
+agent detector,other human,1,13,,0.019230769230769232,calibration users,0.05982905982905983,ChatGPT Agent,997
+agent detector,agent,1,13,,1.0,calibration users,0.05982905982905983,ChatGPT Agent,997
+agent detector,agent + victim's mouse,1,13,,0.9576923076923077,calibration users,0.05982905982905983,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),1,13,,0.8923076923076924,calibration users,0.05982905982905983,ChatGPT Agent,997
+fusion,other human,1,26,0.8945415695415695,0.6269230769230769,test users,,ChatGPT Agent,997
+fusion,agent,1,26,0.9997280497280497,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,1,26,0.9223484848484849,0.6288461538461538,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),1,26,0.9355963480963482,0.7211538461538461,test users,,ChatGPT Agent,997
+fusion,other human,1,13,,0.8038461538461539,calibration users,0.1282051282051282,ChatGPT Agent,997
+fusion,agent,1,13,,1.0,calibration users,0.1282051282051282,ChatGPT Agent,997
+fusion,agent + victim's mouse,1,13,,0.8615384615384616,calibration users,0.1282051282051282,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),1,13,,0.85,calibration users,0.1282051282051282,ChatGPT Agent,997
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,ChatGPT Agent,997
+CA,agent,2,26,0.9922459893048129,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,2,26,0.5040929658576717,0.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),2,26,0.5825689016865487,0.1,test users,,ChatGPT Agent,997
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,ChatGPT Agent,997
+CA,agent,2,13,,1.0,calibration users,0.03488372093023256,ChatGPT Agent,997
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),2,13,,0.07692307692307693,calibration users,0.03488372093023256,ChatGPT Agent,997
+agent detector,other human,2,26,0.5317307692307692,0.08076923076923077,test users,,ChatGPT Agent,997
+agent detector,agent,2,26,0.9991978609625668,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,2,26,0.9951563142739613,0.9769230769230769,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),2,26,0.9957219251336898,0.9865384615384616,test users,,ChatGPT Agent,997
+agent detector,other human,2,13,,0.057692307692307696,calibration users,0.03488372093023256,ChatGPT Agent,997
+agent detector,agent,2,13,,1.0,calibration users,0.03488372093023256,ChatGPT Agent,997
+agent detector,agent + victim's mouse,2,13,,0.9615384615384616,calibration users,0.03488372093023256,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),2,13,,0.9846153846153847,calibration users,0.03488372093023256,ChatGPT Agent,997
+fusion,other human,2,26,0.9307280954339778,0.7615384615384615,test users,,ChatGPT Agent,997
+fusion,agent,2,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,2,26,0.9516145619086795,0.8,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),2,26,0.9568901686548746,0.823076923076923,test users,,ChatGPT Agent,997
+fusion,other human,2,13,,0.7384615384615385,calibration users,0.03488372093023256,ChatGPT Agent,997
+fusion,agent,2,13,,1.0,calibration users,0.03488372093023256,ChatGPT Agent,997
+fusion,agent + victim's mouse,2,13,,0.7653846153846153,calibration users,0.03488372093023256,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),2,13,,0.8115384615384615,calibration users,0.03488372093023256,ChatGPT Agent,997
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,ChatGPT Agent,997
+CA,agent,3,26,0.9537577365163572,0.7711538461538462,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,3,26,0.5292771883289125,0.015384615384615385,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),3,26,0.6485300618921309,0.13076923076923078,test users,,ChatGPT Agent,997
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,ChatGPT Agent,997
+CA,agent,3,13,,0.8115384615384615,calibration users,0.1875,ChatGPT Agent,997
+CA,agent + victim's mouse,3,13,,0.09230769230769231,calibration users,0.1875,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),3,13,,0.24615384615384617,calibration users,0.1875,ChatGPT Agent,997
+agent detector,other human,3,26,0.4717285587975243,0.038461538461538464,test users,,ChatGPT Agent,997
+agent detector,agent,3,26,0.9971264367816092,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,3,26,0.988737842617153,0.9961538461538462,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),3,26,0.9881962864721485,1.0,test users,,ChatGPT Agent,997
+agent detector,other human,3,13,,0.08846153846153847,calibration users,0.10416666666666667,ChatGPT Agent,997
+agent detector,agent,3,13,,1.0,calibration users,0.10416666666666667,ChatGPT Agent,997
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.10416666666666667,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.10416666666666667,ChatGPT Agent,997
+fusion,other human,3,26,0.8890473032714413,0.6442307692307693,test users,,ChatGPT Agent,997
+fusion,agent,3,26,0.9991710875331564,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,3,26,0.9708554376657825,0.9153846153846154,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),3,26,0.9780061892130858,0.9384615384615385,test users,,ChatGPT Agent,997
+fusion,other human,3,13,,0.7730769230769231,calibration users,0.15625,ChatGPT Agent,997
+fusion,agent,3,13,,1.0,calibration users,0.15625,ChatGPT Agent,997
+fusion,agent + victim's mouse,3,13,,0.9807692307692307,calibration users,0.15625,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),3,13,,0.9923076923076923,calibration users,0.15625,ChatGPT Agent,997
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,ChatGPT Agent,997
+CA,agent,4,26,0.9767252747252748,0.8673076923076923,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,4,26,0.4771978021978022,0.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),4,26,0.534945054945055,0.038461538461538464,test users,,ChatGPT Agent,997
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,ChatGPT Agent,997
+CA,agent,4,13,,0.95,calibration users,0.13131313131313133,ChatGPT Agent,997
+CA,agent + victim's mouse,4,13,,0.038461538461538464,calibration users,0.13131313131313133,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),4,13,,0.08461538461538462,calibration users,0.13131313131313133,ChatGPT Agent,997
+agent detector,other human,4,26,0.5457362637362637,0.0673076923076923,test users,,ChatGPT Agent,997
+agent detector,agent,4,26,0.998,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,4,26,0.9926593406593406,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),4,26,0.9937362637362637,1.0,test users,,ChatGPT Agent,997
+agent detector,other human,4,13,,0.13846153846153847,calibration users,0.09090909090909091,ChatGPT Agent,997
+agent detector,agent,4,13,,1.0,calibration users,0.09090909090909091,ChatGPT Agent,997
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.09090909090909091,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.09090909090909091,ChatGPT Agent,997
+fusion,other human,4,26,0.9077142857142857,0.7230769230769231,test users,,ChatGPT Agent,997
+fusion,agent,4,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,4,26,0.9879120879120878,0.9923076923076923,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),4,26,0.9904835164835165,0.9980769230769231,test users,,ChatGPT Agent,997
+fusion,other human,4,13,,0.8307692307692308,calibration users,0.21212121212121213,ChatGPT Agent,997
+fusion,agent,4,13,,1.0,calibration users,0.21212121212121213,ChatGPT Agent,997
+fusion,agent + victim's mouse,4,13,,1.0,calibration users,0.21212121212121213,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.21212121212121213,ChatGPT Agent,997
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,ChatGPT Agent,997
+CA,agent,5,26,0.9999169040835708,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,5,26,0.5151709401709401,0.009615384615384616,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),5,26,0.6431149097815764,0.1076923076923077,test users,,ChatGPT Agent,997
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,ChatGPT Agent,997
+CA,agent,5,13,,1.0,calibration users,0.0,ChatGPT Agent,997
+CA,agent + victim's mouse,5,13,,0.019230769230769232,calibration users,0.0,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),5,13,,0.07307692307692308,calibration users,0.0,ChatGPT Agent,997
+agent detector,other human,5,26,0.5209876543209877,0.08076923076923077,test users,,ChatGPT Agent,997
+agent detector,agent,5,26,0.9910493827160494,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,5,26,0.9725071225071226,0.7615384615384615,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),5,26,0.9714031339031339,0.7557692307692307,test users,,ChatGPT Agent,997
+agent detector,other human,5,13,,0.06923076923076923,calibration users,0.08536585365853659,ChatGPT Agent,997
+agent detector,agent,5,13,,1.0,calibration users,0.08536585365853659,ChatGPT Agent,997
+agent detector,agent + victim's mouse,5,13,,0.7923076923076923,calibration users,0.08536585365853659,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),5,13,,0.7807692307692308,calibration users,0.08536585365853659,ChatGPT Agent,997
+fusion,other human,5,26,0.9250237416904085,0.7865384615384615,test users,,ChatGPT Agent,997
+fusion,agent,5,26,0.9996913580246913,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,5,26,0.9118945868945869,0.675,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),5,26,0.9332027540360874,0.7326923076923076,test users,,ChatGPT Agent,997
+fusion,other human,5,13,,0.7423076923076923,calibration users,0.012195121951219513,ChatGPT Agent,997
+fusion,agent,5,13,,1.0,calibration users,0.012195121951219513,ChatGPT Agent,997
+fusion,agent + victim's mouse,5,13,,0.6461538461538462,calibration users,0.012195121951219513,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),5,13,,0.7076923076923077,calibration users,0.012195121951219513,ChatGPT Agent,997
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,ChatGPT Agent,997
+CA,agent,6,26,0.994278252611586,0.9846153846153847,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,6,26,0.49053893637226975,0.0019230769230769232,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),6,26,0.5860873694207027,0.075,test users,,ChatGPT Agent,997
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,ChatGPT Agent,997
+CA,agent,6,13,,1.0,calibration users,0.06493506493506493,ChatGPT Agent,997
+CA,agent + victim's mouse,6,13,,0.023076923076923078,calibration users,0.06493506493506493,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),6,13,,0.12307692307692308,calibration users,0.06493506493506493,ChatGPT Agent,997
+agent detector,other human,6,26,0.4586063627730294,0.021153846153846155,test users,,ChatGPT Agent,997
+agent detector,agent,6,26,0.9953703703703703,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,6,26,0.9905389363722698,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),6,26,0.9896130104463439,1.0,test users,,ChatGPT Agent,997
+agent detector,other human,6,13,,0.026923076923076925,calibration users,0.07792207792207792,ChatGPT Agent,997
+agent detector,agent,6,13,,1.0,calibration users,0.07792207792207792,ChatGPT Agent,997
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.07792207792207792,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.07792207792207792,ChatGPT Agent,997
+fusion,other human,6,26,0.9247625830959164,0.7288461538461538,test users,,ChatGPT Agent,997
+fusion,agent,6,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,6,26,0.9830246913580247,0.875,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),6,26,0.9852445394112062,0.8846153846153846,test users,,ChatGPT Agent,997
+fusion,other human,6,13,,0.7730769230769231,calibration users,0.1038961038961039,ChatGPT Agent,997
+fusion,agent,6,13,,1.0,calibration users,0.1038961038961039,ChatGPT Agent,997
+fusion,agent + victim's mouse,6,13,,0.9115384615384615,calibration users,0.1038961038961039,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),6,13,,0.9076923076923077,calibration users,0.1038961038961039,ChatGPT Agent,997
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,ChatGPT Agent,997
+CA,agent,7,26,1.0,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,7,26,0.4687758478081059,0.021153846153846155,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),7,26,0.5639681555004135,0.07884615384615384,test users,,ChatGPT Agent,997
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,ChatGPT Agent,997
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,ChatGPT Agent,997
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),7,13,,0.09615384615384616,calibration users,0.07142857142857142,ChatGPT Agent,997
+agent detector,other human,7,26,0.5100289495450786,0.07115384615384615,test users,,ChatGPT Agent,997
+agent detector,agent,7,26,0.9935483870967742,0.95,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,7,26,0.987882547559967,0.9346153846153846,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),7,26,0.9859077750206783,0.9307692307692308,test users,,ChatGPT Agent,997
+agent detector,other human,7,13,,0.08846153846153847,calibration users,0.08333333333333333,ChatGPT Agent,997
+agent detector,agent,7,13,,0.95,calibration users,0.08333333333333333,ChatGPT Agent,997
+agent detector,agent + victim's mouse,7,13,,0.9346153846153846,calibration users,0.08333333333333333,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),7,13,,0.9307692307692308,calibration users,0.08333333333333333,ChatGPT Agent,997
+fusion,other human,7,26,0.9178763440860215,0.7346153846153847,test users,,ChatGPT Agent,997
+fusion,agent,7,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,7,26,0.9409325889164599,0.8326923076923077,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),7,26,0.9517162944582299,0.8403846153846154,test users,,ChatGPT Agent,997
+fusion,other human,7,13,,0.7230769230769231,calibration users,0.07142857142857142,ChatGPT Agent,997
+fusion,agent,7,13,,1.0,calibration users,0.07142857142857142,ChatGPT Agent,997
+fusion,agent + victim's mouse,7,13,,0.8653846153846154,calibration users,0.07142857142857142,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),7,13,,0.8769230769230769,calibration users,0.07142857142857142,ChatGPT Agent,997
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,ChatGPT Agent,997
+CA,agent,8,26,0.997907595549105,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,8,26,0.5292452830188679,0.021153846153846155,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),8,26,0.6022133526850508,0.10192307692307692,test users,,ChatGPT Agent,997
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,ChatGPT Agent,997
+CA,agent,8,13,,1.0,calibration users,0.036585365853658534,ChatGPT Agent,997
+CA,agent + victim's mouse,8,13,,0.0038461538461538464,calibration users,0.036585365853658534,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),8,13,,0.07692307692307693,calibration users,0.036585365853658534,ChatGPT Agent,997
+agent detector,other human,8,26,0.5095670053217223,0.09038461538461538,test users,,ChatGPT Agent,997
+agent detector,agent,8,26,0.989937106918239,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,8,26,0.9814707305273344,0.9,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),8,26,0.9810111272375424,0.8865384615384615,test users,,ChatGPT Agent,997
+agent detector,other human,8,13,,0.06538461538461539,calibration users,0.012195121951219513,ChatGPT Agent,997
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,ChatGPT Agent,997
+agent detector,agent + victim's mouse,8,13,,0.8730769230769231,calibration users,0.012195121951219513,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),8,13,,0.8846153846153846,calibration users,0.012195121951219513,ChatGPT Agent,997
+fusion,other human,8,26,0.8902031930333818,0.6846153846153846,test users,,ChatGPT Agent,997
+fusion,agent,8,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,8,26,0.9745283018867925,0.8923076923076924,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),8,26,0.977842283502661,0.9096153846153846,test users,,ChatGPT Agent,997
+fusion,other human,8,13,,0.6115384615384616,calibration users,0.024390243902439025,ChatGPT Agent,997
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,ChatGPT Agent,997
+fusion,agent + victim's mouse,8,13,,0.8307692307692308,calibration users,0.024390243902439025,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),8,13,,0.8692307692307693,calibration users,0.024390243902439025,ChatGPT Agent,997
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,ChatGPT Agent,997
+CA,agent,9,26,0.9998030583873957,1.0,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse,9,26,0.6180259499536608,0.05961538461538462,test users,,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),9,26,0.6939643188137165,0.17115384615384616,test users,,ChatGPT Agent,997
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,ChatGPT Agent,997
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,ChatGPT Agent,997
+CA,agent + victim's mouse,9,13,,0.011538461538461539,calibration users,0.04225352112676056,ChatGPT Agent,997
+CA,agent + victim's mouse (held-out session),9,13,,0.11153846153846154,calibration users,0.04225352112676056,ChatGPT Agent,997
+agent detector,other human,9,26,0.5319740500463391,0.14615384615384616,test users,,ChatGPT Agent,997
+agent detector,agent,9,26,0.9915662650602409,1.0,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse,9,26,0.9871177015755329,0.9961538461538462,test users,,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),9,26,0.9868975903614458,0.9980769230769231,test users,,ChatGPT Agent,997
+agent detector,other human,9,13,,0.13076923076923078,calibration users,0.08450704225352113,ChatGPT Agent,997
+agent detector,agent,9,13,,1.0,calibration users,0.08450704225352113,ChatGPT Agent,997
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.08450704225352113,ChatGPT Agent,997
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.08450704225352113,ChatGPT Agent,997
+fusion,other human,9,26,0.9035912882298425,0.6596153846153846,test users,,ChatGPT Agent,997
+fusion,agent,9,26,1.0,1.0,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse,9,26,0.9865268767377201,0.9115384615384615,test users,,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),9,26,0.9877085264133456,0.9173076923076923,test users,,ChatGPT Agent,997
+fusion,other human,9,13,,0.7730769230769231,calibration users,0.1267605633802817,ChatGPT Agent,997
+fusion,agent,9,13,,1.0,calibration users,0.1267605633802817,ChatGPT Agent,997
+fusion,agent + victim's mouse,9,13,,0.95,calibration users,0.1267605633802817,ChatGPT Agent,997
+fusion,agent + victim's mouse (held-out session),9,13,,0.95,calibration users,0.1267605633802817,ChatGPT Agent,997
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Claude,1002
+CA,agent,0,26,0.9652757619738752,0.7942307692307692,test users,,Claude,1002
+CA,agent + victim's mouse,0,26,0.4295355587808417,0.0,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),0,26,0.5180817610062893,0.06538461538461539,test users,,Claude,1002
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Claude,1002
+CA,agent,0,13,,0.6423076923076924,calibration users,0.0,Claude,1002
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Claude,1002
+CA,agent + victim's mouse (held-out session),0,13,,0.05,calibration users,0.0,Claude,1002
+agent detector,other human,0,26,0.4563195452346396,0.05961538461538462,test users,,Claude,1002
+agent detector,agent,0,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,0,26,0.9998185776487664,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),0,26,0.9995283018867924,1.0,test users,,Claude,1002
+agent detector,other human,0,13,,0.038461538461538464,calibration users,0.0945945945945946,Claude,1002
+agent detector,agent,0,13,,1.0,calibration users,0.0945945945945946,Claude,1002
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.0945945945945946,Claude,1002
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.0945945945945946,Claude,1002
+fusion,other human,0,26,0.8967827769714563,0.7076923076923077,test users,,Claude,1002
+fusion,agent,0,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,0,26,0.9950653120464441,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),0,26,0.9960328979196904,1.0,test users,,Claude,1002
+fusion,other human,0,13,,0.6538461538461539,calibration users,0.05405405405405406,Claude,1002
+fusion,agent,0,13,,1.0,calibration users,0.05405405405405406,Claude,1002
+fusion,agent + victim's mouse,0,13,,1.0,calibration users,0.05405405405405406,Claude,1002
+fusion,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.05405405405405406,Claude,1002
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Claude,1002
+CA,agent,1,26,0.9994172494172494,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,1,26,0.4837801087801088,0.01730769230769231,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),1,26,0.6033411033411034,0.10192307692307692,test users,,Claude,1002
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Claude,1002
+CA,agent,1,13,,1.0,calibration users,0.07692307692307693,Claude,1002
+CA,agent + victim's mouse,1,13,,0.03461538461538462,calibration users,0.07692307692307693,Claude,1002
+CA,agent + victim's mouse (held-out session),1,13,,0.08846153846153847,calibration users,0.07692307692307693,Claude,1002
+agent detector,other human,1,26,0.44954351204351195,0.021153846153846155,test users,,Claude,1002
+agent detector,agent,1,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,1,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),1,26,1.0,1.0,test users,,Claude,1002
+agent detector,other human,1,13,,0.05,calibration users,0.11965811965811966,Claude,1002
+agent detector,agent,1,13,,1.0,calibration users,0.11965811965811966,Claude,1002
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.11965811965811966,Claude,1002
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.11965811965811966,Claude,1002
+fusion,other human,1,26,0.896833721833722,0.6615384615384615,test users,,Claude,1002
+fusion,agent,1,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,1,26,0.9814685314685314,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),1,26,0.9868589743589743,1.0,test users,,Claude,1002
+fusion,other human,1,13,,0.8,calibration users,0.1282051282051282,Claude,1002
+fusion,agent,1,13,,1.0,calibration users,0.1282051282051282,Claude,1002
+fusion,agent + victim's mouse,1,13,,1.0,calibration users,0.1282051282051282,Claude,1002
+fusion,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.1282051282051282,Claude,1002
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Claude,1002
+CA,agent,2,26,0.9919888934594817,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,2,26,0.5270773344302756,0.0019230769230769232,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),2,26,0.5974496092143151,0.11730769230769231,test users,,Claude,1002
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Claude,1002
+CA,agent,2,13,,0.9846153846153847,calibration users,0.03488372093023256,Claude,1002
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Claude,1002
+CA,agent + victim's mouse (held-out session),2,13,,0.1,calibration users,0.03488372093023256,Claude,1002
+agent detector,other human,2,26,0.5176624845742493,0.06923076923076923,test users,,Claude,1002
+agent detector,agent,2,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,2,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),2,26,1.0,1.0,test users,,Claude,1002
+agent detector,other human,2,13,,0.03461538461538462,calibration users,0.023255813953488372,Claude,1002
+agent detector,agent,2,13,,1.0,calibration users,0.023255813953488372,Claude,1002
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.023255813953488372,Claude,1002
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.023255813953488372,Claude,1002
+fusion,other human,2,26,0.9253907856849033,0.7538461538461538,test users,,Claude,1002
+fusion,agent,2,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,2,26,0.9922665569724394,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),2,26,0.9933874948580831,1.0,test users,,Claude,1002
+fusion,other human,2,13,,0.7346153846153847,calibration users,0.046511627906976744,Claude,1002
+fusion,agent,2,13,,1.0,calibration users,0.046511627906976744,Claude,1002
+fusion,agent + victim's mouse,2,13,,1.0,calibration users,0.046511627906976744,Claude,1002
+fusion,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.046511627906976744,Claude,1002
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Claude,1002
+CA,agent,3,26,0.9927939876215738,0.9730769230769231,test users,,Claude,1002
+CA,agent + victim's mouse,3,26,0.6830680813439434,0.07884615384615384,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),3,26,0.7921308576480991,0.31346153846153846,test users,,Claude,1002
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Claude,1002
+CA,agent,3,13,,1.0,calibration users,0.1875,Claude,1002
+CA,agent + victim's mouse,3,13,,0.19230769230769232,calibration users,0.1875,Claude,1002
+CA,agent + victim's mouse (held-out session),3,13,,0.4461538461538462,calibration users,0.1875,Claude,1002
+agent detector,other human,3,26,0.43924624226348363,0.04038461538461539,test users,,Claude,1002
+agent detector,agent,3,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,3,26,0.999790008841733,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),3,26,0.9999668435013263,1.0,test users,,Claude,1002
+agent detector,other human,3,13,,0.08461538461538462,calibration users,0.11458333333333333,Claude,1002
+agent detector,agent,3,13,,1.0,calibration users,0.11458333333333333,Claude,1002
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.11458333333333333,Claude,1002
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.11458333333333333,Claude,1002
+fusion,other human,3,26,0.8799955791335101,0.6307692307692307,test users,,Claude,1002
+fusion,agent,3,26,0.9999778956675508,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,3,26,0.982449160035367,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),3,26,0.9891025641025641,1.0,test users,,Claude,1002
+fusion,other human,3,13,,0.6653846153846154,calibration users,0.10416666666666667,Claude,1002
+fusion,agent,3,13,,1.0,calibration users,0.10416666666666667,Claude,1002
+fusion,agent + victim's mouse,3,13,,1.0,calibration users,0.10416666666666667,Claude,1002
+fusion,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.10416666666666667,Claude,1002
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Claude,1002
+CA,agent,4,26,0.971,0.6692307692307692,test users,,Claude,1002
+CA,agent + victim's mouse,4,26,0.5380989010989012,0.0,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),4,26,0.6178021978021978,0.10384615384615385,test users,,Claude,1002
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Claude,1002
+CA,agent,4,13,,0.9576923076923077,calibration users,0.13131313131313133,Claude,1002
+CA,agent + victim's mouse,4,13,,0.04230769230769231,calibration users,0.13131313131313133,Claude,1002
+CA,agent + victim's mouse (held-out session),4,13,,0.19230769230769232,calibration users,0.13131313131313133,Claude,1002
+agent detector,other human,4,26,0.5437252747252748,0.057692307692307696,test users,,Claude,1002
+agent detector,agent,4,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,4,26,0.999054945054945,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),4,26,0.9994835164835164,1.0,test users,,Claude,1002
+agent detector,other human,4,13,,0.06538461538461539,calibration users,0.050505050505050504,Claude,1002
+agent detector,agent,4,13,,1.0,calibration users,0.050505050505050504,Claude,1002
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.050505050505050504,Claude,1002
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.050505050505050504,Claude,1002
+fusion,other human,4,26,0.8957142857142857,0.6788461538461539,test users,,Claude,1002
+fusion,agent,4,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,4,26,0.9868021978021979,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),4,26,0.9896593406593407,1.0,test users,,Claude,1002
+fusion,other human,4,13,,0.7192307692307692,calibration users,0.12121212121212122,Claude,1002
+fusion,agent,4,13,,1.0,calibration users,0.12121212121212122,Claude,1002
+fusion,agent + victim's mouse,4,13,,1.0,calibration users,0.12121212121212122,Claude,1002
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.12121212121212122,Claude,1002
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Claude,1002
+CA,agent,5,26,1.0,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,5,26,0.5926519468186134,0.057692307692307696,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),5,26,0.6975664767331433,0.20961538461538462,test users,,Claude,1002
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Claude,1002
+CA,agent,5,13,,1.0,calibration users,0.0,Claude,1002
+CA,agent + victim's mouse,5,13,,0.05384615384615385,calibration users,0.0,Claude,1002
+CA,agent + victim's mouse (held-out session),5,13,,0.18076923076923077,calibration users,0.0,Claude,1002
+agent detector,other human,5,26,0.5086775878442544,0.08076923076923077,test users,,Claude,1002
+agent detector,agent,5,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,5,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),5,26,1.0,1.0,test users,,Claude,1002
+agent detector,other human,5,13,,0.06923076923076923,calibration users,0.0975609756097561,Claude,1002
+agent detector,agent,5,13,,1.0,calibration users,0.0975609756097561,Claude,1002
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.0975609756097561,Claude,1002
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.0975609756097561,Claude,1002
+fusion,other human,5,26,0.9207858499525166,0.7711538461538462,test users,,Claude,1002
+fusion,agent,5,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,5,26,0.9933048433048434,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),5,26,0.9952397910731244,1.0,test users,,Claude,1002
+fusion,other human,5,13,,0.7423076923076923,calibration users,0.036585365853658534,Claude,1002
+fusion,agent,5,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+fusion,agent + victim's mouse,5,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Claude,1002
+CA,agent,6,26,0.9789411206077872,0.8557692307692307,test users,,Claude,1002
+CA,agent + victim's mouse,6,26,0.5745489078822412,0.011538461538461539,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),6,26,0.6726139601139602,0.1423076923076923,test users,,Claude,1002
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Claude,1002
+CA,agent,6,13,,0.9653846153846154,calibration users,0.06493506493506493,Claude,1002
+CA,agent + victim's mouse,6,13,,0.03076923076923077,calibration users,0.06493506493506493,Claude,1002
+CA,agent + victim's mouse (held-out session),6,13,,0.23076923076923078,calibration users,0.06493506493506493,Claude,1002
+agent detector,other human,6,26,0.4735873694207027,0.01730769230769231,test users,,Claude,1002
+agent detector,agent,6,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,6,26,0.9997388414055081,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),6,26,0.9996557454890788,1.0,test users,,Claude,1002
+agent detector,other human,6,13,,0.026923076923076925,calibration users,0.09090909090909091,Claude,1002
+agent detector,agent,6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+fusion,other human,6,26,0.919610636277303,0.7038461538461539,test users,,Claude,1002
+fusion,agent,6,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,6,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),6,26,1.0,1.0,test users,,Claude,1002
+fusion,other human,6,13,,0.7461538461538462,calibration users,0.09090909090909091,Claude,1002
+fusion,agent,6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+fusion,agent + victim's mouse,6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+fusion,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.09090909090909091,Claude,1002
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Claude,1002
+CA,agent,7,26,1.0,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,7,26,0.44501654259718776,0.013461538461538462,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),7,26,0.5194995864350702,0.0673076923076923,test users,,Claude,1002
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Claude,1002
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,Claude,1002
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Claude,1002
+CA,agent + victim's mouse (held-out session),7,13,,0.09230769230769231,calibration users,0.07142857142857142,Claude,1002
+agent detector,other human,7,26,0.5000827129859388,0.04807692307692308,test users,,Claude,1002
+agent detector,agent,7,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,7,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Claude,1002
+agent detector,other human,7,13,,0.09230769230769231,calibration users,0.05952380952380952,Claude,1002
+agent detector,agent,7,13,,1.0,calibration users,0.05952380952380952,Claude,1002
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.05952380952380952,Claude,1002
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.05952380952380952,Claude,1002
+fusion,other human,7,26,0.9108043837882548,0.7346153846153847,test users,,Claude,1002
+fusion,agent,7,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,7,26,0.9957402812241523,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),7,26,0.9965053763440861,1.0,test users,,Claude,1002
+fusion,other human,7,13,,0.7384615384615385,calibration users,0.08333333333333333,Claude,1002
+fusion,agent,7,13,,1.0,calibration users,0.08333333333333333,Claude,1002
+fusion,agent + victim's mouse,7,13,,1.0,calibration users,0.08333333333333333,Claude,1002
+fusion,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.08333333333333333,Claude,1002
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Claude,1002
+CA,agent,8,26,0.9987179487179487,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,8,26,0.51192549588776,0.17115384615384616,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),8,26,0.5732946298984034,0.20192307692307693,test users,,Claude,1002
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Claude,1002
+CA,agent,8,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+CA,agent + victim's mouse,8,13,,0.17307692307692307,calibration users,0.036585365853658534,Claude,1002
+CA,agent + victim's mouse (held-out session),8,13,,0.21153846153846154,calibration users,0.036585365853658534,Claude,1002
+agent detector,other human,8,26,0.5180817610062893,0.1,test users,,Claude,1002
+agent detector,agent,8,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,8,26,0.9994678277697145,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),8,26,0.9995766811804547,1.0,test users,,Claude,1002
+agent detector,other human,8,13,,0.06538461538461539,calibration users,0.012195121951219513,Claude,1002
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Claude,1002
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Claude,1002
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Claude,1002
+fusion,other human,8,26,0.8932027092404451,0.675,test users,,Claude,1002
+fusion,agent,8,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,8,26,0.9948597000483793,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),8,26,0.9956821480406386,1.0,test users,,Claude,1002
+fusion,other human,8,13,,0.6538461538461539,calibration users,0.036585365853658534,Claude,1002
+fusion,agent,8,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.036585365853658534,Claude,1002
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Claude,1002
+CA,agent,9,26,0.9998725671918443,1.0,test users,,Claude,1002
+CA,agent + victim's mouse,9,26,0.5703429101019464,0.08461538461538462,test users,,Claude,1002
+CA,agent + victim's mouse (held-out session),9,26,0.6313484708063022,0.15384615384615385,test users,,Claude,1002
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Claude,1002
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,Claude,1002
+CA,agent + victim's mouse,9,13,,0.026923076923076925,calibration users,0.04225352112676056,Claude,1002
+CA,agent + victim's mouse (held-out session),9,13,,0.08846153846153847,calibration users,0.04225352112676056,Claude,1002
+agent detector,other human,9,26,0.5444045412418907,0.1346153846153846,test users,,Claude,1002
+agent detector,agent,9,26,1.0,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse,9,26,0.999617701575533,1.0,test users,,Claude,1002
+agent detector,agent + victim's mouse (held-out session),9,26,0.9996408711770158,1.0,test users,,Claude,1002
+agent detector,other human,9,13,,0.13846153846153847,calibration users,0.09859154929577464,Claude,1002
+agent detector,agent,9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+fusion,other human,9,26,0.8965593141797963,0.6653846153846154,test users,,Claude,1002
+fusion,agent,9,26,1.0,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse,9,26,0.9933966635773865,1.0,test users,,Claude,1002
+fusion,agent + victim's mouse (held-out session),9,26,0.9942075996292864,1.0,test users,,Claude,1002
+fusion,other human,9,13,,0.7538461538461538,calibration users,0.09859154929577464,Claude,1002
+fusion,agent,9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.09859154929577464,Claude,1002
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Comet,1026
+CA,agent,0,26,0.9608127721335269,0.7615384615384615,test users,,Comet,1026
+CA,agent + victim's mouse,0,26,0.4238147073052734,0.0,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),0,26,0.512324625060474,0.05384615384615385,test users,,Comet,1026
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Comet,1026
+CA,agent,0,13,,0.6269230769230769,calibration users,0.0,Comet,1026
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Comet,1026
+CA,agent + victim's mouse (held-out session),0,13,,0.038461538461538464,calibration users,0.0,Comet,1026
+agent detector,other human,0,26,0.4442126269956459,0.057692307692307696,test users,,Comet,1026
+agent detector,agent,0,26,0.9993710691823899,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,0,26,0.9984155781325593,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),0,26,0.9983671988388969,1.0,test users,,Comet,1026
+agent detector,other human,0,13,,0.038461538461538464,calibration users,0.06756756756756757,Comet,1026
+agent detector,agent,0,13,,1.0,calibration users,0.06756756756756757,Comet,1026
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.06756756756756757,Comet,1026
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.06756756756756757,Comet,1026
+fusion,other human,0,26,0.8968795355587809,0.7057692307692308,test users,,Comet,1026
+fusion,agent,0,26,0.9999879051765844,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,0,26,0.9946178035800677,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),0,26,0.995754716981132,1.0,test users,,Comet,1026
+fusion,other human,0,13,,0.6461538461538462,calibration users,0.02702702702702703,Comet,1026
+fusion,agent,0,13,,1.0,calibration users,0.02702702702702703,Comet,1026
+fusion,agent + victim's mouse,0,13,,1.0,calibration users,0.02702702702702703,Comet,1026
+fusion,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.02702702702702703,Comet,1026
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Comet,1026
+CA,agent,1,26,0.9956487956487956,0.9788461538461538,test users,,Comet,1026
+CA,agent + victim's mouse,1,26,0.46351010101010104,0.023076923076923078,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),1,26,0.5567599067599067,0.07307692307692308,test users,,Comet,1026
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Comet,1026
+CA,agent,1,13,,0.9769230769230769,calibration users,0.07692307692307693,Comet,1026
+CA,agent + victim's mouse,1,13,,0.046153846153846156,calibration users,0.07692307692307693,Comet,1026
+CA,agent + victim's mouse (held-out session),1,13,,0.057692307692307696,calibration users,0.07692307692307693,Comet,1026
+agent detector,other human,1,26,0.4262820512820513,0.021153846153846155,test users,,Comet,1026
+agent detector,agent,1,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,1,26,0.9995823620823622,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),1,26,0.9995920745920746,1.0,test users,,Comet,1026
+agent detector,other human,1,13,,0.04230769230769231,calibration users,0.11965811965811966,Comet,1026
+agent detector,agent,1,13,,1.0,calibration users,0.11965811965811966,Comet,1026
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.11965811965811966,Comet,1026
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.11965811965811966,Comet,1026
+fusion,other human,1,26,0.8961052836052836,0.6365384615384615,test users,,Comet,1026
+fusion,agent,1,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,1,26,0.9758158508158509,0.9711538461538461,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),1,26,0.9808372183372184,0.975,test users,,Comet,1026
+fusion,other human,1,13,,0.8,calibration users,0.13675213675213677,Comet,1026
+fusion,agent,1,13,,1.0,calibration users,0.13675213675213677,Comet,1026
+fusion,agent + victim's mouse,1,13,,1.0,calibration users,0.13675213675213677,Comet,1026
+fusion,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.13675213675213677,Comet,1026
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Comet,1026
+CA,agent,2,26,0.9905080213903743,1.0,test users,,Comet,1026
+CA,agent + victim's mouse,2,26,0.4806046894282188,0.0,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),2,26,0.5484265734265734,0.075,test users,,Comet,1026
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Comet,1026
+CA,agent,2,13,,0.9730769230769231,calibration users,0.03488372093023256,Comet,1026
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Comet,1026
+CA,agent + victim's mouse (held-out session),2,13,,0.06153846153846154,calibration users,0.03488372093023256,Comet,1026
+agent detector,other human,2,26,0.5271853146853147,0.03653846153846154,test users,,Comet,1026
+agent detector,agent,2,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,2,26,0.9999691484985602,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),2,26,0.9999897161661867,1.0,test users,,Comet,1026
+agent detector,other human,2,13,,0.0038461538461538464,calibration users,0.03488372093023256,Comet,1026
+agent detector,agent,2,13,,1.0,calibration users,0.03488372093023256,Comet,1026
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.03488372093023256,Comet,1026
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.03488372093023256,Comet,1026
+fusion,other human,2,26,0.9272110242698477,0.7557692307692307,test users,,Comet,1026
+fusion,agent,2,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,2,26,0.9937885643767996,0.9903846153846154,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),2,26,0.9954545454545455,0.9961538461538462,test users,,Comet,1026
+fusion,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Comet,1026
+fusion,agent,2,13,,1.0,calibration users,0.03488372093023256,Comet,1026
+fusion,agent + victim's mouse,2,13,,0.9961538461538462,calibration users,0.03488372093023256,Comet,1026
+fusion,agent + victim's mouse (held-out session),2,13,,0.9961538461538462,calibration users,0.03488372093023256,Comet,1026
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Comet,1026
+CA,agent,3,26,0.9780172413793102,0.8923076923076924,test users,,Comet,1026
+CA,agent + victim's mouse,3,26,0.6230327144120249,0.038461538461538464,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),3,26,0.7410366931918656,0.1673076923076923,test users,,Comet,1026
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Comet,1026
+CA,agent,3,13,,0.9384615384615385,calibration users,0.1875,Comet,1026
+CA,agent + victim's mouse,3,13,,0.1076923076923077,calibration users,0.1875,Comet,1026
+CA,agent + victim's mouse (held-out session),3,13,,0.3038461538461538,calibration users,0.1875,Comet,1026
+agent detector,other human,3,26,0.4468280282935455,0.03076923076923077,test users,,Comet,1026
+agent detector,agent,3,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,3,26,0.9998121131741821,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),3,26,0.999790008841733,1.0,test users,,Comet,1026
+agent detector,other human,3,13,,0.057692307692307696,calibration users,0.09375,Comet,1026
+agent detector,agent,3,13,,1.0,calibration users,0.09375,Comet,1026
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.09375,Comet,1026
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.09375,Comet,1026
+fusion,other human,3,26,0.8888815207780726,0.6442307692307693,test users,,Comet,1026
+fusion,agent,3,26,0.9998894783377542,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,3,26,0.988527851458886,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),3,26,0.9929155614500442,1.0,test users,,Comet,1026
+fusion,other human,3,13,,0.6346153846153846,calibration users,0.052083333333333336,Comet,1026
+fusion,agent,3,13,,1.0,calibration users,0.052083333333333336,Comet,1026
+fusion,agent + victim's mouse,3,13,,1.0,calibration users,0.052083333333333336,Comet,1026
+fusion,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.052083333333333336,Comet,1026
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Comet,1026
+CA,agent,4,26,0.9682857142857142,0.6884615384615385,test users,,Comet,1026
+CA,agent + victim's mouse,4,26,0.48694505494505497,0.0,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),4,26,0.5431978021978022,0.028846153846153848,test users,,Comet,1026
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Comet,1026
+CA,agent,4,13,,0.95,calibration users,0.13131313131313133,Comet,1026
+CA,agent + victim's mouse,4,13,,0.05,calibration users,0.13131313131313133,Comet,1026
+CA,agent + victim's mouse (held-out session),4,13,,0.08846153846153847,calibration users,0.13131313131313133,Comet,1026
+agent detector,other human,4,26,0.5271758241758241,0.032692307692307694,test users,,Comet,1026
+agent detector,agent,4,26,0.9994285714285714,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,4,26,0.9963076923076923,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),4,26,0.9973516483516484,1.0,test users,,Comet,1026
+agent detector,other human,4,13,,0.06923076923076923,calibration users,0.06060606060606061,Comet,1026
+agent detector,agent,4,13,,1.0,calibration users,0.06060606060606061,Comet,1026
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.06060606060606061,Comet,1026
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.06060606060606061,Comet,1026
+fusion,other human,4,26,0.892021978021978,0.6692307692307692,test users,,Comet,1026
+fusion,agent,4,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,4,26,0.9822087912087912,0.9788461538461538,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),4,26,0.9857692307692307,0.9903846153846154,test users,,Comet,1026
+fusion,other human,4,13,,0.7192307692307692,calibration users,0.13131313131313133,Comet,1026
+fusion,agent,4,13,,1.0,calibration users,0.13131313131313133,Comet,1026
+fusion,agent + victim's mouse,4,13,,0.9884615384615385,calibration users,0.13131313131313133,Comet,1026
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.13131313131313133,Comet,1026
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Comet,1026
+CA,agent,5,26,0.999465811965812,1.0,test users,,Comet,1026
+CA,agent + victim's mouse,5,26,0.5306861348528016,0.023076923076923078,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),5,26,0.634567901234568,0.11346153846153846,test users,,Comet,1026
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Comet,1026
+CA,agent,5,13,,1.0,calibration users,0.0,Comet,1026
+CA,agent + victim's mouse,5,13,,0.03076923076923077,calibration users,0.0,Comet,1026
+CA,agent + victim's mouse (held-out session),5,13,,0.08076923076923077,calibration users,0.0,Comet,1026
+agent detector,other human,5,26,0.5205603038936373,0.08269230769230769,test users,,Comet,1026
+agent detector,agent,5,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,5,26,0.9999881291547958,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),5,26,0.9999287749287749,1.0,test users,,Comet,1026
+agent detector,other human,5,13,,0.07307692307692308,calibration users,0.08536585365853659,Comet,1026
+agent detector,agent,5,13,,1.0,calibration users,0.08536585365853659,Comet,1026
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.08536585365853659,Comet,1026
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.08536585365853659,Comet,1026
+fusion,other human,5,26,0.9263057929724596,0.7903846153846154,test users,,Comet,1026
+fusion,agent,5,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,5,26,0.9928418803418804,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),5,26,0.9943138651471986,1.0,test users,,Comet,1026
+fusion,other human,5,13,,0.7423076923076923,calibration users,0.012195121951219513,Comet,1026
+fusion,agent,5,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+fusion,agent + victim's mouse,5,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Comet,1026
+CA,agent,6,26,0.9714150047483381,0.7942307692307692,test users,,Comet,1026
+CA,agent + victim's mouse,6,26,0.44484805318138654,0.0,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),6,26,0.5591049382716049,0.019230769230769232,test users,,Comet,1026
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Comet,1026
+CA,agent,6,13,,0.9192307692307692,calibration users,0.06493506493506493,Comet,1026
+CA,agent + victim's mouse,6,13,,0.0,calibration users,0.06493506493506493,Comet,1026
+CA,agent + victim's mouse (held-out session),6,13,,0.06538461538461539,calibration users,0.06493506493506493,Comet,1026
+agent detector,other human,6,26,0.45727682811016146,0.023076923076923078,test users,,Comet,1026
+agent detector,agent,6,26,0.9993827160493827,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,6,26,0.99920465337132,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),6,26,0.9989791073124407,1.0,test users,,Comet,1026
+agent detector,other human,6,13,,0.03461538461538462,calibration users,0.09090909090909091,Comet,1026
+agent detector,agent,6,13,,1.0,calibration users,0.09090909090909091,Comet,1026
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.09090909090909091,Comet,1026
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.09090909090909091,Comet,1026
+fusion,other human,6,26,0.9216642924976259,0.7153846153846154,test users,,Comet,1026
+fusion,agent,6,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,6,26,0.9992758784425451,0.9980769230769231,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),6,26,0.9993827160493827,1.0,test users,,Comet,1026
+fusion,other human,6,13,,0.75,calibration users,0.07792207792207792,Comet,1026
+fusion,agent,6,13,,1.0,calibration users,0.07792207792207792,Comet,1026
+fusion,agent + victim's mouse,6,13,,1.0,calibration users,0.07792207792207792,Comet,1026
+fusion,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.07792207792207792,Comet,1026
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Comet,1026
+CA,agent,7,26,0.9981286186931349,0.9865384615384616,test users,,Comet,1026
+CA,agent + victim's mouse,7,26,0.3439722911497105,0.011538461538461539,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),7,26,0.4041666666666667,0.032692307692307694,test users,,Comet,1026
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Comet,1026
+CA,agent,7,13,,0.9846153846153847,calibration users,0.07142857142857142,Comet,1026
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Comet,1026
+CA,agent + victim's mouse (held-out session),7,13,,0.03461538461538462,calibration users,0.07142857142857142,Comet,1026
+agent detector,other human,7,26,0.5126240694789082,0.07884615384615384,test users,,Comet,1026
+agent detector,agent,7,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,7,26,0.9999896608767577,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Comet,1026
+agent detector,other human,7,13,,0.08076923076923077,calibration users,0.047619047619047616,Comet,1026
+agent detector,agent,7,13,,1.0,calibration users,0.047619047619047616,Comet,1026
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.047619047619047616,Comet,1026
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.047619047619047616,Comet,1026
+fusion,other human,7,26,0.9159429280397023,0.7423076923076923,test users,,Comet,1026
+fusion,agent,7,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,7,26,0.9971153846153846,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),7,26,0.9979114971050456,1.0,test users,,Comet,1026
+fusion,other human,7,13,,0.75,calibration users,0.07142857142857142,Comet,1026
+fusion,agent,7,13,,1.0,calibration users,0.07142857142857142,Comet,1026
+fusion,agent + victim's mouse,7,13,,1.0,calibration users,0.07142857142857142,Comet,1026
+fusion,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.07142857142857142,Comet,1026
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Comet,1026
+CA,agent,8,26,0.9973875181422351,0.9942307692307693,test users,,Comet,1026
+CA,agent + victim's mouse,8,26,0.4928156748911466,0.075,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),8,26,0.5612844702467343,0.10961538461538461,test users,,Comet,1026
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Comet,1026
+CA,agent,8,13,,0.9923076923076923,calibration users,0.036585365853658534,Comet,1026
+CA,agent + victim's mouse,8,13,,0.057692307692307696,calibration users,0.036585365853658534,Comet,1026
+CA,agent + victim's mouse (held-out session),8,13,,0.10384615384615385,calibration users,0.036585365853658534,Comet,1026
+agent detector,other human,8,26,0.4932389937106918,0.09038461538461538,test users,,Comet,1026
+agent detector,agent,8,26,0.999685534591195,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,8,26,0.9993710691823899,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),8,26,0.9993710691823899,1.0,test users,,Comet,1026
+agent detector,other human,8,13,,0.06538461538461539,calibration users,0.012195121951219513,Comet,1026
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Comet,1026
+fusion,other human,8,26,0.8961175616835995,0.7173076923076923,test users,,Comet,1026
+fusion,agent,8,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,8,26,0.9952588292210934,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),8,26,0.9961054668601839,1.0,test users,,Comet,1026
+fusion,other human,8,13,,0.676923076923077,calibration users,0.024390243902439025,Comet,1026
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,Comet,1026
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.024390243902439025,Comet,1026
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.024390243902439025,Comet,1026
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Comet,1026
+CA,agent,9,26,0.9997683039851715,1.0,test users,,Comet,1026
+CA,agent + victim's mouse,9,26,0.5306765523632994,0.046153846153846156,test users,,Comet,1026
+CA,agent + victim's mouse (held-out session),9,26,0.5939179796107508,0.1,test users,,Comet,1026
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Comet,1026
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,Comet,1026
+CA,agent + victim's mouse,9,13,,0.023076923076923078,calibration users,0.04225352112676056,Comet,1026
+CA,agent + victim's mouse (held-out session),9,13,,0.04230769230769231,calibration users,0.04225352112676056,Comet,1026
+agent detector,other human,9,26,0.5451343836886005,0.16153846153846155,test users,,Comet,1026
+agent detector,agent,9,26,1.0,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse,9,26,0.9999652455977757,1.0,test users,,Comet,1026
+agent detector,agent + victim's mouse (held-out session),9,26,0.9998609823911029,1.0,test users,,Comet,1026
+agent detector,other human,9,13,,0.13076923076923078,calibration users,0.08450704225352113,Comet,1026
+agent detector,agent,9,13,,1.0,calibration users,0.08450704225352113,Comet,1026
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.08450704225352113,Comet,1026
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.08450704225352113,Comet,1026
+fusion,other human,9,26,0.9017724745134383,0.6788461538461539,test users,,Comet,1026
+fusion,agent,9,26,1.0,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse,9,26,0.9970574606116774,1.0,test users,,Comet,1026
+fusion,agent + victim's mouse (held-out session),9,26,0.9973586654309545,1.0,test users,,Comet,1026
+fusion,other human,9,13,,0.7730769230769231,calibration users,0.09859154929577464,Comet,1026
+fusion,agent,9,13,,1.0,calibration users,0.09859154929577464,Comet,1026
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.09859154929577464,Comet,1026
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.09859154929577464,Comet,1026
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Manus,994
+CA,agent,0,26,0.9763788098693759,0.8134615384615385,test users,,Manus,994
+CA,agent + victim's mouse,0,26,0.4443880019351718,0.0,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),0,26,0.5375423318819545,0.05961538461538462,test users,,Manus,994
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Manus,994
+CA,agent,0,13,,0.6461538461538462,calibration users,0.0,Manus,994
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Manus,994
+CA,agent + victim's mouse (held-out session),0,13,,0.05,calibration users,0.0,Manus,994
+agent detector,other human,0,26,0.45117924528301884,0.057692307692307696,test users,,Manus,994
+agent detector,agent,0,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,0,26,0.9998427672955975,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),0,26,0.9997460087082729,1.0,test users,,Manus,994
+agent detector,other human,0,13,,0.038461538461538464,calibration users,0.05405405405405406,Manus,994
+agent detector,agent,0,13,,1.0,calibration users,0.05405405405405406,Manus,994
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.05405405405405406,Manus,994
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.05405405405405406,Manus,994
+fusion,other human,0,26,0.8986332849540397,0.7096153846153846,test users,,Manus,994
+fusion,agent,0,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,0,26,0.9957063376874697,1.0,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),0,26,0.9964925012094823,1.0,test users,,Manus,994
+fusion,other human,0,13,,0.6269230769230769,calibration users,0.04054054054054054,Manus,994
+fusion,agent,0,13,,1.0,calibration users,0.04054054054054054,Manus,994
+fusion,agent + victim's mouse,0,13,,1.0,calibration users,0.04054054054054054,Manus,994
+fusion,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.04054054054054054,Manus,994
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Manus,994
+CA,agent,1,26,0.997999222999223,0.9846153846153847,test users,,Manus,994
+CA,agent + victim's mouse,1,26,0.5164529914529914,0.015384615384615385,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),1,26,0.61497668997669,0.10961538461538461,test users,,Manus,994
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Manus,994
+CA,agent,1,13,,0.9846153846153847,calibration users,0.07692307692307693,Manus,994
+CA,agent + victim's mouse,1,13,,0.03076923076923077,calibration users,0.07692307692307693,Manus,994
+CA,agent + victim's mouse (held-out session),1,13,,0.1076923076923077,calibration users,0.07692307692307693,Manus,994
+agent detector,other human,1,26,0.4378496503496503,0.021153846153846155,test users,,Manus,994
+agent detector,agent,1,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,1,26,0.9999708624708625,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),1,26,0.9999805749805749,1.0,test users,,Manus,994
+agent detector,other human,1,13,,0.04230769230769231,calibration users,0.11965811965811966,Manus,994
+agent detector,agent,1,13,,1.0,calibration users,0.11965811965811966,Manus,994
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.11965811965811966,Manus,994
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.11965811965811966,Manus,994
+fusion,other human,1,26,0.8905982905982905,0.5442307692307692,test users,,Manus,994
+fusion,agent,1,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,1,26,0.9784090909090909,0.9980769230769231,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),1,26,0.9834304584304584,0.9980769230769231,test users,,Manus,994
+fusion,other human,1,13,,0.8,calibration users,0.13675213675213677,Manus,994
+fusion,agent,1,13,,1.0,calibration users,0.13675213675213677,Manus,994
+fusion,agent + victim's mouse,1,13,,1.0,calibration users,0.13675213675213677,Manus,994
+fusion,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.13675213675213677,Manus,994
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Manus,994
+CA,agent,2,26,0.9925236528177704,0.9961538461538462,test users,,Manus,994
+CA,agent + victim's mouse,2,26,0.5974804607157549,0.0019230769230769232,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),2,26,0.680820649938297,0.1423076923076923,test users,,Manus,994
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Manus,994
+CA,agent,2,13,,0.9846153846153847,calibration users,0.03488372093023256,Manus,994
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Manus,994
+CA,agent + victim's mouse (held-out session),2,13,,0.12692307692307692,calibration users,0.03488372093023256,Manus,994
+agent detector,other human,2,26,0.5353918140682847,0.05384615384615385,test users,,Manus,994
+agent detector,agent,2,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,2,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),2,26,1.0,1.0,test users,,Manus,994
+agent detector,other human,2,13,,0.0,calibration users,0.023255813953488372,Manus,994
+agent detector,agent,2,13,,1.0,calibration users,0.023255813953488372,Manus,994
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.023255813953488372,Manus,994
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.023255813953488372,Manus,994
+fusion,other human,2,26,0.9261003702180173,0.7576923076923077,test users,,Manus,994
+fusion,agent,2,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,2,26,0.9959173179761415,1.0,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),2,26,0.997069107363225,1.0,test users,,Manus,994
+fusion,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Manus,994
+fusion,agent,2,13,,1.0,calibration users,0.03488372093023256,Manus,994
+fusion,agent + victim's mouse,2,13,,1.0,calibration users,0.03488372093023256,Manus,994
+fusion,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.03488372093023256,Manus,994
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Manus,994
+CA,agent,3,26,0.9628536693191866,0.8346153846153846,test users,,Manus,994
+CA,agent + victim's mouse,3,26,0.5657382847038019,0.019230769230769232,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),3,26,0.683764367816092,0.13653846153846153,test users,,Manus,994
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Manus,994
+CA,agent,3,13,,0.8923076923076924,calibration users,0.1875,Manus,994
+CA,agent + victim's mouse,3,13,,0.09615384615384616,calibration users,0.1875,Manus,994
+CA,agent + victim's mouse (held-out session),3,13,,0.27307692307692305,calibration users,0.1875,Manus,994
+agent detector,other human,3,26,0.43181918656056584,0.04038461538461539,test users,,Manus,994
+agent detector,agent,3,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,3,26,0.9996463306808133,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),3,26,0.9996131741821397,1.0,test users,,Manus,994
+agent detector,other human,3,13,,0.05384615384615385,calibration users,0.08333333333333333,Manus,994
+agent detector,agent,3,13,,1.0,calibration users,0.08333333333333333,Manus,994
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.08333333333333333,Manus,994
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.08333333333333333,Manus,994
+fusion,other human,3,26,0.8760167992926614,0.5615384615384615,test users,,Manus,994
+fusion,agent,3,26,0.9980327144120248,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,3,26,0.9708885941644562,0.9980769230769231,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),3,26,0.9784261715296199,1.0,test users,,Manus,994
+fusion,other human,3,13,,0.6115384615384616,calibration users,0.07291666666666667,Manus,994
+fusion,agent,3,13,,1.0,calibration users,0.07291666666666667,Manus,994
+fusion,agent + victim's mouse,3,13,,1.0,calibration users,0.07291666666666667,Manus,994
+fusion,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.07291666666666667,Manus,994
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Manus,994
+CA,agent,4,26,0.9721978021978022,0.7211538461538461,test users,,Manus,994
+CA,agent + victim's mouse,4,26,0.5694285714285714,0.0,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),4,26,0.6428681318681319,0.06538461538461539,test users,,Manus,994
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Manus,994
+CA,agent,4,13,,0.9538461538461539,calibration users,0.13131313131313133,Manus,994
+CA,agent + victim's mouse,4,13,,0.057692307692307696,calibration users,0.13131313131313133,Manus,994
+CA,agent + victim's mouse (held-out session),4,13,,0.15384615384615385,calibration users,0.13131313131313133,Manus,994
+agent detector,other human,4,26,0.5368021978021977,0.05961538461538462,test users,,Manus,994
+agent detector,agent,4,26,0.9997142857142858,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,4,26,0.997967032967033,0.9923076923076923,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),4,26,0.9982417582417582,0.9980769230769231,test users,,Manus,994
+agent detector,other human,4,13,,0.06923076923076923,calibration users,0.06060606060606061,Manus,994
+agent detector,agent,4,13,,1.0,calibration users,0.06060606060606061,Manus,994
+agent detector,agent + victim's mouse,4,13,,0.9961538461538462,calibration users,0.06060606060606061,Manus,994
+agent detector,agent + victim's mouse (held-out session),4,13,,0.9961538461538462,calibration users,0.06060606060606061,Manus,994
+fusion,other human,4,26,0.891065934065934,0.6365384615384615,test users,,Manus,994
+fusion,agent,4,26,0.999989010989011,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,4,26,0.9848241758241758,0.9711538461538461,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),4,26,0.9890989010989012,0.9769230769230769,test users,,Manus,994
+fusion,other human,4,13,,0.7153846153846154,calibration users,0.12121212121212122,Manus,994
+fusion,agent,4,13,,1.0,calibration users,0.12121212121212122,Manus,994
+fusion,agent + victim's mouse,4,13,,0.9884615384615385,calibration users,0.12121212121212122,Manus,994
+fusion,agent + victim's mouse (held-out session),4,13,,0.9923076923076923,calibration users,0.12121212121212122,Manus,994
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Manus,994
+CA,agent,5,26,0.9999050332383665,1.0,test users,,Manus,994
+CA,agent + victim's mouse,5,26,0.573931623931624,0.011538461538461539,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),5,26,0.6790954415954416,0.15,test users,,Manus,994
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Manus,994
+CA,agent,5,13,,1.0,calibration users,0.0,Manus,994
+CA,agent + victim's mouse,5,13,,0.019230769230769232,calibration users,0.0,Manus,994
+CA,agent + victim's mouse (held-out session),5,13,,0.09230769230769231,calibration users,0.0,Manus,994
+agent detector,other human,5,26,0.5153964862298195,0.09038461538461538,test users,,Manus,994
+agent detector,agent,5,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,5,26,0.9995607787274454,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),5,26,0.9996201329534663,1.0,test users,,Manus,994
+agent detector,other human,5,13,,0.08461538461538462,calibration users,0.08536585365853659,Manus,994
+agent detector,agent,5,13,,1.0,calibration users,0.08536585365853659,Manus,994
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.08536585365853659,Manus,994
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.08536585365853659,Manus,994
+fusion,other human,5,26,0.9231006647673314,0.7807692307692308,test users,,Manus,994
+fusion,agent,5,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,5,26,0.9915242165242165,0.9961538461538462,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),5,26,0.9940645773979108,1.0,test users,,Manus,994
+fusion,other human,5,13,,0.7384615384615385,calibration users,0.024390243902439025,Manus,994
+fusion,agent,5,13,,1.0,calibration users,0.024390243902439025,Manus,994
+fusion,agent + victim's mouse,5,13,,0.9961538461538462,calibration users,0.024390243902439025,Manus,994
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.024390243902439025,Manus,994
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Manus,994
+CA,agent,6,26,0.9785731244064577,0.875,test users,,Manus,994
+CA,agent + victim's mouse,6,26,0.5121557454890788,0.0,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),6,26,0.6116452991452991,0.06538461538461539,test users,,Manus,994
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Manus,994
+CA,agent,6,13,,0.926923076923077,calibration users,0.06493506493506493,Manus,994
+CA,agent + victim's mouse,6,13,,0.011538461538461539,calibration users,0.06493506493506493,Manus,994
+CA,agent + victim's mouse (held-out session),6,13,,0.09615384615384616,calibration users,0.06493506493506493,Manus,994
+agent detector,other human,6,26,0.4780626780626781,0.023076923076923078,test users,,Manus,994
+agent detector,agent,6,26,0.9993827160493827,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,6,26,0.9984924026590694,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),6,26,0.9984567901234569,1.0,test users,,Manus,994
+agent detector,other human,6,13,,0.05384615384615385,calibration users,0.1038961038961039,Manus,994
+agent detector,agent,6,13,,1.0,calibration users,0.1038961038961039,Manus,994
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.1038961038961039,Manus,994
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.1038961038961039,Manus,994
+fusion,other human,6,26,0.9219254510921178,0.7,test users,,Manus,994
+fusion,agent,6,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,6,26,0.9960351377018044,0.9653846153846154,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),6,26,0.9960826210826211,0.9596153846153846,test users,,Manus,994
+fusion,other human,6,13,,0.7384615384615385,calibration users,0.07792207792207792,Manus,994
+fusion,agent,6,13,,1.0,calibration users,0.07792207792207792,Manus,994
+fusion,agent + victim's mouse,6,13,,0.9846153846153847,calibration users,0.07792207792207792,Manus,994
+fusion,agent + victim's mouse (held-out session),6,13,,0.9846153846153847,calibration users,0.07792207792207792,Manus,994
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Manus,994
+CA,agent,7,26,0.9996898263027295,1.0,test users,,Manus,994
+CA,agent + victim's mouse,7,26,0.42504135649296937,0.019230769230769232,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),7,26,0.5121691480562448,0.04807692307692308,test users,,Manus,994
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Manus,994
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,Manus,994
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Manus,994
+CA,agent + victim's mouse (held-out session),7,13,,0.07692307692307693,calibration users,0.07142857142857142,Manus,994
+agent detector,other human,7,26,0.4963916459884201,0.06538461538461539,test users,,Manus,994
+agent detector,agent,7,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,7,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Manus,994
+agent detector,other human,7,13,,0.07307692307692308,calibration users,0.07142857142857142,Manus,994
+agent detector,agent,7,13,,1.0,calibration users,0.07142857142857142,Manus,994
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.07142857142857142,Manus,994
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.07142857142857142,Manus,994
+fusion,other human,7,26,0.9136683209263855,0.7557692307692307,test users,,Manus,994
+fusion,agent,7,26,1.0,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,7,26,0.9971153846153846,1.0,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),7,26,0.9983664185277089,1.0,test users,,Manus,994
+fusion,other human,7,13,,0.7807692307692308,calibration users,0.08333333333333333,Manus,994
+fusion,agent,7,13,,1.0,calibration users,0.08333333333333333,Manus,994
+fusion,agent + victim's mouse,7,13,,1.0,calibration users,0.08333333333333333,Manus,994
+fusion,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.08333333333333333,Manus,994
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Manus,994
+CA,agent,8,26,0.9931543299467829,0.9826923076923076,test users,,Manus,994
+CA,agent + victim's mouse,8,26,0.7432873730043541,0.36730769230769234,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),8,26,0.7832244799225931,0.425,test users,,Manus,994
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Manus,994
+CA,agent,8,13,,0.9846153846153847,calibration users,0.036585365853658534,Manus,994
+CA,agent + victim's mouse,8,13,,0.36538461538461536,calibration users,0.036585365853658534,Manus,994
+CA,agent + victim's mouse (held-out session),8,13,,0.40384615384615385,calibration users,0.036585365853658534,Manus,994
+agent detector,other human,8,26,0.5203193033381712,0.09230769230769231,test users,,Manus,994
+agent detector,agent,8,26,0.9984276729559749,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,8,26,0.9974842767295597,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),8,26,0.9974842767295597,1.0,test users,,Manus,994
+agent detector,other human,8,13,,0.06538461538461539,calibration users,0.012195121951219513,Manus,994
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Manus,994
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Manus,994
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Manus,994
+fusion,other human,8,26,0.8974842767295598,0.7115384615384616,test users,,Manus,994
+fusion,agent,8,26,0.9999879051765844,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,8,26,0.997447992259313,1.0,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),8,26,0.9977624576681181,0.9980769230769231,test users,,Manus,994
+fusion,other human,8,13,,0.676923076923077,calibration users,0.024390243902439025,Manus,994
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,Manus,994
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.024390243902439025,Manus,994
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.024390243902439025,Manus,994
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Manus,994
+CA,agent,9,26,0.9943002780352177,0.9769230769230769,test users,,Manus,994
+CA,agent + victim's mouse,9,26,0.6638090824837812,0.04230769230769231,test users,,Manus,994
+CA,agent + victim's mouse (held-out session),9,26,0.7286839666357738,0.19423076923076923,test users,,Manus,994
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Manus,994
+CA,agent,9,13,,0.9807692307692307,calibration users,0.04225352112676056,Manus,994
+CA,agent + victim's mouse,9,13,,0.023076923076923078,calibration users,0.04225352112676056,Manus,994
+CA,agent + victim's mouse (held-out session),9,13,,0.11153846153846154,calibration users,0.04225352112676056,Manus,994
+agent detector,other human,9,26,0.5274212233549583,0.15576923076923077,test users,,Manus,994
+agent detector,agent,9,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse,9,26,1.0,1.0,test users,,Manus,994
+agent detector,agent + victim's mouse (held-out session),9,26,1.0,1.0,test users,,Manus,994
+agent detector,other human,9,13,,0.12307692307692308,calibration users,0.08450704225352113,Manus,994
+agent detector,agent,9,13,,1.0,calibration users,0.08450704225352113,Manus,994
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.08450704225352113,Manus,994
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.08450704225352113,Manus,994
+fusion,other human,9,26,0.9018072289156627,0.6807692307692308,test users,,Manus,994
+fusion,agent,9,26,0.9999768303985171,1.0,test users,,Manus,994
+fusion,agent + victim's mouse,9,26,0.9989341983317886,1.0,test users,,Manus,994
+fusion,agent + victim's mouse (held-out session),9,26,0.9990152919369787,1.0,test users,,Manus,994
+fusion,other human,9,13,,0.7730769230769231,calibration users,0.11267605633802817,Manus,994
+fusion,agent,9,13,,1.0,calibration users,0.11267605633802817,Manus,994
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.11267605633802817,Manus,994
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.11267605633802817,Manus,994
+CA,other human,0,26,0.918178519593614,0.7134615384615385,test users,,Skyvern,1029
+CA,agent,0,26,0.9876874697629415,0.9230769230769231,test users,,Skyvern,1029
+CA,agent + victim's mouse,0,26,0.6249274310595065,0.0,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),0,26,0.7456458635703919,0.14423076923076922,test users,,Skyvern,1029
+CA,other human,0,13,,0.6461538461538462,calibration users,0.0,Skyvern,1029
+CA,agent,0,13,,0.8461538461538461,calibration users,0.0,Skyvern,1029
+CA,agent + victim's mouse,0,13,,0.0,calibration users,0.0,Skyvern,1029
+CA,agent + victim's mouse (held-out session),0,13,,0.11153846153846154,calibration users,0.0,Skyvern,1029
+agent detector,other human,0,26,0.42944484760522506,0.05961538461538462,test users,,Skyvern,1029
+agent detector,agent,0,26,0.999685534591195,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,0,26,0.9993952588292211,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),0,26,0.9993831640058055,1.0,test users,,Skyvern,1029
+agent detector,other human,0,13,,0.046153846153846156,calibration users,0.05405405405405406,Skyvern,1029
+agent detector,agent,0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+agent detector,agent + victim's mouse,0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+fusion,other human,0,26,0.8969279148524432,0.7076923076923077,test users,,Skyvern,1029
+fusion,agent,0,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,0,26,0.9984276729559749,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),0,26,0.9991533623609096,1.0,test users,,Skyvern,1029
+fusion,other human,0,13,,0.65,calibration users,0.05405405405405406,Skyvern,1029
+fusion,agent,0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+fusion,agent + victim's mouse,0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),0,13,,1.0,calibration users,0.05405405405405406,Skyvern,1029
+CA,other human,1,26,0.9340034965034965,0.7942307692307692,test users,,Skyvern,1029
+CA,agent,1,26,0.9999805749805749,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,1,26,0.6446289821289821,0.021153846153846155,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),1,26,0.77260101010101,0.225,test users,,Skyvern,1029
+CA,other human,1,13,,0.8115384615384615,calibration users,0.07692307692307693,Skyvern,1029
+CA,agent,1,13,,1.0,calibration users,0.07692307692307693,Skyvern,1029
+CA,agent + victim's mouse,1,13,,0.04230769230769231,calibration users,0.07692307692307693,Skyvern,1029
+CA,agent + victim's mouse (held-out session),1,13,,0.28076923076923077,calibration users,0.07692307692307693,Skyvern,1029
+agent detector,other human,1,26,0.44337606837606836,0.019230769230769232,test users,,Skyvern,1029
+agent detector,agent,1,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,1,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),1,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,1,13,,0.038461538461538464,calibration users,0.10256410256410256,Skyvern,1029
+agent detector,agent,1,13,,1.0,calibration users,0.10256410256410256,Skyvern,1029
+agent detector,agent + victim's mouse,1,13,,1.0,calibration users,0.10256410256410256,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.10256410256410256,Skyvern,1029
+fusion,other human,1,26,0.8937937062937064,0.6211538461538462,test users,,Skyvern,1029
+fusion,agent,1,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,1,26,0.9887043512043512,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),1,26,0.9939491064491064,1.0,test users,,Skyvern,1029
+fusion,other human,1,13,,0.8,calibration users,0.13675213675213677,Skyvern,1029
+fusion,agent,1,13,,1.0,calibration users,0.13675213675213677,Skyvern,1029
+fusion,agent + victim's mouse,1,13,,1.0,calibration users,0.13675213675213677,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),1,13,,1.0,calibration users,0.13675213675213677,Skyvern,1029
+CA,other human,2,26,0.9386260798025504,0.7615384615384615,test users,,Skyvern,1029
+CA,agent,2,26,0.995855614973262,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,2,26,0.7930686960098724,0.03461538461538462,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),2,26,0.8817256273138627,0.3423076923076923,test users,,Skyvern,1029
+CA,other human,2,13,,0.7346153846153847,calibration users,0.03488372093023256,Skyvern,1029
+CA,agent,2,13,,1.0,calibration users,0.03488372093023256,Skyvern,1029
+CA,agent + victim's mouse,2,13,,0.0,calibration users,0.03488372093023256,Skyvern,1029
+CA,agent + victim's mouse (held-out session),2,13,,0.31153846153846154,calibration users,0.03488372093023256,Skyvern,1029
+agent detector,other human,2,26,0.5285222130810366,0.06346153846153846,test users,,Skyvern,1029
+agent detector,agent,2,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,2,26,0.9997943233237351,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),2,26,0.999835458658988,1.0,test users,,Skyvern,1029
+agent detector,other human,2,13,,0.06538461538461539,calibration users,0.05813953488372093,Skyvern,1029
+agent detector,agent,2,13,,1.0,calibration users,0.05813953488372093,Skyvern,1029
+agent detector,agent + victim's mouse,2,13,,1.0,calibration users,0.05813953488372093,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.05813953488372093,Skyvern,1029
+fusion,other human,2,26,0.9274886877828052,0.7576923076923077,test users,,Skyvern,1029
+fusion,agent,2,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,2,26,0.9988173591114767,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),2,26,0.9996400658165364,1.0,test users,,Skyvern,1029
+fusion,other human,2,13,,0.7346153846153847,calibration users,0.046511627906976744,Skyvern,1029
+fusion,agent,2,13,,1.0,calibration users,0.046511627906976744,Skyvern,1029
+fusion,agent + victim's mouse,2,13,,1.0,calibration users,0.046511627906976744,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),2,13,,1.0,calibration users,0.046511627906976744,Skyvern,1029
+CA,other human,3,26,0.919396551724138,0.7711538461538462,test users,,Skyvern,1029
+CA,agent,3,26,0.988317860300619,0.9442307692307692,test users,,Skyvern,1029
+CA,agent + victim's mouse,3,26,0.7503757736516357,0.07884615384615384,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),3,26,0.8541887709991158,0.3596153846153846,test users,,Skyvern,1029
+CA,other human,3,13,,0.7923076923076923,calibration users,0.1875,Skyvern,1029
+CA,agent,3,13,,0.9730769230769231,calibration users,0.1875,Skyvern,1029
+CA,agent + victim's mouse,3,13,,0.2076923076923077,calibration users,0.1875,Skyvern,1029
+CA,agent + victim's mouse (held-out session),3,13,,0.5576923076923077,calibration users,0.1875,Skyvern,1029
+agent detector,other human,3,26,0.4587533156498674,0.04230769230769231,test users,,Skyvern,1029
+agent detector,agent,3,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,3,26,0.9993589743589744,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),3,26,0.9994142351900972,1.0,test users,,Skyvern,1029
+agent detector,other human,3,13,,0.05384615384615385,calibration users,0.09375,Skyvern,1029
+agent detector,agent,3,13,,1.0,calibration users,0.09375,Skyvern,1029
+agent detector,agent + victim's mouse,3,13,,1.0,calibration users,0.09375,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.09375,Skyvern,1029
+fusion,other human,3,26,0.8775309460654289,0.5634615384615385,test users,,Skyvern,1029
+fusion,agent,3,26,0.9998894783377541,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,3,26,0.985842175066313,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),3,26,0.9925950486295314,1.0,test users,,Skyvern,1029
+fusion,other human,3,13,,0.6307692307692307,calibration users,0.10416666666666667,Skyvern,1029
+fusion,agent,3,13,,1.0,calibration users,0.10416666666666667,Skyvern,1029
+fusion,agent + victim's mouse,3,13,,1.0,calibration users,0.10416666666666667,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),3,13,,1.0,calibration users,0.10416666666666667,Skyvern,1029
+CA,other human,4,26,0.9257252747252747,0.7230769230769231,test users,,Skyvern,1029
+CA,agent,4,26,0.983065934065934,0.7769230769230769,test users,,Skyvern,1029
+CA,agent + victim's mouse,4,26,0.6604285714285714,0.0,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),4,26,0.7460769230769231,0.12115384615384615,test users,,Skyvern,1029
+CA,other human,4,13,,0.823076923076923,calibration users,0.13131313131313133,Skyvern,1029
+CA,agent,4,13,,1.0,calibration users,0.13131313131313133,Skyvern,1029
+CA,agent + victim's mouse,4,13,,0.057692307692307696,calibration users,0.13131313131313133,Skyvern,1029
+CA,agent + victim's mouse (held-out session),4,13,,0.2230769230769231,calibration users,0.13131313131313133,Skyvern,1029
+agent detector,other human,4,26,0.5537692307692308,0.026923076923076925,test users,,Skyvern,1029
+agent detector,agent,4,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,4,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),4,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,4,13,,0.10384615384615385,calibration users,0.09090909090909091,Skyvern,1029
+agent detector,agent,4,13,,1.0,calibration users,0.09090909090909091,Skyvern,1029
+agent detector,agent + victim's mouse,4,13,,1.0,calibration users,0.09090909090909091,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.09090909090909091,Skyvern,1029
+fusion,other human,4,26,0.8987582417582418,0.7057692307692308,test users,,Skyvern,1029
+fusion,agent,4,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,4,26,0.9911208791208791,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),4,26,0.9939450549450549,1.0,test users,,Skyvern,1029
+fusion,other human,4,13,,0.8076923076923077,calibration users,0.1919191919191919,Skyvern,1029
+fusion,agent,4,13,,1.0,calibration users,0.1919191919191919,Skyvern,1029
+fusion,agent + victim's mouse,4,13,,1.0,calibration users,0.1919191919191919,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),4,13,,1.0,calibration users,0.1919191919191919,Skyvern,1029
+CA,other human,5,26,0.9460707502374169,0.8096153846153846,test users,,Skyvern,1029
+CA,agent,5,26,0.999928774928775,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,5,26,0.7106837606837606,0.0673076923076923,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),5,26,0.8230887939221272,0.2923076923076923,test users,,Skyvern,1029
+CA,other human,5,13,,0.7615384615384615,calibration users,0.0,Skyvern,1029
+CA,agent,5,13,,1.0,calibration users,0.0,Skyvern,1029
+CA,agent + victim's mouse,5,13,,0.05,calibration users,0.0,Skyvern,1029
+CA,agent + victim's mouse (held-out session),5,13,,0.25384615384615383,calibration users,0.0,Skyvern,1029
+agent detector,other human,5,26,0.5304843304843305,0.08269230769230769,test users,,Skyvern,1029
+agent detector,agent,5,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,5,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),5,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,5,13,,0.07307692307692308,calibration users,0.08536585365853659,Skyvern,1029
+agent detector,agent,5,13,,1.0,calibration users,0.08536585365853659,Skyvern,1029
+agent detector,agent + victim's mouse,5,13,,1.0,calibration users,0.08536585365853659,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.08536585365853659,Skyvern,1029
+fusion,other human,5,26,0.9234211775878443,0.7884615384615384,test users,,Skyvern,1029
+fusion,agent,5,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,5,26,0.994812440645774,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),5,26,0.9970679012345679,1.0,test users,,Skyvern,1029
+fusion,other human,5,13,,0.7423076923076923,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent,5,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent + victim's mouse,5,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),5,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+CA,other human,6,26,0.9390669515669516,0.7711538461538462,test users,,Skyvern,1029
+CA,agent,6,26,0.9953228869895536,0.9980769230769231,test users,,Skyvern,1029
+CA,agent + victim's mouse,6,26,0.7190527065527066,0.025,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),6,26,0.8153846153846154,0.27692307692307694,test users,,Skyvern,1029
+CA,other human,6,13,,0.7923076923076923,calibration users,0.06493506493506493,Skyvern,1029
+CA,agent,6,13,,1.0,calibration users,0.06493506493506493,Skyvern,1029
+CA,agent + victim's mouse,6,13,,0.07692307692307693,calibration users,0.06493506493506493,Skyvern,1029
+CA,agent + victim's mouse (held-out session),6,13,,0.3923076923076923,calibration users,0.06493506493506493,Skyvern,1029
+agent detector,other human,6,26,0.472412155745489,0.023076923076923078,test users,,Skyvern,1029
+agent detector,agent,6,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,6,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),6,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,6,13,,0.03461538461538462,calibration users,0.07792207792207792,Skyvern,1029
+agent detector,agent,6,13,,1.0,calibration users,0.07792207792207792,Skyvern,1029
+agent detector,agent + victim's mouse,6,13,,1.0,calibration users,0.07792207792207792,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.07792207792207792,Skyvern,1029
+fusion,other human,6,26,0.9189221272554606,0.7096153846153846,test users,,Skyvern,1029
+fusion,agent,6,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,6,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),6,26,1.0,1.0,test users,,Skyvern,1029
+fusion,other human,6,13,,0.7538461538461538,calibration users,0.11688311688311688,Skyvern,1029
+fusion,agent,6,13,,1.0,calibration users,0.11688311688311688,Skyvern,1029
+fusion,agent + victim's mouse,6,13,,1.0,calibration users,0.11688311688311688,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),6,13,,1.0,calibration users,0.11688311688311688,Skyvern,1029
+CA,other human,7,26,0.923997105045492,0.7538461538461538,test users,,Skyvern,1029
+CA,agent,7,26,0.9999069478908189,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,7,26,0.555097187758478,0.013461538461538462,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),7,26,0.654383788254756,0.08846153846153847,test users,,Skyvern,1029
+CA,other human,7,13,,0.7653846153846153,calibration users,0.07142857142857142,Skyvern,1029
+CA,agent,7,13,,1.0,calibration users,0.07142857142857142,Skyvern,1029
+CA,agent + victim's mouse,7,13,,0.0,calibration users,0.07142857142857142,Skyvern,1029
+CA,agent + victim's mouse (held-out session),7,13,,0.1423076923076923,calibration users,0.07142857142857142,Skyvern,1029
+agent detector,other human,7,26,0.5142266335814722,0.08653846153846154,test users,,Skyvern,1029
+agent detector,agent,7,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,7,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),7,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,7,13,,0.08461538461538462,calibration users,0.07142857142857142,Skyvern,1029
+agent detector,agent,7,13,,1.0,calibration users,0.07142857142857142,Skyvern,1029
+agent detector,agent + victim's mouse,7,13,,1.0,calibration users,0.07142857142857142,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.07142857142857142,Skyvern,1029
+fusion,other human,7,26,0.9142886683209264,0.7076923076923077,test users,,Skyvern,1029
+fusion,agent,7,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,7,26,0.9990177832919769,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),7,26,0.9994210090984285,1.0,test users,,Skyvern,1029
+fusion,other human,7,13,,0.676923076923077,calibration users,0.05952380952380952,Skyvern,1029
+fusion,agent,7,13,,1.0,calibration users,0.05952380952380952,Skyvern,1029
+fusion,agent + victim's mouse,7,13,,1.0,calibration users,0.05952380952380952,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),7,13,,1.0,calibration users,0.05952380952380952,Skyvern,1029
+CA,other human,8,26,0.9127600387034349,0.7692307692307693,test users,,Skyvern,1029
+CA,agent,8,26,0.9997701983551041,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,8,26,0.9748427672955975,0.9019230769230769,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),8,26,0.9804910498306725,0.9288461538461539,test users,,Skyvern,1029
+CA,other human,8,13,,0.7615384615384615,calibration users,0.036585365853658534,Skyvern,1029
+CA,agent,8,13,,1.0,calibration users,0.036585365853658534,Skyvern,1029
+CA,agent + victim's mouse,8,13,,0.95,calibration users,0.036585365853658534,Skyvern,1029
+CA,agent + victim's mouse (held-out session),8,13,,0.9615384615384616,calibration users,0.036585365853658534,Skyvern,1029
+agent detector,other human,8,26,0.5179124334784712,0.09615384615384616,test users,,Skyvern,1029
+agent detector,agent,8,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,8,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),8,26,1.0,1.0,test users,,Skyvern,1029
+agent detector,other human,8,13,,0.05,calibration users,0.012195121951219513,Skyvern,1029
+agent detector,agent,8,13,,1.0,calibration users,0.012195121951219513,Skyvern,1029
+agent detector,agent + victim's mouse,8,13,,1.0,calibration users,0.012195121951219513,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.012195121951219513,Skyvern,1029
+fusion,other human,8,26,0.8934446057087566,0.7134615384615385,test users,,Skyvern,1029
+fusion,agent,8,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,8,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),8,26,1.0,1.0,test users,,Skyvern,1029
+fusion,other human,8,13,,0.6230769230769231,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent,8,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent + victim's mouse,8,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),8,13,,1.0,calibration users,0.024390243902439025,Skyvern,1029
+CA,other human,9,26,0.9174003707136237,0.7480769230769231,test users,,Skyvern,1029
+CA,agent,9,26,0.9999304911955514,1.0,test users,,Skyvern,1029
+CA,agent + victim's mouse,9,26,0.8336886005560704,0.2230769230769231,test users,,Skyvern,1029
+CA,agent + victim's mouse (held-out session),9,26,0.8706209453197405,0.4173076923076923,test users,,Skyvern,1029
+CA,other human,9,13,,0.7461538461538462,calibration users,0.04225352112676056,Skyvern,1029
+CA,agent,9,13,,1.0,calibration users,0.04225352112676056,Skyvern,1029
+CA,agent + victim's mouse,9,13,,0.11538461538461539,calibration users,0.04225352112676056,Skyvern,1029
+CA,agent + victim's mouse (held-out session),9,13,,0.25,calibration users,0.04225352112676056,Skyvern,1029
+agent detector,other human,9,26,0.540512048192771,0.15,test users,,Skyvern,1029
+agent detector,agent,9,26,0.9993975903614457,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse,9,26,0.9992701575532901,1.0,test users,,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),9,26,0.9993049119555144,1.0,test users,,Skyvern,1029
+agent detector,other human,9,13,,0.13076923076923078,calibration users,0.08450704225352113,Skyvern,1029
+agent detector,agent,9,13,,1.0,calibration users,0.08450704225352113,Skyvern,1029
+agent detector,agent + victim's mouse,9,13,,1.0,calibration users,0.08450704225352113,Skyvern,1029
+agent detector,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.08450704225352113,Skyvern,1029
+fusion,other human,9,26,0.8992933271547728,0.6826923076923077,test users,,Skyvern,1029
+fusion,agent,9,26,1.0,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse,9,26,0.9996408711770157,1.0,test users,,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),9,26,0.9997683039851715,1.0,test users,,Skyvern,1029
+fusion,other human,9,13,,0.7730769230769231,calibration users,0.11267605633802817,Skyvern,1029
+fusion,agent,9,13,,1.0,calibration users,0.11267605633802817,Skyvern,1029
+fusion,agent + victim's mouse,9,13,,1.0,calibration users,0.11267605633802817,Skyvern,1029
+fusion,agent + victim's mouse (held-out session),9,13,,1.0,calibration users,0.11267605633802817,Skyvern,1029

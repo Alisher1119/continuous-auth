@@ -1,0 +1,43 @@
+experiment,threshold,impostor,detector,mean,ci_low,ci_high,n_seeds,frr_eval,agent_min,agent_max,agent_min_name
+all agent types in training,test users,other human,CA,0.7615384615384615,0.7444230769230769,0.7784615384615385,10,,,,
+all agent types in training,test users,agent,CA,0.9342307692307692,0.8748076923076923,0.9834615384615384,10,,,,
+all agent types in training,test users,agent + victim's mouse,CA,0.059807692307692305,0.01076923076923077,0.135,10,,,,
+all agent types in training,test users,agent + victim's mouse (held-out session),CA,0.18711538461538463,0.13076923076923078,0.25288942307692297,10,,,,
+all agent types in training,calibration users,other human,CA,0.7634615384615384,0.7307692307692308,0.7899999999999999,10,0.06458224525104964,,,
+all agent types in training,calibration users,agent,CA,0.951923076923077,0.8803846153846153,0.9919230769230769,10,0.06458224525104964,,,
+all agent types in training,calibration users,agent + victim's mouse,CA,0.07115384615384615,0.018461538461538463,0.14923076923076922,10,0.06458224525104964,,,
+all agent types in training,calibration users,agent + victim's mouse (held-out session),CA,0.2057692307692308,0.14115384615384619,0.2815480769230768,10,0.06458224525104964,,,
+all agent types in training,test users,other human,agent detector,0.06384615384615386,0.04076923076923077,0.09269230769230768,10,,,,
+all agent types in training,test users,agent,agent detector,1.0,1.0,1.0,10,,,,
+all agent types in training,test users,agent + victim's mouse,agent detector,1.0,1.0,1.0,10,,,,
+all agent types in training,test users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,10,,,,
+all agent types in training,calibration users,other human,agent detector,0.07076923076923076,0.05269230769230769,0.09038461538461538,10,0.07741452901908333,,,
+all agent types in training,calibration users,agent,agent detector,1.0,1.0,1.0,10,0.07741452901908333,,,
+all agent types in training,calibration users,agent + victim's mouse,agent detector,1.0,1.0,1.0,10,0.07741452901908333,,,
+all agent types in training,calibration users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,10,0.07741452901908333,,,
+all agent types in training,test users,other human,fusion,0.7059615384615385,0.6792307692307693,0.7311538461538462,10,,,,
+all agent types in training,test users,agent,fusion,1.0,1.0,1.0,10,,,,
+all agent types in training,test users,agent + victim's mouse,fusion,0.9986538461538462,0.9963461538461538,1.0,10,,,,
+all agent types in training,test users,agent + victim's mouse (held-out session),fusion,0.999423076923077,0.9982692307692307,1.0,10,,,,
+all agent types in training,calibration users,other human,fusion,0.7238461538461539,0.6861538461538462,0.757701923076923,10,0.08080215408088631,,,
+all agent types in training,calibration users,agent,fusion,1.0,1.0,1.0,10,0.08080215408088631,,,
+all agent types in training,calibration users,agent + victim's mouse,fusion,1.0,1.0,1.0,10,0.08080215408088631,,,
+all agent types in training,calibration users,agent + victim's mouse (held-out session),fusion,1.0,1.0,1.0,10,0.08080215408088631,,,
+leave one agent out,test users,agent,CA,0.9385714285714286,0.8830480769230769,0.9830515109890109,10,,0.9096153846153847,0.9642307692307692,Comet
+leave one agent out,test users,agent + victim's mouse,CA,0.05747252747252748,0.012966346153846153,0.125,10,,0.0125,0.13653846153846155,Atlas Agent
+leave one agent out,test users,agent + victim's mouse (held-out session),CA,0.16549450549450548,0.11563186813186814,0.2246153846153846,10,,0.05673076923076924,0.3196153846153846,Atlas Agent
+leave one agent out,calibration users,agent,CA,0.9573626373626375,0.9008228021978021,0.9917032967032966,10,,0.9353846153846153,0.9819230769230771,Manus
+leave one agent out,calibration users,agent + victim's mouse,CA,0.06895604395604395,0.02032967032967033,0.13918681318681303,10,,0.020384615384615383,0.15,ChatGPT Agent
+leave one agent out,calibration users,agent + victim's mouse (held-out session),CA,0.18285714285714286,0.12280082417582416,0.2548365384615384,10,,0.0646153846153846,0.35461538461538467,Atlas Agent
+leave one agent out,test users,agent,agent detector,0.9992857142857143,0.9978571428571428,1.0,10,,0.9949999999999999,1.0,ChatGPT Agent
+leave one agent out,test users,agent + victim's mouse,agent detector,0.99260989010989,0.9854114010989011,0.9977747252747253,10,,0.9503846153846155,1.0,ChatGPT Agent
+leave one agent out,test users,agent + victim's mouse (held-out session),agent detector,0.9919230769230769,0.9844505494505494,0.9976923076923077,10,,0.9457692307692307,1.0,ChatGPT Agent
+leave one agent out,calibration users,agent,agent detector,0.9992857142857143,0.9978571428571428,1.0,10,,0.9949999999999999,1.0,ChatGPT Agent
+leave one agent out,calibration users,agent + victim's mouse,agent detector,0.993021978021978,0.9864271978021978,0.998076923076923,10,,0.951923076923077,1.0,ChatGPT Agent
+leave one agent out,calibration users,agent + victim's mouse (held-out session),agent detector,0.9921978021978022,0.9853296703296704,0.9976936813186815,10,,0.9473076923076922,1.0,ChatGPT Agent
+leave one agent out,test users,agent,fusion,1.0,1.0,1.0,10,,1.0,1.0,Atlas Agent
+leave one agent out,test users,agent + victim's mouse,fusion,0.9736813186813187,0.9630219780219781,0.9826373626373627,10,,0.8507692307692309,1.0,ChatGPT Agent
+leave one agent out,test users,agent + victim's mouse (held-out session),fusion,0.9788736263736263,0.9706593406593406,0.986401098901099,10,,0.875576923076923,1.0,ChatGPT Agent
+leave one agent out,calibration users,agent,fusion,1.0,1.0,1.0,10,,1.0,1.0,Atlas Agent
+leave one agent out,calibration users,agent + victim's mouse,fusion,0.9806593406593407,0.970934065934066,0.9886277472527474,10,,0.8796153846153846,1.0,ChatGPT Agent
+leave one agent out,calibration users,agent + victim's mouse (held-out session),fusion,0.9835164835164836,0.9755494505494507,0.9907142857142857,10,,0.8957692307692309,1.0,ChatGPT Agent

@@ -1,0 +1,351 @@
+model,attack,held_out_agent,tpr_at_5fpr,tpr_cal
+standard (XGBoost),none,Atlas Agent,1.0,1.0
+standard (XGBoost),mouse,Atlas Agent,0.04818913480885312,0.05150905432595574
+standard (XGBoost),mouse+scroll,Atlas Agent,0.048390342052313885,0.049597585513078475
+standard (XGBoost),mouse+scroll+keys,Atlas Agent,0.05613682092555332,0.05814889336016097
+standard (XGBoost),everything,Atlas Agent,0.05372233400402414,0.06106639839034206
+augmented (XGBoost),none,Atlas Agent,1.0,1.0
+augmented (XGBoost),mouse,Atlas Agent,1.0,1.0
+augmented (XGBoost),mouse+scroll,Atlas Agent,1.0,1.0
+augmented (XGBoost),mouse+scroll+keys,Atlas Agent,0.8683098591549296,0.8733400402414487
+augmented (XGBoost),everything,Atlas Agent,0.05140845070422535,0.062072434607645874
+standard without the mouse group,none,Atlas Agent,1.0,1.0
+standard without the mouse group,mouse,Atlas Agent,1.0,1.0
+standard without the mouse group,mouse+scroll,Atlas Agent,0.9998993963782696,0.9998993963782696
+standard without the mouse group,mouse+scroll+keys,Atlas Agent,0.4001006036217304,0.4492957746478873
+standard without the mouse group,everything,Atlas Agent,0.06267605633802817,0.07344064386317908
+"one detector per group, maximum",none,Atlas Agent,1.0,1.0
+"one detector per group, maximum",mouse,Atlas Agent,1.0,1.0
+"one detector per group, maximum",mouse+scroll,Atlas Agent,0.997887323943662,0.9975855130784709
+"one detector per group, maximum",mouse+scroll+keys,Atlas Agent,0.7014084507042254,0.7067404426559356
+"one detector per group, maximum",everything,Atlas Agent,0.05160965794768611,0.0585513078470825
+"one detector per group, mean",none,Atlas Agent,1.0,1.0
+"one detector per group, mean",mouse,Atlas Agent,1.0,1.0
+"one detector per group, mean",mouse+scroll,Atlas Agent,0.9995975855130785,0.9995975855130785
+"one detector per group, mean",mouse+scroll+keys,Atlas Agent,0.7091549295774648,0.7172032193158954
+"one detector per group, mean",everything,Atlas Agent,0.05241448692152917,0.0619718309859155
+group masking,none,Atlas Agent,1.0,1.0
+group masking,mouse,Atlas Agent,1.0,1.0
+group masking,mouse+scroll,Atlas Agent,1.0,1.0
+group masking,mouse+scroll+keys,Atlas Agent,0.7326961770623742,0.7398390342052313
+group masking,everything,Atlas Agent,0.053923541247484906,0.06106639839034206
+standard (random forest),none,Atlas Agent,1.0,1.0
+standard (random forest),mouse,Atlas Agent,0.17766599597585514,0.2769617706237425
+standard (random forest),mouse+scroll,Atlas Agent,0.1738430583501006,0.2768611670020121
+standard (random forest),mouse+scroll+keys,Atlas Agent,0.09929577464788733,0.12525150905432597
+standard (random forest),everything,Atlas Agent,0.057444668008048295,0.06981891348088531
+augmented (random forest),none,Atlas Agent,1.0,1.0
+augmented (random forest),mouse,Atlas Agent,1.0,1.0
+augmented (random forest),mouse+scroll,Atlas Agent,1.0,1.0
+augmented (random forest),mouse+scroll+keys,Atlas Agent,0.8095573440643863,0.8398390342052314
+augmented (random forest),everything,Atlas Agent,0.056841046277665994,0.07082494969818913
+standard (logistic regression),none,Atlas Agent,1.0,1.0
+standard (logistic regression),mouse,Atlas Agent,0.2806841046277666,0.25593561368209256
+standard (logistic regression),mouse+scroll,Atlas Agent,0.27585513078470825,0.25764587525150906
+standard (logistic regression),mouse+scroll+keys,Atlas Agent,0.07454728370221328,0.07122736418511066
+standard (logistic regression),everything,Atlas Agent,0.05372233400402414,0.04788732394366197
+augmented (logistic regression),none,Atlas Agent,1.0,1.0
+augmented (logistic regression),mouse,Atlas Agent,0.9896378269617706,0.9893360160965795
+augmented (logistic regression),mouse+scroll,Atlas Agent,0.9893360160965795,0.9887323943661972
+augmented (logistic regression),mouse+scroll+keys,Atlas Agent,0.6698189134808853,0.6558350100603622
+augmented (logistic regression),everything,Atlas Agent,0.05472837022132797,0.053621730382293765
+standard (XGBoost),none,Browser Use,1.0,1.0
+standard (XGBoost),mouse,Browser Use,0.059789288849868304,0.05496049165935031
+standard (XGBoost),mouse+scroll,Browser Use,0.06084284460052678,0.05487269534679543
+standard (XGBoost),mouse+scroll+keys,Browser Use,0.06505706760316067,0.061984196663740124
+standard (XGBoost),everything,Browser Use,0.05829675153643547,0.05539947322212467
+augmented (XGBoost),none,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (XGBoost),mouse,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (XGBoost),mouse+scroll,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (XGBoost),mouse+scroll+keys,Browser Use,0.9985074626865671,0.9985074626865671
+augmented (XGBoost),everything,Browser Use,0.04995610184372257,0.0630377524143986
+standard without the mouse group,none,Browser Use,0.999297629499561,0.9993854258121159
+standard without the mouse group,mouse,Browser Use,0.999297629499561,0.9993854258121159
+standard without the mouse group,mouse+scroll,Browser Use,0.9992098331870061,0.9992098331870061
+standard without the mouse group,mouse+scroll+keys,Browser Use,0.12985074626865672,0.12993854258121157
+standard without the mouse group,everything,Browser Use,0.056189640035118525,0.059438103599648816
+"one detector per group, maximum",none,Browser Use,0.9992098331870061,0.9992098331870061
+"one detector per group, maximum",mouse,Browser Use,0.9991220368744512,0.9991220368744512
+"one detector per group, maximum",mouse+scroll,Browser Use,0.9991220368744512,0.9991220368744512
+"one detector per group, maximum",mouse+scroll+keys,Browser Use,0.9979806848112378,0.9979806848112378
+"one detector per group, maximum",everything,Browser Use,0.055136084284460055,0.06935908691834944
+"one detector per group, mean",none,Browser Use,0.9992098331870061,0.9993854258121159
+"one detector per group, mean",mouse,Browser Use,0.9991220368744512,0.9991220368744512
+"one detector per group, mean",mouse+scroll,Browser Use,0.9991220368744512,0.9990342405618964
+"one detector per group, mean",mouse+scroll+keys,Browser Use,0.9969271290605795,0.9969271290605795
+"one detector per group, mean",everything,Browser Use,0.05469710272168569,0.06602282704126426
+group masking,none,Browser Use,0.9991220368744512,0.9991220368744512
+group masking,mouse,Browser Use,0.9991220368744512,0.9991220368744512
+group masking,mouse+scroll,Browser Use,0.9991220368744512,0.9991220368744512
+group masking,mouse+scroll+keys,Browser Use,0.8805092186128183,0.801404741000878
+group masking,everything,Browser Use,0.05215100965759438,0.05864793678665496
+standard (random forest),none,Browser Use,1.0,1.0
+standard (random forest),mouse,Browser Use,0.9989464442493414,0.999297629499561
+standard (random forest),mouse+scroll,Browser Use,0.9989464442493414,0.999297629499561
+standard (random forest),mouse+scroll+keys,Browser Use,0.8223002633889376,0.8151887620719929
+standard (random forest),everything,Browser Use,0.05443371378402108,0.07480245829675154
+augmented (random forest),none,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (random forest),mouse,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (random forest),mouse+scroll,Browser Use,0.9990342405618964,0.9990342405618964
+augmented (random forest),mouse+scroll+keys,Browser Use,0.9980684811237929,0.9981562774363477
+augmented (random forest),everything,Browser Use,0.05258999122036875,0.07102721685689202
+standard (logistic regression),none,Browser Use,0.9996488147497805,0.9994732221246707
+standard (logistic regression),mouse,Browser Use,0.3346795434591747,0.29798068481123796
+standard (logistic regression),mouse+scroll,Browser Use,0.27366110623353823,0.23590869183494295
+standard (logistic regression),mouse+scroll+keys,Browser Use,0.11027216856892011,0.1003511852502195
+standard (logistic regression),everything,Browser Use,0.051448639157155404,0.04749780509218613
+augmented (logistic regression),none,Browser Use,0.9991220368744512,0.9991220368744512
+augmented (logistic regression),mouse,Browser Use,0.9989464442493414,0.9989464442493414
+augmented (logistic regression),mouse+scroll,Browser Use,0.9962247585601405,0.9958735733099209
+augmented (logistic regression),mouse+scroll+keys,Browser Use,0.6347673397717296,0.6408252853380157
+augmented (logistic regression),everything,Browser Use,0.05118525021949079,0.0553116769095698
+standard (XGBoost),none,ChatGPT Agent,1.0,1.0
+standard (XGBoost),mouse,ChatGPT Agent,0.12738214643931794,0.1328986960882648
+standard (XGBoost),mouse+scroll,ChatGPT Agent,0.12738214643931794,0.1337011033099298
+standard (XGBoost),mouse+scroll+keys,ChatGPT Agent,0.08585757271815446,0.11093279839518555
+standard (XGBoost),everything,ChatGPT Agent,0.05406218655967904,0.06018054162487463
+augmented (XGBoost),none,ChatGPT Agent,0.9954864593781345,0.9961885656970912
+augmented (XGBoost),mouse,ChatGPT Agent,0.9805416248746239,0.9799398194583752
+augmented (XGBoost),mouse+scroll,ChatGPT Agent,0.9777331995987965,0.9777331995987965
+augmented (XGBoost),mouse+scroll+keys,ChatGPT Agent,0.8121364092276832,0.8326980942828486
+augmented (XGBoost),everything,ChatGPT Agent,0.05526579739217653,0.06850551654964895
+standard without the mouse group,none,ChatGPT Agent,0.9952858575727183,0.9981945837512537
+standard without the mouse group,mouse,ChatGPT Agent,0.9952858575727183,0.9981945837512537
+standard without the mouse group,mouse+scroll,ChatGPT Agent,0.995987963891675,0.9970912738214643
+standard without the mouse group,mouse+scroll+keys,ChatGPT Agent,0.17342026078234704,0.19107321965897692
+standard without the mouse group,everything,ChatGPT Agent,0.061985957873620864,0.06840521564694083
+"one detector per group, maximum",none,ChatGPT Agent,1.0,1.0
+"one detector per group, maximum",mouse,ChatGPT Agent,0.6136409227683048,0.6748244734202608
+"one detector per group, maximum",mouse+scroll,ChatGPT Agent,0.6195586760280842,0.6809428284854564
+"one detector per group, maximum",mouse+scroll+keys,ChatGPT Agent,0.5965897693079237,0.6376128385155466
+"one detector per group, maximum",everything,ChatGPT Agent,0.052457372116349044,0.06399197592778336
+"one detector per group, mean",none,ChatGPT Agent,1.0,1.0
+"one detector per group, mean",mouse,ChatGPT Agent,0.7939819458375126,0.80481444332999
+"one detector per group, mean",mouse+scroll,ChatGPT Agent,0.8138415245737212,0.8234704112337011
+"one detector per group, mean",mouse+scroll+keys,ChatGPT Agent,0.626579739217653,0.6598796389167503
+"one detector per group, mean",everything,ChatGPT Agent,0.05215646940822467,0.06449348044132397
+group masking,none,ChatGPT Agent,0.9974924774322969,0.9971915747241725
+group masking,mouse,ChatGPT Agent,0.9966900702106318,0.9963891675025074
+group masking,mouse+scroll,ChatGPT Agent,0.9972918756268807,0.9964894684052157
+group masking,mouse+scroll+keys,ChatGPT Agent,0.7013039117352056,0.7599799398194584
+group masking,everything,ChatGPT Agent,0.05486459378134403,0.06228686058174524
+standard (random forest),none,ChatGPT Agent,1.0,1.0
+standard (random forest),mouse,ChatGPT Agent,0.9617853560682047,0.9713139418254764
+standard (random forest),mouse+scroll,ChatGPT Agent,0.9610832497492477,0.9715145436308926
+standard (random forest),mouse+scroll+keys,ChatGPT Agent,0.09648946840521565,0.12186559679037112
+standard (random forest),everything,ChatGPT Agent,0.0522567703109328,0.0662988966900702
+augmented (random forest),none,ChatGPT Agent,1.0,1.0
+augmented (random forest),mouse,ChatGPT Agent,0.940421263791374,0.9722166499498496
+augmented (random forest),mouse+scroll,ChatGPT Agent,0.945135406218656,0.972617853560682
+augmented (random forest),mouse+scroll+keys,ChatGPT Agent,0.563691073219659,0.6199598796389167
+augmented (random forest),everything,ChatGPT Agent,0.054162487462387165,0.07021063189568706
+standard (logistic regression),none,ChatGPT Agent,0.9796389167502507,0.9795386158475428
+standard (logistic regression),mouse,ChatGPT Agent,0.13811434302908726,0.12607823470411234
+standard (logistic regression),mouse+scroll,ChatGPT Agent,0.13360080240722166,0.12146439317953861
+standard (logistic regression),mouse+scroll+keys,ChatGPT Agent,0.09368104312938816,0.08555667001003009
+standard (logistic regression),everything,ChatGPT Agent,0.05255767301905717,0.04844533600802407
+augmented (logistic regression),none,ChatGPT Agent,0.9790371113340021,0.9790371113340021
+augmented (logistic regression),mouse,ChatGPT Agent,0.8989969909729189,0.909729187562688
+augmented (logistic regression),mouse+scroll,ChatGPT Agent,0.915346038114343,0.9252758274824473
+augmented (logistic regression),mouse+scroll+keys,ChatGPT Agent,0.7764292878635908,0.746038114343029
+augmented (logistic regression),everything,ChatGPT Agent,0.04944834503510532,0.05015045135406219
+standard (XGBoost),none,Claude,1.0,1.0
+standard (XGBoost),mouse,Claude,0.2065868263473054,0.21487025948103794
+standard (XGBoost),mouse+scroll,Claude,0.2029940119760479,0.21167664670658684
+standard (XGBoost),mouse+scroll+keys,Claude,0.09461077844311377,0.09800399201596807
+standard (XGBoost),everything,Claude,0.05708582834331337,0.05768463073852296
+augmented (XGBoost),none,Claude,1.0,1.0
+augmented (XGBoost),mouse,Claude,1.0,1.0
+augmented (XGBoost),mouse+scroll,Claude,1.0,1.0
+augmented (XGBoost),mouse+scroll+keys,Claude,1.0,1.0
+augmented (XGBoost),everything,Claude,0.05578842315369261,0.06796407185628742
+standard without the mouse group,none,Claude,1.0,1.0
+standard without the mouse group,mouse,Claude,1.0,1.0
+standard without the mouse group,mouse+scroll,Claude,1.0,1.0
+standard without the mouse group,mouse+scroll+keys,Claude,0.22065868263473054,0.2288423153692615
+standard without the mouse group,everything,Claude,0.06826347305389222,0.06616766467065868
+"one detector per group, maximum",none,Claude,1.0,0.9999001996007983
+"one detector per group, maximum",mouse,Claude,1.0,0.9984031936127744
+"one detector per group, maximum",mouse+scroll,Claude,1.0,0.9929141716566866
+"one detector per group, maximum",mouse+scroll+keys,Claude,0.998303393213573,0.9915169660678643
+"one detector per group, maximum",everything,Claude,0.051996007984031936,0.06087824351297405
+"one detector per group, mean",none,Claude,1.0,1.0
+"one detector per group, mean",mouse,Claude,1.0,1.0
+"one detector per group, mean",mouse+scroll,Claude,1.0,1.0
+"one detector per group, mean",mouse+scroll+keys,Claude,0.9957085828343313,0.9886227544910179
+"one detector per group, mean",everything,Claude,0.051996007984031936,0.06407185628742515
+group masking,none,Claude,1.0,1.0
+group masking,mouse,Claude,1.0,1.0
+group masking,mouse+scroll,Claude,1.0,1.0
+group masking,mouse+scroll+keys,Claude,0.8981037924151696,0.8907185628742514
+group masking,everything,Claude,0.055189620758483035,0.05848303393213573
+standard (random forest),none,Claude,1.0,1.0
+standard (random forest),mouse,Claude,0.9800399201596806,0.9786427145708583
+standard (random forest),mouse+scroll,Claude,0.979441117764471,0.9771457085828343
+standard (random forest),mouse+scroll+keys,Claude,0.8587824351297405,0.8505988023952096
+standard (random forest),everything,Claude,0.05119760479041916,0.06806387225548902
+augmented (random forest),none,Claude,1.0,1.0
+augmented (random forest),mouse,Claude,1.0,1.0
+augmented (random forest),mouse+scroll,Claude,1.0,1.0
+augmented (random forest),mouse+scroll+keys,Claude,0.9999001996007983,1.0
+augmented (random forest),everything,Claude,0.05259481037924152,0.07015968063872255
+standard (logistic regression),none,Claude,1.0,1.0
+standard (logistic regression),mouse,Claude,0.36766467065868264,0.3418163672654691
+standard (logistic regression),mouse+scroll,Claude,0.3136726546906187,0.2900199600798403
+standard (logistic regression),mouse+scroll+keys,Claude,0.08113772455089821,0.07734530938123753
+standard (logistic regression),everything,Claude,0.04730538922155689,0.04491017964071856
+augmented (logistic regression),none,Claude,1.0,1.0
+augmented (logistic regression),mouse,Claude,1.0,1.0
+augmented (logistic regression),mouse+scroll,Claude,0.9999001996007983,0.9999001996007983
+augmented (logistic regression),mouse+scroll+keys,Claude,0.9912175648702595,0.9907185628742514
+augmented (logistic regression),everything,Claude,0.05249500998003992,0.05259481037924152
+standard (XGBoost),none,Comet,1.0,1.0
+standard (XGBoost),mouse,Comet,0.09619883040935671,0.10272904483430798
+standard (XGBoost),mouse+scroll,Comet,0.10428849902534112,0.10838206627680311
+standard (XGBoost),mouse+scroll+keys,Comet,0.058869395711500974,0.0638401559454191
+standard (XGBoost),everything,Comet,0.05458089668615984,0.05838206627680311
+augmented (XGBoost),none,Comet,1.0,1.0
+augmented (XGBoost),mouse,Comet,1.0,1.0
+augmented (XGBoost),mouse+scroll,Comet,1.0,0.9999025341130604
+augmented (XGBoost),mouse+scroll+keys,Comet,0.9816764132553606,0.9807017543859649
+augmented (XGBoost),everything,Comet,0.047368421052631574,0.060916179337231965
+standard without the mouse group,none,Comet,1.0,1.0
+standard without the mouse group,mouse,Comet,1.0,1.0
+standard without the mouse group,mouse+scroll,Comet,1.0,1.0
+standard without the mouse group,mouse+scroll+keys,Comet,0.3827485380116959,0.4282651072124756
+standard without the mouse group,everything,Comet,0.06442495126705652,0.06832358674463937
+"one detector per group, maximum",none,Comet,1.0,1.0
+"one detector per group, maximum",mouse,Comet,1.0,1.0
+"one detector per group, maximum",mouse+scroll,Comet,1.0,1.0
+"one detector per group, maximum",mouse+scroll+keys,Comet,0.8870370370370371,0.9219298245614034
+"one detector per group, maximum",everything,Comet,0.05029239766081871,0.06364522417153996
+"one detector per group, mean",none,Comet,1.0,1.0
+"one detector per group, mean",mouse,Comet,1.0,1.0
+"one detector per group, mean",mouse+scroll,Comet,1.0,1.0
+"one detector per group, mean",mouse+scroll+keys,Comet,0.910233918128655,0.9287524366471734
+"one detector per group, mean",everything,Comet,0.049317738791422996,0.0652046783625731
+group masking,none,Comet,1.0,1.0
+group masking,mouse,Comet,1.0,1.0
+group masking,mouse+scroll,Comet,1.0,1.0
+group masking,mouse+scroll+keys,Comet,0.9016569200779727,0.8909356725146198
+group masking,everything,Comet,0.051656920077972714,0.05555555555555556
+standard (random forest),none,Comet,1.0,1.0
+standard (random forest),mouse,Comet,0.8810916179337231,0.9215399610136451
+standard (random forest),mouse+scroll,Comet,0.8725146198830409,0.9130604288499026
+standard (random forest),mouse+scroll+keys,Comet,0.7189083820662768,0.7570175438596491
+standard (random forest),everything,Comet,0.05565302144249512,0.07641325536062378
+augmented (random forest),none,Comet,1.0,1.0
+augmented (random forest),mouse,Comet,1.0,1.0
+augmented (random forest),mouse+scroll,Comet,1.0,1.0
+augmented (random forest),mouse+scroll+keys,Comet,0.9556530214424951,0.9638401559454192
+augmented (random forest),everything,Comet,0.05097465886939571,0.06861598440545809
+standard (logistic regression),none,Comet,1.0,1.0
+standard (logistic regression),mouse,Comet,0.30877192982456136,0.3140350877192982
+standard (logistic regression),mouse+scroll,Comet,0.26929824561403504,0.2688109161793372
+standard (logistic regression),mouse+scroll+keys,Comet,0.07943469785575048,0.07504873294346978
+standard (logistic regression),everything,Comet,0.054483430799220266,0.056822612085769976
+augmented (logistic regression),none,Comet,0.9988304093567251,0.998635477582846
+augmented (logistic regression),mouse,Comet,0.9410331384015593,0.9396686159844055
+augmented (logistic regression),mouse+scroll,Comet,0.9236842105263158,0.9192007797270956
+augmented (logistic regression),mouse+scroll+keys,Comet,0.6857699805068226,0.674074074074074
+augmented (logistic regression),everything,Comet,0.05701754385964912,0.058187134502923975
+standard (XGBoost),none,Manus,1.0,1.0
+standard (XGBoost),mouse,Manus,0.14084507042253522,0.18309859154929578
+standard (XGBoost),mouse+scroll,Manus,0.13651911468812877,0.17927565392354125
+standard (XGBoost),mouse+scroll+keys,Manus,0.06549295774647887,0.07907444668008048
+standard (XGBoost),everything,Manus,0.05090543259557344,0.061670020120724346
+augmented (XGBoost),none,Manus,0.9997987927565392,1.0
+augmented (XGBoost),mouse,Manus,0.9996981891348089,0.9996981891348089
+augmented (XGBoost),mouse+scroll,Manus,0.9993963782696177,0.9993963782696177
+augmented (XGBoost),mouse+scroll+keys,Manus,0.9883299798792757,0.9899396378269618
+augmented (XGBoost),everything,Manus,0.05372233400402414,0.0658953722334004
+standard without the mouse group,none,Manus,1.0,1.0
+standard without the mouse group,mouse,Manus,1.0,1.0
+standard without the mouse group,mouse+scroll,Manus,0.9998993963782696,1.0
+standard without the mouse group,mouse+scroll+keys,Manus,0.33661971830985915,0.3816901408450704
+standard without the mouse group,everything,Manus,0.05653923541247485,0.059456740442655934
+"one detector per group, maximum",none,Manus,1.0,1.0
+"one detector per group, maximum",mouse,Manus,0.9997987927565394,0.9997987927565394
+"one detector per group, maximum",mouse+scroll,Manus,0.9875251509054326,0.9893360160965795
+"one detector per group, maximum",mouse+scroll+keys,Manus,0.9709255533199196,0.9720321931589536
+"one detector per group, maximum",everything,Manus,0.055533199195171024,0.06750503018108653
+"one detector per group, mean",none,Manus,1.0,1.0
+"one detector per group, mean",mouse,Manus,1.0,1.0
+"one detector per group, mean",mouse+scroll,Manus,0.9929577464788732,0.9938631790744467
+"one detector per group, mean",mouse+scroll+keys,Manus,0.9710261569416498,0.9728370221327968
+"one detector per group, mean",everything,Manus,0.05452716297786721,0.06720321931589537
+group masking,none,Manus,0.9998993963782696,1.0
+group masking,mouse,Manus,0.9998993963782696,1.0
+group masking,mouse+scroll,Manus,0.9998993963782696,1.0
+group masking,mouse+scroll+keys,Manus,0.9394366197183098,0.9602615694164991
+group masking,everything,Manus,0.05090543259557344,0.06006036217303823
+standard (random forest),none,Manus,1.0,1.0
+standard (random forest),mouse,Manus,0.8867203219315896,0.8821931589537224
+standard (random forest),mouse+scroll,Manus,0.8982897384305835,0.8985915492957746
+standard (random forest),mouse+scroll+keys,Manus,0.45623742454728367,0.45573440643863183
+standard (random forest),everything,Manus,0.05271629778672032,0.0635814889336016
+augmented (random forest),none,Manus,0.9989939637826961,0.9991951710261568
+augmented (random forest),mouse,Manus,0.9996981891348089,0.9996981891348089
+augmented (random forest),mouse+scroll,Manus,0.9995975855130785,0.9995975855130785
+augmented (random forest),mouse+scroll+keys,Manus,0.981287726358149,0.9845070422535211
+augmented (random forest),everything,Manus,0.05543259557344064,0.0704225352112676
+standard (logistic regression),none,Manus,0.9956740442655935,0.995774647887324
+standard (logistic regression),mouse,Manus,0.16297786720321933,0.1646881287726358
+standard (logistic regression),mouse+scroll,Manus,0.15663983903420525,0.16348088531187122
+standard (logistic regression),mouse+scroll+keys,Manus,0.059657947686116694,0.059356136820925554
+standard (logistic regression),everything,Manus,0.04879275653923541,0.05160965794768611
+augmented (logistic regression),none,Manus,0.9979879275653923,0.9979879275653923
+augmented (logistic regression),mouse,Manus,0.9880281690140846,0.987122736418511
+augmented (logistic regression),mouse+scroll,Manus,0.9753521126760564,0.9698189134808853
+augmented (logistic regression),mouse+scroll+keys,Manus,0.7533199195171025,0.7394366197183099
+augmented (logistic regression),everything,Manus,0.052615694164989936,0.052213279678068415
+standard (XGBoost),none,Skyvern,1.0,0.9998056365403304
+standard (XGBoost),mouse,Skyvern,0.14207968901846452,0.16287657920310983
+standard (XGBoost),mouse+scroll,Skyvern,0.13770651117589894,0.15539358600583092
+standard (XGBoost),mouse+scroll+keys,Skyvern,0.09037900874635568,0.10447035957240039
+standard (XGBoost),everything,Skyvern,0.05082604470359572,0.06715257531584062
+augmented (XGBoost),none,Skyvern,1.0,1.0
+augmented (XGBoost),mouse,Skyvern,0.9997084548104956,0.9997084548104956
+augmented (XGBoost),mouse+scroll,Skyvern,0.9998056365403304,1.0
+augmented (XGBoost),mouse+scroll+keys,Skyvern,0.9816326530612244,0.9816326530612244
+augmented (XGBoost),everything,Skyvern,0.05228377065111759,0.06248785228377065
+standard without the mouse group,none,Skyvern,1.0,1.0
+standard without the mouse group,mouse,Skyvern,1.0,1.0
+standard without the mouse group,mouse+scroll,Skyvern,1.0,1.0
+standard without the mouse group,mouse+scroll+keys,Skyvern,0.12662779397473276,0.12672497570456753
+standard without the mouse group,everything,Skyvern,0.0596695821185617,0.06482021379980564
+"one detector per group, maximum",none,Skyvern,1.0,1.0
+"one detector per group, maximum",mouse,Skyvern,1.0,1.0
+"one detector per group, maximum",mouse+scroll,Skyvern,1.0,1.0
+"one detector per group, maximum",mouse+scroll+keys,Skyvern,0.9663751214771622,0.963751214771623
+"one detector per group, maximum",everything,Skyvern,0.05102040816326531,0.06005830903790087
+"one detector per group, mean",none,Skyvern,1.0,1.0
+"one detector per group, mean",mouse,Skyvern,1.0,1.0
+"one detector per group, mean",mouse+scroll,Skyvern,1.0,1.0
+"one detector per group, mean",mouse+scroll+keys,Skyvern,0.9298347910592808,0.9485908649173955
+"one detector per group, mean",everything,Skyvern,0.051895043731778424,0.06355685131195335
+group masking,none,Skyvern,1.0,1.0
+group masking,mouse,Skyvern,1.0,1.0
+group masking,mouse+scroll,Skyvern,1.0,1.0
+group masking,mouse+scroll+keys,Skyvern,0.7034985422740524,0.7000971817298348
+group masking,everything,Skyvern,0.049854227405247815,0.05403304178814383
+standard (random forest),none,Skyvern,1.0,1.0
+standard (random forest),mouse,Skyvern,0.933916423712342,0.9428571428571428
+standard (random forest),mouse+scroll,Skyvern,0.9183673469387756,0.9424684159378037
+standard (random forest),mouse+scroll+keys,Skyvern,0.33790087463556856,0.38765792031098156
+standard (random forest),everything,Skyvern,0.056268221574344024,0.06239067055393586
+augmented (random forest),none,Skyvern,1.0,1.0
+augmented (random forest),mouse,Skyvern,1.0,1.0
+augmented (random forest),mouse+scroll,Skyvern,1.0,1.0
+augmented (random forest),mouse+scroll+keys,Skyvern,0.967930029154519,0.9715257531584062
+augmented (random forest),everything,Skyvern,0.0532555879494655,0.06938775510204082
+standard (logistic regression),none,Skyvern,0.9990281827016521,0.9990281827016521
+standard (logistic regression),mouse,Skyvern,0.16054421768707483,0.13440233236151605
+standard (logistic regression),mouse+scroll,Skyvern,0.15422740524781342,0.12750242954324587
+standard (logistic regression),mouse+scroll+keys,Skyvern,0.08075801749271136,0.07356656948493683
+standard (logistic regression),everything,Skyvern,0.05335276967930029,0.048688046647230324
+augmented (logistic regression),none,Skyvern,0.9976676384839649,0.9973760932944605
+augmented (logistic regression),mouse,Skyvern,0.8188532555879494,0.7960155490767736
+augmented (logistic regression),mouse+scroll,Skyvern,0.814382896015549,0.7844509232264334
+augmented (logistic regression),mouse+scroll+keys,Skyvern,0.3263362487852284,0.3315840621963071
+augmented (logistic regression),everything,Skyvern,0.049854227405247815,0.05344995140913509
