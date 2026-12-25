@@ -1,0 +1,2521 @@
+features,attack,held_out_agent,seed,n,tpr_at_5fpr,tpr_at_1fpr
+all features,replay: mouse,Atlas Agent,0,40,0.95,0.25
+all features,replay: mouse+scroll,Atlas Agent,0,40,0.95,0.25
+all features,replay: mouse+scroll+keys,Atlas Agent,0,40,0.275,0.075
+all features,bound movement,Atlas Agent,0,38,1.0,0.5
+without mouse,replay: mouse,Atlas Agent,0,40,0.95,0.3
+without mouse,replay: mouse+scroll,Atlas Agent,0,40,0.95,0.225
+without mouse,replay: mouse+scroll+keys,Atlas Agent,0,40,0.4,0.125
+without mouse,bound movement,Atlas Agent,0,38,1.0,0.6578947368421053
+only mouse,replay: mouse,Atlas Agent,0,40,0.1,0.075
+only mouse,replay: mouse+scroll,Atlas Agent,0,40,0.1,0.075
+only mouse,replay: mouse+scroll+keys,Atlas Agent,0,40,0.1,0.075
+only mouse,bound movement,Atlas Agent,0,38,0.2631578947368421,0.21052631578947367
+without scroll,replay: mouse,Atlas Agent,0,40,0.95,0.375
+without scroll,replay: mouse+scroll,Atlas Agent,0,40,0.95,0.35
+without scroll,replay: mouse+scroll+keys,Atlas Agent,0,40,0.275,0.05
+without scroll,bound movement,Atlas Agent,0,38,1.0,0.5526315789473685
+only scroll,replay: mouse,Atlas Agent,0,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,0,40,0.175,0.1
+only scroll,replay: mouse+scroll+keys,Atlas Agent,0,40,0.175,0.1
+only scroll,bound movement,Atlas Agent,0,38,1.0,1.0
+without keys,replay: mouse,Atlas Agent,0,40,0.625,0.275
+without keys,replay: mouse+scroll,Atlas Agent,0,40,0.625,0.15
+without keys,replay: mouse+scroll+keys,Atlas Agent,0,40,0.225,0.075
+without keys,bound movement,Atlas Agent,0,38,0.7894736842105263,0.4473684210526316
+only keys,replay: mouse,Atlas Agent,0,40,1.0,0.9
+only keys,replay: mouse+scroll,Atlas Agent,0,40,1.0,0.9
+only keys,replay: mouse+scroll+keys,Atlas Agent,0,40,0.475,0.025
+only keys,bound movement,Atlas Agent,0,38,1.0,0.8947368421052632
+without pacing,replay: mouse,Atlas Agent,0,40,1.0,0.9
+without pacing,replay: mouse+scroll,Atlas Agent,0,40,1.0,0.9
+without pacing,replay: mouse+scroll+keys,Atlas Agent,0,40,0.275,0.025
+without pacing,bound movement,Atlas Agent,0,38,1.0,0.8947368421052632
+only pacing,replay: mouse,Atlas Agent,0,40,0.45,0.275
+only pacing,replay: mouse+scroll,Atlas Agent,0,40,0.45,0.275
+only pacing,replay: mouse+scroll+keys,Atlas Agent,0,40,0.225,0.125
+only pacing,bound movement,Atlas Agent,0,38,0.6842105263157895,0.5
+all features,replay: mouse,Browser Use,0,40,1.0,0.925
+all features,replay: mouse+scroll,Browser Use,0,40,1.0,0.925
+all features,replay: mouse+scroll+keys,Browser Use,0,40,0.15,0.0
+all features,bound movement,Browser Use,0,35,1.0,1.0
+without mouse,replay: mouse,Browser Use,0,40,1.0,0.9
+without mouse,replay: mouse+scroll,Browser Use,0,40,1.0,0.9
+without mouse,replay: mouse+scroll+keys,Browser Use,0,40,0.125,0.0
+without mouse,bound movement,Browser Use,0,35,1.0,1.0
+only mouse,replay: mouse,Browser Use,0,40,0.1,0.025
+only mouse,replay: mouse+scroll,Browser Use,0,40,0.1,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,0,40,0.05,0.025
+only mouse,bound movement,Browser Use,0,35,0.34285714285714286,0.2571428571428571
+without scroll,replay: mouse,Browser Use,0,40,1.0,0.925
+without scroll,replay: mouse+scroll,Browser Use,0,40,1.0,0.925
+without scroll,replay: mouse+scroll+keys,Browser Use,0,40,0.075,0.0
+without scroll,bound movement,Browser Use,0,35,1.0,1.0
+only scroll,replay: mouse,Browser Use,0,40,0.95,0.875
+only scroll,replay: mouse+scroll,Browser Use,0,40,0.15,0.1
+only scroll,replay: mouse+scroll+keys,Browser Use,0,40,0.15,0.1
+only scroll,bound movement,Browser Use,0,35,0.9714285714285714,0.9142857142857143
+without keys,replay: mouse,Browser Use,0,40,0.95,0.75
+without keys,replay: mouse+scroll,Browser Use,0,40,0.95,0.45
+without keys,replay: mouse+scroll+keys,Browser Use,0,40,0.075,0.0
+without keys,bound movement,Browser Use,0,35,1.0,1.0
+only keys,replay: mouse,Browser Use,0,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,0,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,0,40,0.075,0.0
+only keys,bound movement,Browser Use,0,35,1.0,1.0
+without pacing,replay: mouse,Browser Use,0,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,0,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,0,40,0.125,0.0
+without pacing,bound movement,Browser Use,0,35,1.0,1.0
+only pacing,replay: mouse,Browser Use,0,40,0.875,0.375
+only pacing,replay: mouse+scroll,Browser Use,0,40,0.875,0.375
+only pacing,replay: mouse+scroll+keys,Browser Use,0,40,0.05,0.0
+only pacing,bound movement,Browser Use,0,35,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,0,40,0.9,0.525
+all features,replay: mouse+scroll,ChatGPT Agent,0,40,0.9,0.525
+all features,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.2,0.15
+all features,bound movement,ChatGPT Agent,0,36,1.0,0.75
+without mouse,replay: mouse,ChatGPT Agent,0,40,0.85,0.5
+without mouse,replay: mouse+scroll,ChatGPT Agent,0,40,0.875,0.45
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.225,0.15
+without mouse,bound movement,ChatGPT Agent,0,36,1.0,0.6944444444444444
+only mouse,replay: mouse,ChatGPT Agent,0,40,0.225,0.125
+only mouse,replay: mouse+scroll,ChatGPT Agent,0,40,0.225,0.125
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.225,0.125
+only mouse,bound movement,ChatGPT Agent,0,36,0.3888888888888889,0.2222222222222222
+without scroll,replay: mouse,ChatGPT Agent,0,40,0.9,0.525
+without scroll,replay: mouse+scroll,ChatGPT Agent,0,40,0.9,0.525
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.225,0.15
+without scroll,bound movement,ChatGPT Agent,0,36,1.0,0.8333333333333334
+only scroll,replay: mouse,ChatGPT Agent,0,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,0,40,0.175,0.125
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.175,0.125
+only scroll,bound movement,ChatGPT Agent,0,36,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,0,40,0.575,0.375
+without keys,replay: mouse+scroll,ChatGPT Agent,0,40,0.6,0.35
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.125,0.125
+without keys,bound movement,ChatGPT Agent,0,36,0.9166666666666666,0.3333333333333333
+only keys,replay: mouse,ChatGPT Agent,0,40,1.0,0.95
+only keys,replay: mouse+scroll,ChatGPT Agent,0,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.575,0.025
+only keys,bound movement,ChatGPT Agent,0,36,1.0,0.9444444444444444
+without pacing,replay: mouse,ChatGPT Agent,0,40,1.0,0.85
+without pacing,replay: mouse+scroll,ChatGPT Agent,0,40,1.0,0.825
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.325,0.025
+without pacing,bound movement,ChatGPT Agent,0,36,1.0,0.8333333333333334
+only pacing,replay: mouse,ChatGPT Agent,0,40,0.45,0.275
+only pacing,replay: mouse+scroll,ChatGPT Agent,0,40,0.45,0.275
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.125,0.125
+only pacing,bound movement,ChatGPT Agent,0,36,0.75,0.2777777777777778
+all features,replay: mouse,Claude,0,40,0.95,0.625
+all features,replay: mouse+scroll,Claude,0,40,0.95,0.675
+all features,replay: mouse+scroll+keys,Claude,0,40,0.2,0.0
+all features,bound movement,Claude,0,36,1.0,0.9722222222222222
+without mouse,replay: mouse,Claude,0,40,0.925,0.55
+without mouse,replay: mouse+scroll,Claude,0,40,0.925,0.5
+without mouse,replay: mouse+scroll+keys,Claude,0,40,0.225,0.0
+without mouse,bound movement,Claude,0,36,1.0,0.8611111111111112
+only mouse,replay: mouse,Claude,0,40,0.3,0.15
+only mouse,replay: mouse+scroll,Claude,0,40,0.3,0.15
+only mouse,replay: mouse+scroll+keys,Claude,0,40,0.3,0.15
+only mouse,bound movement,Claude,0,36,0.4722222222222222,0.3055555555555556
+without scroll,replay: mouse,Claude,0,40,0.95,0.5
+without scroll,replay: mouse+scroll,Claude,0,40,0.95,0.575
+without scroll,replay: mouse+scroll+keys,Claude,0,40,0.175,0.0
+without scroll,bound movement,Claude,0,36,1.0,0.9444444444444444
+only scroll,replay: mouse,Claude,0,40,0.875,0.85
+only scroll,replay: mouse+scroll,Claude,0,40,0.2,0.025
+only scroll,replay: mouse+scroll+keys,Claude,0,40,0.2,0.025
+only scroll,bound movement,Claude,0,36,0.8888888888888888,0.8611111111111112
+without keys,replay: mouse,Claude,0,40,0.825,0.4
+without keys,replay: mouse+scroll,Claude,0,40,0.775,0.275
+without keys,replay: mouse+scroll+keys,Claude,0,40,0.15,0.05
+without keys,bound movement,Claude,0,36,1.0,1.0
+only keys,replay: mouse,Claude,0,40,1.0,0.65
+only keys,replay: mouse+scroll,Claude,0,40,1.0,0.65
+only keys,replay: mouse+scroll+keys,Claude,0,40,0.1,0.025
+only keys,bound movement,Claude,0,36,1.0,0.8055555555555556
+without pacing,replay: mouse,Claude,0,40,1.0,0.675
+without pacing,replay: mouse+scroll,Claude,0,40,1.0,0.55
+without pacing,replay: mouse+scroll+keys,Claude,0,40,0.2,0.025
+without pacing,bound movement,Claude,0,36,1.0,0.6944444444444444
+only pacing,replay: mouse,Claude,0,40,0.55,0.25
+only pacing,replay: mouse+scroll,Claude,0,40,0.55,0.25
+only pacing,replay: mouse+scroll+keys,Claude,0,40,0.1,0.0
+only pacing,bound movement,Claude,0,36,1.0,1.0
+all features,replay: mouse,Comet,0,40,0.95,0.55
+all features,replay: mouse+scroll,Comet,0,40,0.95,0.5
+all features,replay: mouse+scroll+keys,Comet,0,40,0.25,0.1
+all features,bound movement,Comet,0,34,1.0,0.9705882352941176
+without mouse,replay: mouse,Comet,0,40,0.95,0.525
+without mouse,replay: mouse+scroll,Comet,0,40,0.95,0.525
+without mouse,replay: mouse+scroll+keys,Comet,0,40,0.25,0.05
+without mouse,bound movement,Comet,0,34,1.0,0.8823529411764706
+only mouse,replay: mouse,Comet,0,40,0.275,0.1
+only mouse,replay: mouse+scroll,Comet,0,40,0.275,0.1
+only mouse,replay: mouse+scroll+keys,Comet,0,40,0.3,0.1
+only mouse,bound movement,Comet,0,34,0.29411764705882354,0.23529411764705882
+without scroll,replay: mouse,Comet,0,40,0.95,0.625
+without scroll,replay: mouse+scroll,Comet,0,40,0.95,0.675
+without scroll,replay: mouse+scroll+keys,Comet,0,40,0.325,0.075
+without scroll,bound movement,Comet,0,34,1.0,1.0
+only scroll,replay: mouse,Comet,0,40,0.825,0.65
+only scroll,replay: mouse+scroll,Comet,0,40,0.3,0.2
+only scroll,replay: mouse+scroll+keys,Comet,0,40,0.3,0.2
+only scroll,bound movement,Comet,0,34,0.8235294117647058,0.7058823529411765
+without keys,replay: mouse,Comet,0,40,0.75,0.35
+without keys,replay: mouse+scroll,Comet,0,40,0.725,0.3
+without keys,replay: mouse+scroll+keys,Comet,0,40,0.175,0.075
+without keys,bound movement,Comet,0,34,1.0,0.6764705882352942
+only keys,replay: mouse,Comet,0,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,0,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,0,40,0.5,0.0
+only keys,bound movement,Comet,0,34,1.0,1.0
+without pacing,replay: mouse,Comet,0,40,1.0,0.95
+without pacing,replay: mouse+scroll,Comet,0,40,1.0,0.925
+without pacing,replay: mouse+scroll+keys,Comet,0,40,0.15,0.0
+without pacing,bound movement,Comet,0,34,1.0,1.0
+only pacing,replay: mouse,Comet,0,40,0.625,0.325
+only pacing,replay: mouse+scroll,Comet,0,40,0.625,0.325
+only pacing,replay: mouse+scroll+keys,Comet,0,40,0.175,0.1
+only pacing,bound movement,Comet,0,34,0.9411764705882353,0.6176470588235294
+all features,replay: mouse,Manus,0,40,0.925,0.825
+all features,replay: mouse+scroll,Manus,0,40,0.925,0.8
+all features,replay: mouse+scroll+keys,Manus,0,40,0.075,0.025
+all features,bound movement,Manus,0,37,1.0,0.9459459459459459
+without mouse,replay: mouse,Manus,0,40,0.975,0.775
+without mouse,replay: mouse+scroll,Manus,0,40,0.95,0.75
+without mouse,replay: mouse+scroll+keys,Manus,0,40,0.1,0.05
+without mouse,bound movement,Manus,0,37,1.0,0.9459459459459459
+only mouse,replay: mouse,Manus,0,40,0.325,0.175
+only mouse,replay: mouse+scroll,Manus,0,40,0.325,0.175
+only mouse,replay: mouse+scroll+keys,Manus,0,40,0.325,0.175
+only mouse,bound movement,Manus,0,37,0.40540540540540543,0.24324324324324326
+without scroll,replay: mouse,Manus,0,40,0.925,0.875
+without scroll,replay: mouse+scroll,Manus,0,40,0.925,0.875
+without scroll,replay: mouse+scroll+keys,Manus,0,40,0.075,0.025
+without scroll,bound movement,Manus,0,37,1.0,0.9459459459459459
+only scroll,replay: mouse,Manus,0,40,0.85,0.775
+only scroll,replay: mouse+scroll,Manus,0,40,0.275,0.25
+only scroll,replay: mouse+scroll+keys,Manus,0,40,0.275,0.25
+only scroll,bound movement,Manus,0,37,0.8648648648648649,0.8108108108108109
+without keys,replay: mouse,Manus,0,40,0.75,0.525
+without keys,replay: mouse+scroll,Manus,0,40,0.75,0.425
+without keys,replay: mouse+scroll+keys,Manus,0,40,0.075,0.0
+without keys,bound movement,Manus,0,37,0.9459459459459459,0.9459459459459459
+only keys,replay: mouse,Manus,0,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,0,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,0,40,0.075,0.0
+only keys,bound movement,Manus,0,37,1.0,1.0
+without pacing,replay: mouse,Manus,0,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,0,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,0,40,0.15,0.025
+without pacing,bound movement,Manus,0,37,1.0,1.0
+only pacing,replay: mouse,Manus,0,40,0.7,0.4
+only pacing,replay: mouse+scroll,Manus,0,40,0.7,0.4
+only pacing,replay: mouse+scroll+keys,Manus,0,40,0.05,0.0
+only pacing,bound movement,Manus,0,37,0.9459459459459459,0.9459459459459459
+all features,replay: mouse,Skyvern,0,40,0.975,0.675
+all features,replay: mouse+scroll,Skyvern,0,40,0.975,0.675
+all features,replay: mouse+scroll+keys,Skyvern,0,40,0.125,0.0
+all features,bound movement,Skyvern,0,36,1.0,0.8888888888888888
+without mouse,replay: mouse,Skyvern,0,40,1.0,0.75
+without mouse,replay: mouse+scroll,Skyvern,0,40,1.0,0.825
+without mouse,replay: mouse+scroll+keys,Skyvern,0,40,0.125,0.025
+without mouse,bound movement,Skyvern,0,36,1.0,0.9444444444444444
+only mouse,replay: mouse,Skyvern,0,40,0.275,0.2
+only mouse,replay: mouse+scroll,Skyvern,0,40,0.275,0.2
+only mouse,replay: mouse+scroll+keys,Skyvern,0,40,0.275,0.175
+only mouse,bound movement,Skyvern,0,36,0.3888888888888889,0.2777777777777778
+without scroll,replay: mouse,Skyvern,0,40,1.0,0.825
+without scroll,replay: mouse+scroll,Skyvern,0,40,1.0,0.85
+without scroll,replay: mouse+scroll+keys,Skyvern,0,40,0.175,0.0
+without scroll,bound movement,Skyvern,0,36,1.0,0.9166666666666666
+only scroll,replay: mouse,Skyvern,0,40,1.0,0.575
+only scroll,replay: mouse+scroll,Skyvern,0,40,0.3,0.125
+only scroll,replay: mouse+scroll+keys,Skyvern,0,40,0.3,0.125
+only scroll,bound movement,Skyvern,0,36,1.0,0.5833333333333334
+without keys,replay: mouse,Skyvern,0,40,0.725,0.325
+without keys,replay: mouse+scroll,Skyvern,0,40,0.725,0.3
+without keys,replay: mouse+scroll+keys,Skyvern,0,40,0.05,0.0
+without keys,bound movement,Skyvern,0,36,0.9444444444444444,0.7222222222222222
+only keys,replay: mouse,Skyvern,0,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,0,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,0,40,0.4,0.0
+only keys,bound movement,Skyvern,0,36,1.0,1.0
+without pacing,replay: mouse,Skyvern,0,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,0,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,0,40,0.05,0.0
+without pacing,bound movement,Skyvern,0,36,1.0,1.0
+only pacing,replay: mouse,Skyvern,0,40,0.675,0.35
+only pacing,replay: mouse+scroll,Skyvern,0,40,0.675,0.35
+only pacing,replay: mouse+scroll+keys,Skyvern,0,40,0.05,0.0
+only pacing,bound movement,Skyvern,0,36,0.9166666666666666,0.8611111111111112
+all features,replay: mouse,Atlas Agent,1,40,0.925,0.55
+all features,replay: mouse+scroll,Atlas Agent,1,40,0.925,0.55
+all features,replay: mouse+scroll+keys,Atlas Agent,1,40,0.15,0.025
+all features,bound movement,Atlas Agent,1,33,1.0,0.5757575757575758
+without mouse,replay: mouse,Atlas Agent,1,40,0.95,0.5
+without mouse,replay: mouse+scroll,Atlas Agent,1,40,0.95,0.5
+without mouse,replay: mouse+scroll+keys,Atlas Agent,1,40,0.15,0.05
+without mouse,bound movement,Atlas Agent,1,33,1.0,0.6060606060606061
+only mouse,replay: mouse,Atlas Agent,1,40,0.1,0.025
+only mouse,replay: mouse+scroll,Atlas Agent,1,40,0.1,0.025
+only mouse,replay: mouse+scroll+keys,Atlas Agent,1,40,0.1,0.025
+only mouse,bound movement,Atlas Agent,1,33,0.3939393939393939,0.15151515151515152
+without scroll,replay: mouse,Atlas Agent,1,40,0.925,0.525
+without scroll,replay: mouse+scroll,Atlas Agent,1,40,0.925,0.55
+without scroll,replay: mouse+scroll+keys,Atlas Agent,1,40,0.15,0.025
+without scroll,bound movement,Atlas Agent,1,33,1.0,0.5757575757575758
+only scroll,replay: mouse,Atlas Agent,1,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,1,40,0.05,0.025
+only scroll,replay: mouse+scroll+keys,Atlas Agent,1,40,0.05,0.025
+only scroll,bound movement,Atlas Agent,1,33,1.0,1.0
+without keys,replay: mouse,Atlas Agent,1,40,0.75,0.15
+without keys,replay: mouse+scroll,Atlas Agent,1,40,0.725,0.1
+without keys,replay: mouse+scroll+keys,Atlas Agent,1,40,0.1,0.0
+without keys,bound movement,Atlas Agent,1,33,0.696969696969697,0.24242424242424243
+only keys,replay: mouse,Atlas Agent,1,40,1.0,0.925
+only keys,replay: mouse+scroll,Atlas Agent,1,40,1.0,0.925
+only keys,replay: mouse+scroll+keys,Atlas Agent,1,40,0.475,0.0
+only keys,bound movement,Atlas Agent,1,33,1.0,0.9393939393939394
+without pacing,replay: mouse,Atlas Agent,1,40,1.0,0.9
+without pacing,replay: mouse+scroll,Atlas Agent,1,40,1.0,0.85
+without pacing,replay: mouse+scroll+keys,Atlas Agent,1,40,0.275,0.0
+without pacing,bound movement,Atlas Agent,1,33,1.0,0.9393939393939394
+only pacing,replay: mouse,Atlas Agent,1,40,0.5,0.3
+only pacing,replay: mouse+scroll,Atlas Agent,1,40,0.5,0.3
+only pacing,replay: mouse+scroll+keys,Atlas Agent,1,40,0.075,0.05
+only pacing,bound movement,Atlas Agent,1,33,0.6666666666666666,0.42424242424242425
+all features,replay: mouse,Browser Use,1,40,1.0,0.7
+all features,replay: mouse+scroll,Browser Use,1,40,1.0,0.7
+all features,replay: mouse+scroll+keys,Browser Use,1,40,0.125,0.025
+all features,bound movement,Browser Use,1,36,1.0,1.0
+without mouse,replay: mouse,Browser Use,1,40,1.0,0.725
+without mouse,replay: mouse+scroll,Browser Use,1,40,1.0,0.7
+without mouse,replay: mouse+scroll+keys,Browser Use,1,40,0.2,0.025
+without mouse,bound movement,Browser Use,1,36,1.0,1.0
+only mouse,replay: mouse,Browser Use,1,40,0.025,0.025
+only mouse,replay: mouse+scroll,Browser Use,1,40,0.05,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,1,40,0.05,0.025
+only mouse,bound movement,Browser Use,1,36,0.25,0.027777777777777776
+without scroll,replay: mouse,Browser Use,1,40,1.0,0.625
+without scroll,replay: mouse+scroll,Browser Use,1,40,1.0,0.625
+without scroll,replay: mouse+scroll+keys,Browser Use,1,40,0.125,0.0
+without scroll,bound movement,Browser Use,1,36,1.0,1.0
+only scroll,replay: mouse,Browser Use,1,40,0.925,0.525
+only scroll,replay: mouse+scroll,Browser Use,1,40,0.125,0.025
+only scroll,replay: mouse+scroll+keys,Browser Use,1,40,0.125,0.025
+only scroll,bound movement,Browser Use,1,36,0.9166666666666666,0.5
+without keys,replay: mouse,Browser Use,1,40,0.775,0.35
+without keys,replay: mouse+scroll,Browser Use,1,40,0.75,0.175
+without keys,replay: mouse+scroll+keys,Browser Use,1,40,0.125,0.0
+without keys,bound movement,Browser Use,1,36,1.0,0.9444444444444444
+only keys,replay: mouse,Browser Use,1,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,1,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,1,40,0.075,0.025
+only keys,bound movement,Browser Use,1,36,1.0,1.0
+without pacing,replay: mouse,Browser Use,1,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,1,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,1,40,0.075,0.025
+without pacing,bound movement,Browser Use,1,36,1.0,1.0
+only pacing,replay: mouse,Browser Use,1,40,0.75,0.35
+only pacing,replay: mouse+scroll,Browser Use,1,40,0.75,0.35
+only pacing,replay: mouse+scroll+keys,Browser Use,1,40,0.1,0.025
+only pacing,bound movement,Browser Use,1,36,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,1,40,0.975,0.85
+all features,replay: mouse+scroll,ChatGPT Agent,1,40,0.975,0.85
+all features,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.175,0.125
+all features,bound movement,ChatGPT Agent,1,37,1.0,0.972972972972973
+without mouse,replay: mouse,ChatGPT Agent,1,40,0.975,0.7
+without mouse,replay: mouse+scroll,ChatGPT Agent,1,40,0.975,0.65
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.175,0.1
+without mouse,bound movement,ChatGPT Agent,1,37,1.0,0.918918918918919
+only mouse,replay: mouse,ChatGPT Agent,1,40,0.125,0.075
+only mouse,replay: mouse+scroll,ChatGPT Agent,1,40,0.125,0.075
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.125,0.075
+only mouse,bound movement,ChatGPT Agent,1,37,0.40540540540540543,0.21621621621621623
+without scroll,replay: mouse,ChatGPT Agent,1,40,0.975,0.85
+without scroll,replay: mouse+scroll,ChatGPT Agent,1,40,0.975,0.85
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.125,0.075
+without scroll,bound movement,ChatGPT Agent,1,37,1.0,0.9459459459459459
+only scroll,replay: mouse,ChatGPT Agent,1,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,1,40,0.05,0.0
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.05,0.0
+only scroll,bound movement,ChatGPT Agent,1,37,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,1,40,0.65,0.35
+without keys,replay: mouse+scroll,ChatGPT Agent,1,40,0.625,0.325
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.15,0.125
+without keys,bound movement,ChatGPT Agent,1,37,0.8378378378378378,0.5405405405405406
+only keys,replay: mouse,ChatGPT Agent,1,40,1.0,1.0
+only keys,replay: mouse+scroll,ChatGPT Agent,1,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.3,0.025
+only keys,bound movement,ChatGPT Agent,1,37,1.0,1.0
+without pacing,replay: mouse,ChatGPT Agent,1,40,1.0,0.85
+without pacing,replay: mouse+scroll,ChatGPT Agent,1,40,1.0,0.775
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.225,0.025
+without pacing,bound movement,ChatGPT Agent,1,37,1.0,0.9459459459459459
+only pacing,replay: mouse,ChatGPT Agent,1,40,0.5,0.325
+only pacing,replay: mouse+scroll,ChatGPT Agent,1,40,0.5,0.325
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.125,0.05
+only pacing,bound movement,ChatGPT Agent,1,37,0.9459459459459459,0.32432432432432434
+all features,replay: mouse,Claude,1,40,0.975,0.575
+all features,replay: mouse+scroll,Claude,1,40,0.975,0.525
+all features,replay: mouse+scroll+keys,Claude,1,40,0.05,0.0
+all features,bound movement,Claude,1,36,1.0,0.9444444444444444
+without mouse,replay: mouse,Claude,1,40,0.975,0.525
+without mouse,replay: mouse+scroll,Claude,1,40,0.975,0.55
+without mouse,replay: mouse+scroll+keys,Claude,1,40,0.025,0.025
+without mouse,bound movement,Claude,1,36,1.0,0.9722222222222222
+only mouse,replay: mouse,Claude,1,40,0.15,0.025
+only mouse,replay: mouse+scroll,Claude,1,40,0.15,0.025
+only mouse,replay: mouse+scroll+keys,Claude,1,40,0.175,0.0
+only mouse,bound movement,Claude,1,36,0.2222222222222222,0.027777777777777776
+without scroll,replay: mouse,Claude,1,40,0.975,0.5
+without scroll,replay: mouse+scroll,Claude,1,40,0.975,0.525
+without scroll,replay: mouse+scroll+keys,Claude,1,40,0.05,0.0
+without scroll,bound movement,Claude,1,36,1.0,0.9722222222222222
+only scroll,replay: mouse,Claude,1,40,0.9,0.875
+only scroll,replay: mouse+scroll,Claude,1,40,0.225,0.05
+only scroll,replay: mouse+scroll+keys,Claude,1,40,0.225,0.05
+only scroll,bound movement,Claude,1,36,0.8888888888888888,0.8611111111111112
+without keys,replay: mouse,Claude,1,40,0.7,0.425
+without keys,replay: mouse+scroll,Claude,1,40,0.675,0.3
+without keys,replay: mouse+scroll+keys,Claude,1,40,0.05,0.0
+without keys,bound movement,Claude,1,36,1.0,1.0
+only keys,replay: mouse,Claude,1,40,1.0,0.95
+only keys,replay: mouse+scroll,Claude,1,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,Claude,1,40,0.125,0.025
+only keys,bound movement,Claude,1,36,1.0,0.7777777777777778
+without pacing,replay: mouse,Claude,1,40,1.0,0.625
+without pacing,replay: mouse+scroll,Claude,1,40,1.0,0.375
+without pacing,replay: mouse+scroll+keys,Claude,1,40,0.025,0.025
+without pacing,bound movement,Claude,1,36,1.0,0.7222222222222222
+only pacing,replay: mouse,Claude,1,40,0.65,0.375
+only pacing,replay: mouse+scroll,Claude,1,40,0.65,0.375
+only pacing,replay: mouse+scroll+keys,Claude,1,40,0.05,0.025
+only pacing,bound movement,Claude,1,36,1.0,0.8611111111111112
+all features,replay: mouse,Comet,1,40,0.975,0.875
+all features,replay: mouse+scroll,Comet,1,40,0.975,0.85
+all features,replay: mouse+scroll+keys,Comet,1,40,0.35,0.25
+all features,bound movement,Comet,1,36,1.0,1.0
+without mouse,replay: mouse,Comet,1,40,0.975,0.875
+without mouse,replay: mouse+scroll,Comet,1,40,0.975,0.85
+without mouse,replay: mouse+scroll+keys,Comet,1,40,0.375,0.225
+without mouse,bound movement,Comet,1,36,1.0,1.0
+only mouse,replay: mouse,Comet,1,40,0.15,0.1
+only mouse,replay: mouse+scroll,Comet,1,40,0.15,0.1
+only mouse,replay: mouse+scroll+keys,Comet,1,40,0.125,0.1
+only mouse,bound movement,Comet,1,36,0.4444444444444444,0.3333333333333333
+without scroll,replay: mouse,Comet,1,40,0.975,0.875
+without scroll,replay: mouse+scroll,Comet,1,40,0.975,0.875
+without scroll,replay: mouse+scroll+keys,Comet,1,40,0.35,0.225
+without scroll,bound movement,Comet,1,36,1.0,1.0
+only scroll,replay: mouse,Comet,1,40,0.975,0.95
+only scroll,replay: mouse+scroll,Comet,1,40,0.2,0.1
+only scroll,replay: mouse+scroll+keys,Comet,1,40,0.2,0.1
+only scroll,bound movement,Comet,1,36,0.9722222222222222,0.9444444444444444
+without keys,replay: mouse,Comet,1,40,0.725,0.6
+without keys,replay: mouse+scroll,Comet,1,40,0.725,0.6
+without keys,replay: mouse+scroll+keys,Comet,1,40,0.25,0.225
+without keys,bound movement,Comet,1,36,0.9166666666666666,0.8888888888888888
+only keys,replay: mouse,Comet,1,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,1,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,1,40,0.525,0.0
+only keys,bound movement,Comet,1,36,1.0,1.0
+without pacing,replay: mouse,Comet,1,40,1.0,0.9
+without pacing,replay: mouse+scroll,Comet,1,40,1.0,0.9
+without pacing,replay: mouse+scroll+keys,Comet,1,40,0.35,0.0
+without pacing,bound movement,Comet,1,36,1.0,0.9722222222222222
+only pacing,replay: mouse,Comet,1,40,0.675,0.325
+only pacing,replay: mouse+scroll,Comet,1,40,0.675,0.325
+only pacing,replay: mouse+scroll+keys,Comet,1,40,0.3,0.175
+only pacing,bound movement,Comet,1,36,0.8888888888888888,0.6111111111111112
+all features,replay: mouse,Manus,1,40,0.975,0.75
+all features,replay: mouse+scroll,Manus,1,40,0.975,0.75
+all features,replay: mouse+scroll+keys,Manus,1,40,0.125,0.075
+all features,bound movement,Manus,1,37,1.0,0.972972972972973
+without mouse,replay: mouse,Manus,1,40,0.925,0.8
+without mouse,replay: mouse+scroll,Manus,1,40,0.975,0.775
+without mouse,replay: mouse+scroll+keys,Manus,1,40,0.15,0.075
+without mouse,bound movement,Manus,1,37,1.0,1.0
+only mouse,replay: mouse,Manus,1,40,0.125,0.05
+only mouse,replay: mouse+scroll,Manus,1,40,0.125,0.05
+only mouse,replay: mouse+scroll+keys,Manus,1,40,0.175,0.05
+only mouse,bound movement,Manus,1,37,0.3783783783783784,0.24324324324324326
+without scroll,replay: mouse,Manus,1,40,0.975,0.8
+without scroll,replay: mouse+scroll,Manus,1,40,0.975,0.8
+without scroll,replay: mouse+scroll+keys,Manus,1,40,0.125,0.125
+without scroll,bound movement,Manus,1,37,1.0,1.0
+only scroll,replay: mouse,Manus,1,40,0.85,0.675
+only scroll,replay: mouse+scroll,Manus,1,40,0.25,0.1
+only scroll,replay: mouse+scroll+keys,Manus,1,40,0.25,0.1
+only scroll,bound movement,Manus,1,37,0.8648648648648649,0.7297297297297297
+without keys,replay: mouse,Manus,1,40,0.75,0.475
+without keys,replay: mouse+scroll,Manus,1,40,0.75,0.45
+without keys,replay: mouse+scroll+keys,Manus,1,40,0.125,0.075
+without keys,bound movement,Manus,1,37,0.972972972972973,0.9459459459459459
+only keys,replay: mouse,Manus,1,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,1,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,1,40,0.3,0.025
+only keys,bound movement,Manus,1,37,1.0,1.0
+without pacing,replay: mouse,Manus,1,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,1,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,1,40,0.075,0.0
+without pacing,bound movement,Manus,1,37,1.0,1.0
+only pacing,replay: mouse,Manus,1,40,0.675,0.375
+only pacing,replay: mouse+scroll,Manus,1,40,0.675,0.375
+only pacing,replay: mouse+scroll+keys,Manus,1,40,0.175,0.05
+only pacing,bound movement,Manus,1,37,0.9459459459459459,0.9459459459459459
+all features,replay: mouse,Skyvern,1,40,1.0,0.775
+all features,replay: mouse+scroll,Skyvern,1,40,1.0,0.775
+all features,replay: mouse+scroll+keys,Skyvern,1,40,0.15,0.075
+all features,bound movement,Skyvern,1,34,1.0,1.0
+without mouse,replay: mouse,Skyvern,1,40,1.0,0.875
+without mouse,replay: mouse+scroll,Skyvern,1,40,1.0,0.775
+without mouse,replay: mouse+scroll+keys,Skyvern,1,40,0.15,0.075
+without mouse,bound movement,Skyvern,1,34,1.0,1.0
+only mouse,replay: mouse,Skyvern,1,40,0.175,0.125
+only mouse,replay: mouse+scroll,Skyvern,1,40,0.175,0.125
+only mouse,replay: mouse+scroll+keys,Skyvern,1,40,0.15,0.125
+only mouse,bound movement,Skyvern,1,34,0.35294117647058826,0.20588235294117646
+without scroll,replay: mouse,Skyvern,1,40,1.0,0.775
+without scroll,replay: mouse+scroll,Skyvern,1,40,1.0,0.775
+without scroll,replay: mouse+scroll+keys,Skyvern,1,40,0.15,0.05
+without scroll,bound movement,Skyvern,1,34,1.0,1.0
+only scroll,replay: mouse,Skyvern,1,40,1.0,1.0
+only scroll,replay: mouse+scroll,Skyvern,1,40,0.125,0.0
+only scroll,replay: mouse+scroll+keys,Skyvern,1,40,0.125,0.0
+only scroll,bound movement,Skyvern,1,34,1.0,1.0
+without keys,replay: mouse,Skyvern,1,40,0.65,0.6
+without keys,replay: mouse+scroll,Skyvern,1,40,0.625,0.6
+without keys,replay: mouse+scroll+keys,Skyvern,1,40,0.075,0.075
+without keys,bound movement,Skyvern,1,34,1.0,0.9705882352941176
+only keys,replay: mouse,Skyvern,1,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,1,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,1,40,0.175,0.0
+only keys,bound movement,Skyvern,1,34,1.0,1.0
+without pacing,replay: mouse,Skyvern,1,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,1,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,1,40,0.2,0.0
+without pacing,bound movement,Skyvern,1,34,1.0,1.0
+only pacing,replay: mouse,Skyvern,1,40,0.65,0.5
+only pacing,replay: mouse+scroll,Skyvern,1,40,0.65,0.5
+only pacing,replay: mouse+scroll+keys,Skyvern,1,40,0.075,0.075
+only pacing,bound movement,Skyvern,1,34,1.0,0.9705882352941176
+all features,replay: mouse,Atlas Agent,2,40,0.925,0.55
+all features,replay: mouse+scroll,Atlas Agent,2,40,0.925,0.375
+all features,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.0
+all features,bound movement,Atlas Agent,2,38,1.0,0.6842105263157895
+without mouse,replay: mouse,Atlas Agent,2,40,0.925,0.475
+without mouse,replay: mouse+scroll,Atlas Agent,2,40,0.925,0.35
+without mouse,replay: mouse+scroll+keys,Atlas Agent,2,40,0.225,0.0
+without mouse,bound movement,Atlas Agent,2,38,1.0,0.7105263157894737
+only mouse,replay: mouse,Atlas Agent,2,40,0.15,0.1
+only mouse,replay: mouse+scroll,Atlas Agent,2,40,0.15,0.1
+only mouse,replay: mouse+scroll+keys,Atlas Agent,2,40,0.15,0.1
+only mouse,bound movement,Atlas Agent,2,38,0.5526315789473685,0.2894736842105263
+without scroll,replay: mouse,Atlas Agent,2,40,0.925,0.575
+without scroll,replay: mouse+scroll,Atlas Agent,2,40,0.925,0.575
+without scroll,replay: mouse+scroll+keys,Atlas Agent,2,40,0.175,0.025
+without scroll,bound movement,Atlas Agent,2,38,1.0,0.7105263157894737
+only scroll,replay: mouse,Atlas Agent,2,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,2,40,0.125,0.075
+only scroll,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.075
+only scroll,bound movement,Atlas Agent,2,38,1.0,1.0
+without keys,replay: mouse,Atlas Agent,2,40,0.775,0.225
+without keys,replay: mouse+scroll,Atlas Agent,2,40,0.7,0.125
+without keys,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.0
+without keys,bound movement,Atlas Agent,2,38,0.7631578947368421,0.4473684210526316
+only keys,replay: mouse,Atlas Agent,2,40,1.0,0.95
+only keys,replay: mouse+scroll,Atlas Agent,2,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,Atlas Agent,2,40,0.425,0.0
+only keys,bound movement,Atlas Agent,2,38,1.0,0.8421052631578947
+without pacing,replay: mouse,Atlas Agent,2,40,1.0,0.65
+without pacing,replay: mouse+scroll,Atlas Agent,2,40,1.0,0.575
+without pacing,replay: mouse+scroll+keys,Atlas Agent,2,40,0.5,0.0
+without pacing,bound movement,Atlas Agent,2,38,1.0,0.631578947368421
+only pacing,replay: mouse,Atlas Agent,2,40,0.625,0.225
+only pacing,replay: mouse+scroll,Atlas Agent,2,40,0.625,0.225
+only pacing,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.05
+only pacing,bound movement,Atlas Agent,2,38,0.6842105263157895,0.42105263157894735
+all features,replay: mouse,Browser Use,2,40,1.0,0.775
+all features,replay: mouse+scroll,Browser Use,2,40,1.0,0.8
+all features,replay: mouse+scroll+keys,Browser Use,2,40,0.125,0.0
+all features,bound movement,Browser Use,2,38,1.0,1.0
+without mouse,replay: mouse,Browser Use,2,40,1.0,0.725
+without mouse,replay: mouse+scroll,Browser Use,2,40,1.0,0.725
+without mouse,replay: mouse+scroll+keys,Browser Use,2,40,0.15,0.0
+without mouse,bound movement,Browser Use,2,38,1.0,1.0
+only mouse,replay: mouse,Browser Use,2,40,0.1,0.025
+only mouse,replay: mouse+scroll,Browser Use,2,40,0.1,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,2,40,0.075,0.025
+only mouse,bound movement,Browser Use,2,38,0.4473684210526316,0.2631578947368421
+without scroll,replay: mouse,Browser Use,2,40,1.0,0.7
+without scroll,replay: mouse+scroll,Browser Use,2,40,1.0,0.725
+without scroll,replay: mouse+scroll+keys,Browser Use,2,40,0.2,0.0
+without scroll,bound movement,Browser Use,2,38,1.0,1.0
+only scroll,replay: mouse,Browser Use,2,40,0.9,0.875
+only scroll,replay: mouse+scroll,Browser Use,2,40,0.075,0.075
+only scroll,replay: mouse+scroll+keys,Browser Use,2,40,0.075,0.075
+only scroll,bound movement,Browser Use,2,38,0.8947368421052632,0.868421052631579
+without keys,replay: mouse,Browser Use,2,40,0.85,0.65
+without keys,replay: mouse+scroll,Browser Use,2,40,0.8,0.65
+without keys,replay: mouse+scroll+keys,Browser Use,2,40,0.05,0.025
+without keys,bound movement,Browser Use,2,38,1.0,1.0
+only keys,replay: mouse,Browser Use,2,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,2,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,2,40,0.2,0.0
+only keys,bound movement,Browser Use,2,38,1.0,1.0
+without pacing,replay: mouse,Browser Use,2,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,2,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,2,40,0.05,0.0
+without pacing,bound movement,Browser Use,2,38,1.0,1.0
+only pacing,replay: mouse,Browser Use,2,40,0.675,0.475
+only pacing,replay: mouse+scroll,Browser Use,2,40,0.675,0.475
+only pacing,replay: mouse+scroll+keys,Browser Use,2,40,0.05,0.0
+only pacing,bound movement,Browser Use,2,38,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,2,40,0.85,0.475
+all features,replay: mouse+scroll,ChatGPT Agent,2,40,0.85,0.475
+all features,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.1,0.025
+all features,bound movement,ChatGPT Agent,2,39,1.0,0.6923076923076923
+without mouse,replay: mouse,ChatGPT Agent,2,40,0.825,0.45
+without mouse,replay: mouse+scroll,ChatGPT Agent,2,40,0.75,0.45
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.15,0.025
+without mouse,bound movement,ChatGPT Agent,2,39,1.0,0.6410256410256411
+only mouse,replay: mouse,ChatGPT Agent,2,40,0.125,0.0
+only mouse,replay: mouse+scroll,ChatGPT Agent,2,40,0.125,0.0
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.1,0.0
+only mouse,bound movement,ChatGPT Agent,2,39,0.358974358974359,0.1282051282051282
+without scroll,replay: mouse,ChatGPT Agent,2,40,0.85,0.425
+without scroll,replay: mouse+scroll,ChatGPT Agent,2,40,0.85,0.425
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.125,0.025
+without scroll,bound movement,ChatGPT Agent,2,39,1.0,0.6153846153846154
+only scroll,replay: mouse,ChatGPT Agent,2,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,2,40,0.075,0.025
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.075,0.025
+only scroll,bound movement,ChatGPT Agent,2,39,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,2,40,0.55,0.325
+without keys,replay: mouse+scroll,ChatGPT Agent,2,40,0.475,0.25
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.05,0.05
+without keys,bound movement,ChatGPT Agent,2,39,0.8205128205128205,0.28205128205128205
+only keys,replay: mouse,ChatGPT Agent,2,40,1.0,0.975
+only keys,replay: mouse+scroll,ChatGPT Agent,2,40,1.0,0.975
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.65,0.05
+only keys,bound movement,ChatGPT Agent,2,39,1.0,0.9743589743589743
+without pacing,replay: mouse,ChatGPT Agent,2,40,1.0,0.95
+without pacing,replay: mouse+scroll,ChatGPT Agent,2,40,1.0,0.95
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.35,0.05
+without pacing,bound movement,ChatGPT Agent,2,39,1.0,0.9743589743589743
+only pacing,replay: mouse,ChatGPT Agent,2,40,0.35,0.225
+only pacing,replay: mouse+scroll,ChatGPT Agent,2,40,0.35,0.225
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.075,0.025
+only pacing,bound movement,ChatGPT Agent,2,39,0.5384615384615384,0.23076923076923078
+all features,replay: mouse,Claude,2,40,1.0,0.6
+all features,replay: mouse+scroll,Claude,2,40,1.0,0.625
+all features,replay: mouse+scroll+keys,Claude,2,40,0.2,0.05
+all features,bound movement,Claude,2,36,1.0,0.9444444444444444
+without mouse,replay: mouse,Claude,2,40,1.0,0.625
+without mouse,replay: mouse+scroll,Claude,2,40,1.0,0.6
+without mouse,replay: mouse+scroll+keys,Claude,2,40,0.175,0.05
+without mouse,bound movement,Claude,2,36,1.0,0.5833333333333334
+only mouse,replay: mouse,Claude,2,40,0.125,0.05
+only mouse,replay: mouse+scroll,Claude,2,40,0.125,0.05
+only mouse,replay: mouse+scroll+keys,Claude,2,40,0.125,0.05
+only mouse,bound movement,Claude,2,36,0.3333333333333333,0.19444444444444445
+without scroll,replay: mouse,Claude,2,40,1.0,0.575
+without scroll,replay: mouse+scroll,Claude,2,40,1.0,0.6
+without scroll,replay: mouse+scroll+keys,Claude,2,40,0.175,0.05
+without scroll,bound movement,Claude,2,36,1.0,0.8333333333333334
+only scroll,replay: mouse,Claude,2,40,0.825,0.8
+only scroll,replay: mouse+scroll,Claude,2,40,0.075,0.075
+only scroll,replay: mouse+scroll+keys,Claude,2,40,0.075,0.075
+only scroll,bound movement,Claude,2,36,0.8055555555555556,0.7777777777777778
+without keys,replay: mouse,Claude,2,40,0.775,0.6
+without keys,replay: mouse+scroll,Claude,2,40,0.75,0.45
+without keys,replay: mouse+scroll+keys,Claude,2,40,0.175,0.05
+without keys,bound movement,Claude,2,36,1.0,1.0
+only keys,replay: mouse,Claude,2,40,1.0,0.65
+only keys,replay: mouse+scroll,Claude,2,40,1.0,0.65
+only keys,replay: mouse+scroll+keys,Claude,2,40,0.25,0.05
+only keys,bound movement,Claude,2,36,1.0,0.6111111111111112
+without pacing,replay: mouse,Claude,2,40,1.0,0.7
+without pacing,replay: mouse+scroll,Claude,2,40,1.0,0.675
+without pacing,replay: mouse+scroll+keys,Claude,2,40,0.275,0.05
+without pacing,bound movement,Claude,2,36,1.0,0.6111111111111112
+only pacing,replay: mouse,Claude,2,40,0.7,0.5
+only pacing,replay: mouse+scroll,Claude,2,40,0.7,0.5
+only pacing,replay: mouse+scroll+keys,Claude,2,40,0.15,0.125
+only pacing,bound movement,Claude,2,36,1.0,0.8055555555555556
+all features,replay: mouse,Comet,2,40,0.9,0.825
+all features,replay: mouse+scroll,Comet,2,40,0.9,0.825
+all features,replay: mouse+scroll+keys,Comet,2,40,0.35,0.225
+all features,bound movement,Comet,2,34,1.0,1.0
+without mouse,replay: mouse,Comet,2,40,0.9,0.775
+without mouse,replay: mouse+scroll,Comet,2,40,0.9,0.75
+without mouse,replay: mouse+scroll+keys,Comet,2,40,0.375,0.175
+without mouse,bound movement,Comet,2,34,1.0,1.0
+only mouse,replay: mouse,Comet,2,40,0.075,0.05
+only mouse,replay: mouse+scroll,Comet,2,40,0.075,0.05
+only mouse,replay: mouse+scroll+keys,Comet,2,40,0.05,0.025
+only mouse,bound movement,Comet,2,34,0.3235294117647059,0.20588235294117646
+without scroll,replay: mouse,Comet,2,40,0.925,0.775
+without scroll,replay: mouse+scroll,Comet,2,40,0.925,0.775
+without scroll,replay: mouse+scroll+keys,Comet,2,40,0.375,0.15
+without scroll,bound movement,Comet,2,34,1.0,1.0
+only scroll,replay: mouse,Comet,2,40,0.925,0.925
+only scroll,replay: mouse+scroll,Comet,2,40,0.15,0.05
+only scroll,replay: mouse+scroll+keys,Comet,2,40,0.15,0.05
+only scroll,bound movement,Comet,2,34,0.9117647058823529,0.9117647058823529
+without keys,replay: mouse,Comet,2,40,0.775,0.475
+without keys,replay: mouse+scroll,Comet,2,40,0.725,0.45
+without keys,replay: mouse+scroll+keys,Comet,2,40,0.3,0.175
+without keys,bound movement,Comet,2,34,1.0,1.0
+only keys,replay: mouse,Comet,2,40,1.0,0.925
+only keys,replay: mouse+scroll,Comet,2,40,1.0,0.925
+only keys,replay: mouse+scroll+keys,Comet,2,40,0.575,0.025
+only keys,bound movement,Comet,2,34,1.0,0.9117647058823529
+without pacing,replay: mouse,Comet,2,40,1.0,0.875
+without pacing,replay: mouse+scroll,Comet,2,40,1.0,0.825
+without pacing,replay: mouse+scroll+keys,Comet,2,40,0.325,0.025
+without pacing,bound movement,Comet,2,34,1.0,0.9705882352941176
+only pacing,replay: mouse,Comet,2,40,0.5,0.375
+only pacing,replay: mouse+scroll,Comet,2,40,0.5,0.375
+only pacing,replay: mouse+scroll+keys,Comet,2,40,0.275,0.15
+only pacing,bound movement,Comet,2,34,0.9705882352941176,0.7941176470588235
+all features,replay: mouse,Manus,2,40,0.975,0.825
+all features,replay: mouse+scroll,Manus,2,40,0.975,0.8
+all features,replay: mouse+scroll+keys,Manus,2,40,0.225,0.025
+all features,bound movement,Manus,2,36,1.0,1.0
+without mouse,replay: mouse,Manus,2,40,0.975,0.825
+without mouse,replay: mouse+scroll,Manus,2,40,0.975,0.8
+without mouse,replay: mouse+scroll+keys,Manus,2,40,0.225,0.0
+without mouse,bound movement,Manus,2,36,1.0,1.0
+only mouse,replay: mouse,Manus,2,40,0.175,0.125
+only mouse,replay: mouse+scroll,Manus,2,40,0.175,0.125
+only mouse,replay: mouse+scroll+keys,Manus,2,40,0.2,0.15
+only mouse,bound movement,Manus,2,36,0.2222222222222222,0.19444444444444445
+without scroll,replay: mouse,Manus,2,40,0.975,0.825
+without scroll,replay: mouse+scroll,Manus,2,40,0.975,0.825
+without scroll,replay: mouse+scroll+keys,Manus,2,40,0.125,0.025
+without scroll,bound movement,Manus,2,36,1.0,1.0
+only scroll,replay: mouse,Manus,2,40,0.825,0.75
+only scroll,replay: mouse+scroll,Manus,2,40,0.1,0.05
+only scroll,replay: mouse+scroll+keys,Manus,2,40,0.1,0.05
+only scroll,bound movement,Manus,2,36,0.8333333333333334,0.75
+without keys,replay: mouse,Manus,2,40,0.775,0.55
+without keys,replay: mouse+scroll,Manus,2,40,0.725,0.475
+without keys,replay: mouse+scroll+keys,Manus,2,40,0.1,0.05
+without keys,bound movement,Manus,2,36,1.0,0.9444444444444444
+only keys,replay: mouse,Manus,2,40,1.0,0.95
+only keys,replay: mouse+scroll,Manus,2,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,Manus,2,40,0.225,0.0
+only keys,bound movement,Manus,2,36,1.0,1.0
+without pacing,replay: mouse,Manus,2,40,1.0,0.9
+without pacing,replay: mouse+scroll,Manus,2,40,1.0,0.925
+without pacing,replay: mouse+scroll+keys,Manus,2,40,0.175,0.0
+without pacing,bound movement,Manus,2,36,1.0,0.9444444444444444
+only pacing,replay: mouse,Manus,2,40,0.625,0.375
+only pacing,replay: mouse+scroll,Manus,2,40,0.625,0.375
+only pacing,replay: mouse+scroll+keys,Manus,2,40,0.15,0.025
+only pacing,bound movement,Manus,2,36,0.9722222222222222,0.8611111111111112
+all features,replay: mouse,Skyvern,2,40,1.0,0.9
+all features,replay: mouse+scroll,Skyvern,2,40,1.0,0.925
+all features,replay: mouse+scroll+keys,Skyvern,2,40,0.15,0.025
+all features,bound movement,Skyvern,2,38,1.0,1.0
+without mouse,replay: mouse,Skyvern,2,40,1.0,0.95
+without mouse,replay: mouse+scroll,Skyvern,2,40,1.0,0.95
+without mouse,replay: mouse+scroll+keys,Skyvern,2,40,0.25,0.05
+without mouse,bound movement,Skyvern,2,38,1.0,1.0
+only mouse,replay: mouse,Skyvern,2,40,0.3,0.05
+only mouse,replay: mouse+scroll,Skyvern,2,40,0.3,0.05
+only mouse,replay: mouse+scroll+keys,Skyvern,2,40,0.3,0.05
+only mouse,bound movement,Skyvern,2,38,0.42105263157894735,0.15789473684210525
+without scroll,replay: mouse,Skyvern,2,40,1.0,0.875
+without scroll,replay: mouse+scroll,Skyvern,2,40,1.0,0.875
+without scroll,replay: mouse+scroll+keys,Skyvern,2,40,0.225,0.025
+without scroll,bound movement,Skyvern,2,38,1.0,0.9736842105263158
+only scroll,replay: mouse,Skyvern,2,40,1.0,0.65
+only scroll,replay: mouse+scroll,Skyvern,2,40,0.125,0.075
+only scroll,replay: mouse+scroll+keys,Skyvern,2,40,0.125,0.075
+only scroll,bound movement,Skyvern,2,38,1.0,0.631578947368421
+without keys,replay: mouse,Skyvern,2,40,0.825,0.625
+without keys,replay: mouse+scroll,Skyvern,2,40,0.85,0.6
+without keys,replay: mouse+scroll+keys,Skyvern,2,40,0.025,0.025
+without keys,bound movement,Skyvern,2,38,0.9473684210526315,0.9210526315789473
+only keys,replay: mouse,Skyvern,2,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,2,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,2,40,0.275,0.0
+only keys,bound movement,Skyvern,2,38,1.0,1.0
+without pacing,replay: mouse,Skyvern,2,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,2,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,2,40,0.2,0.0
+without pacing,bound movement,Skyvern,2,38,1.0,1.0
+only pacing,replay: mouse,Skyvern,2,40,0.775,0.525
+only pacing,replay: mouse+scroll,Skyvern,2,40,0.775,0.525
+only pacing,replay: mouse+scroll+keys,Skyvern,2,40,0.125,0.025
+only pacing,bound movement,Skyvern,2,38,0.9473684210526315,0.7894736842105263
+all features,replay: mouse,Atlas Agent,3,40,0.925,0.9
+all features,replay: mouse+scroll,Atlas Agent,3,40,0.925,0.9
+all features,replay: mouse+scroll+keys,Atlas Agent,3,40,0.2,0.2
+all features,bound movement,Atlas Agent,3,38,1.0,1.0
+without mouse,replay: mouse,Atlas Agent,3,40,0.925,0.85
+without mouse,replay: mouse+scroll,Atlas Agent,3,40,0.925,0.85
+without mouse,replay: mouse+scroll+keys,Atlas Agent,3,40,0.25,0.2
+without mouse,bound movement,Atlas Agent,3,38,1.0,1.0
+only mouse,replay: mouse,Atlas Agent,3,40,0.1,0.1
+only mouse,replay: mouse+scroll,Atlas Agent,3,40,0.1,0.1
+only mouse,replay: mouse+scroll+keys,Atlas Agent,3,40,0.1,0.1
+only mouse,bound movement,Atlas Agent,3,38,0.23684210526315788,0.15789473684210525
+without scroll,replay: mouse,Atlas Agent,3,40,0.925,0.925
+without scroll,replay: mouse+scroll,Atlas Agent,3,40,0.925,0.925
+without scroll,replay: mouse+scroll+keys,Atlas Agent,3,40,0.225,0.2
+without scroll,bound movement,Atlas Agent,3,38,1.0,1.0
+only scroll,replay: mouse,Atlas Agent,3,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,3,40,0.075,0.0
+only scroll,replay: mouse+scroll+keys,Atlas Agent,3,40,0.075,0.0
+only scroll,bound movement,Atlas Agent,3,38,1.0,1.0
+without keys,replay: mouse,Atlas Agent,3,40,0.75,0.675
+without keys,replay: mouse+scroll,Atlas Agent,3,40,0.75,0.675
+without keys,replay: mouse+scroll+keys,Atlas Agent,3,40,0.2,0.175
+without keys,bound movement,Atlas Agent,3,38,0.7894736842105263,0.6842105263157895
+only keys,replay: mouse,Atlas Agent,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Atlas Agent,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Atlas Agent,3,40,0.65,0.475
+only keys,bound movement,Atlas Agent,3,38,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Atlas Agent,3,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Atlas Agent,3,40,0.475,0.025
+without pacing,bound movement,Atlas Agent,3,38,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,3,40,0.775,0.55
+only pacing,replay: mouse+scroll,Atlas Agent,3,40,0.775,0.55
+only pacing,replay: mouse+scroll+keys,Atlas Agent,3,40,0.225,0.2
+only pacing,bound movement,Atlas Agent,3,38,0.7368421052631579,0.6052631578947368
+all features,replay: mouse,Browser Use,3,40,1.0,0.925
+all features,replay: mouse+scroll,Browser Use,3,40,1.0,0.95
+all features,replay: mouse+scroll+keys,Browser Use,3,40,0.15,0.075
+all features,bound movement,Browser Use,3,37,1.0,1.0
+without mouse,replay: mouse,Browser Use,3,40,1.0,0.975
+without mouse,replay: mouse+scroll,Browser Use,3,40,1.0,0.975
+without mouse,replay: mouse+scroll+keys,Browser Use,3,40,0.15,0.075
+without mouse,bound movement,Browser Use,3,37,1.0,1.0
+only mouse,replay: mouse,Browser Use,3,40,0.175,0.075
+only mouse,replay: mouse+scroll,Browser Use,3,40,0.175,0.075
+only mouse,replay: mouse+scroll+keys,Browser Use,3,40,0.175,0.075
+only mouse,bound movement,Browser Use,3,37,0.32432432432432434,0.08108108108108109
+without scroll,replay: mouse,Browser Use,3,40,1.0,0.9
+without scroll,replay: mouse+scroll,Browser Use,3,40,1.0,0.9
+without scroll,replay: mouse+scroll+keys,Browser Use,3,40,0.15,0.05
+without scroll,bound movement,Browser Use,3,37,1.0,1.0
+only scroll,replay: mouse,Browser Use,3,40,0.95,0.125
+only scroll,replay: mouse+scroll,Browser Use,3,40,0.2,0.05
+only scroll,replay: mouse+scroll+keys,Browser Use,3,40,0.2,0.05
+only scroll,bound movement,Browser Use,3,37,0.9459459459459459,0.10810810810810811
+without keys,replay: mouse,Browser Use,3,40,0.875,0.8
+without keys,replay: mouse+scroll,Browser Use,3,40,0.825,0.75
+without keys,replay: mouse+scroll+keys,Browser Use,3,40,0.125,0.05
+without keys,bound movement,Browser Use,3,37,1.0,1.0
+only keys,replay: mouse,Browser Use,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,3,40,0.125,0.025
+only keys,bound movement,Browser Use,3,37,1.0,1.0
+without pacing,replay: mouse,Browser Use,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,3,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,3,40,0.275,0.025
+without pacing,bound movement,Browser Use,3,37,1.0,1.0
+only pacing,replay: mouse,Browser Use,3,40,0.85,0.65
+only pacing,replay: mouse+scroll,Browser Use,3,40,0.85,0.65
+only pacing,replay: mouse+scroll+keys,Browser Use,3,40,0.15,0.075
+only pacing,bound movement,Browser Use,3,37,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,3,40,0.85,0.625
+all features,replay: mouse+scroll,ChatGPT Agent,3,40,0.875,0.625
+all features,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.2,0.15
+all features,bound movement,ChatGPT Agent,3,35,0.9142857142857143,0.6571428571428571
+without mouse,replay: mouse,ChatGPT Agent,3,40,0.9,0.65
+without mouse,replay: mouse+scroll,ChatGPT Agent,3,40,0.9,0.525
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.2,0.15
+without mouse,bound movement,ChatGPT Agent,3,35,0.9428571428571428,0.6571428571428571
+only mouse,replay: mouse,ChatGPT Agent,3,40,0.15,0.125
+only mouse,replay: mouse+scroll,ChatGPT Agent,3,40,0.15,0.125
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.175,0.15
+only mouse,bound movement,ChatGPT Agent,3,35,0.42857142857142855,0.3142857142857143
+without scroll,replay: mouse,ChatGPT Agent,3,40,0.875,0.6
+without scroll,replay: mouse+scroll,ChatGPT Agent,3,40,0.875,0.6
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.2,0.15
+without scroll,bound movement,ChatGPT Agent,3,35,0.8571428571428571,0.6571428571428571
+only scroll,replay: mouse,ChatGPT Agent,3,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,3,40,0.0,0.0
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.0,0.0
+only scroll,bound movement,ChatGPT Agent,3,35,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,3,40,0.85,0.625
+without keys,replay: mouse+scroll,ChatGPT Agent,3,40,0.875,0.55
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.125,0.075
+without keys,bound movement,ChatGPT Agent,3,35,0.9428571428571428,0.7142857142857143
+only keys,replay: mouse,ChatGPT Agent,3,40,0.975,0.95
+only keys,replay: mouse+scroll,ChatGPT Agent,3,40,0.975,0.95
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.425,0.25
+only keys,bound movement,ChatGPT Agent,3,35,0.9714285714285714,0.9428571428571428
+without pacing,replay: mouse,ChatGPT Agent,3,40,1.0,0.225
+without pacing,replay: mouse+scroll,ChatGPT Agent,3,40,1.0,0.3
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.475,0.075
+without pacing,bound movement,ChatGPT Agent,3,35,1.0,0.4
+only pacing,replay: mouse,ChatGPT Agent,3,40,0.675,0.35
+only pacing,replay: mouse+scroll,ChatGPT Agent,3,40,0.675,0.35
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.125,0.05
+only pacing,bound movement,ChatGPT Agent,3,35,0.9142857142857143,0.6
+all features,replay: mouse,Claude,3,40,0.9,0.875
+all features,replay: mouse+scroll,Claude,3,40,0.9,0.875
+all features,replay: mouse+scroll+keys,Claude,3,40,0.075,0.025
+all features,bound movement,Claude,3,37,1.0,1.0
+without mouse,replay: mouse,Claude,3,40,0.9,0.85
+without mouse,replay: mouse+scroll,Claude,3,40,0.875,0.775
+without mouse,replay: mouse+scroll+keys,Claude,3,40,0.1,0.025
+without mouse,bound movement,Claude,3,37,1.0,1.0
+only mouse,replay: mouse,Claude,3,40,0.1,0.05
+only mouse,replay: mouse+scroll,Claude,3,40,0.075,0.05
+only mouse,replay: mouse+scroll+keys,Claude,3,40,0.05,0.05
+only mouse,bound movement,Claude,3,37,0.10810810810810811,0.0
+without scroll,replay: mouse,Claude,3,40,0.9,0.875
+without scroll,replay: mouse+scroll,Claude,3,40,0.9,0.875
+without scroll,replay: mouse+scroll+keys,Claude,3,40,0.1,0.025
+without scroll,bound movement,Claude,3,37,1.0,1.0
+only scroll,replay: mouse,Claude,3,40,0.775,0.775
+only scroll,replay: mouse+scroll,Claude,3,40,0.15,0.025
+only scroll,replay: mouse+scroll+keys,Claude,3,40,0.15,0.025
+only scroll,bound movement,Claude,3,37,0.7837837837837838,0.7837837837837838
+without keys,replay: mouse,Claude,3,40,0.775,0.575
+without keys,replay: mouse+scroll,Claude,3,40,0.675,0.5
+without keys,replay: mouse+scroll+keys,Claude,3,40,0.025,0.0
+without keys,bound movement,Claude,3,37,1.0,1.0
+only keys,replay: mouse,Claude,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Claude,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Claude,3,40,0.175,0.05
+only keys,bound movement,Claude,3,37,1.0,1.0
+without pacing,replay: mouse,Claude,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Claude,3,40,1.0,0.975
+without pacing,replay: mouse+scroll+keys,Claude,3,40,0.175,0.05
+without pacing,bound movement,Claude,3,37,1.0,1.0
+only pacing,replay: mouse,Claude,3,40,0.525,0.4
+only pacing,replay: mouse+scroll,Claude,3,40,0.525,0.4
+only pacing,replay: mouse+scroll+keys,Claude,3,40,0.0,0.0
+only pacing,bound movement,Claude,3,37,1.0,1.0
+all features,replay: mouse,Comet,3,40,0.975,0.975
+all features,replay: mouse+scroll,Comet,3,40,0.975,0.975
+all features,replay: mouse+scroll+keys,Comet,3,40,0.225,0.15
+all features,bound movement,Comet,3,39,1.0,1.0
+without mouse,replay: mouse,Comet,3,40,0.975,0.975
+without mouse,replay: mouse+scroll,Comet,3,40,0.975,0.95
+without mouse,replay: mouse+scroll+keys,Comet,3,40,0.225,0.15
+without mouse,bound movement,Comet,3,39,1.0,1.0
+only mouse,replay: mouse,Comet,3,40,0.05,0.025
+only mouse,replay: mouse+scroll,Comet,3,40,0.05,0.025
+only mouse,replay: mouse+scroll+keys,Comet,3,40,0.05,0.025
+only mouse,bound movement,Comet,3,39,0.4358974358974359,0.20512820512820512
+without scroll,replay: mouse,Comet,3,40,0.975,0.975
+without scroll,replay: mouse+scroll,Comet,3,40,0.975,0.975
+without scroll,replay: mouse+scroll+keys,Comet,3,40,0.225,0.125
+without scroll,bound movement,Comet,3,39,1.0,1.0
+only scroll,replay: mouse,Comet,3,40,0.975,0.875
+only scroll,replay: mouse+scroll,Comet,3,40,0.075,0.0
+only scroll,replay: mouse+scroll+keys,Comet,3,40,0.075,0.0
+only scroll,bound movement,Comet,3,39,0.9743589743589743,0.8717948717948718
+without keys,replay: mouse,Comet,3,40,0.85,0.725
+without keys,replay: mouse+scroll,Comet,3,40,0.8,0.75
+without keys,replay: mouse+scroll+keys,Comet,3,40,0.175,0.125
+without keys,bound movement,Comet,3,39,0.9743589743589743,0.9230769230769231
+only keys,replay: mouse,Comet,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,3,40,0.475,0.275
+only keys,bound movement,Comet,3,39,1.0,1.0
+without pacing,replay: mouse,Comet,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Comet,3,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Comet,3,40,0.225,0.05
+without pacing,bound movement,Comet,3,39,1.0,1.0
+only pacing,replay: mouse,Comet,3,40,0.775,0.6
+only pacing,replay: mouse+scroll,Comet,3,40,0.775,0.6
+only pacing,replay: mouse+scroll+keys,Comet,3,40,0.15,0.125
+only pacing,bound movement,Comet,3,39,0.9743589743589743,0.9230769230769231
+all features,replay: mouse,Manus,3,40,0.925,0.85
+all features,replay: mouse+scroll,Manus,3,40,0.925,0.825
+all features,replay: mouse+scroll+keys,Manus,3,40,0.15,0.05
+all features,bound movement,Manus,3,35,1.0,0.9714285714285714
+without mouse,replay: mouse,Manus,3,40,0.925,0.8
+without mouse,replay: mouse+scroll,Manus,3,40,0.925,0.775
+without mouse,replay: mouse+scroll+keys,Manus,3,40,0.125,0.05
+without mouse,bound movement,Manus,3,35,1.0,0.9714285714285714
+only mouse,replay: mouse,Manus,3,40,0.25,0.1
+only mouse,replay: mouse+scroll,Manus,3,40,0.25,0.1
+only mouse,replay: mouse+scroll+keys,Manus,3,40,0.275,0.075
+only mouse,bound movement,Manus,3,35,0.17142857142857143,0.11428571428571428
+without scroll,replay: mouse,Manus,3,40,0.925,0.85
+without scroll,replay: mouse+scroll,Manus,3,40,0.925,0.85
+without scroll,replay: mouse+scroll+keys,Manus,3,40,0.125,0.075
+without scroll,bound movement,Manus,3,35,1.0,1.0
+only scroll,replay: mouse,Manus,3,40,0.725,0.475
+only scroll,replay: mouse+scroll,Manus,3,40,0.075,0.0
+only scroll,replay: mouse+scroll+keys,Manus,3,40,0.075,0.0
+only scroll,bound movement,Manus,3,35,0.7428571428571429,0.5142857142857142
+without keys,replay: mouse,Manus,3,40,0.75,0.7
+without keys,replay: mouse+scroll,Manus,3,40,0.75,0.6
+without keys,replay: mouse+scroll+keys,Manus,3,40,0.075,0.05
+without keys,bound movement,Manus,3,35,1.0,1.0
+only keys,replay: mouse,Manus,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,3,40,0.1,0.05
+only keys,bound movement,Manus,3,35,1.0,1.0
+without pacing,replay: mouse,Manus,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,3,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,3,40,0.275,0.025
+without pacing,bound movement,Manus,3,35,1.0,1.0
+only pacing,replay: mouse,Manus,3,40,0.775,0.475
+only pacing,replay: mouse+scroll,Manus,3,40,0.775,0.475
+only pacing,replay: mouse+scroll+keys,Manus,3,40,0.1,0.05
+only pacing,bound movement,Manus,3,35,1.0,0.9714285714285714
+all features,replay: mouse,Skyvern,3,40,1.0,0.925
+all features,replay: mouse+scroll,Skyvern,3,40,1.0,0.95
+all features,replay: mouse+scroll+keys,Skyvern,3,40,0.05,0.0
+all features,bound movement,Skyvern,3,36,1.0,0.9722222222222222
+without mouse,replay: mouse,Skyvern,3,40,1.0,0.95
+without mouse,replay: mouse+scroll,Skyvern,3,40,1.0,0.975
+without mouse,replay: mouse+scroll+keys,Skyvern,3,40,0.075,0.0
+without mouse,bound movement,Skyvern,3,36,1.0,0.9722222222222222
+only mouse,replay: mouse,Skyvern,3,40,0.225,0.05
+only mouse,replay: mouse+scroll,Skyvern,3,40,0.225,0.05
+only mouse,replay: mouse+scroll+keys,Skyvern,3,40,0.225,0.075
+only mouse,bound movement,Skyvern,3,36,0.3333333333333333,0.16666666666666666
+without scroll,replay: mouse,Skyvern,3,40,1.0,1.0
+without scroll,replay: mouse+scroll,Skyvern,3,40,1.0,1.0
+without scroll,replay: mouse+scroll+keys,Skyvern,3,40,0.05,0.0
+without scroll,bound movement,Skyvern,3,36,1.0,0.9722222222222222
+only scroll,replay: mouse,Skyvern,3,40,1.0,0.925
+only scroll,replay: mouse+scroll,Skyvern,3,40,0.15,0.05
+only scroll,replay: mouse+scroll+keys,Skyvern,3,40,0.15,0.05
+only scroll,bound movement,Skyvern,3,36,1.0,0.9166666666666666
+without keys,replay: mouse,Skyvern,3,40,0.775,0.7
+without keys,replay: mouse+scroll,Skyvern,3,40,0.775,0.775
+without keys,replay: mouse+scroll+keys,Skyvern,3,40,0.025,0.0
+without keys,bound movement,Skyvern,3,36,0.9444444444444444,0.9444444444444444
+only keys,replay: mouse,Skyvern,3,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,3,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,3,40,0.275,0.15
+only keys,bound movement,Skyvern,3,36,1.0,1.0
+without pacing,replay: mouse,Skyvern,3,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,3,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,3,40,0.3,0.025
+without pacing,bound movement,Skyvern,3,36,1.0,1.0
+only pacing,replay: mouse,Skyvern,3,40,0.8,0.675
+only pacing,replay: mouse+scroll,Skyvern,3,40,0.8,0.675
+only pacing,replay: mouse+scroll+keys,Skyvern,3,40,0.025,0.0
+only pacing,bound movement,Skyvern,3,36,0.9722222222222222,0.9444444444444444
+all features,replay: mouse,Atlas Agent,4,40,0.925,0.375
+all features,replay: mouse+scroll,Atlas Agent,4,40,0.925,0.375
+all features,replay: mouse+scroll+keys,Atlas Agent,4,40,0.175,0.0
+all features,bound movement,Atlas Agent,4,38,1.0,0.5789473684210527
+without mouse,replay: mouse,Atlas Agent,4,40,0.95,0.35
+without mouse,replay: mouse+scroll,Atlas Agent,4,40,0.9,0.325
+without mouse,replay: mouse+scroll+keys,Atlas Agent,4,40,0.175,0.025
+without mouse,bound movement,Atlas Agent,4,38,1.0,0.6842105263157895
+only mouse,replay: mouse,Atlas Agent,4,40,0.1,0.025
+only mouse,replay: mouse+scroll,Atlas Agent,4,40,0.1,0.025
+only mouse,replay: mouse+scroll+keys,Atlas Agent,4,40,0.125,0.025
+only mouse,bound movement,Atlas Agent,4,38,0.10526315789473684,0.02631578947368421
+without scroll,replay: mouse,Atlas Agent,4,40,0.925,0.375
+without scroll,replay: mouse+scroll,Atlas Agent,4,40,0.925,0.375
+without scroll,replay: mouse+scroll+keys,Atlas Agent,4,40,0.175,0.0
+without scroll,bound movement,Atlas Agent,4,38,1.0,0.6578947368421053
+only scroll,replay: mouse,Atlas Agent,4,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,4,40,0.175,0.025
+only scroll,replay: mouse+scroll+keys,Atlas Agent,4,40,0.175,0.025
+only scroll,bound movement,Atlas Agent,4,38,1.0,1.0
+without keys,replay: mouse,Atlas Agent,4,40,0.55,0.25
+without keys,replay: mouse+scroll,Atlas Agent,4,40,0.575,0.175
+without keys,replay: mouse+scroll+keys,Atlas Agent,4,40,0.1,0.0
+without keys,bound movement,Atlas Agent,4,38,0.6842105263157895,0.47368421052631576
+only keys,replay: mouse,Atlas Agent,4,40,1.0,1.0
+only keys,replay: mouse+scroll,Atlas Agent,4,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Atlas Agent,4,40,0.5,0.025
+only keys,bound movement,Atlas Agent,4,38,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,4,40,1.0,0.95
+without pacing,replay: mouse+scroll,Atlas Agent,4,40,1.0,0.925
+without pacing,replay: mouse+scroll+keys,Atlas Agent,4,40,0.2,0.025
+without pacing,bound movement,Atlas Agent,4,38,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,4,40,0.45,0.225
+only pacing,replay: mouse+scroll,Atlas Agent,4,40,0.45,0.225
+only pacing,replay: mouse+scroll+keys,Atlas Agent,4,40,0.125,0.025
+only pacing,bound movement,Atlas Agent,4,38,0.631578947368421,0.42105263157894735
+all features,replay: mouse,Browser Use,4,40,1.0,0.8
+all features,replay: mouse+scroll,Browser Use,4,40,1.0,0.8
+all features,replay: mouse+scroll+keys,Browser Use,4,40,0.1,0.025
+all features,bound movement,Browser Use,4,37,1.0,1.0
+without mouse,replay: mouse,Browser Use,4,40,1.0,0.775
+without mouse,replay: mouse+scroll,Browser Use,4,40,1.0,0.775
+without mouse,replay: mouse+scroll+keys,Browser Use,4,40,0.225,0.0
+without mouse,bound movement,Browser Use,4,37,1.0,1.0
+only mouse,replay: mouse,Browser Use,4,40,0.075,0.025
+only mouse,replay: mouse+scroll,Browser Use,4,40,0.075,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,4,40,0.1,0.025
+only mouse,bound movement,Browser Use,4,37,0.13513513513513514,0.0
+without scroll,replay: mouse,Browser Use,4,40,1.0,0.775
+without scroll,replay: mouse+scroll,Browser Use,4,40,1.0,0.775
+without scroll,replay: mouse+scroll+keys,Browser Use,4,40,0.1,0.025
+without scroll,bound movement,Browser Use,4,37,1.0,1.0
+only scroll,replay: mouse,Browser Use,4,40,1.0,0.9
+only scroll,replay: mouse+scroll,Browser Use,4,40,0.225,0.05
+only scroll,replay: mouse+scroll+keys,Browser Use,4,40,0.225,0.05
+only scroll,bound movement,Browser Use,4,37,1.0,0.8918918918918919
+without keys,replay: mouse,Browser Use,4,40,0.8,0.6
+without keys,replay: mouse+scroll,Browser Use,4,40,0.75,0.425
+without keys,replay: mouse+scroll+keys,Browser Use,4,40,0.15,0.025
+without keys,bound movement,Browser Use,4,37,1.0,1.0
+only keys,replay: mouse,Browser Use,4,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,4,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,4,40,0.15,0.025
+only keys,bound movement,Browser Use,4,37,1.0,1.0
+without pacing,replay: mouse,Browser Use,4,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,4,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,4,40,0.1,0.025
+without pacing,bound movement,Browser Use,4,37,1.0,1.0
+only pacing,replay: mouse,Browser Use,4,40,0.8,0.425
+only pacing,replay: mouse+scroll,Browser Use,4,40,0.8,0.425
+only pacing,replay: mouse+scroll+keys,Browser Use,4,40,0.175,0.0
+only pacing,bound movement,Browser Use,4,37,1.0,0.9459459459459459
+all features,replay: mouse,ChatGPT Agent,4,40,0.9,0.6
+all features,replay: mouse+scroll,ChatGPT Agent,4,40,0.9,0.6
+all features,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.225,0.15
+all features,bound movement,ChatGPT Agent,4,37,1.0,0.8108108108108109
+without mouse,replay: mouse,ChatGPT Agent,4,40,0.875,0.45
+without mouse,replay: mouse+scroll,ChatGPT Agent,4,40,0.875,0.525
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.275,0.15
+without mouse,bound movement,ChatGPT Agent,4,37,1.0,0.5135135135135135
+only mouse,replay: mouse,ChatGPT Agent,4,40,0.1,0.05
+only mouse,replay: mouse+scroll,ChatGPT Agent,4,40,0.1,0.05
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.075,0.05
+only mouse,bound movement,ChatGPT Agent,4,37,0.24324324324324326,0.02702702702702703
+without scroll,replay: mouse,ChatGPT Agent,4,40,0.9,0.75
+without scroll,replay: mouse+scroll,ChatGPT Agent,4,40,0.9,0.75
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.2,0.15
+without scroll,bound movement,ChatGPT Agent,4,37,1.0,0.8108108108108109
+only scroll,replay: mouse,ChatGPT Agent,4,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,4,40,0.0,0.0
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.0,0.0
+only scroll,bound movement,ChatGPT Agent,4,37,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,4,40,0.575,0.45
+without keys,replay: mouse+scroll,ChatGPT Agent,4,40,0.575,0.5
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.15,0.125
+without keys,bound movement,ChatGPT Agent,4,37,0.7837837837837838,0.4594594594594595
+only keys,replay: mouse,ChatGPT Agent,4,40,1.0,0.975
+only keys,replay: mouse+scroll,ChatGPT Agent,4,40,1.0,0.975
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.5,0.025
+only keys,bound movement,ChatGPT Agent,4,37,1.0,0.972972972972973
+without pacing,replay: mouse,ChatGPT Agent,4,40,1.0,0.825
+without pacing,replay: mouse+scroll,ChatGPT Agent,4,40,1.0,0.825
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.275,0.025
+without pacing,bound movement,ChatGPT Agent,4,37,1.0,0.9459459459459459
+only pacing,replay: mouse,ChatGPT Agent,4,40,0.475,0.325
+only pacing,replay: mouse+scroll,ChatGPT Agent,4,40,0.475,0.325
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.075,0.075
+only pacing,bound movement,ChatGPT Agent,4,37,0.5945945945945946,0.2972972972972973
+all features,replay: mouse,Claude,4,40,0.925,0.625
+all features,replay: mouse+scroll,Claude,4,40,0.925,0.6
+all features,replay: mouse+scroll+keys,Claude,4,40,0.075,0.025
+all features,bound movement,Claude,4,36,1.0,0.9722222222222222
+without mouse,replay: mouse,Claude,4,40,0.875,0.375
+without mouse,replay: mouse+scroll,Claude,4,40,0.875,0.375
+without mouse,replay: mouse+scroll+keys,Claude,4,40,0.05,0.025
+without mouse,bound movement,Claude,4,36,1.0,0.6388888888888888
+only mouse,replay: mouse,Claude,4,40,0.025,0.025
+only mouse,replay: mouse+scroll,Claude,4,40,0.025,0.025
+only mouse,replay: mouse+scroll+keys,Claude,4,40,0.025,0.025
+only mouse,bound movement,Claude,4,36,0.1111111111111111,0.027777777777777776
+without scroll,replay: mouse,Claude,4,40,0.95,0.6
+without scroll,replay: mouse+scroll,Claude,4,40,0.95,0.6
+without scroll,replay: mouse+scroll+keys,Claude,4,40,0.05,0.025
+without scroll,bound movement,Claude,4,36,1.0,0.9166666666666666
+only scroll,replay: mouse,Claude,4,40,0.85,0.8
+only scroll,replay: mouse+scroll,Claude,4,40,0.225,0.1
+only scroll,replay: mouse+scroll+keys,Claude,4,40,0.225,0.1
+only scroll,bound movement,Claude,4,36,0.8333333333333334,0.8055555555555556
+without keys,replay: mouse,Claude,4,40,0.675,0.475
+without keys,replay: mouse+scroll,Claude,4,40,0.65,0.375
+without keys,replay: mouse+scroll+keys,Claude,4,40,0.1,0.025
+without keys,bound movement,Claude,4,36,1.0,1.0
+only keys,replay: mouse,Claude,4,40,1.0,0.925
+only keys,replay: mouse+scroll,Claude,4,40,1.0,0.925
+only keys,replay: mouse+scroll+keys,Claude,4,40,0.1,0.025
+only keys,bound movement,Claude,4,36,1.0,0.7222222222222222
+without pacing,replay: mouse,Claude,4,40,1.0,0.85
+without pacing,replay: mouse+scroll,Claude,4,40,1.0,0.775
+without pacing,replay: mouse+scroll+keys,Claude,4,40,0.1,0.025
+without pacing,bound movement,Claude,4,36,1.0,0.8333333333333334
+only pacing,replay: mouse,Claude,4,40,0.6,0.3
+only pacing,replay: mouse+scroll,Claude,4,40,0.6,0.3
+only pacing,replay: mouse+scroll+keys,Claude,4,40,0.075,0.025
+only pacing,bound movement,Claude,4,36,1.0,0.8888888888888888
+all features,replay: mouse,Comet,4,40,0.925,0.75
+all features,replay: mouse+scroll,Comet,4,40,0.925,0.725
+all features,replay: mouse+scroll+keys,Comet,4,40,0.175,0.1
+all features,bound movement,Comet,4,33,1.0,1.0
+without mouse,replay: mouse,Comet,4,40,0.95,0.7
+without mouse,replay: mouse+scroll,Comet,4,40,0.925,0.55
+without mouse,replay: mouse+scroll+keys,Comet,4,40,0.175,0.1
+without mouse,bound movement,Comet,4,33,1.0,0.9393939393939394
+only mouse,replay: mouse,Comet,4,40,0.225,0.075
+only mouse,replay: mouse+scroll,Comet,4,40,0.225,0.075
+only mouse,replay: mouse+scroll+keys,Comet,4,40,0.225,0.075
+only mouse,bound movement,Comet,4,33,0.24242424242424243,0.12121212121212122
+without scroll,replay: mouse,Comet,4,40,0.925,0.675
+without scroll,replay: mouse+scroll,Comet,4,40,0.925,0.7
+without scroll,replay: mouse+scroll+keys,Comet,4,40,0.175,0.1
+without scroll,bound movement,Comet,4,33,1.0,0.8787878787878788
+only scroll,replay: mouse,Comet,4,40,0.95,0.875
+only scroll,replay: mouse+scroll,Comet,4,40,0.2,0.1
+only scroll,replay: mouse+scroll+keys,Comet,4,40,0.2,0.1
+only scroll,bound movement,Comet,4,33,0.9393939393939394,0.8484848484848485
+without keys,replay: mouse,Comet,4,40,0.75,0.25
+without keys,replay: mouse+scroll,Comet,4,40,0.65,0.2
+without keys,replay: mouse+scroll+keys,Comet,4,40,0.175,0.125
+without keys,bound movement,Comet,4,33,1.0,0.7575757575757576
+only keys,replay: mouse,Comet,4,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,4,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,4,40,0.325,0.0
+only keys,bound movement,Comet,4,33,1.0,1.0
+without pacing,replay: mouse,Comet,4,40,1.0,0.95
+without pacing,replay: mouse+scroll,Comet,4,40,1.0,0.95
+without pacing,replay: mouse+scroll+keys,Comet,4,40,0.15,0.0
+without pacing,bound movement,Comet,4,33,1.0,0.9696969696969697
+only pacing,replay: mouse,Comet,4,40,0.55,0.225
+only pacing,replay: mouse+scroll,Comet,4,40,0.55,0.225
+only pacing,replay: mouse+scroll+keys,Comet,4,40,0.175,0.125
+only pacing,bound movement,Comet,4,33,1.0,0.6363636363636364
+all features,replay: mouse,Manus,4,40,0.95,0.8
+all features,replay: mouse+scroll,Manus,4,40,0.95,0.8
+all features,replay: mouse+scroll+keys,Manus,4,40,0.1,0.025
+all features,bound movement,Manus,4,35,1.0,1.0
+without mouse,replay: mouse,Manus,4,40,0.925,0.825
+without mouse,replay: mouse+scroll,Manus,4,40,0.9,0.8
+without mouse,replay: mouse+scroll+keys,Manus,4,40,0.1,0.025
+without mouse,bound movement,Manus,4,35,1.0,1.0
+only mouse,replay: mouse,Manus,4,40,0.05,0.0
+only mouse,replay: mouse+scroll,Manus,4,40,0.05,0.0
+only mouse,replay: mouse+scroll+keys,Manus,4,40,0.05,0.0
+only mouse,bound movement,Manus,4,35,0.22857142857142856,0.0
+without scroll,replay: mouse,Manus,4,40,0.925,0.825
+without scroll,replay: mouse+scroll,Manus,4,40,0.925,0.825
+without scroll,replay: mouse+scroll+keys,Manus,4,40,0.1,0.05
+without scroll,bound movement,Manus,4,35,1.0,1.0
+only scroll,replay: mouse,Manus,4,40,0.825,0.7
+only scroll,replay: mouse+scroll,Manus,4,40,0.225,0.1
+only scroll,replay: mouse+scroll+keys,Manus,4,40,0.225,0.1
+only scroll,bound movement,Manus,4,35,0.8571428571428571,0.7428571428571429
+without keys,replay: mouse,Manus,4,40,0.825,0.575
+without keys,replay: mouse+scroll,Manus,4,40,0.775,0.525
+without keys,replay: mouse+scroll+keys,Manus,4,40,0.075,0.025
+without keys,bound movement,Manus,4,35,1.0,1.0
+only keys,replay: mouse,Manus,4,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,4,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,4,40,0.15,0.0
+only keys,bound movement,Manus,4,35,1.0,1.0
+without pacing,replay: mouse,Manus,4,40,1.0,0.975
+without pacing,replay: mouse+scroll,Manus,4,40,1.0,0.95
+without pacing,replay: mouse+scroll+keys,Manus,4,40,0.125,0.0
+without pacing,bound movement,Manus,4,35,1.0,0.9714285714285714
+only pacing,replay: mouse,Manus,4,40,0.675,0.425
+only pacing,replay: mouse+scroll,Manus,4,40,0.675,0.425
+only pacing,replay: mouse+scroll+keys,Manus,4,40,0.075,0.0
+only pacing,bound movement,Manus,4,35,1.0,0.9714285714285714
+all features,replay: mouse,Skyvern,4,40,1.0,0.65
+all features,replay: mouse+scroll,Skyvern,4,40,1.0,0.675
+all features,replay: mouse+scroll+keys,Skyvern,4,40,0.125,0.05
+all features,bound movement,Skyvern,4,34,1.0,0.9411764705882353
+without mouse,replay: mouse,Skyvern,4,40,0.975,0.675
+without mouse,replay: mouse+scroll,Skyvern,4,40,0.975,0.65
+without mouse,replay: mouse+scroll+keys,Skyvern,4,40,0.125,0.075
+without mouse,bound movement,Skyvern,4,34,1.0,0.9705882352941176
+only mouse,replay: mouse,Skyvern,4,40,0.125,0.0
+only mouse,replay: mouse+scroll,Skyvern,4,40,0.125,0.0
+only mouse,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.0
+only mouse,bound movement,Skyvern,4,34,0.14705882352941177,0.058823529411764705
+without scroll,replay: mouse,Skyvern,4,40,0.975,0.675
+without scroll,replay: mouse+scroll,Skyvern,4,40,0.975,0.675
+without scroll,replay: mouse+scroll+keys,Skyvern,4,40,0.125,0.05
+without scroll,bound movement,Skyvern,4,34,1.0,0.9411764705882353
+only scroll,replay: mouse,Skyvern,4,40,1.0,0.65
+only scroll,replay: mouse+scroll,Skyvern,4,40,0.25,0.0
+only scroll,replay: mouse+scroll+keys,Skyvern,4,40,0.25,0.0
+only scroll,bound movement,Skyvern,4,34,1.0,0.6176470588235294
+without keys,replay: mouse,Skyvern,4,40,0.65,0.525
+without keys,replay: mouse+scroll,Skyvern,4,40,0.625,0.55
+without keys,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.05
+without keys,bound movement,Skyvern,4,34,0.9411764705882353,0.9411764705882353
+only keys,replay: mouse,Skyvern,4,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,4,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,4,40,0.2,0.05
+only keys,bound movement,Skyvern,4,34,1.0,1.0
+without pacing,replay: mouse,Skyvern,4,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,4,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.05
+without pacing,bound movement,Skyvern,4,34,1.0,1.0
+only pacing,replay: mouse,Skyvern,4,40,0.575,0.325
+only pacing,replay: mouse+scroll,Skyvern,4,40,0.575,0.325
+only pacing,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.075
+only pacing,bound movement,Skyvern,4,34,0.9705882352941176,0.8235294117647058
+all features,replay: mouse,Atlas Agent,5,40,0.975,0.275
+all features,replay: mouse+scroll,Atlas Agent,5,40,0.975,0.3
+all features,replay: mouse+scroll+keys,Atlas Agent,5,40,0.275,0.05
+all features,bound movement,Atlas Agent,5,33,1.0,0.7878787878787878
+without mouse,replay: mouse,Atlas Agent,5,40,0.975,0.275
+without mouse,replay: mouse+scroll,Atlas Agent,5,40,0.975,0.225
+without mouse,replay: mouse+scroll+keys,Atlas Agent,5,40,0.275,0.075
+without mouse,bound movement,Atlas Agent,5,33,1.0,0.7272727272727273
+only mouse,replay: mouse,Atlas Agent,5,40,0.2,0.15
+only mouse,replay: mouse+scroll,Atlas Agent,5,40,0.2,0.15
+only mouse,replay: mouse+scroll+keys,Atlas Agent,5,40,0.2,0.15
+only mouse,bound movement,Atlas Agent,5,33,0.24242424242424243,0.15151515151515152
+without scroll,replay: mouse,Atlas Agent,5,40,0.975,0.35
+without scroll,replay: mouse+scroll,Atlas Agent,5,40,0.975,0.35
+without scroll,replay: mouse+scroll+keys,Atlas Agent,5,40,0.275,0.05
+without scroll,bound movement,Atlas Agent,5,33,1.0,0.7878787878787878
+only scroll,replay: mouse,Atlas Agent,5,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,5,40,0.25,0.05
+only scroll,replay: mouse+scroll+keys,Atlas Agent,5,40,0.25,0.05
+only scroll,bound movement,Atlas Agent,5,33,1.0,1.0
+without keys,replay: mouse,Atlas Agent,5,40,0.6,0.2
+without keys,replay: mouse+scroll,Atlas Agent,5,40,0.675,0.15
+without keys,replay: mouse+scroll+keys,Atlas Agent,5,40,0.2,0.05
+without keys,bound movement,Atlas Agent,5,33,0.8484848484848485,0.42424242424242425
+only keys,replay: mouse,Atlas Agent,5,40,1.0,0.975
+only keys,replay: mouse+scroll,Atlas Agent,5,40,1.0,0.975
+only keys,replay: mouse+scroll+keys,Atlas Agent,5,40,0.175,0.05
+only keys,bound movement,Atlas Agent,5,33,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,5,40,1.0,0.95
+without pacing,replay: mouse+scroll,Atlas Agent,5,40,1.0,0.8
+without pacing,replay: mouse+scroll+keys,Atlas Agent,5,40,0.225,0.025
+without pacing,bound movement,Atlas Agent,5,33,1.0,0.9696969696969697
+only pacing,replay: mouse,Atlas Agent,5,40,0.475,0.25
+only pacing,replay: mouse+scroll,Atlas Agent,5,40,0.475,0.25
+only pacing,replay: mouse+scroll+keys,Atlas Agent,5,40,0.175,0.1
+only pacing,bound movement,Atlas Agent,5,33,0.7878787878787878,0.6060606060606061
+all features,replay: mouse,Browser Use,5,40,1.0,0.675
+all features,replay: mouse+scroll,Browser Use,5,40,1.0,0.675
+all features,replay: mouse+scroll+keys,Browser Use,5,40,0.175,0.05
+all features,bound movement,Browser Use,5,37,1.0,1.0
+without mouse,replay: mouse,Browser Use,5,40,1.0,0.7
+without mouse,replay: mouse+scroll,Browser Use,5,40,1.0,0.675
+without mouse,replay: mouse+scroll+keys,Browser Use,5,40,0.175,0.05
+without mouse,bound movement,Browser Use,5,37,1.0,1.0
+only mouse,replay: mouse,Browser Use,5,40,0.125,0.025
+only mouse,replay: mouse+scroll,Browser Use,5,40,0.1,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,5,40,0.1,0.025
+only mouse,bound movement,Browser Use,5,37,0.32432432432432434,0.08108108108108109
+without scroll,replay: mouse,Browser Use,5,40,1.0,0.675
+without scroll,replay: mouse+scroll,Browser Use,5,40,1.0,0.675
+without scroll,replay: mouse+scroll+keys,Browser Use,5,40,0.175,0.05
+without scroll,bound movement,Browser Use,5,37,1.0,1.0
+only scroll,replay: mouse,Browser Use,5,40,1.0,0.325
+only scroll,replay: mouse+scroll,Browser Use,5,40,0.375,0.1
+only scroll,replay: mouse+scroll+keys,Browser Use,5,40,0.375,0.1
+only scroll,bound movement,Browser Use,5,37,1.0,0.32432432432432434
+without keys,replay: mouse,Browser Use,5,40,0.775,0.4
+without keys,replay: mouse+scroll,Browser Use,5,40,0.75,0.2
+without keys,replay: mouse+scroll+keys,Browser Use,5,40,0.125,0.05
+without keys,bound movement,Browser Use,5,37,1.0,1.0
+only keys,replay: mouse,Browser Use,5,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,5,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,5,40,0.225,0.0
+only keys,bound movement,Browser Use,5,37,1.0,1.0
+without pacing,replay: mouse,Browser Use,5,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,5,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,5,40,0.2,0.0
+without pacing,bound movement,Browser Use,5,37,1.0,1.0
+only pacing,replay: mouse,Browser Use,5,40,0.75,0.325
+only pacing,replay: mouse+scroll,Browser Use,5,40,0.75,0.325
+only pacing,replay: mouse+scroll+keys,Browser Use,5,40,0.175,0.05
+only pacing,bound movement,Browser Use,5,37,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,5,40,0.975,0.15
+all features,replay: mouse+scroll,ChatGPT Agent,5,40,1.0,0.15
+all features,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.225,0.05
+all features,bound movement,ChatGPT Agent,5,38,1.0,0.2631578947368421
+without mouse,replay: mouse,ChatGPT Agent,5,40,1.0,0.05
+without mouse,replay: mouse+scroll,ChatGPT Agent,5,40,0.95,0.025
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.175,0.05
+without mouse,bound movement,ChatGPT Agent,5,38,1.0,0.07894736842105263
+only mouse,replay: mouse,ChatGPT Agent,5,40,0.125,0.075
+only mouse,replay: mouse+scroll,ChatGPT Agent,5,40,0.125,0.075
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.125,0.075
+only mouse,bound movement,ChatGPT Agent,5,38,0.39473684210526316,0.23684210526315788
+without scroll,replay: mouse,ChatGPT Agent,5,40,0.975,0.35
+without scroll,replay: mouse+scroll,ChatGPT Agent,5,40,1.0,0.325
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.15,0.05
+without scroll,bound movement,ChatGPT Agent,5,38,1.0,0.3157894736842105
+only scroll,replay: mouse,ChatGPT Agent,5,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,5,40,0.075,0.05
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.075,0.05
+only scroll,bound movement,ChatGPT Agent,5,38,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,5,40,0.625,0.35
+without keys,replay: mouse+scroll,ChatGPT Agent,5,40,0.6,0.3
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.075,0.075
+without keys,bound movement,ChatGPT Agent,5,38,0.8157894736842105,0.3157894736842105
+only keys,replay: mouse,ChatGPT Agent,5,40,1.0,0.95
+only keys,replay: mouse+scroll,ChatGPT Agent,5,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.375,0.0
+only keys,bound movement,ChatGPT Agent,5,38,1.0,0.9473684210526315
+without pacing,replay: mouse,ChatGPT Agent,5,40,1.0,0.9
+without pacing,replay: mouse+scroll,ChatGPT Agent,5,40,1.0,0.9
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.175,0.0
+without pacing,bound movement,ChatGPT Agent,5,38,1.0,0.868421052631579
+only pacing,replay: mouse,ChatGPT Agent,5,40,0.475,0.25
+only pacing,replay: mouse+scroll,ChatGPT Agent,5,40,0.475,0.25
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.075,0.075
+only pacing,bound movement,ChatGPT Agent,5,38,0.7631578947368421,0.3157894736842105
+all features,replay: mouse,Claude,5,40,0.925,0.65
+all features,replay: mouse+scroll,Claude,5,40,0.925,0.675
+all features,replay: mouse+scroll+keys,Claude,5,40,0.05,0.025
+all features,bound movement,Claude,5,38,1.0,1.0
+without mouse,replay: mouse,Claude,5,40,0.925,0.5
+without mouse,replay: mouse+scroll,Claude,5,40,0.925,0.55
+without mouse,replay: mouse+scroll+keys,Claude,5,40,0.075,0.025
+without mouse,bound movement,Claude,5,38,1.0,0.9736842105263158
+only mouse,replay: mouse,Claude,5,40,0.15,0.025
+only mouse,replay: mouse+scroll,Claude,5,40,0.15,0.025
+only mouse,replay: mouse+scroll+keys,Claude,5,40,0.125,0.025
+only mouse,bound movement,Claude,5,38,0.23684210526315788,0.10526315789473684
+without scroll,replay: mouse,Claude,5,40,0.925,0.75
+without scroll,replay: mouse+scroll,Claude,5,40,0.95,0.75
+without scroll,replay: mouse+scroll+keys,Claude,5,40,0.05,0.0
+without scroll,bound movement,Claude,5,38,1.0,1.0
+only scroll,replay: mouse,Claude,5,40,0.825,0.425
+only scroll,replay: mouse+scroll,Claude,5,40,0.25,0.0
+only scroll,replay: mouse+scroll+keys,Claude,5,40,0.25,0.0
+only scroll,bound movement,Claude,5,38,0.8421052631578947,0.42105263157894735
+without keys,replay: mouse,Claude,5,40,0.75,0.425
+without keys,replay: mouse+scroll,Claude,5,40,0.725,0.25
+without keys,replay: mouse+scroll+keys,Claude,5,40,0.1,0.05
+without keys,bound movement,Claude,5,38,1.0,1.0
+only keys,replay: mouse,Claude,5,40,1.0,0.725
+only keys,replay: mouse+scroll,Claude,5,40,1.0,0.725
+only keys,replay: mouse+scroll+keys,Claude,5,40,0.05,0.0
+only keys,bound movement,Claude,5,38,1.0,0.7368421052631579
+without pacing,replay: mouse,Claude,5,40,1.0,0.6
+without pacing,replay: mouse+scroll,Claude,5,40,1.0,0.65
+without pacing,replay: mouse+scroll+keys,Claude,5,40,0.075,0.0
+without pacing,bound movement,Claude,5,38,1.0,0.7105263157894737
+only pacing,replay: mouse,Claude,5,40,0.625,0.325
+only pacing,replay: mouse+scroll,Claude,5,40,0.625,0.325
+only pacing,replay: mouse+scroll+keys,Claude,5,40,0.05,0.05
+only pacing,bound movement,Claude,5,38,1.0,1.0
+all features,replay: mouse,Comet,5,40,0.925,0.525
+all features,replay: mouse+scroll,Comet,5,40,0.925,0.55
+all features,replay: mouse+scroll+keys,Comet,5,40,0.25,0.025
+all features,bound movement,Comet,5,35,1.0,0.7428571428571429
+without mouse,replay: mouse,Comet,5,40,0.925,0.475
+without mouse,replay: mouse+scroll,Comet,5,40,0.925,0.5
+without mouse,replay: mouse+scroll+keys,Comet,5,40,0.275,0.025
+without mouse,bound movement,Comet,5,35,1.0,0.6571428571428571
+only mouse,replay: mouse,Comet,5,40,0.2,0.05
+only mouse,replay: mouse+scroll,Comet,5,40,0.2,0.05
+only mouse,replay: mouse+scroll+keys,Comet,5,40,0.2,0.05
+only mouse,bound movement,Comet,5,35,0.42857142857142855,0.3142857142857143
+without scroll,replay: mouse,Comet,5,40,0.925,0.625
+without scroll,replay: mouse+scroll,Comet,5,40,0.925,0.575
+without scroll,replay: mouse+scroll+keys,Comet,5,40,0.225,0.05
+without scroll,bound movement,Comet,5,35,1.0,0.7714285714285715
+only scroll,replay: mouse,Comet,5,40,0.975,0.675
+only scroll,replay: mouse+scroll,Comet,5,40,0.175,0.0
+only scroll,replay: mouse+scroll+keys,Comet,5,40,0.175,0.0
+only scroll,bound movement,Comet,5,35,0.9714285714285714,0.6571428571428571
+without keys,replay: mouse,Comet,5,40,0.675,0.375
+without keys,replay: mouse+scroll,Comet,5,40,0.675,0.3
+without keys,replay: mouse+scroll+keys,Comet,5,40,0.175,0.05
+without keys,bound movement,Comet,5,35,1.0,0.6571428571428571
+only keys,replay: mouse,Comet,5,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,5,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,5,40,0.425,0.025
+only keys,bound movement,Comet,5,35,1.0,1.0
+without pacing,replay: mouse,Comet,5,40,1.0,0.975
+without pacing,replay: mouse+scroll,Comet,5,40,1.0,0.9
+without pacing,replay: mouse+scroll+keys,Comet,5,40,0.225,0.025
+without pacing,bound movement,Comet,5,35,1.0,1.0
+only pacing,replay: mouse,Comet,5,40,0.625,0.325
+only pacing,replay: mouse+scroll,Comet,5,40,0.625,0.325
+only pacing,replay: mouse+scroll+keys,Comet,5,40,0.15,0.05
+only pacing,bound movement,Comet,5,35,0.9714285714285714,0.6571428571428571
+all features,replay: mouse,Manus,5,40,0.9,0.475
+all features,replay: mouse+scroll,Manus,5,40,0.9,0.45
+all features,replay: mouse+scroll+keys,Manus,5,40,0.025,0.0
+all features,bound movement,Manus,5,34,1.0,0.9411764705882353
+without mouse,replay: mouse,Manus,5,40,0.9,0.425
+without mouse,replay: mouse+scroll,Manus,5,40,0.9,0.4
+without mouse,replay: mouse+scroll+keys,Manus,5,40,0.025,0.0
+without mouse,bound movement,Manus,5,34,1.0,0.8823529411764706
+only mouse,replay: mouse,Manus,5,40,0.225,0.1
+only mouse,replay: mouse+scroll,Manus,5,40,0.225,0.1
+only mouse,replay: mouse+scroll+keys,Manus,5,40,0.25,0.1
+only mouse,bound movement,Manus,5,34,0.14705882352941177,0.11764705882352941
+without scroll,replay: mouse,Manus,5,40,0.9,0.475
+without scroll,replay: mouse+scroll,Manus,5,40,0.9,0.475
+without scroll,replay: mouse+scroll+keys,Manus,5,40,0.025,0.0
+without scroll,bound movement,Manus,5,34,1.0,0.9411764705882353
+only scroll,replay: mouse,Manus,5,40,0.9,0.825
+only scroll,replay: mouse+scroll,Manus,5,40,0.175,0.025
+only scroll,replay: mouse+scroll+keys,Manus,5,40,0.175,0.025
+only scroll,bound movement,Manus,5,34,0.9117647058823529,0.8235294117647058
+without keys,replay: mouse,Manus,5,40,0.65,0.275
+without keys,replay: mouse+scroll,Manus,5,40,0.6,0.225
+without keys,replay: mouse+scroll+keys,Manus,5,40,0.025,0.0
+without keys,bound movement,Manus,5,34,0.9411764705882353,0.9117647058823529
+only keys,replay: mouse,Manus,5,40,1.0,0.825
+only keys,replay: mouse+scroll,Manus,5,40,1.0,0.825
+only keys,replay: mouse+scroll+keys,Manus,5,40,0.225,0.0
+only keys,bound movement,Manus,5,34,1.0,0.9117647058823529
+without pacing,replay: mouse,Manus,5,40,1.0,0.775
+without pacing,replay: mouse+scroll,Manus,5,40,1.0,0.775
+without pacing,replay: mouse+scroll+keys,Manus,5,40,0.15,0.0
+without pacing,bound movement,Manus,5,34,1.0,0.8529411764705882
+only pacing,replay: mouse,Manus,5,40,0.55,0.275
+only pacing,replay: mouse+scroll,Manus,5,40,0.55,0.275
+only pacing,replay: mouse+scroll+keys,Manus,5,40,0.025,0.0
+only pacing,bound movement,Manus,5,34,0.9411764705882353,0.8823529411764706
+all features,replay: mouse,Skyvern,5,40,1.0,0.825
+all features,replay: mouse+scroll,Skyvern,5,40,1.0,0.85
+all features,replay: mouse+scroll+keys,Skyvern,5,40,0.15,0.05
+all features,bound movement,Skyvern,5,37,1.0,1.0
+without mouse,replay: mouse,Skyvern,5,40,1.0,0.7
+without mouse,replay: mouse+scroll,Skyvern,5,40,1.0,0.7
+without mouse,replay: mouse+scroll+keys,Skyvern,5,40,0.125,0.025
+without mouse,bound movement,Skyvern,5,37,1.0,1.0
+only mouse,replay: mouse,Skyvern,5,40,0.2,0.1
+only mouse,replay: mouse+scroll,Skyvern,5,40,0.2,0.1
+only mouse,replay: mouse+scroll+keys,Skyvern,5,40,0.2,0.1
+only mouse,bound movement,Skyvern,5,37,0.21621621621621623,0.08108108108108109
+without scroll,replay: mouse,Skyvern,5,40,1.0,0.825
+without scroll,replay: mouse+scroll,Skyvern,5,40,1.0,0.825
+without scroll,replay: mouse+scroll+keys,Skyvern,5,40,0.1,0.025
+without scroll,bound movement,Skyvern,5,37,1.0,1.0
+only scroll,replay: mouse,Skyvern,5,40,1.0,0.5
+only scroll,replay: mouse+scroll,Skyvern,5,40,0.225,0.0
+only scroll,replay: mouse+scroll+keys,Skyvern,5,40,0.225,0.0
+only scroll,bound movement,Skyvern,5,37,1.0,0.5135135135135135
+without keys,replay: mouse,Skyvern,5,40,0.75,0.475
+without keys,replay: mouse+scroll,Skyvern,5,40,0.775,0.45
+without keys,replay: mouse+scroll+keys,Skyvern,5,40,0.075,0.05
+without keys,bound movement,Skyvern,5,37,1.0,0.918918918918919
+only keys,replay: mouse,Skyvern,5,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,5,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,5,40,0.15,0.05
+only keys,bound movement,Skyvern,5,37,1.0,1.0
+without pacing,replay: mouse,Skyvern,5,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,5,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,5,40,0.15,0.0
+without pacing,bound movement,Skyvern,5,37,1.0,1.0
+only pacing,replay: mouse,Skyvern,5,40,0.725,0.45
+only pacing,replay: mouse+scroll,Skyvern,5,40,0.725,0.45
+only pacing,replay: mouse+scroll+keys,Skyvern,5,40,0.075,0.05
+only pacing,bound movement,Skyvern,5,37,0.972972972972973,0.2972972972972973
+all features,replay: mouse,Atlas Agent,6,40,0.95,0.9
+all features,replay: mouse+scroll,Atlas Agent,6,40,0.95,0.9
+all features,replay: mouse+scroll+keys,Atlas Agent,6,40,0.275,0.1
+all features,bound movement,Atlas Agent,6,36,1.0,1.0
+without mouse,replay: mouse,Atlas Agent,6,40,0.95,0.875
+without mouse,replay: mouse+scroll,Atlas Agent,6,40,0.95,0.875
+without mouse,replay: mouse+scroll+keys,Atlas Agent,6,40,0.25,0.15
+without mouse,bound movement,Atlas Agent,6,36,1.0,1.0
+only mouse,replay: mouse,Atlas Agent,6,40,0.1,0.05
+only mouse,replay: mouse+scroll,Atlas Agent,6,40,0.1,0.05
+only mouse,replay: mouse+scroll+keys,Atlas Agent,6,40,0.1,0.05
+only mouse,bound movement,Atlas Agent,6,36,0.3611111111111111,0.2222222222222222
+without scroll,replay: mouse,Atlas Agent,6,40,0.95,0.925
+without scroll,replay: mouse+scroll,Atlas Agent,6,40,0.95,0.925
+without scroll,replay: mouse+scroll+keys,Atlas Agent,6,40,0.3,0.175
+without scroll,bound movement,Atlas Agent,6,36,1.0,1.0
+only scroll,replay: mouse,Atlas Agent,6,40,1.0,0.95
+only scroll,replay: mouse+scroll,Atlas Agent,6,40,0.15,0.0
+only scroll,replay: mouse+scroll+keys,Atlas Agent,6,40,0.15,0.0
+only scroll,bound movement,Atlas Agent,6,36,1.0,0.9444444444444444
+without keys,replay: mouse,Atlas Agent,6,40,0.725,0.425
+without keys,replay: mouse+scroll,Atlas Agent,6,40,0.725,0.45
+without keys,replay: mouse+scroll+keys,Atlas Agent,6,40,0.2,0.125
+without keys,bound movement,Atlas Agent,6,36,0.8888888888888888,0.7777777777777778
+only keys,replay: mouse,Atlas Agent,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Atlas Agent,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Atlas Agent,6,40,0.1,0.0
+only keys,bound movement,Atlas Agent,6,36,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,6,40,1.0,1.0
+without pacing,replay: mouse+scroll,Atlas Agent,6,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Atlas Agent,6,40,0.25,0.025
+without pacing,bound movement,Atlas Agent,6,36,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,6,40,0.575,0.375
+only pacing,replay: mouse+scroll,Atlas Agent,6,40,0.575,0.375
+only pacing,replay: mouse+scroll+keys,Atlas Agent,6,40,0.175,0.175
+only pacing,bound movement,Atlas Agent,6,36,0.7777777777777778,0.7777777777777778
+all features,replay: mouse,Browser Use,6,40,1.0,1.0
+all features,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+all features,replay: mouse+scroll+keys,Browser Use,6,40,0.1,0.075
+all features,bound movement,Browser Use,6,37,1.0,1.0
+without mouse,replay: mouse,Browser Use,6,40,1.0,1.0
+without mouse,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+without mouse,replay: mouse+scroll+keys,Browser Use,6,40,0.15,0.025
+without mouse,bound movement,Browser Use,6,37,1.0,1.0
+only mouse,replay: mouse,Browser Use,6,40,0.25,0.0
+only mouse,replay: mouse+scroll,Browser Use,6,40,0.25,0.0
+only mouse,replay: mouse+scroll+keys,Browser Use,6,40,0.25,0.0
+only mouse,bound movement,Browser Use,6,37,0.4594594594594595,0.05405405405405406
+without scroll,replay: mouse,Browser Use,6,40,1.0,1.0
+without scroll,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+without scroll,replay: mouse+scroll+keys,Browser Use,6,40,0.1,0.05
+without scroll,bound movement,Browser Use,6,37,1.0,1.0
+only scroll,replay: mouse,Browser Use,6,40,1.0,0.55
+only scroll,replay: mouse+scroll,Browser Use,6,40,0.2,0.0
+only scroll,replay: mouse+scroll+keys,Browser Use,6,40,0.2,0.0
+only scroll,bound movement,Browser Use,6,37,1.0,0.5405405405405406
+without keys,replay: mouse,Browser Use,6,40,0.875,0.85
+without keys,replay: mouse+scroll,Browser Use,6,40,0.875,0.85
+without keys,replay: mouse+scroll+keys,Browser Use,6,40,0.1,0.05
+without keys,bound movement,Browser Use,6,37,1.0,1.0
+only keys,replay: mouse,Browser Use,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,6,40,0.125,0.025
+only keys,bound movement,Browser Use,6,37,1.0,1.0
+without pacing,replay: mouse,Browser Use,6,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,6,40,0.175,0.075
+without pacing,bound movement,Browser Use,6,37,1.0,1.0
+only pacing,replay: mouse,Browser Use,6,40,0.85,0.7
+only pacing,replay: mouse+scroll,Browser Use,6,40,0.85,0.7
+only pacing,replay: mouse+scroll+keys,Browser Use,6,40,0.075,0.025
+only pacing,bound movement,Browser Use,6,37,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,6,40,0.975,0.85
+all features,replay: mouse+scroll,ChatGPT Agent,6,40,0.925,0.85
+all features,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.15,0.125
+all features,bound movement,ChatGPT Agent,6,36,1.0,0.9722222222222222
+without mouse,replay: mouse,ChatGPT Agent,6,40,0.875,0.85
+without mouse,replay: mouse+scroll,ChatGPT Agent,6,40,0.8,0.75
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.15,0.15
+without mouse,bound movement,ChatGPT Agent,6,36,1.0,1.0
+only mouse,replay: mouse,ChatGPT Agent,6,40,0.15,0.025
+only mouse,replay: mouse+scroll,ChatGPT Agent,6,40,0.15,0.025
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.1,0.025
+only mouse,bound movement,ChatGPT Agent,6,36,0.2222222222222222,0.1111111111111111
+without scroll,replay: mouse,ChatGPT Agent,6,40,0.975,0.8
+without scroll,replay: mouse+scroll,ChatGPT Agent,6,40,0.975,0.8
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.125,0.125
+without scroll,bound movement,ChatGPT Agent,6,36,1.0,0.9722222222222222
+only scroll,replay: mouse,ChatGPT Agent,6,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,6,40,0.075,0.0
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.075,0.0
+only scroll,bound movement,ChatGPT Agent,6,36,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,6,40,0.625,0.45
+without keys,replay: mouse+scroll,ChatGPT Agent,6,40,0.675,0.525
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.125,0.1
+without keys,bound movement,ChatGPT Agent,6,36,0.9722222222222222,0.9444444444444444
+only keys,replay: mouse,ChatGPT Agent,6,40,1.0,1.0
+only keys,replay: mouse+scroll,ChatGPT Agent,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.4,0.025
+only keys,bound movement,ChatGPT Agent,6,36,1.0,1.0
+without pacing,replay: mouse,ChatGPT Agent,6,40,1.0,0.975
+without pacing,replay: mouse+scroll,ChatGPT Agent,6,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.375,0.15
+without pacing,bound movement,ChatGPT Agent,6,36,1.0,0.9444444444444444
+only pacing,replay: mouse,ChatGPT Agent,6,40,0.45,0.3
+only pacing,replay: mouse+scroll,ChatGPT Agent,6,40,0.45,0.3
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.125,0.1
+only pacing,bound movement,ChatGPT Agent,6,36,0.7222222222222222,0.6388888888888888
+all features,replay: mouse,Claude,6,40,0.95,0.9
+all features,replay: mouse+scroll,Claude,6,40,0.95,0.9
+all features,replay: mouse+scroll+keys,Claude,6,40,0.1,0.1
+all features,bound movement,Claude,6,37,1.0,1.0
+without mouse,replay: mouse,Claude,6,40,0.95,0.9
+without mouse,replay: mouse+scroll,Claude,6,40,0.95,0.9
+without mouse,replay: mouse+scroll+keys,Claude,6,40,0.1,0.1
+without mouse,bound movement,Claude,6,37,1.0,1.0
+only mouse,replay: mouse,Claude,6,40,0.225,0.075
+only mouse,replay: mouse+scroll,Claude,6,40,0.225,0.075
+only mouse,replay: mouse+scroll+keys,Claude,6,40,0.2,0.075
+only mouse,bound movement,Claude,6,37,0.24324324324324326,0.1891891891891892
+without scroll,replay: mouse,Claude,6,40,0.95,0.9
+without scroll,replay: mouse+scroll,Claude,6,40,0.95,0.9
+without scroll,replay: mouse+scroll+keys,Claude,6,40,0.1,0.075
+without scroll,bound movement,Claude,6,37,1.0,1.0
+only scroll,replay: mouse,Claude,6,40,0.95,0.65
+only scroll,replay: mouse+scroll,Claude,6,40,0.2,0.0
+only scroll,replay: mouse+scroll+keys,Claude,6,40,0.2,0.0
+only scroll,bound movement,Claude,6,37,0.9459459459459459,0.6216216216216216
+without keys,replay: mouse,Claude,6,40,0.925,0.75
+without keys,replay: mouse+scroll,Claude,6,40,0.875,0.725
+without keys,replay: mouse+scroll+keys,Claude,6,40,0.1,0.1
+without keys,bound movement,Claude,6,37,1.0,1.0
+only keys,replay: mouse,Claude,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Claude,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Claude,6,40,0.05,0.0
+only keys,bound movement,Claude,6,37,1.0,1.0
+without pacing,replay: mouse,Claude,6,40,1.0,0.975
+without pacing,replay: mouse+scroll,Claude,6,40,1.0,0.95
+without pacing,replay: mouse+scroll+keys,Claude,6,40,0.225,0.0
+without pacing,bound movement,Claude,6,37,1.0,1.0
+only pacing,replay: mouse,Claude,6,40,0.625,0.45
+only pacing,replay: mouse+scroll,Claude,6,40,0.625,0.45
+only pacing,replay: mouse+scroll+keys,Claude,6,40,0.075,0.075
+only pacing,bound movement,Claude,6,37,1.0,1.0
+all features,replay: mouse,Comet,6,40,0.975,0.975
+all features,replay: mouse+scroll,Comet,6,40,0.975,0.975
+all features,replay: mouse+scroll+keys,Comet,6,40,0.175,0.175
+all features,bound movement,Comet,6,37,1.0,1.0
+without mouse,replay: mouse,Comet,6,40,0.975,0.975
+without mouse,replay: mouse+scroll,Comet,6,40,0.975,0.975
+without mouse,replay: mouse+scroll+keys,Comet,6,40,0.2,0.175
+without mouse,bound movement,Comet,6,37,1.0,1.0
+only mouse,replay: mouse,Comet,6,40,0.1,0.025
+only mouse,replay: mouse+scroll,Comet,6,40,0.125,0.025
+only mouse,replay: mouse+scroll+keys,Comet,6,40,0.125,0.025
+only mouse,bound movement,Comet,6,37,0.3783783783783784,0.16216216216216217
+without scroll,replay: mouse,Comet,6,40,0.975,0.975
+without scroll,replay: mouse+scroll,Comet,6,40,0.975,0.975
+without scroll,replay: mouse+scroll+keys,Comet,6,40,0.175,0.175
+without scroll,bound movement,Comet,6,37,1.0,1.0
+only scroll,replay: mouse,Comet,6,40,1.0,0.625
+only scroll,replay: mouse+scroll,Comet,6,40,0.15,0.025
+only scroll,replay: mouse+scroll+keys,Comet,6,40,0.15,0.025
+only scroll,bound movement,Comet,6,37,1.0,0.5945945945945946
+without keys,replay: mouse,Comet,6,40,0.825,0.55
+without keys,replay: mouse+scroll,Comet,6,40,0.75,0.475
+without keys,replay: mouse+scroll+keys,Comet,6,40,0.15,0.125
+without keys,bound movement,Comet,6,37,1.0,0.9459459459459459
+only keys,replay: mouse,Comet,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,6,40,0.3,0.0
+only keys,bound movement,Comet,6,37,1.0,1.0
+without pacing,replay: mouse,Comet,6,40,1.0,1.0
+without pacing,replay: mouse+scroll,Comet,6,40,1.0,0.975
+without pacing,replay: mouse+scroll+keys,Comet,6,40,0.125,0.0
+without pacing,bound movement,Comet,6,37,1.0,1.0
+only pacing,replay: mouse,Comet,6,40,0.575,0.325
+only pacing,replay: mouse+scroll,Comet,6,40,0.575,0.325
+only pacing,replay: mouse+scroll+keys,Comet,6,40,0.15,0.075
+only pacing,bound movement,Comet,6,37,1.0,0.918918918918919
+all features,replay: mouse,Manus,6,40,0.875,0.775
+all features,replay: mouse+scroll,Manus,6,40,0.875,0.8
+all features,replay: mouse+scroll+keys,Manus,6,40,0.125,0.1
+all features,bound movement,Manus,6,36,1.0,1.0
+without mouse,replay: mouse,Manus,6,40,0.875,0.8
+without mouse,replay: mouse+scroll,Manus,6,40,0.875,0.8
+without mouse,replay: mouse+scroll+keys,Manus,6,40,0.15,0.1
+without mouse,bound movement,Manus,6,36,1.0,1.0
+only mouse,replay: mouse,Manus,6,40,0.275,0.05
+only mouse,replay: mouse+scroll,Manus,6,40,0.275,0.05
+only mouse,replay: mouse+scroll+keys,Manus,6,40,0.3,0.05
+only mouse,bound movement,Manus,6,36,0.3333333333333333,0.1388888888888889
+without scroll,replay: mouse,Manus,6,40,0.875,0.725
+without scroll,replay: mouse+scroll,Manus,6,40,0.875,0.725
+without scroll,replay: mouse+scroll+keys,Manus,6,40,0.125,0.075
+without scroll,bound movement,Manus,6,36,1.0,1.0
+only scroll,replay: mouse,Manus,6,40,0.95,0.725
+only scroll,replay: mouse+scroll,Manus,6,40,0.125,0.025
+only scroll,replay: mouse+scroll+keys,Manus,6,40,0.125,0.025
+only scroll,bound movement,Manus,6,36,0.9444444444444444,0.7222222222222222
+without keys,replay: mouse,Manus,6,40,0.6,0.45
+without keys,replay: mouse+scroll,Manus,6,40,0.675,0.5
+without keys,replay: mouse+scroll+keys,Manus,6,40,0.1,0.1
+without keys,bound movement,Manus,6,36,1.0,0.9722222222222222
+only keys,replay: mouse,Manus,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,6,40,0.125,0.0
+only keys,bound movement,Manus,6,36,1.0,1.0
+without pacing,replay: mouse,Manus,6,40,1.0,0.95
+without pacing,replay: mouse+scroll,Manus,6,40,1.0,0.95
+without pacing,replay: mouse+scroll+keys,Manus,6,40,0.2,0.05
+without pacing,bound movement,Manus,6,36,1.0,0.8333333333333334
+only pacing,replay: mouse,Manus,6,40,0.475,0.425
+only pacing,replay: mouse+scroll,Manus,6,40,0.475,0.425
+only pacing,replay: mouse+scroll+keys,Manus,6,40,0.1,0.075
+only pacing,bound movement,Manus,6,36,0.9722222222222222,0.9444444444444444
+all features,replay: mouse,Skyvern,6,40,1.0,1.0
+all features,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+all features,replay: mouse+scroll+keys,Skyvern,6,40,0.1,0.1
+all features,bound movement,Skyvern,6,36,1.0,1.0
+without mouse,replay: mouse,Skyvern,6,40,1.0,1.0
+without mouse,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+without mouse,replay: mouse+scroll+keys,Skyvern,6,40,0.15,0.1
+without mouse,bound movement,Skyvern,6,36,1.0,1.0
+only mouse,replay: mouse,Skyvern,6,40,0.225,0.05
+only mouse,replay: mouse+scroll,Skyvern,6,40,0.225,0.05
+only mouse,replay: mouse+scroll+keys,Skyvern,6,40,0.2,0.05
+only mouse,bound movement,Skyvern,6,36,0.3333333333333333,0.1111111111111111
+without scroll,replay: mouse,Skyvern,6,40,1.0,1.0
+without scroll,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+without scroll,replay: mouse+scroll+keys,Skyvern,6,40,0.1,0.1
+without scroll,bound movement,Skyvern,6,36,1.0,1.0
+only scroll,replay: mouse,Skyvern,6,40,1.0,0.65
+only scroll,replay: mouse+scroll,Skyvern,6,40,0.225,0.0
+only scroll,replay: mouse+scroll+keys,Skyvern,6,40,0.225,0.0
+only scroll,bound movement,Skyvern,6,36,1.0,0.6666666666666666
+without keys,replay: mouse,Skyvern,6,40,0.825,0.75
+without keys,replay: mouse+scroll,Skyvern,6,40,0.875,0.7
+without keys,replay: mouse+scroll+keys,Skyvern,6,40,0.1,0.075
+without keys,bound movement,Skyvern,6,36,0.9722222222222222,0.9722222222222222
+only keys,replay: mouse,Skyvern,6,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,6,40,0.25,0.025
+only keys,bound movement,Skyvern,6,36,1.0,1.0
+without pacing,replay: mouse,Skyvern,6,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,6,40,0.25,0.025
+without pacing,bound movement,Skyvern,6,36,1.0,1.0
+only pacing,replay: mouse,Skyvern,6,40,0.725,0.5
+only pacing,replay: mouse+scroll,Skyvern,6,40,0.725,0.5
+only pacing,replay: mouse+scroll+keys,Skyvern,6,40,0.125,0.075
+only pacing,bound movement,Skyvern,6,36,0.9722222222222222,0.9722222222222222
+all features,replay: mouse,Atlas Agent,7,40,0.975,0.55
+all features,replay: mouse+scroll,Atlas Agent,7,40,0.975,0.525
+all features,replay: mouse+scroll+keys,Atlas Agent,7,40,0.2,0.1
+all features,bound movement,Atlas Agent,7,40,1.0,0.725
+without mouse,replay: mouse,Atlas Agent,7,40,0.975,0.425
+without mouse,replay: mouse+scroll,Atlas Agent,7,40,0.975,0.375
+without mouse,replay: mouse+scroll+keys,Atlas Agent,7,40,0.225,0.05
+without mouse,bound movement,Atlas Agent,7,40,1.0,0.7
+only mouse,replay: mouse,Atlas Agent,7,40,0.075,0.05
+only mouse,replay: mouse+scroll,Atlas Agent,7,40,0.075,0.05
+only mouse,replay: mouse+scroll+keys,Atlas Agent,7,40,0.075,0.05
+only mouse,bound movement,Atlas Agent,7,40,0.175,0.075
+without scroll,replay: mouse,Atlas Agent,7,40,0.975,0.625
+without scroll,replay: mouse+scroll,Atlas Agent,7,40,0.975,0.625
+without scroll,replay: mouse+scroll+keys,Atlas Agent,7,40,0.25,0.05
+without scroll,bound movement,Atlas Agent,7,40,1.0,0.725
+only scroll,replay: mouse,Atlas Agent,7,40,1.0,0.975
+only scroll,replay: mouse+scroll,Atlas Agent,7,40,0.125,0.025
+only scroll,replay: mouse+scroll+keys,Atlas Agent,7,40,0.125,0.025
+only scroll,bound movement,Atlas Agent,7,40,1.0,0.975
+without keys,replay: mouse,Atlas Agent,7,40,0.825,0.175
+without keys,replay: mouse+scroll,Atlas Agent,7,40,0.725,0.125
+without keys,replay: mouse+scroll+keys,Atlas Agent,7,40,0.15,0.025
+without keys,bound movement,Atlas Agent,7,40,0.775,0.425
+only keys,replay: mouse,Atlas Agent,7,40,1.0,0.95
+only keys,replay: mouse+scroll,Atlas Agent,7,40,1.0,0.95
+only keys,replay: mouse+scroll+keys,Atlas Agent,7,40,0.45,0.0
+only keys,bound movement,Atlas Agent,7,40,1.0,0.875
+without pacing,replay: mouse,Atlas Agent,7,40,1.0,0.925
+without pacing,replay: mouse+scroll,Atlas Agent,7,40,1.0,0.925
+without pacing,replay: mouse+scroll+keys,Atlas Agent,7,40,0.225,0.0
+without pacing,bound movement,Atlas Agent,7,40,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,7,40,0.625,0.325
+only pacing,replay: mouse+scroll,Atlas Agent,7,40,0.625,0.325
+only pacing,replay: mouse+scroll+keys,Atlas Agent,7,40,0.175,0.05
+only pacing,bound movement,Atlas Agent,7,40,0.7,0.5
+all features,replay: mouse,Browser Use,7,40,1.0,0.725
+all features,replay: mouse+scroll,Browser Use,7,40,1.0,0.725
+all features,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+all features,bound movement,Browser Use,7,38,1.0,1.0
+without mouse,replay: mouse,Browser Use,7,40,1.0,0.7
+without mouse,replay: mouse+scroll,Browser Use,7,40,1.0,0.675
+without mouse,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+without mouse,bound movement,Browser Use,7,38,1.0,1.0
+only mouse,replay: mouse,Browser Use,7,40,0.15,0.025
+only mouse,replay: mouse+scroll,Browser Use,7,40,0.15,0.025
+only mouse,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+only mouse,bound movement,Browser Use,7,38,0.4473684210526316,0.15789473684210525
+without scroll,replay: mouse,Browser Use,7,40,1.0,0.75
+without scroll,replay: mouse+scroll,Browser Use,7,40,1.0,0.775
+without scroll,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+without scroll,bound movement,Browser Use,7,38,1.0,1.0
+only scroll,replay: mouse,Browser Use,7,40,0.95,0.5
+only scroll,replay: mouse+scroll,Browser Use,7,40,0.125,0.025
+only scroll,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+only scroll,bound movement,Browser Use,7,38,0.9473684210526315,0.5
+without keys,replay: mouse,Browser Use,7,40,0.8,0.5
+without keys,replay: mouse+scroll,Browser Use,7,40,0.775,0.325
+without keys,replay: mouse+scroll+keys,Browser Use,7,40,0.1,0.025
+without keys,bound movement,Browser Use,7,38,1.0,1.0
+only keys,replay: mouse,Browser Use,7,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,7,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+only keys,bound movement,Browser Use,7,38,1.0,1.0
+without pacing,replay: mouse,Browser Use,7,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,7,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,7,40,0.25,0.025
+without pacing,bound movement,Browser Use,7,38,1.0,1.0
+only pacing,replay: mouse,Browser Use,7,40,0.675,0.425
+only pacing,replay: mouse+scroll,Browser Use,7,40,0.675,0.425
+only pacing,replay: mouse+scroll+keys,Browser Use,7,40,0.1,0.0
+only pacing,bound movement,Browser Use,7,38,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,7,40,0.9,0.7
+all features,replay: mouse+scroll,ChatGPT Agent,7,40,0.9,0.7
+all features,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.225,0.15
+all features,bound movement,ChatGPT Agent,7,35,1.0,0.7428571428571429
+without mouse,replay: mouse,ChatGPT Agent,7,40,0.925,0.7
+without mouse,replay: mouse+scroll,ChatGPT Agent,7,40,0.925,0.675
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.225,0.15
+without mouse,bound movement,ChatGPT Agent,7,35,1.0,0.7714285714285715
+only mouse,replay: mouse,ChatGPT Agent,7,40,0.175,0.125
+only mouse,replay: mouse+scroll,ChatGPT Agent,7,40,0.175,0.1
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.2,0.1
+only mouse,bound movement,ChatGPT Agent,7,35,0.2857142857142857,0.22857142857142856
+without scroll,replay: mouse,ChatGPT Agent,7,40,0.925,0.75
+without scroll,replay: mouse+scroll,ChatGPT Agent,7,40,0.925,0.75
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.2,0.15
+without scroll,bound movement,ChatGPT Agent,7,35,1.0,0.8285714285714286
+only scroll,replay: mouse,ChatGPT Agent,7,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,7,40,0.15,0.05
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.15,0.05
+only scroll,bound movement,ChatGPT Agent,7,35,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,7,40,0.825,0.5
+without keys,replay: mouse+scroll,ChatGPT Agent,7,40,0.8,0.525
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.225,0.125
+without keys,bound movement,ChatGPT Agent,7,35,0.9428571428571428,0.5142857142857142
+only keys,replay: mouse,ChatGPT Agent,7,40,0.95,0.925
+only keys,replay: mouse+scroll,ChatGPT Agent,7,40,0.95,0.925
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.425,0.0
+only keys,bound movement,ChatGPT Agent,7,35,0.9428571428571428,0.8857142857142857
+without pacing,replay: mouse,ChatGPT Agent,7,40,0.975,0.8
+without pacing,replay: mouse+scroll,ChatGPT Agent,7,40,0.975,0.825
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.475,0.0
+without pacing,bound movement,ChatGPT Agent,7,35,0.9714285714285714,0.8857142857142857
+only pacing,replay: mouse,ChatGPT Agent,7,40,0.575,0.375
+only pacing,replay: mouse+scroll,ChatGPT Agent,7,40,0.575,0.375
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.125,0.125
+only pacing,bound movement,ChatGPT Agent,7,35,0.7428571428571429,0.45714285714285713
+all features,replay: mouse,Claude,7,40,0.85,0.525
+all features,replay: mouse+scroll,Claude,7,40,0.85,0.525
+all features,replay: mouse+scroll+keys,Claude,7,40,0.05,0.0
+all features,bound movement,Claude,7,34,1.0,1.0
+without mouse,replay: mouse,Claude,7,40,0.85,0.425
+without mouse,replay: mouse+scroll,Claude,7,40,0.85,0.5
+without mouse,replay: mouse+scroll+keys,Claude,7,40,0.05,0.0
+without mouse,bound movement,Claude,7,34,1.0,0.8235294117647058
+only mouse,replay: mouse,Claude,7,40,0.025,0.025
+only mouse,replay: mouse+scroll,Claude,7,40,0.025,0.025
+only mouse,replay: mouse+scroll+keys,Claude,7,40,0.025,0.025
+only mouse,bound movement,Claude,7,34,0.23529411764705882,0.17647058823529413
+without scroll,replay: mouse,Claude,7,40,0.85,0.45
+without scroll,replay: mouse+scroll,Claude,7,40,0.85,0.45
+without scroll,replay: mouse+scroll+keys,Claude,7,40,0.05,0.0
+without scroll,bound movement,Claude,7,34,1.0,0.9705882352941176
+only scroll,replay: mouse,Claude,7,40,0.8,0.5
+only scroll,replay: mouse+scroll,Claude,7,40,0.25,0.025
+only scroll,replay: mouse+scroll+keys,Claude,7,40,0.25,0.025
+only scroll,bound movement,Claude,7,34,0.7941176470588235,0.5
+without keys,replay: mouse,Claude,7,40,0.725,0.45
+without keys,replay: mouse+scroll,Claude,7,40,0.575,0.3
+without keys,replay: mouse+scroll+keys,Claude,7,40,0.025,0.025
+without keys,bound movement,Claude,7,34,1.0,1.0
+only keys,replay: mouse,Claude,7,40,1.0,0.75
+only keys,replay: mouse+scroll,Claude,7,40,1.0,0.75
+only keys,replay: mouse+scroll+keys,Claude,7,40,0.025,0.0
+only keys,bound movement,Claude,7,34,1.0,0.8235294117647058
+without pacing,replay: mouse,Claude,7,40,1.0,0.3
+without pacing,replay: mouse+scroll,Claude,7,40,1.0,0.3
+without pacing,replay: mouse+scroll+keys,Claude,7,40,0.1,0.0
+without pacing,bound movement,Claude,7,34,1.0,0.35294117647058826
+only pacing,replay: mouse,Claude,7,40,0.5,0.35
+only pacing,replay: mouse+scroll,Claude,7,40,0.5,0.35
+only pacing,replay: mouse+scroll+keys,Claude,7,40,0.075,0.025
+only pacing,bound movement,Claude,7,34,1.0,0.9705882352941176
+all features,replay: mouse,Comet,7,40,1.0,0.8
+all features,replay: mouse+scroll,Comet,7,40,1.0,0.75
+all features,replay: mouse+scroll+keys,Comet,7,40,0.2,0.1
+all features,bound movement,Comet,7,39,1.0,0.9743589743589743
+without mouse,replay: mouse,Comet,7,40,1.0,0.8
+without mouse,replay: mouse+scroll,Comet,7,40,1.0,0.6
+without mouse,replay: mouse+scroll+keys,Comet,7,40,0.225,0.075
+without mouse,bound movement,Comet,7,39,1.0,0.9230769230769231
+only mouse,replay: mouse,Comet,7,40,0.175,0.05
+only mouse,replay: mouse+scroll,Comet,7,40,0.175,0.05
+only mouse,replay: mouse+scroll+keys,Comet,7,40,0.175,0.05
+only mouse,bound movement,Comet,7,39,0.3333333333333333,0.1794871794871795
+without scroll,replay: mouse,Comet,7,40,1.0,0.775
+without scroll,replay: mouse+scroll,Comet,7,40,1.0,0.775
+without scroll,replay: mouse+scroll+keys,Comet,7,40,0.225,0.075
+without scroll,bound movement,Comet,7,39,1.0,0.9743589743589743
+only scroll,replay: mouse,Comet,7,40,1.0,0.525
+only scroll,replay: mouse+scroll,Comet,7,40,0.225,0.0
+only scroll,replay: mouse+scroll+keys,Comet,7,40,0.225,0.0
+only scroll,bound movement,Comet,7,39,1.0,0.5384615384615384
+without keys,replay: mouse,Comet,7,40,0.875,0.4
+without keys,replay: mouse+scroll,Comet,7,40,0.85,0.325
+without keys,replay: mouse+scroll+keys,Comet,7,40,0.15,0.05
+without keys,bound movement,Comet,7,39,1.0,0.717948717948718
+only keys,replay: mouse,Comet,7,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,7,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,7,40,0.275,0.0
+only keys,bound movement,Comet,7,39,1.0,1.0
+without pacing,replay: mouse,Comet,7,40,1.0,1.0
+without pacing,replay: mouse+scroll,Comet,7,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Comet,7,40,0.4,0.0
+without pacing,bound movement,Comet,7,39,1.0,0.9743589743589743
+only pacing,replay: mouse,Comet,7,40,0.675,0.425
+only pacing,replay: mouse+scroll,Comet,7,40,0.675,0.425
+only pacing,replay: mouse+scroll+keys,Comet,7,40,0.125,0.1
+only pacing,bound movement,Comet,7,39,0.8974358974358975,0.6153846153846154
+all features,replay: mouse,Manus,7,40,0.975,0.85
+all features,replay: mouse+scroll,Manus,7,40,0.975,0.85
+all features,replay: mouse+scroll+keys,Manus,7,40,0.125,0.025
+all features,bound movement,Manus,7,40,1.0,1.0
+without mouse,replay: mouse,Manus,7,40,0.925,0.8
+without mouse,replay: mouse+scroll,Manus,7,40,0.925,0.7
+without mouse,replay: mouse+scroll+keys,Manus,7,40,0.125,0.025
+without mouse,bound movement,Manus,7,40,1.0,1.0
+only mouse,replay: mouse,Manus,7,40,0.125,0.075
+only mouse,replay: mouse+scroll,Manus,7,40,0.125,0.075
+only mouse,replay: mouse+scroll+keys,Manus,7,40,0.125,0.075
+only mouse,bound movement,Manus,7,40,0.25,0.175
+without scroll,replay: mouse,Manus,7,40,0.975,0.8
+without scroll,replay: mouse+scroll,Manus,7,40,0.975,0.8
+without scroll,replay: mouse+scroll+keys,Manus,7,40,0.125,0.025
+without scroll,bound movement,Manus,7,40,1.0,1.0
+only scroll,replay: mouse,Manus,7,40,0.85,0.65
+only scroll,replay: mouse+scroll,Manus,7,40,0.1,0.025
+only scroll,replay: mouse+scroll+keys,Manus,7,40,0.1,0.025
+only scroll,bound movement,Manus,7,40,0.85,0.65
+without keys,replay: mouse,Manus,7,40,0.8,0.525
+without keys,replay: mouse+scroll,Manus,7,40,0.775,0.525
+without keys,replay: mouse+scroll+keys,Manus,7,40,0.1,0.025
+without keys,bound movement,Manus,7,40,1.0,0.95
+only keys,replay: mouse,Manus,7,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,7,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,7,40,0.1,0.025
+only keys,bound movement,Manus,7,40,1.0,1.0
+without pacing,replay: mouse,Manus,7,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,7,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,7,40,0.225,0.075
+without pacing,bound movement,Manus,7,40,1.0,1.0
+only pacing,replay: mouse,Manus,7,40,0.525,0.475
+only pacing,replay: mouse+scroll,Manus,7,40,0.525,0.475
+only pacing,replay: mouse+scroll+keys,Manus,7,40,0.1,0.025
+only pacing,bound movement,Manus,7,40,0.975,0.925
+all features,replay: mouse,Skyvern,7,40,1.0,0.9
+all features,replay: mouse+scroll,Skyvern,7,40,1.0,0.875
+all features,replay: mouse+scroll+keys,Skyvern,7,40,0.1,0.0
+all features,bound movement,Skyvern,7,39,1.0,1.0
+without mouse,replay: mouse,Skyvern,7,40,0.975,0.925
+without mouse,replay: mouse+scroll,Skyvern,7,40,1.0,0.9
+without mouse,replay: mouse+scroll+keys,Skyvern,7,40,0.2,0.05
+without mouse,bound movement,Skyvern,7,39,1.0,1.0
+only mouse,replay: mouse,Skyvern,7,40,0.075,0.05
+only mouse,replay: mouse+scroll,Skyvern,7,40,0.075,0.05
+only mouse,replay: mouse+scroll+keys,Skyvern,7,40,0.075,0.0
+only mouse,bound movement,Skyvern,7,39,0.15384615384615385,0.1282051282051282
+without scroll,replay: mouse,Skyvern,7,40,0.975,0.95
+without scroll,replay: mouse+scroll,Skyvern,7,40,0.975,0.95
+without scroll,replay: mouse+scroll+keys,Skyvern,7,40,0.1,0.025
+without scroll,bound movement,Skyvern,7,39,1.0,1.0
+only scroll,replay: mouse,Skyvern,7,40,1.0,0.3
+only scroll,replay: mouse+scroll,Skyvern,7,40,0.125,0.0
+only scroll,replay: mouse+scroll+keys,Skyvern,7,40,0.125,0.0
+only scroll,bound movement,Skyvern,7,39,1.0,0.3076923076923077
+without keys,replay: mouse,Skyvern,7,40,0.75,0.625
+without keys,replay: mouse+scroll,Skyvern,7,40,0.75,0.625
+without keys,replay: mouse+scroll+keys,Skyvern,7,40,0.125,0.0
+without keys,bound movement,Skyvern,7,39,1.0,1.0
+only keys,replay: mouse,Skyvern,7,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,7,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,7,40,0.075,0.025
+only keys,bound movement,Skyvern,7,39,1.0,1.0
+without pacing,replay: mouse,Skyvern,7,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,7,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,7,40,0.1,0.025
+without pacing,bound movement,Skyvern,7,39,1.0,1.0
+only pacing,replay: mouse,Skyvern,7,40,0.7,0.625
+only pacing,replay: mouse+scroll,Skyvern,7,40,0.7,0.625
+only pacing,replay: mouse+scroll+keys,Skyvern,7,40,0.05,0.0
+only pacing,bound movement,Skyvern,7,39,1.0,1.0
+all features,replay: mouse,Atlas Agent,8,40,0.9,0.775
+all features,replay: mouse+scroll,Atlas Agent,8,40,0.9,0.775
+all features,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.1
+all features,bound movement,Atlas Agent,8,37,1.0,0.9459459459459459
+without mouse,replay: mouse,Atlas Agent,8,40,0.9,0.85
+without mouse,replay: mouse+scroll,Atlas Agent,8,40,0.9,0.875
+without mouse,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.1
+without mouse,bound movement,Atlas Agent,8,37,1.0,0.972972972972973
+only mouse,replay: mouse,Atlas Agent,8,40,0.125,0.0
+only mouse,replay: mouse+scroll,Atlas Agent,8,40,0.125,0.0
+only mouse,replay: mouse+scroll+keys,Atlas Agent,8,40,0.125,0.0
+only mouse,bound movement,Atlas Agent,8,37,0.35135135135135137,0.10810810810810811
+without scroll,replay: mouse,Atlas Agent,8,40,0.9,0.9
+without scroll,replay: mouse+scroll,Atlas Agent,8,40,0.9,0.9
+without scroll,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.1
+without scroll,bound movement,Atlas Agent,8,37,1.0,1.0
+only scroll,replay: mouse,Atlas Agent,8,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,8,40,0.075,0.05
+only scroll,replay: mouse+scroll+keys,Atlas Agent,8,40,0.075,0.05
+only scroll,bound movement,Atlas Agent,8,37,1.0,1.0
+without keys,replay: mouse,Atlas Agent,8,40,0.625,0.35
+without keys,replay: mouse+scroll,Atlas Agent,8,40,0.625,0.375
+without keys,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.025
+without keys,bound movement,Atlas Agent,8,37,0.7837837837837838,0.6216216216216216
+only keys,replay: mouse,Atlas Agent,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Atlas Agent,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Atlas Agent,8,40,0.425,0.025
+only keys,bound movement,Atlas Agent,8,37,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Atlas Agent,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Atlas Agent,8,40,0.225,0.1
+without pacing,bound movement,Atlas Agent,8,37,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,8,40,0.575,0.5
+only pacing,replay: mouse+scroll,Atlas Agent,8,40,0.575,0.5
+only pacing,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.1
+only pacing,bound movement,Atlas Agent,8,37,0.7567567567567568,0.6756756756756757
+all features,replay: mouse,Browser Use,8,40,1.0,0.975
+all features,replay: mouse+scroll,Browser Use,8,40,1.0,0.95
+all features,replay: mouse+scroll+keys,Browser Use,8,40,0.05,0.025
+all features,bound movement,Browser Use,8,35,1.0,1.0
+without mouse,replay: mouse,Browser Use,8,40,1.0,1.0
+without mouse,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+without mouse,replay: mouse+scroll+keys,Browser Use,8,40,0.05,0.05
+without mouse,bound movement,Browser Use,8,35,1.0,1.0
+only mouse,replay: mouse,Browser Use,8,40,0.2,0.05
+only mouse,replay: mouse+scroll,Browser Use,8,40,0.2,0.05
+only mouse,replay: mouse+scroll+keys,Browser Use,8,40,0.225,0.05
+only mouse,bound movement,Browser Use,8,35,0.45714285714285713,0.2571428571428571
+without scroll,replay: mouse,Browser Use,8,40,1.0,0.9
+without scroll,replay: mouse+scroll,Browser Use,8,40,1.0,0.9
+without scroll,replay: mouse+scroll+keys,Browser Use,8,40,0.05,0.025
+without scroll,bound movement,Browser Use,8,35,1.0,1.0
+only scroll,replay: mouse,Browser Use,8,40,0.95,0.9
+only scroll,replay: mouse+scroll,Browser Use,8,40,0.15,0.025
+only scroll,replay: mouse+scroll+keys,Browser Use,8,40,0.15,0.025
+only scroll,bound movement,Browser Use,8,35,0.9428571428571428,0.8857142857142857
+without keys,replay: mouse,Browser Use,8,40,0.8,0.65
+without keys,replay: mouse+scroll,Browser Use,8,40,0.8,0.725
+without keys,replay: mouse+scroll+keys,Browser Use,8,40,0.075,0.05
+without keys,bound movement,Browser Use,8,35,1.0,1.0
+only keys,replay: mouse,Browser Use,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,8,40,0.125,0.05
+only keys,bound movement,Browser Use,8,35,1.0,1.0
+without pacing,replay: mouse,Browser Use,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,8,40,0.075,0.05
+without pacing,bound movement,Browser Use,8,35,1.0,1.0
+only pacing,replay: mouse,Browser Use,8,40,0.675,0.625
+only pacing,replay: mouse+scroll,Browser Use,8,40,0.675,0.625
+only pacing,replay: mouse+scroll+keys,Browser Use,8,40,0.1,0.025
+only pacing,bound movement,Browser Use,8,35,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,8,40,0.725,0.575
+all features,replay: mouse+scroll,ChatGPT Agent,8,40,0.7,0.55
+all features,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.1,0.075
+all features,bound movement,ChatGPT Agent,8,38,1.0,0.8947368421052632
+without mouse,replay: mouse,ChatGPT Agent,8,40,0.825,0.45
+without mouse,replay: mouse+scroll,ChatGPT Agent,8,40,0.75,0.35
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.075,0.075
+without mouse,bound movement,ChatGPT Agent,8,38,1.0,0.868421052631579
+only mouse,replay: mouse,ChatGPT Agent,8,40,0.05,0.025
+only mouse,replay: mouse+scroll,ChatGPT Agent,8,40,0.05,0.025
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.05,0.025
+only mouse,bound movement,ChatGPT Agent,8,38,0.21052631578947367,0.10526315789473684
+without scroll,replay: mouse,ChatGPT Agent,8,40,0.7,0.275
+without scroll,replay: mouse+scroll,ChatGPT Agent,8,40,0.7,0.275
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.075,0.075
+without scroll,bound movement,ChatGPT Agent,8,38,0.9736842105263158,0.7631578947368421
+only scroll,replay: mouse,ChatGPT Agent,8,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,8,40,0.25,0.025
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.25,0.025
+only scroll,bound movement,ChatGPT Agent,8,38,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,8,40,0.4,0.125
+without keys,replay: mouse+scroll,ChatGPT Agent,8,40,0.35,0.125
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.075,0.075
+without keys,bound movement,ChatGPT Agent,8,38,0.868421052631579,0.39473684210526316
+only keys,replay: mouse,ChatGPT Agent,8,40,1.0,1.0
+only keys,replay: mouse+scroll,ChatGPT Agent,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.5,0.1
+only keys,bound movement,ChatGPT Agent,8,38,1.0,1.0
+without pacing,replay: mouse,ChatGPT Agent,8,40,1.0,0.9
+without pacing,replay: mouse+scroll,ChatGPT Agent,8,40,1.0,0.925
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.2,0.05
+without pacing,bound movement,ChatGPT Agent,8,38,1.0,1.0
+only pacing,replay: mouse,ChatGPT Agent,8,40,0.3,0.1
+only pacing,replay: mouse+scroll,ChatGPT Agent,8,40,0.3,0.1
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.1,0.075
+only pacing,bound movement,ChatGPT Agent,8,38,0.7631578947368421,0.3157894736842105
+all features,replay: mouse,Claude,8,40,0.95,0.9
+all features,replay: mouse+scroll,Claude,8,40,0.95,0.925
+all features,replay: mouse+scroll+keys,Claude,8,40,0.125,0.025
+all features,bound movement,Claude,8,35,1.0,1.0
+without mouse,replay: mouse,Claude,8,40,0.95,0.95
+without mouse,replay: mouse+scroll,Claude,8,40,0.95,0.9
+without mouse,replay: mouse+scroll+keys,Claude,8,40,0.125,0.05
+without mouse,bound movement,Claude,8,35,1.0,1.0
+only mouse,replay: mouse,Claude,8,40,0.175,0.05
+only mouse,replay: mouse+scroll,Claude,8,40,0.175,0.05
+only mouse,replay: mouse+scroll+keys,Claude,8,40,0.15,0.05
+only mouse,bound movement,Claude,8,35,0.34285714285714286,0.22857142857142856
+without scroll,replay: mouse,Claude,8,40,0.95,0.9
+without scroll,replay: mouse+scroll,Claude,8,40,0.95,0.925
+without scroll,replay: mouse+scroll+keys,Claude,8,40,0.125,0.025
+without scroll,bound movement,Claude,8,35,1.0,1.0
+only scroll,replay: mouse,Claude,8,40,0.9,0.9
+only scroll,replay: mouse+scroll,Claude,8,40,0.1,0.05
+only scroll,replay: mouse+scroll+keys,Claude,8,40,0.1,0.05
+only scroll,bound movement,Claude,8,35,0.9142857142857143,0.9142857142857143
+without keys,replay: mouse,Claude,8,40,0.8,0.65
+without keys,replay: mouse+scroll,Claude,8,40,0.8,0.65
+without keys,replay: mouse+scroll+keys,Claude,8,40,0.075,0.05
+without keys,bound movement,Claude,8,35,1.0,1.0
+only keys,replay: mouse,Claude,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Claude,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Claude,8,40,0.075,0.05
+only keys,bound movement,Claude,8,35,1.0,1.0
+without pacing,replay: mouse,Claude,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Claude,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Claude,8,40,0.175,0.05
+without pacing,bound movement,Claude,8,35,1.0,1.0
+only pacing,replay: mouse,Claude,8,40,0.7,0.55
+only pacing,replay: mouse+scroll,Claude,8,40,0.7,0.55
+only pacing,replay: mouse+scroll+keys,Claude,8,40,0.1,0.0
+only pacing,bound movement,Claude,8,35,1.0,1.0
+all features,replay: mouse,Comet,8,40,0.95,0.95
+all features,replay: mouse+scroll,Comet,8,40,0.95,0.95
+all features,replay: mouse+scroll+keys,Comet,8,40,0.2,0.175
+all features,bound movement,Comet,8,38,1.0,1.0
+without mouse,replay: mouse,Comet,8,40,0.95,0.925
+without mouse,replay: mouse+scroll,Comet,8,40,0.95,0.95
+without mouse,replay: mouse+scroll+keys,Comet,8,40,0.175,0.125
+without mouse,bound movement,Comet,8,38,1.0,1.0
+only mouse,replay: mouse,Comet,8,40,0.1,0.05
+only mouse,replay: mouse+scroll,Comet,8,40,0.1,0.05
+only mouse,replay: mouse+scroll+keys,Comet,8,40,0.1,0.075
+only mouse,bound movement,Comet,8,38,0.34210526315789475,0.23684210526315788
+without scroll,replay: mouse,Comet,8,40,0.95,0.925
+without scroll,replay: mouse+scroll,Comet,8,40,0.95,0.925
+without scroll,replay: mouse+scroll+keys,Comet,8,40,0.175,0.1
+without scroll,bound movement,Comet,8,38,1.0,1.0
+only scroll,replay: mouse,Comet,8,40,0.975,0.925
+only scroll,replay: mouse+scroll,Comet,8,40,0.05,0.025
+only scroll,replay: mouse+scroll+keys,Comet,8,40,0.05,0.025
+only scroll,bound movement,Comet,8,38,0.9736842105263158,0.9210526315789473
+without keys,replay: mouse,Comet,8,40,0.75,0.5
+without keys,replay: mouse+scroll,Comet,8,40,0.65,0.5
+without keys,replay: mouse+scroll+keys,Comet,8,40,0.05,0.05
+without keys,bound movement,Comet,8,38,0.9736842105263158,0.8421052631578947
+only keys,replay: mouse,Comet,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,8,40,0.525,0.3
+only keys,bound movement,Comet,8,38,1.0,1.0
+without pacing,replay: mouse,Comet,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Comet,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Comet,8,40,0.45,0.175
+without pacing,bound movement,Comet,8,38,1.0,1.0
+only pacing,replay: mouse,Comet,8,40,0.65,0.375
+only pacing,replay: mouse+scroll,Comet,8,40,0.65,0.375
+only pacing,replay: mouse+scroll+keys,Comet,8,40,0.075,0.025
+only pacing,bound movement,Comet,8,38,1.0,0.631578947368421
+all features,replay: mouse,Manus,8,40,0.875,0.8
+all features,replay: mouse+scroll,Manus,8,40,0.85,0.825
+all features,replay: mouse+scroll+keys,Manus,8,40,0.125,0.075
+all features,bound movement,Manus,8,36,1.0,0.9722222222222222
+without mouse,replay: mouse,Manus,8,40,0.9,0.85
+without mouse,replay: mouse+scroll,Manus,8,40,0.85,0.85
+without mouse,replay: mouse+scroll+keys,Manus,8,40,0.1,0.075
+without mouse,bound movement,Manus,8,36,1.0,0.9722222222222222
+only mouse,replay: mouse,Manus,8,40,0.275,0.125
+only mouse,replay: mouse+scroll,Manus,8,40,0.275,0.125
+only mouse,replay: mouse+scroll+keys,Manus,8,40,0.275,0.125
+only mouse,bound movement,Manus,8,36,0.2777777777777778,0.1111111111111111
+without scroll,replay: mouse,Manus,8,40,0.85,0.8
+without scroll,replay: mouse+scroll,Manus,8,40,0.85,0.8
+without scroll,replay: mouse+scroll+keys,Manus,8,40,0.15,0.1
+without scroll,bound movement,Manus,8,36,1.0,0.9722222222222222
+only scroll,replay: mouse,Manus,8,40,0.825,0.8
+only scroll,replay: mouse+scroll,Manus,8,40,0.125,0.05
+only scroll,replay: mouse+scroll+keys,Manus,8,40,0.125,0.05
+only scroll,bound movement,Manus,8,36,0.8333333333333334,0.8055555555555556
+without keys,replay: mouse,Manus,8,40,0.7,0.5
+without keys,replay: mouse+scroll,Manus,8,40,0.625,0.525
+without keys,replay: mouse+scroll+keys,Manus,8,40,0.1,0.05
+without keys,bound movement,Manus,8,36,0.9722222222222222,0.9722222222222222
+only keys,replay: mouse,Manus,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,8,40,0.15,0.1
+only keys,bound movement,Manus,8,36,1.0,1.0
+without pacing,replay: mouse,Manus,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,8,40,0.325,0.075
+without pacing,bound movement,Manus,8,36,1.0,1.0
+only pacing,replay: mouse,Manus,8,40,0.625,0.5
+only pacing,replay: mouse+scroll,Manus,8,40,0.625,0.5
+only pacing,replay: mouse+scroll+keys,Manus,8,40,0.075,0.05
+only pacing,bound movement,Manus,8,36,0.9722222222222222,0.9166666666666666
+all features,replay: mouse,Skyvern,8,40,1.0,0.975
+all features,replay: mouse+scroll,Skyvern,8,40,1.0,0.975
+all features,replay: mouse+scroll+keys,Skyvern,8,40,0.15,0.025
+all features,bound movement,Skyvern,8,38,1.0,1.0
+without mouse,replay: mouse,Skyvern,8,40,1.0,0.975
+without mouse,replay: mouse+scroll,Skyvern,8,40,1.0,0.975
+without mouse,replay: mouse+scroll+keys,Skyvern,8,40,0.225,0.1
+without mouse,bound movement,Skyvern,8,38,1.0,1.0
+only mouse,replay: mouse,Skyvern,8,40,0.325,0.075
+only mouse,replay: mouse+scroll,Skyvern,8,40,0.325,0.075
+only mouse,replay: mouse+scroll+keys,Skyvern,8,40,0.35,0.075
+only mouse,bound movement,Skyvern,8,38,0.5,0.23684210526315788
+without scroll,replay: mouse,Skyvern,8,40,1.0,0.975
+without scroll,replay: mouse+scroll,Skyvern,8,40,1.0,0.975
+without scroll,replay: mouse+scroll+keys,Skyvern,8,40,0.125,0.1
+without scroll,bound movement,Skyvern,8,38,1.0,1.0
+only scroll,replay: mouse,Skyvern,8,40,0.975,0.875
+only scroll,replay: mouse+scroll,Skyvern,8,40,0.1,0.025
+only scroll,replay: mouse+scroll+keys,Skyvern,8,40,0.1,0.025
+only scroll,bound movement,Skyvern,8,38,0.9736842105263158,0.868421052631579
+without keys,replay: mouse,Skyvern,8,40,0.825,0.725
+without keys,replay: mouse+scroll,Skyvern,8,40,0.825,0.7
+without keys,replay: mouse+scroll+keys,Skyvern,8,40,0.15,0.0
+without keys,bound movement,Skyvern,8,38,0.9473684210526315,0.8947368421052632
+only keys,replay: mouse,Skyvern,8,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,8,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,8,40,0.325,0.0
+only keys,bound movement,Skyvern,8,38,1.0,1.0
+without pacing,replay: mouse,Skyvern,8,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,8,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,8,40,0.15,0.0
+without pacing,bound movement,Skyvern,8,38,1.0,1.0
+only pacing,replay: mouse,Skyvern,8,40,0.825,0.65
+only pacing,replay: mouse+scroll,Skyvern,8,40,0.825,0.65
+only pacing,replay: mouse+scroll+keys,Skyvern,8,40,0.05,0.0
+only pacing,bound movement,Skyvern,8,38,0.9736842105263158,0.7894736842105263
+all features,replay: mouse,Atlas Agent,9,40,0.825,0.775
+all features,replay: mouse+scroll,Atlas Agent,9,40,0.825,0.775
+all features,replay: mouse+scroll+keys,Atlas Agent,9,40,0.275,0.15
+all features,bound movement,Atlas Agent,9,34,1.0,1.0
+without mouse,replay: mouse,Atlas Agent,9,40,0.85,0.775
+without mouse,replay: mouse+scroll,Atlas Agent,9,40,0.875,0.775
+without mouse,replay: mouse+scroll+keys,Atlas Agent,9,40,0.25,0.175
+without mouse,bound movement,Atlas Agent,9,34,1.0,1.0
+only mouse,replay: mouse,Atlas Agent,9,40,0.2,0.1
+only mouse,replay: mouse+scroll,Atlas Agent,9,40,0.2,0.1
+only mouse,replay: mouse+scroll+keys,Atlas Agent,9,40,0.2,0.1
+only mouse,bound movement,Atlas Agent,9,34,0.29411764705882354,0.14705882352941177
+without scroll,replay: mouse,Atlas Agent,9,40,0.875,0.775
+without scroll,replay: mouse+scroll,Atlas Agent,9,40,0.875,0.775
+without scroll,replay: mouse+scroll+keys,Atlas Agent,9,40,0.275,0.175
+without scroll,bound movement,Atlas Agent,9,34,1.0,1.0
+only scroll,replay: mouse,Atlas Agent,9,40,1.0,1.0
+only scroll,replay: mouse+scroll,Atlas Agent,9,40,0.15,0.025
+only scroll,replay: mouse+scroll+keys,Atlas Agent,9,40,0.15,0.025
+only scroll,bound movement,Atlas Agent,9,34,1.0,1.0
+without keys,replay: mouse,Atlas Agent,9,40,0.625,0.525
+without keys,replay: mouse+scroll,Atlas Agent,9,40,0.625,0.5
+without keys,replay: mouse+scroll+keys,Atlas Agent,9,40,0.2,0.1
+without keys,bound movement,Atlas Agent,9,34,0.8235294117647058,0.7647058823529411
+only keys,replay: mouse,Atlas Agent,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Atlas Agent,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Atlas Agent,9,40,0.675,0.15
+only keys,bound movement,Atlas Agent,9,34,1.0,1.0
+without pacing,replay: mouse,Atlas Agent,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Atlas Agent,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Atlas Agent,9,40,0.45,0.25
+without pacing,bound movement,Atlas Agent,9,34,1.0,1.0
+only pacing,replay: mouse,Atlas Agent,9,40,0.575,0.475
+only pacing,replay: mouse+scroll,Atlas Agent,9,40,0.575,0.475
+only pacing,replay: mouse+scroll+keys,Atlas Agent,9,40,0.225,0.1
+only pacing,bound movement,Atlas Agent,9,34,0.7647058823529411,0.7058823529411765
+all features,replay: mouse,Browser Use,9,40,1.0,0.975
+all features,replay: mouse+scroll,Browser Use,9,40,1.0,0.975
+all features,replay: mouse+scroll+keys,Browser Use,9,40,0.125,0.0
+all features,bound movement,Browser Use,9,38,1.0,1.0
+without mouse,replay: mouse,Browser Use,9,40,1.0,0.975
+without mouse,replay: mouse+scroll,Browser Use,9,40,1.0,0.975
+without mouse,replay: mouse+scroll+keys,Browser Use,9,40,0.1,0.0
+without mouse,bound movement,Browser Use,9,38,1.0,1.0
+only mouse,replay: mouse,Browser Use,9,40,0.225,0.05
+only mouse,replay: mouse+scroll,Browser Use,9,40,0.225,0.05
+only mouse,replay: mouse+scroll+keys,Browser Use,9,40,0.225,0.05
+only mouse,bound movement,Browser Use,9,38,0.6052631578947368,0.23684210526315788
+without scroll,replay: mouse,Browser Use,9,40,1.0,0.975
+without scroll,replay: mouse+scroll,Browser Use,9,40,1.0,0.975
+without scroll,replay: mouse+scroll+keys,Browser Use,9,40,0.1,0.025
+without scroll,bound movement,Browser Use,9,38,1.0,1.0
+only scroll,replay: mouse,Browser Use,9,40,1.0,0.975
+only scroll,replay: mouse+scroll,Browser Use,9,40,0.25,0.125
+only scroll,replay: mouse+scroll+keys,Browser Use,9,40,0.25,0.125
+only scroll,bound movement,Browser Use,9,38,1.0,0.9736842105263158
+without keys,replay: mouse,Browser Use,9,40,0.9,0.8
+without keys,replay: mouse+scroll,Browser Use,9,40,0.85,0.75
+without keys,replay: mouse+scroll+keys,Browser Use,9,40,0.075,0.025
+without keys,bound movement,Browser Use,9,38,1.0,1.0
+only keys,replay: mouse,Browser Use,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Browser Use,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Browser Use,9,40,0.2,0.1
+only keys,bound movement,Browser Use,9,38,1.0,1.0
+without pacing,replay: mouse,Browser Use,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Browser Use,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Browser Use,9,40,0.275,0.075
+without pacing,bound movement,Browser Use,9,38,1.0,1.0
+only pacing,replay: mouse,Browser Use,9,40,0.75,0.675
+only pacing,replay: mouse+scroll,Browser Use,9,40,0.75,0.675
+only pacing,replay: mouse+scroll+keys,Browser Use,9,40,0.075,0.0
+only pacing,bound movement,Browser Use,9,38,1.0,1.0
+all features,replay: mouse,ChatGPT Agent,9,40,0.825,0.65
+all features,replay: mouse+scroll,ChatGPT Agent,9,40,0.775,0.625
+all features,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.15,0.15
+all features,bound movement,ChatGPT Agent,9,35,0.9428571428571428,0.8285714285714286
+without mouse,replay: mouse,ChatGPT Agent,9,40,0.875,0.65
+without mouse,replay: mouse+scroll,ChatGPT Agent,9,40,0.85,0.55
+without mouse,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.2,0.15
+without mouse,bound movement,ChatGPT Agent,9,35,0.9714285714285714,0.8285714285714286
+only mouse,replay: mouse,ChatGPT Agent,9,40,0.25,0.125
+only mouse,replay: mouse+scroll,ChatGPT Agent,9,40,0.25,0.125
+only mouse,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.275,0.15
+only mouse,bound movement,ChatGPT Agent,9,35,0.37142857142857144,0.17142857142857143
+without scroll,replay: mouse,ChatGPT Agent,9,40,0.775,0.575
+without scroll,replay: mouse+scroll,ChatGPT Agent,9,40,0.775,0.575
+without scroll,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.15,0.15
+without scroll,bound movement,ChatGPT Agent,9,35,0.9428571428571428,0.7714285714285715
+only scroll,replay: mouse,ChatGPT Agent,9,40,0.0,0.0
+only scroll,replay: mouse+scroll,ChatGPT Agent,9,40,0.1,0.0
+only scroll,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.1,0.0
+only scroll,bound movement,ChatGPT Agent,9,35,0.0,0.0
+without keys,replay: mouse,ChatGPT Agent,9,40,0.775,0.425
+without keys,replay: mouse+scroll,ChatGPT Agent,9,40,0.725,0.45
+without keys,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.15,0.1
+without keys,bound movement,ChatGPT Agent,9,35,0.9428571428571428,0.6285714285714286
+only keys,replay: mouse,ChatGPT Agent,9,40,0.95,0.875
+only keys,replay: mouse+scroll,ChatGPT Agent,9,40,0.95,0.875
+only keys,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.625,0.225
+only keys,bound movement,ChatGPT Agent,9,35,0.9428571428571428,0.8857142857142857
+without pacing,replay: mouse,ChatGPT Agent,9,40,1.0,0.95
+without pacing,replay: mouse+scroll,ChatGPT Agent,9,40,0.975,0.95
+without pacing,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.525,0.3
+without pacing,bound movement,ChatGPT Agent,9,35,1.0,1.0
+only pacing,replay: mouse,ChatGPT Agent,9,40,0.65,0.3
+only pacing,replay: mouse+scroll,ChatGPT Agent,9,40,0.65,0.3
+only pacing,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.125,0.1
+only pacing,bound movement,ChatGPT Agent,9,35,0.8571428571428571,0.4857142857142857
+all features,replay: mouse,Claude,9,40,0.9,0.875
+all features,replay: mouse+scroll,Claude,9,40,0.9,0.875
+all features,replay: mouse+scroll+keys,Claude,9,40,0.075,0.05
+all features,bound movement,Claude,9,36,1.0,1.0
+without mouse,replay: mouse,Claude,9,40,0.875,0.85
+without mouse,replay: mouse+scroll,Claude,9,40,0.875,0.85
+without mouse,replay: mouse+scroll+keys,Claude,9,40,0.075,0.05
+without mouse,bound movement,Claude,9,36,1.0,1.0
+only mouse,replay: mouse,Claude,9,40,0.05,0.0
+only mouse,replay: mouse+scroll,Claude,9,40,0.05,0.0
+only mouse,replay: mouse+scroll+keys,Claude,9,40,0.05,0.0
+only mouse,bound movement,Claude,9,36,0.25,0.027777777777777776
+without scroll,replay: mouse,Claude,9,40,0.9,0.875
+without scroll,replay: mouse+scroll,Claude,9,40,0.9,0.875
+without scroll,replay: mouse+scroll+keys,Claude,9,40,0.05,0.05
+without scroll,bound movement,Claude,9,36,1.0,1.0
+only scroll,replay: mouse,Claude,9,40,0.85,0.6
+only scroll,replay: mouse+scroll,Claude,9,40,0.175,0.1
+only scroll,replay: mouse+scroll+keys,Claude,9,40,0.175,0.1
+only scroll,bound movement,Claude,9,36,0.8333333333333334,0.6111111111111112
+without keys,replay: mouse,Claude,9,40,0.8,0.65
+without keys,replay: mouse+scroll,Claude,9,40,0.8,0.6
+without keys,replay: mouse+scroll+keys,Claude,9,40,0.075,0.05
+without keys,bound movement,Claude,9,36,1.0,1.0
+only keys,replay: mouse,Claude,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Claude,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Claude,9,40,0.075,0.0
+only keys,bound movement,Claude,9,36,1.0,1.0
+without pacing,replay: mouse,Claude,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Claude,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Claude,9,40,0.15,0.05
+without pacing,bound movement,Claude,9,36,1.0,1.0
+only pacing,replay: mouse,Claude,9,40,0.525,0.425
+only pacing,replay: mouse+scroll,Claude,9,40,0.525,0.425
+only pacing,replay: mouse+scroll+keys,Claude,9,40,0.075,0.05
+only pacing,bound movement,Claude,9,36,1.0,1.0
+all features,replay: mouse,Comet,9,40,0.9,0.9
+all features,replay: mouse+scroll,Comet,9,40,0.925,0.9
+all features,replay: mouse+scroll+keys,Comet,9,40,0.225,0.175
+all features,bound movement,Comet,9,39,1.0,1.0
+without mouse,replay: mouse,Comet,9,40,0.9,0.9
+without mouse,replay: mouse+scroll,Comet,9,40,0.925,0.9
+without mouse,replay: mouse+scroll+keys,Comet,9,40,0.225,0.2
+without mouse,bound movement,Comet,9,39,1.0,1.0
+only mouse,replay: mouse,Comet,9,40,0.1,0.0
+only mouse,replay: mouse+scroll,Comet,9,40,0.1,0.0
+only mouse,replay: mouse+scroll+keys,Comet,9,40,0.1,0.0
+only mouse,bound movement,Comet,9,39,0.5128205128205128,0.10256410256410256
+without scroll,replay: mouse,Comet,9,40,0.925,0.9
+without scroll,replay: mouse+scroll,Comet,9,40,0.925,0.9
+without scroll,replay: mouse+scroll+keys,Comet,9,40,0.25,0.15
+without scroll,bound movement,Comet,9,39,1.0,1.0
+only scroll,replay: mouse,Comet,9,40,1.0,0.975
+only scroll,replay: mouse+scroll,Comet,9,40,0.2,0.1
+only scroll,replay: mouse+scroll+keys,Comet,9,40,0.2,0.1
+only scroll,bound movement,Comet,9,39,1.0,0.9743589743589743
+without keys,replay: mouse,Comet,9,40,0.825,0.525
+without keys,replay: mouse+scroll,Comet,9,40,0.8,0.5
+without keys,replay: mouse+scroll+keys,Comet,9,40,0.2,0.1
+without keys,bound movement,Comet,9,39,1.0,0.9487179487179487
+only keys,replay: mouse,Comet,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Comet,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Comet,9,40,0.55,0.4
+only keys,bound movement,Comet,9,39,1.0,1.0
+without pacing,replay: mouse,Comet,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Comet,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Comet,9,40,0.25,0.15
+without pacing,bound movement,Comet,9,39,1.0,1.0
+only pacing,replay: mouse,Comet,9,40,0.675,0.45
+only pacing,replay: mouse+scroll,Comet,9,40,0.675,0.45
+only pacing,replay: mouse+scroll+keys,Comet,9,40,0.15,0.125
+only pacing,bound movement,Comet,9,39,1.0,0.8717948717948718
+all features,replay: mouse,Manus,9,40,0.875,0.675
+all features,replay: mouse+scroll,Manus,9,40,0.875,0.65
+all features,replay: mouse+scroll+keys,Manus,9,40,0.175,0.1
+all features,bound movement,Manus,9,37,1.0,1.0
+without mouse,replay: mouse,Manus,9,40,0.85,0.75
+without mouse,replay: mouse+scroll,Manus,9,40,0.85,0.675
+without mouse,replay: mouse+scroll+keys,Manus,9,40,0.175,0.1
+without mouse,bound movement,Manus,9,37,1.0,1.0
+only mouse,replay: mouse,Manus,9,40,0.225,0.15
+only mouse,replay: mouse+scroll,Manus,9,40,0.225,0.175
+only mouse,replay: mouse+scroll+keys,Manus,9,40,0.25,0.175
+only mouse,bound movement,Manus,9,37,0.32432432432432434,0.13513513513513514
+without scroll,replay: mouse,Manus,9,40,0.875,0.675
+without scroll,replay: mouse+scroll,Manus,9,40,0.875,0.675
+without scroll,replay: mouse+scroll+keys,Manus,9,40,0.175,0.1
+without scroll,bound movement,Manus,9,37,1.0,1.0
+only scroll,replay: mouse,Manus,9,40,0.825,0.55
+only scroll,replay: mouse+scroll,Manus,9,40,0.25,0.1
+only scroll,replay: mouse+scroll+keys,Manus,9,40,0.25,0.1
+only scroll,bound movement,Manus,9,37,0.8378378378378378,0.5405405405405406
+without keys,replay: mouse,Manus,9,40,0.825,0.6
+without keys,replay: mouse+scroll,Manus,9,40,0.725,0.5
+without keys,replay: mouse+scroll+keys,Manus,9,40,0.125,0.125
+without keys,bound movement,Manus,9,37,1.0,1.0
+only keys,replay: mouse,Manus,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Manus,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Manus,9,40,0.175,0.125
+only keys,bound movement,Manus,9,37,1.0,1.0
+without pacing,replay: mouse,Manus,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Manus,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Manus,9,40,0.275,0.175
+without pacing,bound movement,Manus,9,37,1.0,1.0
+only pacing,replay: mouse,Manus,9,40,0.55,0.4
+only pacing,replay: mouse+scroll,Manus,9,40,0.55,0.4
+only pacing,replay: mouse+scroll+keys,Manus,9,40,0.125,0.1
+only pacing,bound movement,Manus,9,37,1.0,0.972972972972973
+all features,replay: mouse,Skyvern,9,40,1.0,1.0
+all features,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+all features,replay: mouse+scroll+keys,Skyvern,9,40,0.15,0.1
+all features,bound movement,Skyvern,9,38,1.0,1.0
+without mouse,replay: mouse,Skyvern,9,40,1.0,0.95
+without mouse,replay: mouse+scroll,Skyvern,9,40,1.0,0.95
+without mouse,replay: mouse+scroll+keys,Skyvern,9,40,0.15,0.075
+without mouse,bound movement,Skyvern,9,38,1.0,1.0
+only mouse,replay: mouse,Skyvern,9,40,0.225,0.0
+only mouse,replay: mouse+scroll,Skyvern,9,40,0.2,0.0
+only mouse,replay: mouse+scroll+keys,Skyvern,9,40,0.175,0.0
+only mouse,bound movement,Skyvern,9,38,0.42105263157894735,0.10526315789473684
+without scroll,replay: mouse,Skyvern,9,40,1.0,1.0
+without scroll,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+without scroll,replay: mouse+scroll+keys,Skyvern,9,40,0.125,0.125
+without scroll,bound movement,Skyvern,9,38,1.0,1.0
+only scroll,replay: mouse,Skyvern,9,40,1.0,0.6
+only scroll,replay: mouse+scroll,Skyvern,9,40,0.15,0.025
+only scroll,replay: mouse+scroll+keys,Skyvern,9,40,0.15,0.025
+only scroll,bound movement,Skyvern,9,38,1.0,0.631578947368421
+without keys,replay: mouse,Skyvern,9,40,0.7,0.575
+without keys,replay: mouse+scroll,Skyvern,9,40,0.8,0.6
+without keys,replay: mouse+scroll+keys,Skyvern,9,40,0.1,0.075
+without keys,bound movement,Skyvern,9,38,0.9473684210526315,0.9473684210526315
+only keys,replay: mouse,Skyvern,9,40,1.0,1.0
+only keys,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+only keys,replay: mouse+scroll+keys,Skyvern,9,40,0.45,0.175
+only keys,bound movement,Skyvern,9,38,1.0,1.0
+without pacing,replay: mouse,Skyvern,9,40,1.0,1.0
+without pacing,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+without pacing,replay: mouse+scroll+keys,Skyvern,9,40,0.2,0.1
+without pacing,bound movement,Skyvern,9,38,1.0,1.0
+only pacing,replay: mouse,Skyvern,9,40,0.625,0.375
+only pacing,replay: mouse+scroll,Skyvern,9,40,0.625,0.375
+only pacing,replay: mouse+scroll+keys,Skyvern,9,40,0.1,0.05
+only pacing,bound movement,Skyvern,9,38,0.9473684210526315,0.9473684210526315

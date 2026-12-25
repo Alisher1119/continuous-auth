@@ -112,6 +112,21 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   CDP vs OS per feature (harness `scripts/input_path_shift.py` -> `results/input_path_shift.csv`): `mf_mm_vcv_med`, `mf_mm_zero_frac`, `mf_mm_dt_cv`
   separate the two input paths completely for the scripted agent, Claude and Qwen4; scroll features for scripted and Qwen4, less for Claude;
   keys and pacing do not differ.
+- Fourth set of reviewer checks (run 2026-12-25, 10 seeds; in Paper 1: abstract, §4.12, §5.7, §5.8, §5.10, §6.1, §6.3, conclusion; in Paper 2: abstract, §5.1, §5.2, §6.1, conclusion; every repeated row reproduces its old CSV exactly).
+  Control for event-level splicing (`rc_event_controls.ipynb`, 11 min, needs `data/raw`; `rc_event_control{,_ci,_splices}.csv`): the same constructions
+  between two test participants. People flagged at 5%, augmented detector: replay mouse 9.3%, mouse+scroll 9.5%, mouse+scroll+keys 10.0% (7.9-12.0),
+  bound movement 9.0%; standard detector 9.1 / 9.3 / 8.2 / 15.4%. So splicing alone doubles the false alarms: of the 15.9% under full replay only about
+  6 points are due to the agent, and the standard detector's 8.5% (mouse replay) is all splicing. The 94.3% and 99.8% stay far above the control.
+  Donor repeated in 79% of attacked agent sessions (51% in the control).
+  `rc_reviewer_runs3.ipynb` (13 min, reads `rc_event_features.csv`; `rv4_*.csv`). Ablation on event-level sessions (`rv4_event_ablation_ci.csv`): the 94.3%
+  under mouse replay is carried by the agent's own keyboard events (keys alone 99.8%, without keys 74.5%, pacing alone 62.5%, without pacing 100%);
+  bound movement: without keys 94.3%, pacing alone 91.2%, mouse alone 32.0%; full replay: keys alone 28.9%, all others 11-23%.
+  Without `mf_mm_vcv_med` on top of the ten artefact features (`rv4_input_path_feature_ci.csv`): augmented 99.7 / 94.7% (unchanged), standard 31.2 / 20.5%.
+  Fusion rules with the agent type unseen (`rv4_fusion_rules_loao_ci.csv`), agent + victim's mouse: mean 97.4, maximum 96.6, either score 97.8, mean of
+  ranks 39.5%; ChatGPT Agent 85.1 / 80.8 / 87.4%. Paired cost of fusion on other humans, participant as unit (`rv4_ca_fusion_cost_ci.csv`, victims and
+  impostors resampled): mean - verifier -5.6 points (-17.7 to -2.7), maximum - verifier -1.9 (-7.6 to -0.3), maximum - mean +3.7 (1.3 to 13.2).
+  Verifier without mouse features on LLM agents with the victim's mouse (already in `rv3_ca_verifier_cols_ci.csv`): 27.8 / 20.2% (auto. / OS), fusion 33.1 / 23.1%,
+  against 1.7 / 1.4% and 10.0 / 9.4% with all features.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
