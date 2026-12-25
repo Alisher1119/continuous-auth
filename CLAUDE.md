@@ -92,6 +92,26 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   victim's mouse 5–11% under every rule. Augmented detector on KMT (`ca_kmt.ipynb` section 5b, `kmt_fp_detector_aug_ci.csv`): false alarms
   on KMT entries standard 2.9%, augmented 11.3% (9.6–13.0), pacing only 7.4%.
   In Paper 1: abstract, §4.10, §4.11, §5.8, §5.9, conclusion (23 pages). In Paper 2: abstract, §4.2, §5.2, §6.1, conclusion (22 pages).
+  Further reviewer checks (run 2026-12-25, 10 seeds; in Paper 1: abstract, contribution 4, §3, §4.4, new §4.12, §5.1, §5.3, §5.4, §5.8, new §5.10, §6.1, §6.3, conclusion (26 pages); in Paper 2: abstract, §4.2, §4.5, §5.1, §6.1, §6.3, conclusion (23 pages)). `rc_reviewer_runs2.ipynb` (3 min, `results/rv3_*.csv`; all rows that
+  repeat sections 8, 8b, 15 and 11 reproduce the old CSVs exactly; `ca_experiment` takes `ver_cols`). Thresholds (`rv3_thresholds_ci.csv`): at 1%
+  false positives augmented 93.7% (mouse) / 81.1% (three groups), pacing-aware under mouse+keys+pacing 39.7%; calibration-half thresholds at 5%:
+  95.1% / 73.7%, realised 6.5-7.2%; nominal 1% realises 2.0-3.7% (134-200 test human sessions per seed). Agent as unit, n=7
+  (`rv3_agent_unit_baselines.csv`): augmented vs one detector per group +7.3 (1.9-13.7) / +7.0 (2.3-12.4), vs masking +12.5 (8.3-18.1) with three
+  groups faked, 7 of 7 agents, p=0.0156 (Holm over 32: n.s.); mouse only: gain from one agent; pacing-aware vs per-group under mouse+keys+pacing
+  -0.3 (-6.5 to 4.3). CA (`rv3_ca_verifier_cols_ci.csv`): verifier without the mouse group catches 36.8% of other humans, 56.0% of agents (fusion
+  22.0% of other humans); mouse group only 69.3 / 89.7 / 1.0% (other human / agent / victim's mouse). At 1% false rejections
+  (`rv3_ca_thresholds_ci.csv`): verifier 65.6% of other humans, fusion 82.8% of agents with the victim's mouse and 24.6% of other humans.
+  Participant as unit (`rv3_ca_user_unit_ci.csv`): verifier other humans 76.2 (72.5-81.0), fusion + victim's mouse 99.9 (96.1-100); agent type as
+  unit (`rv3_ca_loao_per_type.csv`): fusion + victim's mouse 97.4 (93.2-99.8).
+  Event-level substitution (`rc_event_substitution.ipynb`, 9 min, needs `data/raw`; `rc_event_substitution{,_ci,_per_agent,_features}.csv`;
+  section 15 rows reproduce exactly; 40 sessions per held-out agent and seed, donor = test participant's session on the same task; all 84 features
+  recomputed from the merged events). Replay of the donor's events: mouse 94.3% (feature level, same pairs: 99.8%), mouse+scroll 94.3%,
+  mouse+scroll+keys 15.9% (14.7-17.1) against 94.7% at feature level: clicks and key presses carry the donor's pacing, so "three groups faked,
+  pacing kept" does not exist as a replay. Pacing-aware 15.3%, one detector per group 13.2 / 14.3%. Donor's movement bound to the agent's own
+  clicks (agent timing kept): augmented 99.8%, standard 21.1%.
+  CDP vs OS per feature (harness `scripts/input_path_shift.py` -> `results/input_path_shift.csv`): `mf_mm_vcv_med`, `mf_mm_zero_frac`, `mf_mm_dt_cv`
+  separate the two input paths completely for the scripted agent, Claude and Qwen4; scroll features for scripted and Qwen4, less for Claude;
+  keys and pacing do not differ.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,

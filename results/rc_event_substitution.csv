@@ -1,0 +1,2801 @@
+model,level,attack,held_out_agent,seed,n,tpr_at_5fpr,tpr_at_1fpr
+standard,feature,none,Atlas Agent,0,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,0,40,0.1,0.0
+standard,feature,mouse+scroll,Atlas Agent,0,40,0.1,0.0
+standard,feature,mouse+scroll+keys,Atlas Agent,0,40,0.1,0.0
+standard,event,replay: mouse,Atlas Agent,0,40,0.1,0.05
+standard,event,replay: mouse+scroll,Atlas Agent,0,40,0.1,0.05
+standard,event,replay: mouse+scroll+keys,Atlas Agent,0,40,0.1,0.05
+standard,event,bound movement,Atlas Agent,0,38,0.23684210526315788,0.0
+augmented,feature,none,Atlas Agent,0,40,1.0,0.875
+augmented,feature,mouse,Atlas Agent,0,40,1.0,0.7
+augmented,feature,mouse+scroll,Atlas Agent,0,40,1.0,0.7
+augmented,feature,mouse+scroll+keys,Atlas Agent,0,40,0.8,0.4
+augmented,event,replay: mouse,Atlas Agent,0,40,0.95,0.25
+augmented,event,replay: mouse+scroll,Atlas Agent,0,40,0.95,0.25
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,0,40,0.275,0.075
+augmented,event,bound movement,Atlas Agent,0,38,1.0,0.5
+augmented with pacing,feature,none,Atlas Agent,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,0,40,0.975,0.725
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,0,40,0.725,0.475
+augmented with pacing,event,replay: mouse,Atlas Agent,0,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,0,40,0.95,0.55
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,0,40,0.325,0.15
+augmented with pacing,event,bound movement,Atlas Agent,0,38,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,0,40,0.7,0.575
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,0,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,0,40,0.3,0.175
+"one detector per group, maximum",event,bound movement,Atlas Agent,0,38,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,0,40,1.0,0.7
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,0,40,0.7,0.075
+"one detector per group, mean",event,replay: mouse,Atlas Agent,0,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,0,40,1.0,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,0,40,0.325,0.025
+"one detector per group, mean",event,bound movement,Atlas Agent,0,38,1.0,1.0
+standard,feature,none,Browser Use,0,40,1.0,1.0
+standard,feature,mouse,Browser Use,0,40,0.175,0.1
+standard,feature,mouse+scroll,Browser Use,0,40,0.175,0.1
+standard,feature,mouse+scroll+keys,Browser Use,0,40,0.175,0.1
+standard,event,replay: mouse,Browser Use,0,40,0.15,0.15
+standard,event,replay: mouse+scroll,Browser Use,0,40,0.15,0.15
+standard,event,replay: mouse+scroll+keys,Browser Use,0,40,0.15,0.15
+standard,event,bound movement,Browser Use,0,35,0.37142857142857144,0.08571428571428572
+augmented,feature,none,Browser Use,0,40,1.0,1.0
+augmented,feature,mouse,Browser Use,0,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,0,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,0,40,1.0,0.675
+augmented,event,replay: mouse,Browser Use,0,40,1.0,0.95
+augmented,event,replay: mouse+scroll,Browser Use,0,40,1.0,0.925
+augmented,event,replay: mouse+scroll+keys,Browser Use,0,40,0.1,0.0
+augmented,event,bound movement,Browser Use,0,35,1.0,1.0
+augmented with pacing,feature,none,Browser Use,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,0,40,1.0,0.725
+augmented with pacing,event,replay: mouse,Browser Use,0,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,0,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,0,40,0.075,0.0
+augmented with pacing,event,bound movement,Browser Use,0,35,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,0,40,0.05,0.025
+"one detector per group, maximum",event,bound movement,Browser Use,0,35,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,0,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Browser Use,0,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,0,40,1.0,0.825
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,0,40,0.075,0.0
+"one detector per group, mean",event,bound movement,Browser Use,0,35,1.0,1.0
+standard,feature,none,ChatGPT Agent,0,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,0,40,0.3,0.05
+standard,feature,mouse+scroll,ChatGPT Agent,0,40,0.3,0.05
+standard,feature,mouse+scroll+keys,ChatGPT Agent,0,40,0.275,0.05
+standard,event,replay: mouse,ChatGPT Agent,0,40,0.1,0.025
+standard,event,replay: mouse+scroll,ChatGPT Agent,0,40,0.1,0.025
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.1,0.025
+standard,event,bound movement,ChatGPT Agent,0,36,0.25,0.1111111111111111
+augmented,feature,none,ChatGPT Agent,0,40,1.0,1.0
+augmented,feature,mouse,ChatGPT Agent,0,40,1.0,0.825
+augmented,feature,mouse+scroll,ChatGPT Agent,0,40,1.0,0.825
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,0,40,0.875,0.675
+augmented,event,replay: mouse,ChatGPT Agent,0,40,0.875,0.525
+augmented,event,replay: mouse+scroll,ChatGPT Agent,0,40,0.875,0.55
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.2,0.15
+augmented,event,bound movement,ChatGPT Agent,0,36,1.0,0.8055555555555556
+augmented with pacing,feature,none,ChatGPT Agent,0,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,0,40,0.825,0.175
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,0,40,0.875,0.25
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,0,40,0.725,0.125
+augmented with pacing,event,replay: mouse,ChatGPT Agent,0,40,0.85,0.175
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,0,40,0.85,0.3
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.2,0.1
+augmented with pacing,event,bound movement,ChatGPT Agent,0,36,0.9166666666666666,0.19444444444444445
+"one detector per group, maximum",feature,none,ChatGPT Agent,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,0,40,0.675,0.2
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,0,40,0.675,0.2
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,0,40,0.6,0.2
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,0,40,0.625,0.25
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,0,40,0.625,0.25
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.2,0.15
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,0,36,0.6944444444444444,0.2222222222222222
+"one detector per group, mean",feature,none,ChatGPT Agent,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,0,40,0.85,0.75
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,0,40,0.85,0.775
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,0,40,0.675,0.175
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,0,40,0.725,0.45
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,0,40,0.75,0.55
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,0,40,0.2,0.15
+"one detector per group, mean",event,bound movement,ChatGPT Agent,0,36,0.8333333333333334,0.75
+standard,feature,none,Claude,0,40,1.0,1.0
+standard,feature,mouse,Claude,0,40,0.225,0.0
+standard,feature,mouse+scroll,Claude,0,40,0.225,0.0
+standard,feature,mouse+scroll+keys,Claude,0,40,0.2,0.0
+standard,event,replay: mouse,Claude,0,40,0.175,0.0
+standard,event,replay: mouse+scroll,Claude,0,40,0.175,0.0
+standard,event,replay: mouse+scroll+keys,Claude,0,40,0.0,0.0
+standard,event,bound movement,Claude,0,36,0.3055555555555556,0.027777777777777776
+augmented,feature,none,Claude,0,40,1.0,1.0
+augmented,feature,mouse,Claude,0,40,1.0,0.975
+augmented,feature,mouse+scroll,Claude,0,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,0,40,1.0,0.725
+augmented,event,replay: mouse,Claude,0,40,0.925,0.65
+augmented,event,replay: mouse+scroll,Claude,0,40,0.925,0.75
+augmented,event,replay: mouse+scroll+keys,Claude,0,40,0.2,0.025
+augmented,event,bound movement,Claude,0,36,1.0,1.0
+augmented with pacing,feature,none,Claude,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,0,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Claude,0,40,1.0,0.9
+augmented with pacing,event,replay: mouse,Claude,0,40,0.975,0.875
+augmented with pacing,event,replay: mouse+scroll,Claude,0,40,0.95,0.65
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,0,40,0.2,0.0
+augmented with pacing,event,bound movement,Claude,0,36,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Claude,0,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,0,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Claude,0,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,0,40,1.0,0.75
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,0,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Claude,0,36,1.0,1.0
+"one detector per group, mean",feature,none,Claude,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,0,40,1.0,0.075
+"one detector per group, mean",event,replay: mouse,Claude,0,40,1.0,0.875
+"one detector per group, mean",event,replay: mouse+scroll,Claude,0,40,1.0,0.55
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,0,40,0.2,0.0
+"one detector per group, mean",event,bound movement,Claude,0,36,1.0,1.0
+standard,feature,none,Comet,0,40,1.0,1.0
+standard,feature,mouse,Comet,0,40,0.15,0.05
+standard,feature,mouse+scroll,Comet,0,40,0.15,0.05
+standard,feature,mouse+scroll+keys,Comet,0,40,0.075,0.05
+standard,event,replay: mouse,Comet,0,40,0.05,0.025
+standard,event,replay: mouse+scroll,Comet,0,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Comet,0,40,0.05,0.025
+standard,event,bound movement,Comet,0,34,0.08823529411764706,0.029411764705882353
+augmented,feature,none,Comet,0,40,1.0,1.0
+augmented,feature,mouse,Comet,0,40,1.0,0.9
+augmented,feature,mouse+scroll,Comet,0,40,1.0,0.875
+augmented,feature,mouse+scroll+keys,Comet,0,40,0.95,0.625
+augmented,event,replay: mouse,Comet,0,40,0.95,0.55
+augmented,event,replay: mouse+scroll,Comet,0,40,0.95,0.5
+augmented,event,replay: mouse+scroll+keys,Comet,0,40,0.25,0.075
+augmented,event,bound movement,Comet,0,34,1.0,0.9117647058823529
+augmented with pacing,feature,none,Comet,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,0,40,1.0,0.925
+augmented with pacing,feature,mouse+scroll+keys,Comet,0,40,0.9,0.65
+augmented with pacing,event,replay: mouse,Comet,0,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Comet,0,40,0.9,0.775
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,0,40,0.35,0.05
+augmented with pacing,event,bound movement,Comet,0,34,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,0,40,0.85,0.6
+"one detector per group, maximum",event,replay: mouse,Comet,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,0,40,0.3,0.15
+"one detector per group, maximum",event,bound movement,Comet,0,34,1.0,1.0
+"one detector per group, mean",feature,none,Comet,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,0,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,0,40,0.925,0.05
+"one detector per group, mean",event,replay: mouse,Comet,0,40,1.0,0.95
+"one detector per group, mean",event,replay: mouse+scroll,Comet,0,40,1.0,0.675
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,0,40,0.325,0.0
+"one detector per group, mean",event,bound movement,Comet,0,34,1.0,1.0
+standard,feature,none,Manus,0,40,1.0,1.0
+standard,feature,mouse,Manus,0,40,0.1,0.025
+standard,feature,mouse+scroll,Manus,0,40,0.1,0.025
+standard,feature,mouse+scroll+keys,Manus,0,40,0.1,0.025
+standard,event,replay: mouse,Manus,0,40,0.075,0.025
+standard,event,replay: mouse+scroll,Manus,0,40,0.075,0.025
+standard,event,replay: mouse+scroll+keys,Manus,0,40,0.075,0.025
+standard,event,bound movement,Manus,0,37,0.32432432432432434,0.10810810810810811
+augmented,feature,none,Manus,0,40,1.0,1.0
+augmented,feature,mouse,Manus,0,40,1.0,0.95
+augmented,feature,mouse+scroll,Manus,0,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Manus,0,40,0.95,0.925
+augmented,event,replay: mouse,Manus,0,40,0.925,0.825
+augmented,event,replay: mouse+scroll,Manus,0,40,0.925,0.8
+augmented,event,replay: mouse+scroll+keys,Manus,0,40,0.075,0.025
+augmented,event,bound movement,Manus,0,37,1.0,0.9459459459459459
+augmented with pacing,feature,none,Manus,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,0,40,0.975,0.975
+augmented with pacing,feature,mouse+scroll+keys,Manus,0,40,0.975,0.95
+augmented with pacing,event,replay: mouse,Manus,0,40,0.975,0.9
+augmented with pacing,event,replay: mouse+scroll,Manus,0,40,0.875,0.7
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,0,40,0.15,0.0
+augmented with pacing,event,bound movement,Manus,0,37,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,0,40,1.0,0.925
+"one detector per group, maximum",feature,mouse+scroll,Manus,0,40,0.95,0.85
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,0,40,0.95,0.85
+"one detector per group, maximum",event,replay: mouse,Manus,0,40,0.95,0.85
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,0,40,0.725,0.45
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,0,40,0.125,0.025
+"one detector per group, maximum",event,bound movement,Manus,0,37,1.0,0.9459459459459459
+"one detector per group, mean",feature,none,Manus,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,0,40,0.95,0.95
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,0,40,0.95,0.5
+"one detector per group, mean",event,replay: mouse,Manus,0,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Manus,0,40,0.85,0.8
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,0,40,0.125,0.025
+"one detector per group, mean",event,bound movement,Manus,0,37,1.0,1.0
+standard,feature,none,Skyvern,0,40,1.0,1.0
+standard,feature,mouse,Skyvern,0,40,0.05,0.0
+standard,feature,mouse+scroll,Skyvern,0,40,0.05,0.0
+standard,feature,mouse+scroll+keys,Skyvern,0,40,0.05,0.0
+standard,event,replay: mouse,Skyvern,0,40,0.0,0.0
+standard,event,replay: mouse+scroll,Skyvern,0,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Skyvern,0,40,0.0,0.0
+standard,event,bound movement,Skyvern,0,36,0.1111111111111111,0.0
+augmented,feature,none,Skyvern,0,40,1.0,1.0
+augmented,feature,mouse,Skyvern,0,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,0,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,0,40,0.95,0.85
+augmented,event,replay: mouse,Skyvern,0,40,1.0,0.775
+augmented,event,replay: mouse+scroll,Skyvern,0,40,1.0,0.825
+augmented,event,replay: mouse+scroll+keys,Skyvern,0,40,0.1,0.025
+augmented,event,bound movement,Skyvern,0,36,1.0,0.9444444444444444
+augmented with pacing,feature,none,Skyvern,0,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,0,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,0,40,0.975,0.95
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,0,40,0.875,0.8
+augmented with pacing,event,replay: mouse,Skyvern,0,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,0,40,1.0,0.9
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,0,40,0.15,0.0
+augmented with pacing,event,bound movement,Skyvern,0,36,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,0,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,0,40,0.9,0.725
+"one detector per group, maximum",event,replay: mouse,Skyvern,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,0,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,0,40,0.025,0.0
+"one detector per group, maximum",event,bound movement,Skyvern,0,36,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,0,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,0,40,1.0,0.95
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,0,40,0.9,0.075
+"one detector per group, mean",event,replay: mouse,Skyvern,0,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,0,40,1.0,0.725
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,0,40,0.05,0.0
+"one detector per group, mean",event,bound movement,Skyvern,0,36,1.0,1.0
+standard,feature,none,Atlas Agent,1,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,1,40,0.05,0.025
+standard,feature,mouse+scroll,Atlas Agent,1,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Atlas Agent,1,40,0.05,0.025
+standard,event,replay: mouse,Atlas Agent,1,40,0.075,0.05
+standard,event,replay: mouse+scroll,Atlas Agent,1,40,0.075,0.05
+standard,event,replay: mouse+scroll+keys,Atlas Agent,1,40,0.075,0.05
+standard,event,bound movement,Atlas Agent,1,33,0.06060606060606061,0.030303030303030304
+augmented,feature,none,Atlas Agent,1,40,1.0,0.975
+augmented,feature,mouse,Atlas Agent,1,40,1.0,0.775
+augmented,feature,mouse+scroll,Atlas Agent,1,40,1.0,0.775
+augmented,feature,mouse+scroll+keys,Atlas Agent,1,40,0.8,0.5
+augmented,event,replay: mouse,Atlas Agent,1,40,0.925,0.55
+augmented,event,replay: mouse+scroll,Atlas Agent,1,40,0.925,0.55
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,1,40,0.15,0.025
+augmented,event,bound movement,Atlas Agent,1,33,1.0,0.5757575757575758
+augmented with pacing,feature,none,Atlas Agent,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,1,40,0.9,0.6
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,1,40,0.675,0.325
+augmented with pacing,event,replay: mouse,Atlas Agent,1,40,1.0,0.95
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,1,40,0.875,0.275
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,1,40,0.1,0.025
+augmented with pacing,event,bound movement,Atlas Agent,1,33,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,1,40,0.625,0.525
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,1,40,0.95,0.9
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,1,40,0.1,0.025
+"one detector per group, maximum",event,bound movement,Atlas Agent,1,33,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,1,40,1.0,0.6
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,1,40,0.65,0.0
+"one detector per group, mean",event,replay: mouse,Atlas Agent,1,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,1,40,1.0,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,1,40,0.1,0.0
+"one detector per group, mean",event,bound movement,Atlas Agent,1,33,1.0,1.0
+standard,feature,none,Browser Use,1,40,1.0,1.0
+standard,feature,mouse,Browser Use,1,40,0.025,0.0
+standard,feature,mouse+scroll,Browser Use,1,40,0.025,0.0
+standard,feature,mouse+scroll+keys,Browser Use,1,40,0.025,0.0
+standard,event,replay: mouse,Browser Use,1,40,0.0,0.0
+standard,event,replay: mouse+scroll,Browser Use,1,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Browser Use,1,40,0.0,0.0
+standard,event,bound movement,Browser Use,1,36,0.16666666666666666,0.05555555555555555
+augmented,feature,none,Browser Use,1,40,1.0,1.0
+augmented,feature,mouse,Browser Use,1,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,1,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,1,40,1.0,0.8
+augmented,event,replay: mouse,Browser Use,1,40,1.0,0.675
+augmented,event,replay: mouse+scroll,Browser Use,1,40,1.0,0.675
+augmented,event,replay: mouse+scroll+keys,Browser Use,1,40,0.2,0.025
+augmented,event,bound movement,Browser Use,1,36,1.0,1.0
+augmented with pacing,feature,none,Browser Use,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,1,40,1.0,0.675
+augmented with pacing,event,replay: mouse,Browser Use,1,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,1,40,0.975,0.75
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,1,40,0.2,0.1
+augmented with pacing,event,bound movement,Browser Use,1,36,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,1,40,0.175,0.025
+"one detector per group, maximum",event,bound movement,Browser Use,1,36,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,1,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Browser Use,1,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,1,40,1.0,0.825
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,1,40,0.225,0.025
+"one detector per group, mean",event,bound movement,Browser Use,1,36,1.0,1.0
+standard,feature,none,ChatGPT Agent,1,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,1,40,0.025,0.0
+standard,feature,mouse+scroll,ChatGPT Agent,1,40,0.025,0.0
+standard,feature,mouse+scroll+keys,ChatGPT Agent,1,40,0.025,0.0
+standard,event,replay: mouse,ChatGPT Agent,1,40,0.05,0.0
+standard,event,replay: mouse+scroll,ChatGPT Agent,1,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.05,0.025
+standard,event,bound movement,ChatGPT Agent,1,37,0.16216216216216217,0.08108108108108109
+augmented,feature,none,ChatGPT Agent,1,40,1.0,1.0
+augmented,feature,mouse,ChatGPT Agent,1,40,1.0,0.975
+augmented,feature,mouse+scroll,ChatGPT Agent,1,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,1,40,0.875,0.6
+augmented,event,replay: mouse,ChatGPT Agent,1,40,0.975,0.8
+augmented,event,replay: mouse+scroll,ChatGPT Agent,1,40,0.975,0.825
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.2,0.125
+augmented,event,bound movement,ChatGPT Agent,1,37,1.0,0.9459459459459459
+augmented with pacing,feature,none,ChatGPT Agent,1,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,1,40,0.85,0.125
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,1,40,0.925,0.25
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,1,40,0.65,0.1
+augmented with pacing,event,replay: mouse,ChatGPT Agent,1,40,0.925,0.125
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,1,40,0.95,0.15
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.075,0.025
+augmented with pacing,event,bound movement,ChatGPT Agent,1,37,0.972972972972973,0.16216216216216217
+"one detector per group, maximum",feature,none,ChatGPT Agent,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,1,40,0.65,0.325
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,1,40,0.675,0.325
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,1,40,0.6,0.325
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,1,40,0.525,0.25
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,1,40,0.525,0.25
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.125,0.05
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,1,37,0.6486486486486487,0.2972972972972973
+"one detector per group, mean",feature,none,ChatGPT Agent,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,1,40,0.875,0.775
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,1,40,0.9,0.8
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,1,40,0.625,0.35
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,1,40,0.75,0.575
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,1,40,0.75,0.625
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,1,40,0.125,0.05
+"one detector per group, mean",event,bound movement,ChatGPT Agent,1,37,0.8918918918918919,0.7837837837837838
+standard,feature,none,Claude,1,40,1.0,1.0
+standard,feature,mouse,Claude,1,40,0.275,0.0
+standard,feature,mouse+scroll,Claude,1,40,0.275,0.0
+standard,feature,mouse+scroll+keys,Claude,1,40,0.125,0.0
+standard,event,replay: mouse,Claude,1,40,0.275,0.0
+standard,event,replay: mouse+scroll,Claude,1,40,0.275,0.0
+standard,event,replay: mouse+scroll+keys,Claude,1,40,0.025,0.0
+standard,event,bound movement,Claude,1,36,0.3611111111111111,0.08333333333333333
+augmented,feature,none,Claude,1,40,1.0,1.0
+augmented,feature,mouse,Claude,1,40,1.0,0.95
+augmented,feature,mouse+scroll,Claude,1,40,1.0,0.875
+augmented,feature,mouse+scroll+keys,Claude,1,40,1.0,0.725
+augmented,event,replay: mouse,Claude,1,40,0.975,0.55
+augmented,event,replay: mouse+scroll,Claude,1,40,0.975,0.525
+augmented,event,replay: mouse+scroll+keys,Claude,1,40,0.05,0.0
+augmented,event,bound movement,Claude,1,36,1.0,1.0
+augmented with pacing,feature,none,Claude,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,1,40,1.0,0.75
+augmented with pacing,feature,mouse+scroll+keys,Claude,1,40,1.0,0.525
+augmented with pacing,event,replay: mouse,Claude,1,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Claude,1,40,0.975,0.575
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,1,40,0.05,0.025
+augmented with pacing,event,bound movement,Claude,1,36,1.0,0.9722222222222222
+"one detector per group, maximum",feature,none,Claude,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Claude,1,40,1.0,0.875
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,1,40,1.0,0.875
+"one detector per group, maximum",event,replay: mouse,Claude,1,40,1.0,0.95
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,1,40,1.0,0.825
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,1,40,0.1,0.025
+"one detector per group, maximum",event,bound movement,Claude,1,36,1.0,1.0
+"one detector per group, mean",feature,none,Claude,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,1,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Claude,1,40,1.0,0.95
+"one detector per group, mean",event,replay: mouse+scroll,Claude,1,40,1.0,0.7
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,1,40,0.1,0.025
+"one detector per group, mean",event,bound movement,Claude,1,36,1.0,1.0
+standard,feature,none,Comet,1,40,1.0,1.0
+standard,feature,mouse,Comet,1,40,0.075,0.025
+standard,feature,mouse+scroll,Comet,1,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Comet,1,40,0.075,0.025
+standard,event,replay: mouse,Comet,1,40,0.1,0.075
+standard,event,replay: mouse+scroll,Comet,1,40,0.1,0.075
+standard,event,replay: mouse+scroll+keys,Comet,1,40,0.125,0.05
+standard,event,bound movement,Comet,1,36,0.1388888888888889,0.1111111111111111
+augmented,feature,none,Comet,1,40,1.0,1.0
+augmented,feature,mouse,Comet,1,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,1,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,1,40,0.925,0.875
+augmented,event,replay: mouse,Comet,1,40,0.975,0.875
+augmented,event,replay: mouse+scroll,Comet,1,40,0.975,0.875
+augmented,event,replay: mouse+scroll+keys,Comet,1,40,0.35,0.25
+augmented,event,bound movement,Comet,1,36,1.0,1.0
+augmented with pacing,feature,none,Comet,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,1,40,1.0,0.775
+augmented with pacing,feature,mouse+scroll+keys,Comet,1,40,0.85,0.5
+augmented with pacing,event,replay: mouse,Comet,1,40,1.0,0.95
+augmented with pacing,event,replay: mouse+scroll,Comet,1,40,0.95,0.675
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,1,40,0.325,0.15
+augmented with pacing,event,bound movement,Comet,1,36,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,1,40,0.85,0.65
+"one detector per group, maximum",event,replay: mouse,Comet,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,1,40,0.325,0.125
+"one detector per group, maximum",event,bound movement,Comet,1,36,1.0,1.0
+"one detector per group, mean",feature,none,Comet,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,1,40,1.0,0.85
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,1,40,0.875,0.0
+"one detector per group, mean",event,replay: mouse,Comet,1,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Comet,1,40,1.0,0.65
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,1,40,0.3,0.0
+"one detector per group, mean",event,bound movement,Comet,1,36,1.0,1.0
+standard,feature,none,Manus,1,40,1.0,1.0
+standard,feature,mouse,Manus,1,40,0.0,0.0
+standard,feature,mouse+scroll,Manus,1,40,0.0,0.0
+standard,feature,mouse+scroll+keys,Manus,1,40,0.0,0.0
+standard,event,replay: mouse,Manus,1,40,0.05,0.0
+standard,event,replay: mouse+scroll,Manus,1,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Manus,1,40,0.0,0.0
+standard,event,bound movement,Manus,1,37,0.21621621621621623,0.05405405405405406
+augmented,feature,none,Manus,1,40,1.0,1.0
+augmented,feature,mouse,Manus,1,40,1.0,0.95
+augmented,feature,mouse+scroll,Manus,1,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Manus,1,40,0.975,0.95
+augmented,event,replay: mouse,Manus,1,40,0.975,0.75
+augmented,event,replay: mouse+scroll,Manus,1,40,0.975,0.75
+augmented,event,replay: mouse+scroll+keys,Manus,1,40,0.125,0.075
+augmented,event,bound movement,Manus,1,37,1.0,0.9459459459459459
+augmented with pacing,feature,none,Manus,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,1,40,1.0,0.95
+augmented with pacing,feature,mouse+scroll+keys,Manus,1,40,0.975,0.95
+augmented with pacing,event,replay: mouse,Manus,1,40,0.975,0.975
+augmented with pacing,event,replay: mouse+scroll,Manus,1,40,0.95,0.75
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,1,40,0.175,0.025
+augmented with pacing,event,bound movement,Manus,1,37,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Manus,1,40,0.975,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,1,40,0.975,0.95
+"one detector per group, maximum",event,replay: mouse,Manus,1,40,0.925,0.85
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,1,40,0.725,0.65
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,1,40,0.2,0.125
+"one detector per group, maximum",event,bound movement,Manus,1,37,1.0,1.0
+"one detector per group, mean",feature,none,Manus,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,1,40,0.975,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,1,40,0.975,0.925
+"one detector per group, mean",event,replay: mouse,Manus,1,40,0.975,0.95
+"one detector per group, mean",event,replay: mouse+scroll,Manus,1,40,0.8,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,1,40,0.225,0.075
+"one detector per group, mean",event,bound movement,Manus,1,37,1.0,1.0
+standard,feature,none,Skyvern,1,40,1.0,1.0
+standard,feature,mouse,Skyvern,1,40,0.15,0.025
+standard,feature,mouse+scroll,Skyvern,1,40,0.15,0.025
+standard,feature,mouse+scroll+keys,Skyvern,1,40,0.125,0.0
+standard,event,replay: mouse,Skyvern,1,40,0.075,0.0
+standard,event,replay: mouse+scroll,Skyvern,1,40,0.075,0.0
+standard,event,replay: mouse+scroll+keys,Skyvern,1,40,0.05,0.0
+standard,event,bound movement,Skyvern,1,34,0.35294117647058826,0.029411764705882353
+augmented,feature,none,Skyvern,1,40,1.0,1.0
+augmented,feature,mouse,Skyvern,1,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,1,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,1,40,1.0,0.975
+augmented,event,replay: mouse,Skyvern,1,40,1.0,0.775
+augmented,event,replay: mouse+scroll,Skyvern,1,40,1.0,0.775
+augmented,event,replay: mouse+scroll+keys,Skyvern,1,40,0.15,0.05
+augmented,event,bound movement,Skyvern,1,34,1.0,1.0
+augmented with pacing,feature,none,Skyvern,1,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,1,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,1,40,1.0,0.95
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,1,40,0.975,0.475
+augmented with pacing,event,replay: mouse,Skyvern,1,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,1,40,1.0,0.625
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,1,40,0.125,0.0
+augmented with pacing,event,bound movement,Skyvern,1,34,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,1,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,1,40,0.975,0.9
+"one detector per group, maximum",event,replay: mouse,Skyvern,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,1,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,1,40,0.075,0.05
+"one detector per group, maximum",event,bound movement,Skyvern,1,34,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,1,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,1,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,1,40,0.975,0.05
+"one detector per group, mean",event,replay: mouse,Skyvern,1,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,1,40,1.0,0.7
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,1,40,0.075,0.0
+"one detector per group, mean",event,bound movement,Skyvern,1,34,1.0,1.0
+standard,feature,none,Atlas Agent,2,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,2,40,0.05,0.0
+standard,feature,mouse+scroll,Atlas Agent,2,40,0.05,0.0
+standard,feature,mouse+scroll+keys,Atlas Agent,2,40,0.05,0.0
+standard,event,replay: mouse,Atlas Agent,2,40,0.075,0.0
+standard,event,replay: mouse+scroll,Atlas Agent,2,40,0.075,0.0
+standard,event,replay: mouse+scroll+keys,Atlas Agent,2,40,0.075,0.0
+standard,event,bound movement,Atlas Agent,2,38,0.07894736842105263,0.0
+augmented,feature,none,Atlas Agent,2,40,1.0,0.975
+augmented,feature,mouse,Atlas Agent,2,40,1.0,0.8
+augmented,feature,mouse+scroll,Atlas Agent,2,40,1.0,0.75
+augmented,feature,mouse+scroll+keys,Atlas Agent,2,40,0.875,0.375
+augmented,event,replay: mouse,Atlas Agent,2,40,0.925,0.55
+augmented,event,replay: mouse+scroll,Atlas Agent,2,40,0.925,0.375
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.0
+augmented,event,bound movement,Atlas Agent,2,38,1.0,0.6842105263157895
+augmented with pacing,feature,none,Atlas Agent,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,2,40,1.0,0.45
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,2,40,0.675,0.275
+augmented with pacing,event,replay: mouse,Atlas Agent,2,40,1.0,0.925
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,2,40,0.875,0.25
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,2,40,0.075,0.0
+augmented with pacing,event,bound movement,Atlas Agent,2,38,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,2,40,0.65,0.5
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,2,40,1.0,0.95
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,2,40,0.15,0.025
+"one detector per group, maximum",event,bound movement,Atlas Agent,2,38,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,2,40,1.0,0.65
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,2,40,0.6,0.0
+"one detector per group, mean",event,replay: mouse,Atlas Agent,2,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,2,40,1.0,0.625
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,2,40,0.125,0.0
+"one detector per group, mean",event,bound movement,Atlas Agent,2,38,1.0,1.0
+standard,feature,none,Browser Use,2,40,1.0,1.0
+standard,feature,mouse,Browser Use,2,40,0.075,0.025
+standard,feature,mouse+scroll,Browser Use,2,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Browser Use,2,40,0.075,0.025
+standard,event,replay: mouse,Browser Use,2,40,0.1,0.025
+standard,event,replay: mouse+scroll,Browser Use,2,40,0.1,0.025
+standard,event,replay: mouse+scroll+keys,Browser Use,2,40,0.1,0.025
+standard,event,bound movement,Browser Use,2,38,0.15789473684210525,0.0
+augmented,feature,none,Browser Use,2,40,1.0,1.0
+augmented,feature,mouse,Browser Use,2,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,2,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,2,40,1.0,0.975
+augmented,event,replay: mouse,Browser Use,2,40,1.0,0.75
+augmented,event,replay: mouse+scroll,Browser Use,2,40,1.0,0.775
+augmented,event,replay: mouse+scroll+keys,Browser Use,2,40,0.15,0.0
+augmented,event,bound movement,Browser Use,2,38,1.0,1.0
+augmented with pacing,feature,none,Browser Use,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,2,40,1.0,0.675
+augmented with pacing,event,replay: mouse,Browser Use,2,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,2,40,1.0,0.875
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,2,40,0.125,0.025
+augmented with pacing,event,bound movement,Browser Use,2,38,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,2,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Browser Use,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,2,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Browser Use,2,38,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,2,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Browser Use,2,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,2,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,2,40,0.125,0.0
+"one detector per group, mean",event,bound movement,Browser Use,2,38,1.0,1.0
+standard,feature,none,ChatGPT Agent,2,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,2,40,0.3,0.0
+standard,feature,mouse+scroll,ChatGPT Agent,2,40,0.3,0.0
+standard,feature,mouse+scroll+keys,ChatGPT Agent,2,40,0.175,0.0
+standard,event,replay: mouse,ChatGPT Agent,2,40,0.1,0.025
+standard,event,replay: mouse+scroll,ChatGPT Agent,2,40,0.1,0.025
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.15,0.025
+standard,event,bound movement,ChatGPT Agent,2,39,0.41025641025641024,0.1282051282051282
+augmented,feature,none,ChatGPT Agent,2,40,1.0,0.925
+augmented,feature,mouse,ChatGPT Agent,2,40,1.0,0.65
+augmented,feature,mouse+scroll,ChatGPT Agent,2,40,1.0,0.625
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,2,40,0.7,0.325
+augmented,event,replay: mouse,ChatGPT Agent,2,40,0.9,0.475
+augmented,event,replay: mouse+scroll,ChatGPT Agent,2,40,0.9,0.475
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.125,0.025
+augmented,event,bound movement,ChatGPT Agent,2,39,1.0,0.6666666666666666
+augmented with pacing,feature,none,ChatGPT Agent,2,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,2,40,0.85,0.125
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,2,40,0.825,0.2
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,2,40,0.45,0.125
+augmented with pacing,event,replay: mouse,ChatGPT Agent,2,40,0.6,0.175
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,2,40,0.7,0.25
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.075,0.025
+augmented with pacing,event,bound movement,ChatGPT Agent,2,39,0.9230769230769231,0.1794871794871795
+"one detector per group, maximum",feature,none,ChatGPT Agent,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,2,40,0.425,0.2
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,2,40,0.425,0.2
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,2,40,0.425,0.2
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,2,40,0.3,0.225
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,2,40,0.3,0.225
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.05,0.025
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,2,39,0.41025641025641024,0.1794871794871795
+"one detector per group, mean",feature,none,ChatGPT Agent,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,2,40,0.55,0.475
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,2,40,0.55,0.5
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,2,40,0.45,0.025
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,2,40,0.375,0.3
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,2,40,0.375,0.3
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,2,40,0.05,0.025
+"one detector per group, mean",event,bound movement,ChatGPT Agent,2,39,0.5384615384615384,0.46153846153846156
+standard,feature,none,Claude,2,40,1.0,1.0
+standard,feature,mouse,Claude,2,40,0.15,0.05
+standard,feature,mouse+scroll,Claude,2,40,0.15,0.05
+standard,feature,mouse+scroll+keys,Claude,2,40,0.075,0.025
+standard,event,replay: mouse,Claude,2,40,0.125,0.025
+standard,event,replay: mouse+scroll,Claude,2,40,0.15,0.025
+standard,event,replay: mouse+scroll+keys,Claude,2,40,0.075,0.025
+standard,event,bound movement,Claude,2,36,0.3055555555555556,0.1388888888888889
+augmented,feature,none,Claude,2,40,1.0,1.0
+augmented,feature,mouse,Claude,2,40,1.0,0.875
+augmented,feature,mouse+scroll,Claude,2,40,1.0,0.85
+augmented,feature,mouse+scroll+keys,Claude,2,40,1.0,0.675
+augmented,event,replay: mouse,Claude,2,40,1.0,0.625
+augmented,event,replay: mouse+scroll,Claude,2,40,1.0,0.65
+augmented,event,replay: mouse+scroll+keys,Claude,2,40,0.2,0.05
+augmented,event,bound movement,Claude,2,36,1.0,1.0
+augmented with pacing,feature,none,Claude,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Claude,2,40,1.0,0.925
+augmented with pacing,event,replay: mouse,Claude,2,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Claude,2,40,0.975,0.9
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,2,40,0.225,0.175
+augmented with pacing,event,bound movement,Claude,2,36,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,2,40,1.0,0.875
+"one detector per group, maximum",feature,mouse,Claude,2,40,1.0,0.85
+"one detector per group, maximum",feature,mouse+scroll,Claude,2,40,1.0,0.65
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,2,40,1.0,0.65
+"one detector per group, maximum",event,replay: mouse,Claude,2,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,2,40,1.0,0.6
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,2,40,0.175,0.125
+"one detector per group, maximum",event,bound movement,Claude,2,36,1.0,0.8333333333333334
+"one detector per group, mean",feature,none,Claude,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,2,40,1.0,0.075
+"one detector per group, mean",event,replay: mouse,Claude,2,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Claude,2,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,2,40,0.175,0.05
+"one detector per group, mean",event,bound movement,Claude,2,36,1.0,1.0
+standard,feature,none,Comet,2,40,1.0,1.0
+standard,feature,mouse,Comet,2,40,0.15,0.025
+standard,feature,mouse+scroll,Comet,2,40,0.15,0.025
+standard,feature,mouse+scroll+keys,Comet,2,40,0.1,0.025
+standard,event,replay: mouse,Comet,2,40,0.1,0.025
+standard,event,replay: mouse+scroll,Comet,2,40,0.1,0.025
+standard,event,replay: mouse+scroll+keys,Comet,2,40,0.1,0.025
+standard,event,bound movement,Comet,2,34,0.17647058823529413,0.029411764705882353
+augmented,feature,none,Comet,2,40,1.0,1.0
+augmented,feature,mouse,Comet,2,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,2,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,2,40,1.0,0.95
+augmented,event,replay: mouse,Comet,2,40,0.925,0.825
+augmented,event,replay: mouse+scroll,Comet,2,40,0.925,0.825
+augmented,event,replay: mouse+scroll+keys,Comet,2,40,0.4,0.175
+augmented,event,bound movement,Comet,2,34,1.0,1.0
+augmented with pacing,feature,none,Comet,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Comet,2,40,0.975,0.7
+augmented with pacing,event,replay: mouse,Comet,2,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Comet,2,40,0.8,0.65
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,2,40,0.25,0.1
+augmented with pacing,event,bound movement,Comet,2,34,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,2,40,0.95,0.775
+"one detector per group, maximum",event,replay: mouse,Comet,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,2,40,0.2,0.175
+"one detector per group, maximum",event,bound movement,Comet,2,34,1.0,1.0
+"one detector per group, mean",feature,none,Comet,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,2,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,2,40,0.95,0.05
+"one detector per group, mean",event,replay: mouse,Comet,2,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Comet,2,40,1.0,0.525
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,2,40,0.225,0.05
+"one detector per group, mean",event,bound movement,Comet,2,34,1.0,1.0
+standard,feature,none,Manus,2,40,1.0,1.0
+standard,feature,mouse,Manus,2,40,0.4,0.025
+standard,feature,mouse+scroll,Manus,2,40,0.4,0.025
+standard,feature,mouse+scroll+keys,Manus,2,40,0.075,0.0
+standard,event,replay: mouse,Manus,2,40,0.15,0.05
+standard,event,replay: mouse+scroll,Manus,2,40,0.15,0.05
+standard,event,replay: mouse+scroll+keys,Manus,2,40,0.05,0.025
+standard,event,bound movement,Manus,2,36,0.4722222222222222,0.08333333333333333
+augmented,feature,none,Manus,2,40,1.0,1.0
+augmented,feature,mouse,Manus,2,40,1.0,1.0
+augmented,feature,mouse+scroll,Manus,2,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Manus,2,40,1.0,0.95
+augmented,event,replay: mouse,Manus,2,40,0.975,0.725
+augmented,event,replay: mouse+scroll,Manus,2,40,0.975,0.675
+augmented,event,replay: mouse+scroll+keys,Manus,2,40,0.175,0.05
+augmented,event,bound movement,Manus,2,36,1.0,1.0
+augmented with pacing,feature,none,Manus,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,2,40,1.0,0.95
+augmented with pacing,feature,mouse+scroll+keys,Manus,2,40,0.975,0.825
+augmented with pacing,event,replay: mouse,Manus,2,40,0.975,0.925
+augmented with pacing,event,replay: mouse+scroll,Manus,2,40,0.95,0.8
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,2,40,0.175,0.025
+augmented with pacing,event,bound movement,Manus,2,36,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,2,40,1.0,0.95
+"one detector per group, maximum",feature,mouse+scroll,Manus,2,40,0.95,0.9
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,2,40,0.95,0.875
+"one detector per group, maximum",event,replay: mouse,Manus,2,40,0.9,0.85
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,2,40,0.575,0.45
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,2,40,0.125,0.025
+"one detector per group, maximum",event,bound movement,Manus,2,36,1.0,0.9444444444444444
+"one detector per group, mean",feature,none,Manus,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,2,40,0.975,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,2,40,0.95,0.25
+"one detector per group, mean",event,replay: mouse,Manus,2,40,0.975,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Manus,2,40,0.75,0.625
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,2,40,0.125,0.0
+"one detector per group, mean",event,bound movement,Manus,2,36,1.0,1.0
+standard,feature,none,Skyvern,2,40,1.0,1.0
+standard,feature,mouse,Skyvern,2,40,0.3,0.0
+standard,feature,mouse+scroll,Skyvern,2,40,0.3,0.0
+standard,feature,mouse+scroll+keys,Skyvern,2,40,0.225,0.0
+standard,event,replay: mouse,Skyvern,2,40,0.15,0.0
+standard,event,replay: mouse+scroll,Skyvern,2,40,0.15,0.025
+standard,event,replay: mouse+scroll+keys,Skyvern,2,40,0.1,0.0
+standard,event,bound movement,Skyvern,2,38,0.2894736842105263,0.05263157894736842
+augmented,feature,none,Skyvern,2,40,1.0,1.0
+augmented,feature,mouse,Skyvern,2,40,1.0,0.95
+augmented,feature,mouse+scroll,Skyvern,2,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Skyvern,2,40,0.95,0.9
+augmented,event,replay: mouse,Skyvern,2,40,1.0,0.875
+augmented,event,replay: mouse+scroll,Skyvern,2,40,1.0,0.875
+augmented,event,replay: mouse+scroll+keys,Skyvern,2,40,0.2,0.025
+augmented,event,bound movement,Skyvern,2,38,1.0,0.9473684210526315
+augmented with pacing,feature,none,Skyvern,2,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,2,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,2,40,0.975,0.9
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,2,40,0.9,0.5
+augmented with pacing,event,replay: mouse,Skyvern,2,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,2,40,0.975,0.825
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,2,40,0.075,0.025
+augmented with pacing,event,bound movement,Skyvern,2,38,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,2,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,2,40,0.9,0.7
+"one detector per group, maximum",event,replay: mouse,Skyvern,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,2,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,2,40,0.05,0.025
+"one detector per group, maximum",event,bound movement,Skyvern,2,38,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,2,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,2,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll,Skyvern,2,40,1.0,0.95
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,2,40,0.9,0.05
+"one detector per group, mean",event,replay: mouse,Skyvern,2,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,2,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,2,40,0.1,0.0
+"one detector per group, mean",event,bound movement,Skyvern,2,38,1.0,0.9736842105263158
+standard,feature,none,Atlas Agent,3,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,3,40,0.05,0.025
+standard,feature,mouse+scroll,Atlas Agent,3,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Atlas Agent,3,40,0.075,0.025
+standard,event,replay: mouse,Atlas Agent,3,40,0.1,0.0
+standard,event,replay: mouse+scroll,Atlas Agent,3,40,0.1,0.0
+standard,event,replay: mouse+scroll+keys,Atlas Agent,3,40,0.1,0.025
+standard,event,bound movement,Atlas Agent,3,38,0.0,0.0
+augmented,feature,none,Atlas Agent,3,40,1.0,1.0
+augmented,feature,mouse,Atlas Agent,3,40,1.0,1.0
+augmented,feature,mouse+scroll,Atlas Agent,3,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Atlas Agent,3,40,0.85,0.725
+augmented,event,replay: mouse,Atlas Agent,3,40,0.925,0.9
+augmented,event,replay: mouse+scroll,Atlas Agent,3,40,0.925,0.9
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,3,40,0.2,0.2
+augmented,event,bound movement,Atlas Agent,3,38,1.0,1.0
+augmented with pacing,feature,none,Atlas Agent,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,3,40,1.0,0.925
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,3,40,0.75,0.55
+augmented with pacing,event,replay: mouse,Atlas Agent,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,3,40,0.875,0.65
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,3,40,0.2,0.175
+augmented with pacing,event,bound movement,Atlas Agent,3,38,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,3,40,0.6,0.575
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,3,40,0.175,0.175
+"one detector per group, maximum",event,bound movement,Atlas Agent,3,38,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,3,40,0.6,0.325
+"one detector per group, mean",event,replay: mouse,Atlas Agent,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,3,40,0.175,0.175
+"one detector per group, mean",event,bound movement,Atlas Agent,3,38,1.0,1.0
+standard,feature,none,Browser Use,3,40,1.0,1.0
+standard,feature,mouse,Browser Use,3,40,0.05,0.0
+standard,feature,mouse+scroll,Browser Use,3,40,0.05,0.0
+standard,feature,mouse+scroll+keys,Browser Use,3,40,0.05,0.0
+standard,event,replay: mouse,Browser Use,3,40,0.05,0.0
+standard,event,replay: mouse+scroll,Browser Use,3,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Browser Use,3,40,0.05,0.0
+standard,event,bound movement,Browser Use,3,37,0.10810810810810811,0.05405405405405406
+augmented,feature,none,Browser Use,3,40,1.0,1.0
+augmented,feature,mouse,Browser Use,3,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,3,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,3,40,1.0,1.0
+augmented,event,replay: mouse,Browser Use,3,40,1.0,0.925
+augmented,event,replay: mouse+scroll,Browser Use,3,40,1.0,0.9
+augmented,event,replay: mouse+scroll+keys,Browser Use,3,40,0.175,0.05
+augmented,event,bound movement,Browser Use,3,37,1.0,1.0
+augmented with pacing,feature,none,Browser Use,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,3,40,1.0,0.95
+augmented with pacing,event,replay: mouse,Browser Use,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,3,40,0.275,0.1
+augmented with pacing,event,bound movement,Browser Use,3,37,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,3,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Browser Use,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,3,40,0.2,0.075
+"one detector per group, maximum",event,bound movement,Browser Use,3,37,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,3,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse,Browser Use,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,3,40,0.2,0.1
+"one detector per group, mean",event,bound movement,Browser Use,3,37,1.0,1.0
+standard,feature,none,ChatGPT Agent,3,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,3,40,0.15,0.025
+standard,feature,mouse+scroll,ChatGPT Agent,3,40,0.15,0.025
+standard,feature,mouse+scroll+keys,ChatGPT Agent,3,40,0.15,0.025
+standard,event,replay: mouse,ChatGPT Agent,3,40,0.1,0.075
+standard,event,replay: mouse+scroll,ChatGPT Agent,3,40,0.1,0.075
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.1,0.075
+standard,event,bound movement,ChatGPT Agent,3,35,0.2,0.14285714285714285
+augmented,feature,none,ChatGPT Agent,3,40,1.0,0.925
+augmented,feature,mouse,ChatGPT Agent,3,40,0.975,0.725
+augmented,feature,mouse+scroll,ChatGPT Agent,3,40,0.95,0.7
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,3,40,0.875,0.65
+augmented,event,replay: mouse,ChatGPT Agent,3,40,0.925,0.675
+augmented,event,replay: mouse+scroll,ChatGPT Agent,3,40,0.925,0.65
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.2,0.175
+augmented,event,bound movement,ChatGPT Agent,3,35,0.9714285714285714,0.7428571428571429
+augmented with pacing,feature,none,ChatGPT Agent,3,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,3,40,0.7,0.275
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,3,40,0.7,0.35
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,3,40,0.775,0.45
+augmented with pacing,event,replay: mouse,ChatGPT Agent,3,40,0.575,0.4
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,3,40,0.725,0.475
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.175,0.075
+augmented with pacing,event,bound movement,ChatGPT Agent,3,35,0.7714285714285715,0.2571428571428571
+"one detector per group, maximum",feature,none,ChatGPT Agent,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,3,40,0.6,0.475
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,3,40,0.6,0.475
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,3,40,0.6,0.475
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,3,40,0.35,0.225
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,3,40,0.35,0.225
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.1,0.1
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,3,35,0.6,0.45714285714285713
+"one detector per group, mean",feature,none,ChatGPT Agent,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,3,40,0.675,0.65
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,3,40,0.725,0.675
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,3,40,0.625,0.45
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,3,40,0.55,0.4
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,3,40,0.6,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,3,40,0.125,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,3,35,0.6857142857142857,0.6571428571428571
+standard,feature,none,Claude,3,40,1.0,1.0
+standard,feature,mouse,Claude,3,40,0.075,0.0
+standard,feature,mouse+scroll,Claude,3,40,0.075,0.0
+standard,feature,mouse+scroll+keys,Claude,3,40,0.075,0.0
+standard,event,replay: mouse,Claude,3,40,0.125,0.05
+standard,event,replay: mouse+scroll,Claude,3,40,0.125,0.05
+standard,event,replay: mouse+scroll+keys,Claude,3,40,0.125,0.05
+standard,event,bound movement,Claude,3,37,0.16216216216216217,0.08108108108108109
+augmented,feature,none,Claude,3,40,1.0,1.0
+augmented,feature,mouse,Claude,3,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,3,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,3,40,1.0,1.0
+augmented,event,replay: mouse,Claude,3,40,0.9,0.875
+augmented,event,replay: mouse+scroll,Claude,3,40,0.9,0.85
+augmented,event,replay: mouse+scroll+keys,Claude,3,40,0.075,0.025
+augmented,event,bound movement,Claude,3,37,1.0,1.0
+augmented with pacing,feature,none,Claude,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Claude,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Claude,3,40,0.975,0.975
+augmented with pacing,event,replay: mouse+scroll,Claude,3,40,0.875,0.85
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,3,40,0.1,0.075
+augmented with pacing,event,bound movement,Claude,3,37,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Claude,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Claude,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,3,40,0.05,0.025
+"one detector per group, maximum",event,bound movement,Claude,3,37,1.0,1.0
+"one detector per group, mean",feature,none,Claude,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,3,40,1.0,0.4
+"one detector per group, mean",event,replay: mouse,Claude,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Claude,3,40,1.0,0.925
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,3,40,0.075,0.0
+"one detector per group, mean",event,bound movement,Claude,3,37,1.0,1.0
+standard,feature,none,Comet,3,40,1.0,1.0
+standard,feature,mouse,Comet,3,40,0.0,0.0
+standard,feature,mouse+scroll,Comet,3,40,0.0,0.0
+standard,feature,mouse+scroll+keys,Comet,3,40,0.0,0.0
+standard,event,replay: mouse,Comet,3,40,0.0,0.0
+standard,event,replay: mouse+scroll,Comet,3,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Comet,3,40,0.0,0.0
+standard,event,bound movement,Comet,3,39,0.15384615384615385,0.10256410256410256
+augmented,feature,none,Comet,3,40,1.0,1.0
+augmented,feature,mouse,Comet,3,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,3,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,3,40,1.0,0.975
+augmented,event,replay: mouse,Comet,3,40,0.975,0.975
+augmented,event,replay: mouse+scroll,Comet,3,40,0.975,0.95
+augmented,event,replay: mouse+scroll+keys,Comet,3,40,0.225,0.15
+augmented,event,bound movement,Comet,3,39,1.0,1.0
+augmented with pacing,feature,none,Comet,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,3,40,0.975,0.975
+augmented with pacing,feature,mouse+scroll+keys,Comet,3,40,0.95,0.9
+augmented with pacing,event,replay: mouse,Comet,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,3,40,0.95,0.925
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,3,40,0.125,0.125
+augmented with pacing,event,bound movement,Comet,3,39,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,3,40,0.925,0.9
+"one detector per group, maximum",event,replay: mouse,Comet,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,3,40,0.15,0.075
+"one detector per group, maximum",event,bound movement,Comet,3,39,1.0,1.0
+"one detector per group, mean",feature,none,Comet,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,3,40,0.95,0.9
+"one detector per group, mean",event,replay: mouse,Comet,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,3,40,0.15,0.125
+"one detector per group, mean",event,bound movement,Comet,3,39,1.0,1.0
+standard,feature,none,Manus,3,40,1.0,1.0
+standard,feature,mouse,Manus,3,40,0.125,0.025
+standard,feature,mouse+scroll,Manus,3,40,0.125,0.025
+standard,feature,mouse+scroll+keys,Manus,3,40,0.1,0.025
+standard,event,replay: mouse,Manus,3,40,0.0,0.0
+standard,event,replay: mouse+scroll,Manus,3,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Manus,3,40,0.0,0.0
+standard,event,bound movement,Manus,3,35,0.17142857142857143,0.05714285714285714
+augmented,feature,none,Manus,3,40,1.0,1.0
+augmented,feature,mouse,Manus,3,40,1.0,0.975
+augmented,feature,mouse+scroll,Manus,3,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Manus,3,40,1.0,0.975
+augmented,event,replay: mouse,Manus,3,40,0.925,0.875
+augmented,event,replay: mouse+scroll,Manus,3,40,0.925,0.8
+augmented,event,replay: mouse+scroll+keys,Manus,3,40,0.1,0.075
+augmented,event,bound movement,Manus,3,35,1.0,1.0
+augmented with pacing,feature,none,Manus,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,3,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Manus,3,40,1.0,0.95
+augmented with pacing,event,replay: mouse,Manus,3,40,0.95,0.875
+augmented with pacing,event,replay: mouse+scroll,Manus,3,40,0.85,0.7
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,3,40,0.125,0.1
+augmented with pacing,event,bound movement,Manus,3,35,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,3,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll,Manus,3,40,0.95,0.925
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,3,40,0.95,0.925
+"one detector per group, maximum",event,replay: mouse,Manus,3,40,0.975,0.925
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,3,40,0.825,0.65
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,3,40,0.1,0.075
+"one detector per group, maximum",event,bound movement,Manus,3,35,1.0,0.9714285714285714
+"one detector per group, mean",feature,none,Manus,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,3,40,0.975,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,3,40,0.95,0.925
+"one detector per group, mean",event,replay: mouse,Manus,3,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Manus,3,40,0.875,0.875
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,3,40,0.1,0.1
+"one detector per group, mean",event,bound movement,Manus,3,35,1.0,1.0
+standard,feature,none,Skyvern,3,40,1.0,1.0
+standard,feature,mouse,Skyvern,3,40,0.25,0.0
+standard,feature,mouse+scroll,Skyvern,3,40,0.25,0.0
+standard,feature,mouse+scroll+keys,Skyvern,3,40,0.175,0.0
+standard,event,replay: mouse,Skyvern,3,40,0.025,0.0
+standard,event,replay: mouse+scroll,Skyvern,3,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Skyvern,3,40,0.075,0.0
+standard,event,bound movement,Skyvern,3,36,0.2777777777777778,0.027777777777777776
+augmented,feature,none,Skyvern,3,40,1.0,1.0
+augmented,feature,mouse,Skyvern,3,40,1.0,0.975
+augmented,feature,mouse+scroll,Skyvern,3,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Skyvern,3,40,0.95,0.95
+augmented,event,replay: mouse,Skyvern,3,40,1.0,0.875
+augmented,event,replay: mouse+scroll,Skyvern,3,40,1.0,0.925
+augmented,event,replay: mouse+scroll+keys,Skyvern,3,40,0.05,0.0
+augmented,event,bound movement,Skyvern,3,36,1.0,0.9722222222222222
+augmented with pacing,feature,none,Skyvern,3,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,3,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,3,40,0.975,0.95
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,3,40,0.95,0.925
+augmented with pacing,event,replay: mouse,Skyvern,3,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,3,40,1.0,0.875
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,3,40,0.075,0.0
+augmented with pacing,event,bound movement,Skyvern,3,36,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,3,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,3,40,0.95,0.925
+"one detector per group, maximum",event,replay: mouse,Skyvern,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,3,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,3,40,0.025,0.0
+"one detector per group, maximum",event,bound movement,Skyvern,3,36,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,3,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,3,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,3,40,0.95,0.475
+"one detector per group, mean",event,replay: mouse,Skyvern,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,3,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,3,40,0.05,0.0
+"one detector per group, mean",event,bound movement,Skyvern,3,36,1.0,1.0
+standard,feature,none,Atlas Agent,4,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,4,40,0.1,0.025
+standard,feature,mouse+scroll,Atlas Agent,4,40,0.1,0.025
+standard,feature,mouse+scroll+keys,Atlas Agent,4,40,0.05,0.025
+standard,event,replay: mouse,Atlas Agent,4,40,0.1,0.05
+standard,event,replay: mouse+scroll,Atlas Agent,4,40,0.1,0.05
+standard,event,replay: mouse+scroll+keys,Atlas Agent,4,40,0.075,0.05
+standard,event,bound movement,Atlas Agent,4,38,0.07894736842105263,0.02631578947368421
+augmented,feature,none,Atlas Agent,4,40,1.0,0.825
+augmented,feature,mouse,Atlas Agent,4,40,1.0,0.75
+augmented,feature,mouse+scroll,Atlas Agent,4,40,1.0,0.725
+augmented,feature,mouse+scroll+keys,Atlas Agent,4,40,0.775,0.4
+augmented,event,replay: mouse,Atlas Agent,4,40,0.925,0.375
+augmented,event,replay: mouse+scroll,Atlas Agent,4,40,0.925,0.375
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,4,40,0.175,0.0
+augmented,event,bound movement,Atlas Agent,4,38,1.0,0.5789473684210527
+augmented with pacing,feature,none,Atlas Agent,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,4,40,1.0,0.7
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,4,40,0.7,0.475
+augmented with pacing,event,replay: mouse,Atlas Agent,4,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,4,40,0.925,0.45
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,4,40,0.2,0.075
+augmented with pacing,event,bound movement,Atlas Agent,4,38,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,4,40,1.0,0.925
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,4,40,0.625,0.4
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,4,40,1.0,0.875
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,4,40,0.1,0.05
+"one detector per group, maximum",event,bound movement,Atlas Agent,4,38,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,4,40,1.0,0.6
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,4,40,0.625,0.075
+"one detector per group, mean",event,replay: mouse,Atlas Agent,4,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,4,40,1.0,0.375
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,4,40,0.15,0.025
+"one detector per group, mean",event,bound movement,Atlas Agent,4,38,1.0,1.0
+standard,feature,none,Browser Use,4,40,1.0,1.0
+standard,feature,mouse,Browser Use,4,40,0.05,0.025
+standard,feature,mouse+scroll,Browser Use,4,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Browser Use,4,40,0.05,0.025
+standard,event,replay: mouse,Browser Use,4,40,0.025,0.025
+standard,event,replay: mouse+scroll,Browser Use,4,40,0.025,0.025
+standard,event,replay: mouse+scroll+keys,Browser Use,4,40,0.025,0.025
+standard,event,bound movement,Browser Use,4,37,0.16216216216216217,0.0
+augmented,feature,none,Browser Use,4,40,1.0,1.0
+augmented,feature,mouse,Browser Use,4,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,4,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,4,40,1.0,0.575
+augmented,event,replay: mouse,Browser Use,4,40,1.0,0.8
+augmented,event,replay: mouse+scroll,Browser Use,4,40,1.0,0.75
+augmented,event,replay: mouse+scroll+keys,Browser Use,4,40,0.1,0.025
+augmented,event,bound movement,Browser Use,4,37,1.0,1.0
+augmented with pacing,feature,none,Browser Use,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,4,40,1.0,0.775
+augmented with pacing,event,replay: mouse,Browser Use,4,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,4,40,1.0,0.9
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,4,40,0.15,0.025
+augmented with pacing,event,bound movement,Browser Use,4,37,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,4,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse,Browser Use,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,4,40,0.175,0.0
+"one detector per group, maximum",event,bound movement,Browser Use,4,37,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,4,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Browser Use,4,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,4,40,1.0,0.825
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,4,40,0.2,0.0
+"one detector per group, mean",event,bound movement,Browser Use,4,37,1.0,1.0
+standard,feature,none,ChatGPT Agent,4,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,4,40,0.05,0.0
+standard,feature,mouse+scroll,ChatGPT Agent,4,40,0.05,0.0
+standard,feature,mouse+scroll+keys,ChatGPT Agent,4,40,0.0,0.0
+standard,event,replay: mouse,ChatGPT Agent,4,40,0.025,0.0
+standard,event,replay: mouse+scroll,ChatGPT Agent,4,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.05,0.0
+standard,event,bound movement,ChatGPT Agent,4,37,0.08108108108108109,0.02702702702702703
+augmented,feature,none,ChatGPT Agent,4,40,1.0,0.825
+augmented,feature,mouse,ChatGPT Agent,4,40,0.95,0.625
+augmented,feature,mouse+scroll,ChatGPT Agent,4,40,0.975,0.7
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,4,40,0.65,0.275
+augmented,event,replay: mouse,ChatGPT Agent,4,40,0.825,0.5
+augmented,event,replay: mouse+scroll,ChatGPT Agent,4,40,0.875,0.575
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.25,0.15
+augmented,event,bound movement,ChatGPT Agent,4,37,1.0,0.5405405405405406
+augmented with pacing,feature,none,ChatGPT Agent,4,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,4,40,0.825,0.125
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,4,40,0.95,0.2
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,4,40,0.525,0.075
+augmented with pacing,event,replay: mouse,ChatGPT Agent,4,40,0.8,0.275
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,4,40,0.8,0.425
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.25,0.025
+augmented with pacing,event,bound movement,ChatGPT Agent,4,37,0.9459459459459459,0.10810810810810811
+"one detector per group, maximum",feature,none,ChatGPT Agent,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,4,40,0.725,0.1
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,4,40,0.725,0.1
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,4,40,0.575,0.1
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,4,40,0.85,0.275
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,4,40,0.85,0.275
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.2,0.05
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,4,37,0.7567567567567568,0.10810810810810811
+"one detector per group, mean",feature,none,ChatGPT Agent,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,4,40,0.925,0.675
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,4,40,0.925,0.675
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,4,40,0.6,0.025
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,4,40,0.9,0.5
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,4,40,0.925,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,4,40,0.175,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,4,37,0.9459459459459459,0.7027027027027027
+standard,feature,none,Claude,4,40,1.0,1.0
+standard,feature,mouse,Claude,4,40,0.225,0.0
+standard,feature,mouse+scroll,Claude,4,40,0.225,0.0
+standard,feature,mouse+scroll+keys,Claude,4,40,0.025,0.0
+standard,event,replay: mouse,Claude,4,40,0.2,0.0
+standard,event,replay: mouse+scroll,Claude,4,40,0.2,0.0
+standard,event,replay: mouse+scroll+keys,Claude,4,40,0.0,0.0
+standard,event,bound movement,Claude,4,36,0.25,0.0
+augmented,feature,none,Claude,4,40,1.0,1.0
+augmented,feature,mouse,Claude,4,40,1.0,0.9
+augmented,feature,mouse+scroll,Claude,4,40,1.0,0.9
+augmented,feature,mouse+scroll+keys,Claude,4,40,1.0,0.65
+augmented,event,replay: mouse,Claude,4,40,0.925,0.65
+augmented,event,replay: mouse+scroll,Claude,4,40,0.925,0.525
+augmented,event,replay: mouse+scroll+keys,Claude,4,40,0.075,0.025
+augmented,event,bound movement,Claude,4,36,1.0,1.0
+augmented with pacing,feature,none,Claude,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,4,40,1.0,0.9
+augmented with pacing,feature,mouse+scroll+keys,Claude,4,40,1.0,0.65
+augmented with pacing,event,replay: mouse,Claude,4,40,1.0,0.875
+augmented with pacing,event,replay: mouse+scroll,Claude,4,40,0.95,0.625
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,4,40,0.075,0.025
+augmented with pacing,event,bound movement,Claude,4,36,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,4,40,1.0,0.925
+"one detector per group, maximum",feature,mouse+scroll,Claude,4,40,1.0,0.65
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,4,40,0.975,0.55
+"one detector per group, maximum",event,replay: mouse,Claude,4,40,1.0,0.825
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,4,40,1.0,0.675
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,4,40,0.1,0.025
+"one detector per group, maximum",event,bound movement,Claude,4,36,1.0,0.9166666666666666
+"one detector per group, mean",feature,none,Claude,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,4,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,4,40,0.975,0.0
+"one detector per group, mean",event,replay: mouse,Claude,4,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll,Claude,4,40,1.0,0.575
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,4,40,0.1,0.0
+"one detector per group, mean",event,bound movement,Claude,4,36,1.0,1.0
+standard,feature,none,Comet,4,40,1.0,1.0
+standard,feature,mouse,Comet,4,40,0.15,0.025
+standard,feature,mouse+scroll,Comet,4,40,0.15,0.025
+standard,feature,mouse+scroll+keys,Comet,4,40,0.05,0.025
+standard,event,replay: mouse,Comet,4,40,0.1,0.025
+standard,event,replay: mouse+scroll,Comet,4,40,0.125,0.025
+standard,event,replay: mouse+scroll+keys,Comet,4,40,0.05,0.0
+standard,event,bound movement,Comet,4,33,0.21212121212121213,0.0
+augmented,feature,none,Comet,4,40,1.0,0.95
+augmented,feature,mouse,Comet,4,40,1.0,0.9
+augmented,feature,mouse+scroll,Comet,4,40,1.0,0.875
+augmented,feature,mouse+scroll+keys,Comet,4,40,1.0,0.55
+augmented,event,replay: mouse,Comet,4,40,0.925,0.6
+augmented,event,replay: mouse+scroll,Comet,4,40,0.925,0.55
+augmented,event,replay: mouse+scroll+keys,Comet,4,40,0.175,0.1
+augmented,event,bound movement,Comet,4,33,1.0,0.8787878787878788
+augmented with pacing,feature,none,Comet,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,4,40,1.0,0.9
+augmented with pacing,feature,mouse+scroll+keys,Comet,4,40,0.975,0.675
+augmented with pacing,event,replay: mouse,Comet,4,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,4,40,0.9,0.75
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,4,40,0.2,0.1
+augmented with pacing,event,bound movement,Comet,4,33,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,4,40,1.0,0.85
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,4,40,0.975,0.625
+"one detector per group, maximum",event,replay: mouse,Comet,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,4,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,4,40,0.175,0.15
+"one detector per group, maximum",event,bound movement,Comet,4,33,1.0,1.0
+"one detector per group, mean",feature,none,Comet,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,4,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,4,40,0.975,0.075
+"one detector per group, mean",event,replay: mouse,Comet,4,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,4,40,1.0,0.525
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,4,40,0.175,0.025
+"one detector per group, mean",event,bound movement,Comet,4,33,1.0,1.0
+standard,feature,none,Manus,4,40,1.0,1.0
+standard,feature,mouse,Manus,4,40,0.025,0.025
+standard,feature,mouse+scroll,Manus,4,40,0.025,0.025
+standard,feature,mouse+scroll+keys,Manus,4,40,0.025,0.025
+standard,event,replay: mouse,Manus,4,40,0.05,0.025
+standard,event,replay: mouse+scroll,Manus,4,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Manus,4,40,0.025,0.0
+standard,event,bound movement,Manus,4,35,0.11428571428571428,0.0
+augmented,feature,none,Manus,4,40,1.0,1.0
+augmented,feature,mouse,Manus,4,40,1.0,1.0
+augmented,feature,mouse+scroll,Manus,4,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Manus,4,40,1.0,1.0
+augmented,event,replay: mouse,Manus,4,40,0.925,0.8
+augmented,event,replay: mouse+scroll,Manus,4,40,0.9,0.775
+augmented,event,replay: mouse+scroll+keys,Manus,4,40,0.1,0.05
+augmented,event,bound movement,Manus,4,35,1.0,1.0
+augmented with pacing,feature,none,Manus,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,4,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll,Manus,4,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Manus,4,40,1.0,0.95
+augmented with pacing,event,replay: mouse,Manus,4,40,0.95,0.875
+augmented with pacing,event,replay: mouse+scroll,Manus,4,40,0.875,0.55
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,4,40,0.1,0.0
+augmented with pacing,event,bound movement,Manus,4,35,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,4,40,1.0,0.875
+"one detector per group, maximum",feature,mouse+scroll,Manus,4,40,1.0,0.825
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,4,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse,Manus,4,40,1.0,0.925
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,4,40,1.0,0.925
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,4,40,0.05,0.0
+"one detector per group, maximum",event,bound movement,Manus,4,35,1.0,0.9142857142857143
+"one detector per group, mean",feature,none,Manus,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,4,40,1.0,0.0
+"one detector per group, mean",event,replay: mouse,Manus,4,40,1.0,0.9
+"one detector per group, mean",event,replay: mouse+scroll,Manus,4,40,1.0,0.6
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,4,40,0.025,0.0
+"one detector per group, mean",event,bound movement,Manus,4,35,1.0,1.0
+standard,feature,none,Skyvern,4,40,1.0,1.0
+standard,feature,mouse,Skyvern,4,40,0.125,0.05
+standard,feature,mouse+scroll,Skyvern,4,40,0.125,0.05
+standard,feature,mouse+scroll+keys,Skyvern,4,40,0.1,0.05
+standard,event,replay: mouse,Skyvern,4,40,0.1,0.05
+standard,event,replay: mouse+scroll,Skyvern,4,40,0.1,0.05
+standard,event,replay: mouse+scroll+keys,Skyvern,4,40,0.075,0.025
+standard,event,bound movement,Skyvern,4,34,0.20588235294117646,0.0
+augmented,feature,none,Skyvern,4,40,1.0,1.0
+augmented,feature,mouse,Skyvern,4,40,1.0,0.975
+augmented,feature,mouse+scroll,Skyvern,4,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Skyvern,4,40,0.95,0.925
+augmented,event,replay: mouse,Skyvern,4,40,1.0,0.75
+augmented,event,replay: mouse+scroll,Skyvern,4,40,1.0,0.825
+augmented,event,replay: mouse+scroll+keys,Skyvern,4,40,0.125,0.025
+augmented,event,bound movement,Skyvern,4,34,1.0,0.9705882352941176
+augmented with pacing,feature,none,Skyvern,4,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,4,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,4,40,0.975,0.95
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,4,40,0.95,0.825
+augmented with pacing,event,replay: mouse,Skyvern,4,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,4,40,1.0,0.8
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.05
+augmented with pacing,event,bound movement,Skyvern,4,34,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,4,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,4,40,0.95,0.6
+"one detector per group, maximum",event,replay: mouse,Skyvern,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,4,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.075
+"one detector per group, maximum",event,bound movement,Skyvern,4,34,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,4,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,4,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,4,40,0.95,0.125
+"one detector per group, mean",event,replay: mouse,Skyvern,4,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,4,40,1.0,0.625
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,4,40,0.1,0.025
+"one detector per group, mean",event,bound movement,Skyvern,4,34,1.0,1.0
+standard,feature,none,Atlas Agent,5,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,5,40,0.025,0.0
+standard,feature,mouse+scroll,Atlas Agent,5,40,0.025,0.0
+standard,feature,mouse+scroll+keys,Atlas Agent,5,40,0.025,0.0
+standard,event,replay: mouse,Atlas Agent,5,40,0.025,0.0
+standard,event,replay: mouse+scroll,Atlas Agent,5,40,0.025,0.0
+standard,event,replay: mouse+scroll+keys,Atlas Agent,5,40,0.025,0.0
+standard,event,bound movement,Atlas Agent,5,33,0.09090909090909091,0.09090909090909091
+augmented,feature,none,Atlas Agent,5,40,1.0,0.85
+augmented,feature,mouse,Atlas Agent,5,40,1.0,0.8
+augmented,feature,mouse+scroll,Atlas Agent,5,40,1.0,0.8
+augmented,feature,mouse+scroll+keys,Atlas Agent,5,40,0.95,0.475
+augmented,event,replay: mouse,Atlas Agent,5,40,0.975,0.275
+augmented,event,replay: mouse+scroll,Atlas Agent,5,40,0.975,0.3
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,5,40,0.275,0.05
+augmented,event,bound movement,Atlas Agent,5,33,1.0,0.7878787878787878
+augmented with pacing,feature,none,Atlas Agent,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,5,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,5,40,0.975,0.7
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,5,40,0.75,0.375
+augmented with pacing,event,replay: mouse,Atlas Agent,5,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,5,40,0.875,0.375
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,5,40,0.275,0.075
+augmented with pacing,event,bound movement,Atlas Agent,5,33,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,5,40,1.0,0.925
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,5,40,1.0,0.775
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,5,40,0.675,0.425
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,5,40,1.0,0.75
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,5,40,1.0,0.425
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,5,40,0.175,0.05
+"one detector per group, maximum",event,bound movement,Atlas Agent,5,33,1.0,0.9393939393939394
+"one detector per group, mean",feature,none,Atlas Agent,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,5,40,1.0,0.75
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,5,40,0.7,0.125
+"one detector per group, mean",event,replay: mouse,Atlas Agent,5,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,5,40,1.0,0.425
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,5,40,0.225,0.05
+"one detector per group, mean",event,bound movement,Atlas Agent,5,33,1.0,1.0
+standard,feature,none,Browser Use,5,40,1.0,1.0
+standard,feature,mouse,Browser Use,5,40,0.05,0.05
+standard,feature,mouse+scroll,Browser Use,5,40,0.05,0.05
+standard,feature,mouse+scroll+keys,Browser Use,5,40,0.05,0.025
+standard,event,replay: mouse,Browser Use,5,40,0.05,0.05
+standard,event,replay: mouse+scroll,Browser Use,5,40,0.05,0.05
+standard,event,replay: mouse+scroll+keys,Browser Use,5,40,0.05,0.025
+standard,event,bound movement,Browser Use,5,37,0.10810810810810811,0.05405405405405406
+augmented,feature,none,Browser Use,5,40,1.0,1.0
+augmented,feature,mouse,Browser Use,5,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,5,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,5,40,1.0,0.7
+augmented,event,replay: mouse,Browser Use,5,40,1.0,0.7
+augmented,event,replay: mouse+scroll,Browser Use,5,40,1.0,0.675
+augmented,event,replay: mouse+scroll+keys,Browser Use,5,40,0.175,0.05
+augmented,event,bound movement,Browser Use,5,37,1.0,1.0
+augmented with pacing,feature,none,Browser Use,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,5,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,5,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,5,40,1.0,0.525
+augmented with pacing,event,replay: mouse,Browser Use,5,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,5,40,1.0,0.85
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,5,40,0.325,0.025
+augmented with pacing,event,bound movement,Browser Use,5,37,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,5,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,5,40,1.0,0.5
+"one detector per group, maximum",event,replay: mouse,Browser Use,5,40,1.0,0.95
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,5,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,5,40,0.075,0.025
+"one detector per group, maximum",event,bound movement,Browser Use,5,37,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,5,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Browser Use,5,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,5,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,5,40,0.15,0.0
+"one detector per group, mean",event,bound movement,Browser Use,5,37,1.0,1.0
+standard,feature,none,ChatGPT Agent,5,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,5,40,0.0,0.0
+standard,feature,mouse+scroll,ChatGPT Agent,5,40,0.0,0.0
+standard,feature,mouse+scroll+keys,ChatGPT Agent,5,40,0.0,0.0
+standard,event,replay: mouse,ChatGPT Agent,5,40,0.0,0.0
+standard,event,replay: mouse+scroll,ChatGPT Agent,5,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.0,0.0
+standard,event,bound movement,ChatGPT Agent,5,38,0.15789473684210525,0.10526315789473684
+augmented,feature,none,ChatGPT Agent,5,40,1.0,0.75
+augmented,feature,mouse,ChatGPT Agent,5,40,1.0,0.5
+augmented,feature,mouse+scroll,ChatGPT Agent,5,40,1.0,0.425
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,5,40,0.825,0.225
+augmented,event,replay: mouse,ChatGPT Agent,5,40,0.975,0.4
+augmented,event,replay: mouse+scroll,ChatGPT Agent,5,40,0.975,0.35
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.225,0.075
+augmented,event,bound movement,ChatGPT Agent,5,38,1.0,0.47368421052631576
+augmented with pacing,feature,none,ChatGPT Agent,5,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,5,40,0.85,0.225
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,5,40,0.875,0.3
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,5,40,0.525,0.1
+augmented with pacing,event,replay: mouse,ChatGPT Agent,5,40,0.75,0.125
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,5,40,0.775,0.25
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.125,0.075
+augmented with pacing,event,bound movement,ChatGPT Agent,5,38,0.868421052631579,0.2894736842105263
+"one detector per group, maximum",feature,none,ChatGPT Agent,5,40,1.0,0.925
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,5,40,0.425,0.225
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,5,40,0.425,0.275
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,5,40,0.4,0.275
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,5,40,0.475,0.125
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,5,40,0.5,0.175
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.125,0.075
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,5,38,0.42105263157894735,0.23684210526315788
+"one detector per group, mean",feature,none,ChatGPT Agent,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,5,40,0.725,0.7
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,5,40,0.75,0.725
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,5,40,0.425,0.15
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,5,40,0.5,0.45
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,5,40,0.525,0.475
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,5,40,0.125,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,5,38,0.7368421052631579,0.7105263157894737
+standard,feature,none,Claude,5,40,1.0,1.0
+standard,feature,mouse,Claude,5,40,0.25,0.175
+standard,feature,mouse+scroll,Claude,5,40,0.25,0.175
+standard,feature,mouse+scroll+keys,Claude,5,40,0.1,0.075
+standard,event,replay: mouse,Claude,5,40,0.15,0.15
+standard,event,replay: mouse+scroll,Claude,5,40,0.15,0.15
+standard,event,replay: mouse+scroll+keys,Claude,5,40,0.0,0.0
+standard,event,bound movement,Claude,5,38,0.2894736842105263,0.2631578947368421
+augmented,feature,none,Claude,5,40,1.0,1.0
+augmented,feature,mouse,Claude,5,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,5,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,5,40,1.0,0.725
+augmented,event,replay: mouse,Claude,5,40,0.925,0.65
+augmented,event,replay: mouse+scroll,Claude,5,40,0.925,0.65
+augmented,event,replay: mouse+scroll+keys,Claude,5,40,0.1,0.025
+augmented,event,bound movement,Claude,5,38,1.0,1.0
+augmented with pacing,feature,none,Claude,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,5,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,5,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Claude,5,40,1.0,0.75
+augmented with pacing,event,replay: mouse,Claude,5,40,0.975,0.875
+augmented with pacing,event,replay: mouse+scroll,Claude,5,40,0.925,0.575
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,5,40,0.15,0.025
+augmented with pacing,event,bound movement,Claude,5,38,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,5,40,1.0,0.475
+"one detector per group, maximum",feature,mouse,Claude,5,40,1.0,0.475
+"one detector per group, maximum",feature,mouse+scroll,Claude,5,40,1.0,0.3
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,5,40,1.0,0.1
+"one detector per group, maximum",event,replay: mouse,Claude,5,40,1.0,0.425
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,5,40,1.0,0.25
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,5,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Claude,5,38,1.0,0.47368421052631576
+"one detector per group, mean",feature,none,Claude,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,5,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Claude,5,40,1.0,0.85
+"one detector per group, mean",event,replay: mouse+scroll,Claude,5,40,1.0,0.65
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,5,40,0.175,0.0
+"one detector per group, mean",event,bound movement,Claude,5,38,1.0,1.0
+standard,feature,none,Comet,5,40,1.0,1.0
+standard,feature,mouse,Comet,5,40,0.075,0.05
+standard,feature,mouse+scroll,Comet,5,40,0.075,0.05
+standard,feature,mouse+scroll+keys,Comet,5,40,0.075,0.05
+standard,event,replay: mouse,Comet,5,40,0.175,0.075
+standard,event,replay: mouse+scroll,Comet,5,40,0.175,0.075
+standard,event,replay: mouse+scroll+keys,Comet,5,40,0.175,0.075
+standard,event,bound movement,Comet,5,35,0.2571428571428571,0.14285714285714285
+augmented,feature,none,Comet,5,40,1.0,0.85
+augmented,feature,mouse,Comet,5,40,1.0,0.8
+augmented,feature,mouse+scroll,Comet,5,40,1.0,0.775
+augmented,feature,mouse+scroll+keys,Comet,5,40,1.0,0.6
+augmented,event,replay: mouse,Comet,5,40,0.925,0.6
+augmented,event,replay: mouse+scroll,Comet,5,40,0.925,0.575
+augmented,event,replay: mouse+scroll+keys,Comet,5,40,0.275,0.05
+augmented,event,bound movement,Comet,5,35,1.0,0.7714285714285715
+augmented with pacing,feature,none,Comet,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,5,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,5,40,1.0,0.725
+augmented with pacing,feature,mouse+scroll+keys,Comet,5,40,0.775,0.55
+augmented with pacing,event,replay: mouse,Comet,5,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,5,40,0.875,0.625
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,5,40,0.225,0.025
+augmented with pacing,event,bound movement,Comet,5,35,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,5,40,1.0,0.775
+"one detector per group, maximum",feature,mouse+scroll,Comet,5,40,1.0,0.4
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,5,40,0.75,0.4
+"one detector per group, maximum",event,replay: mouse,Comet,5,40,1.0,0.675
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,5,40,1.0,0.35
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,5,40,0.2,0.025
+"one detector per group, maximum",event,bound movement,Comet,5,35,1.0,0.7714285714285715
+"one detector per group, mean",feature,none,Comet,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,5,40,0.85,0.075
+"one detector per group, mean",event,replay: mouse,Comet,5,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,5,40,1.0,0.65
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,5,40,0.225,0.05
+"one detector per group, mean",event,bound movement,Comet,5,35,1.0,1.0
+standard,feature,none,Manus,5,40,1.0,1.0
+standard,feature,mouse,Manus,5,40,0.1,0.05
+standard,feature,mouse+scroll,Manus,5,40,0.1,0.05
+standard,feature,mouse+scroll+keys,Manus,5,40,0.025,0.0
+standard,event,replay: mouse,Manus,5,40,0.075,0.05
+standard,event,replay: mouse+scroll,Manus,5,40,0.075,0.05
+standard,event,replay: mouse+scroll+keys,Manus,5,40,0.05,0.025
+standard,event,bound movement,Manus,5,34,0.38235294117647056,0.14705882352941177
+augmented,feature,none,Manus,5,40,1.0,0.95
+augmented,feature,mouse,Manus,5,40,1.0,0.95
+augmented,feature,mouse+scroll,Manus,5,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Manus,5,40,0.95,0.95
+augmented,event,replay: mouse,Manus,5,40,0.85,0.525
+augmented,event,replay: mouse+scroll,Manus,5,40,0.85,0.5
+augmented,event,replay: mouse+scroll+keys,Manus,5,40,0.025,0.025
+augmented,event,bound movement,Manus,5,34,1.0,0.9411764705882353
+augmented with pacing,feature,none,Manus,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,5,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll,Manus,5,40,0.975,0.95
+augmented with pacing,feature,mouse+scroll+keys,Manus,5,40,0.95,0.875
+augmented with pacing,event,replay: mouse,Manus,5,40,0.925,0.825
+augmented with pacing,event,replay: mouse+scroll,Manus,5,40,0.725,0.45
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,5,40,0.05,0.0
+augmented with pacing,event,bound movement,Manus,5,34,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,5,40,1.0,0.85
+"one detector per group, maximum",feature,mouse,Manus,5,40,1.0,0.8
+"one detector per group, maximum",feature,mouse+scroll,Manus,5,40,1.0,0.625
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,5,40,0.95,0.55
+"one detector per group, maximum",event,replay: mouse,Manus,5,40,0.975,0.8
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,5,40,0.975,0.425
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,5,40,0.05,0.0
+"one detector per group, maximum",event,bound movement,Manus,5,34,1.0,0.8529411764705882
+"one detector per group, mean",feature,none,Manus,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,5,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll,Manus,5,40,1.0,0.925
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,5,40,0.95,0.025
+"one detector per group, mean",event,replay: mouse,Manus,5,40,1.0,0.875
+"one detector per group, mean",event,replay: mouse+scroll,Manus,5,40,1.0,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,5,40,0.05,0.0
+"one detector per group, mean",event,bound movement,Manus,5,34,1.0,0.9705882352941176
+standard,feature,none,Skyvern,5,40,1.0,1.0
+standard,feature,mouse,Skyvern,5,40,0.075,0.0
+standard,feature,mouse+scroll,Skyvern,5,40,0.075,0.0
+standard,feature,mouse+scroll+keys,Skyvern,5,40,0.075,0.025
+standard,event,replay: mouse,Skyvern,5,40,0.025,0.0
+standard,event,replay: mouse+scroll,Skyvern,5,40,0.025,0.025
+standard,event,replay: mouse+scroll+keys,Skyvern,5,40,0.05,0.0
+standard,event,bound movement,Skyvern,5,37,0.10810810810810811,0.08108108108108109
+augmented,feature,none,Skyvern,5,40,1.0,1.0
+augmented,feature,mouse,Skyvern,5,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,5,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,5,40,1.0,0.75
+augmented,event,replay: mouse,Skyvern,5,40,1.0,0.75
+augmented,event,replay: mouse+scroll,Skyvern,5,40,1.0,0.75
+augmented,event,replay: mouse+scroll+keys,Skyvern,5,40,0.1,0.05
+augmented,event,bound movement,Skyvern,5,37,1.0,1.0
+augmented with pacing,feature,none,Skyvern,5,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,5,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll,Skyvern,5,40,1.0,0.875
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,5,40,1.0,0.4
+augmented with pacing,event,replay: mouse,Skyvern,5,40,1.0,0.925
+augmented with pacing,event,replay: mouse+scroll,Skyvern,5,40,1.0,0.55
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,5,40,0.05,0.025
+augmented with pacing,event,bound movement,Skyvern,5,37,1.0,0.972972972972973
+"one detector per group, maximum",feature,none,Skyvern,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,5,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,5,40,0.975,0.05
+"one detector per group, maximum",event,replay: mouse,Skyvern,5,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,5,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,5,40,0.05,0.025
+"one detector per group, maximum",event,bound movement,Skyvern,5,37,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,5,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,5,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,5,40,0.35,0.075
+"one detector per group, mean",event,replay: mouse,Skyvern,5,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,5,40,1.0,0.825
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,5,40,0.075,0.0
+"one detector per group, mean",event,bound movement,Skyvern,5,37,1.0,1.0
+standard,feature,none,Atlas Agent,6,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,6,40,0.025,0.0
+standard,feature,mouse+scroll,Atlas Agent,6,40,0.025,0.0
+standard,feature,mouse+scroll+keys,Atlas Agent,6,40,0.05,0.0
+standard,event,replay: mouse,Atlas Agent,6,40,0.025,0.0
+standard,event,replay: mouse+scroll,Atlas Agent,6,40,0.025,0.0
+standard,event,replay: mouse+scroll+keys,Atlas Agent,6,40,0.025,0.0
+standard,event,bound movement,Atlas Agent,6,36,0.027777777777777776,0.0
+augmented,feature,none,Atlas Agent,6,40,1.0,1.0
+augmented,feature,mouse,Atlas Agent,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Atlas Agent,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Atlas Agent,6,40,0.925,0.875
+augmented,event,replay: mouse,Atlas Agent,6,40,0.95,0.9
+augmented,event,replay: mouse+scroll,Atlas Agent,6,40,0.95,0.9
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,6,40,0.275,0.1
+augmented,event,bound movement,Atlas Agent,6,36,1.0,1.0
+augmented with pacing,feature,none,Atlas Agent,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,6,40,0.925,0.925
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,6,40,0.925,0.7
+augmented with pacing,event,replay: mouse,Atlas Agent,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,6,40,0.85,0.575
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,6,40,0.15,0.05
+augmented with pacing,event,bound movement,Atlas Agent,6,36,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,6,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,6,40,1.0,0.8
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,6,40,0.725,0.575
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,6,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,6,40,1.0,0.35
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,6,40,0.125,0.025
+"one detector per group, maximum",event,bound movement,Atlas Agent,6,36,1.0,0.9722222222222222
+"one detector per group, mean",feature,none,Atlas Agent,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,6,40,1.0,0.9
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,6,40,0.75,0.4
+"one detector per group, mean",event,replay: mouse,Atlas Agent,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,6,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,6,40,0.125,0.1
+"one detector per group, mean",event,bound movement,Atlas Agent,6,36,1.0,1.0
+standard,feature,none,Browser Use,6,40,1.0,1.0
+standard,feature,mouse,Browser Use,6,40,0.05,0.025
+standard,feature,mouse+scroll,Browser Use,6,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Browser Use,6,40,0.05,0.025
+standard,event,replay: mouse,Browser Use,6,40,0.05,0.025
+standard,event,replay: mouse+scroll,Browser Use,6,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Browser Use,6,40,0.05,0.025
+standard,event,bound movement,Browser Use,6,37,0.5675675675675675,0.0
+augmented,feature,none,Browser Use,6,40,1.0,1.0
+augmented,feature,mouse,Browser Use,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,6,40,1.0,1.0
+augmented,event,replay: mouse,Browser Use,6,40,1.0,1.0
+augmented,event,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+augmented,event,replay: mouse+scroll+keys,Browser Use,6,40,0.1,0.075
+augmented,event,bound movement,Browser Use,6,37,1.0,1.0
+augmented with pacing,feature,none,Browser Use,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Browser Use,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,6,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,6,40,0.175,0.025
+augmented with pacing,event,bound movement,Browser Use,6,37,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,6,40,1.0,0.925
+"one detector per group, maximum",event,replay: mouse,Browser Use,6,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,6,40,0.1,0.0
+"one detector per group, maximum",event,bound movement,Browser Use,6,37,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,6,40,1.0,0.625
+"one detector per group, mean",event,replay: mouse,Browser Use,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,6,40,0.15,0.05
+"one detector per group, mean",event,bound movement,Browser Use,6,37,1.0,1.0
+standard,feature,none,ChatGPT Agent,6,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,6,40,0.4,0.025
+standard,feature,mouse+scroll,ChatGPT Agent,6,40,0.4,0.025
+standard,feature,mouse+scroll+keys,ChatGPT Agent,6,40,0.15,0.025
+standard,event,replay: mouse,ChatGPT Agent,6,40,0.025,0.025
+standard,event,replay: mouse+scroll,ChatGPT Agent,6,40,0.025,0.025
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.025,0.025
+standard,event,bound movement,ChatGPT Agent,6,36,0.5,0.0
+augmented,feature,none,ChatGPT Agent,6,40,1.0,1.0
+augmented,feature,mouse,ChatGPT Agent,6,40,1.0,0.975
+augmented,feature,mouse+scroll,ChatGPT Agent,6,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,6,40,1.0,0.725
+augmented,event,replay: mouse,ChatGPT Agent,6,40,0.95,0.775
+augmented,event,replay: mouse+scroll,ChatGPT Agent,6,40,0.95,0.775
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.15,0.125
+augmented,event,bound movement,ChatGPT Agent,6,36,1.0,0.9722222222222222
+augmented with pacing,feature,none,ChatGPT Agent,6,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,6,40,0.975,0.4
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,6,40,1.0,0.5
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,6,40,0.775,0.3
+augmented with pacing,event,replay: mouse,ChatGPT Agent,6,40,0.825,0.275
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,6,40,0.875,0.4
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.125,0.1
+augmented with pacing,event,bound movement,ChatGPT Agent,6,36,0.9722222222222222,0.3888888888888889
+"one detector per group, maximum",feature,none,ChatGPT Agent,6,40,1.0,0.95
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,6,40,0.7,0.05
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,6,40,0.7,0.05
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,6,40,0.7,0.05
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,6,40,0.525,0.15
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,6,40,0.525,0.15
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.125,0.025
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,6,36,0.6944444444444444,0.05555555555555555
+"one detector per group, mean",feature,none,ChatGPT Agent,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,6,40,0.925,0.675
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,6,40,0.95,0.7
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,6,40,0.7,0.175
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,6,40,0.775,0.45
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,6,40,0.825,0.5
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,6,40,0.15,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,6,36,0.9166666666666666,0.6666666666666666
+standard,feature,none,Claude,6,40,1.0,1.0
+standard,feature,mouse,Claude,6,40,0.4,0.0
+standard,feature,mouse+scroll,Claude,6,40,0.4,0.0
+standard,feature,mouse+scroll+keys,Claude,6,40,0.05,0.0
+standard,event,replay: mouse,Claude,6,40,0.325,0.0
+standard,event,replay: mouse+scroll,Claude,6,40,0.325,0.0
+standard,event,replay: mouse+scroll+keys,Claude,6,40,0.025,0.0
+standard,event,bound movement,Claude,6,37,0.40540540540540543,0.0
+augmented,feature,none,Claude,6,40,1.0,1.0
+augmented,feature,mouse,Claude,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,6,40,1.0,1.0
+augmented,event,replay: mouse,Claude,6,40,0.95,0.9
+augmented,event,replay: mouse+scroll,Claude,6,40,0.95,0.9
+augmented,event,replay: mouse+scroll+keys,Claude,6,40,0.1,0.075
+augmented,event,bound movement,Claude,6,37,1.0,1.0
+augmented with pacing,feature,none,Claude,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Claude,6,40,1.0,0.95
+augmented with pacing,event,replay: mouse,Claude,6,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Claude,6,40,0.95,0.825
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,6,40,0.1,0.0
+augmented with pacing,event,bound movement,Claude,6,37,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,6,40,1.0,0.65
+"one detector per group, maximum",feature,mouse,Claude,6,40,1.0,0.65
+"one detector per group, maximum",feature,mouse+scroll,Claude,6,40,1.0,0.5
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,6,40,1.0,0.5
+"one detector per group, maximum",event,replay: mouse,Claude,6,40,1.0,0.625
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,6,40,1.0,0.475
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,6,40,0.075,0.0
+"one detector per group, maximum",event,bound movement,Claude,6,37,1.0,0.6486486486486487
+"one detector per group, mean",feature,none,Claude,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,6,40,1.0,0.4
+"one detector per group, mean",event,replay: mouse,Claude,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Claude,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,6,40,0.075,0.05
+"one detector per group, mean",event,bound movement,Claude,6,37,1.0,1.0
+standard,feature,none,Comet,6,40,1.0,1.0
+standard,feature,mouse,Comet,6,40,0.3,0.05
+standard,feature,mouse+scroll,Comet,6,40,0.3,0.05
+standard,feature,mouse+scroll+keys,Comet,6,40,0.15,0.05
+standard,event,replay: mouse,Comet,6,40,0.2,0.05
+standard,event,replay: mouse+scroll,Comet,6,40,0.2,0.05
+standard,event,replay: mouse+scroll+keys,Comet,6,40,0.075,0.05
+standard,event,bound movement,Comet,6,37,0.35135135135135137,0.0
+augmented,feature,none,Comet,6,40,1.0,1.0
+augmented,feature,mouse,Comet,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,6,40,1.0,0.975
+augmented,event,replay: mouse,Comet,6,40,0.975,0.975
+augmented,event,replay: mouse+scroll,Comet,6,40,0.975,0.975
+augmented,event,replay: mouse+scroll+keys,Comet,6,40,0.2,0.175
+augmented,event,bound movement,Comet,6,37,1.0,1.0
+augmented with pacing,feature,none,Comet,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,6,40,1.0,0.925
+augmented with pacing,feature,mouse+scroll+keys,Comet,6,40,0.95,0.85
+augmented with pacing,event,replay: mouse,Comet,6,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Comet,6,40,0.975,0.775
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,6,40,0.2,0.125
+augmented with pacing,event,bound movement,Comet,6,37,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,6,40,1.0,0.875
+"one detector per group, maximum",feature,mouse+scroll,Comet,6,40,1.0,0.6
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,6,40,0.95,0.375
+"one detector per group, maximum",event,replay: mouse,Comet,6,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,6,40,1.0,0.475
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,6,40,0.1,0.075
+"one detector per group, maximum",event,bound movement,Comet,6,37,1.0,0.8918918918918919
+"one detector per group, mean",feature,none,Comet,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,6,40,0.975,0.45
+"one detector per group, mean",event,replay: mouse,Comet,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,6,40,1.0,0.925
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,6,40,0.1,0.075
+"one detector per group, mean",event,bound movement,Comet,6,37,1.0,1.0
+standard,feature,none,Manus,6,40,1.0,1.0
+standard,feature,mouse,Manus,6,40,0.3,0.0
+standard,feature,mouse+scroll,Manus,6,40,0.325,0.0
+standard,feature,mouse+scroll+keys,Manus,6,40,0.125,0.0
+standard,event,replay: mouse,Manus,6,40,0.175,0.0
+standard,event,replay: mouse+scroll,Manus,6,40,0.175,0.0
+standard,event,replay: mouse+scroll+keys,Manus,6,40,0.025,0.0
+standard,event,bound movement,Manus,6,36,0.75,0.0
+augmented,feature,none,Manus,6,40,1.0,1.0
+augmented,feature,mouse,Manus,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Manus,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Manus,6,40,1.0,0.975
+augmented,event,replay: mouse,Manus,6,40,0.875,0.825
+augmented,event,replay: mouse+scroll,Manus,6,40,0.875,0.825
+augmented,event,replay: mouse+scroll+keys,Manus,6,40,0.175,0.075
+augmented,event,bound movement,Manus,6,36,1.0,1.0
+augmented with pacing,feature,none,Manus,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,6,40,1.0,0.925
+augmented with pacing,feature,mouse+scroll+keys,Manus,6,40,0.975,0.9
+augmented with pacing,event,replay: mouse,Manus,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Manus,6,40,0.85,0.575
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,6,40,0.125,0.075
+augmented with pacing,event,bound movement,Manus,6,36,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,6,40,1.0,0.875
+"one detector per group, maximum",feature,mouse+scroll,Manus,6,40,0.975,0.5
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,6,40,0.95,0.5
+"one detector per group, maximum",event,replay: mouse,Manus,6,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,6,40,0.6,0.3
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,6,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Manus,6,36,1.0,0.8611111111111112
+"one detector per group, mean",feature,none,Manus,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,6,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,6,40,0.95,0.425
+"one detector per group, mean",event,replay: mouse,Manus,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Manus,6,40,0.775,0.65
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,6,40,0.125,0.05
+"one detector per group, mean",event,bound movement,Manus,6,36,1.0,1.0
+standard,feature,none,Skyvern,6,40,1.0,1.0
+standard,feature,mouse,Skyvern,6,40,0.3,0.025
+standard,feature,mouse+scroll,Skyvern,6,40,0.3,0.025
+standard,feature,mouse+scroll+keys,Skyvern,6,40,0.025,0.025
+standard,event,replay: mouse,Skyvern,6,40,0.225,0.025
+standard,event,replay: mouse+scroll,Skyvern,6,40,0.25,0.025
+standard,event,replay: mouse+scroll+keys,Skyvern,6,40,0.025,0.025
+standard,event,bound movement,Skyvern,6,36,0.5555555555555556,0.0
+augmented,feature,none,Skyvern,6,40,1.0,1.0
+augmented,feature,mouse,Skyvern,6,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,6,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,6,40,0.975,0.975
+augmented,event,replay: mouse,Skyvern,6,40,1.0,1.0
+augmented,event,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+augmented,event,replay: mouse+scroll+keys,Skyvern,6,40,0.1,0.1
+augmented,event,bound movement,Skyvern,6,36,1.0,1.0
+augmented with pacing,feature,none,Skyvern,6,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,6,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,6,40,0.975,0.975
+augmented with pacing,event,replay: mouse,Skyvern,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,6,40,0.15,0.075
+augmented with pacing,event,bound movement,Skyvern,6,36,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,6,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,6,40,0.975,0.1
+"one detector per group, maximum",event,replay: mouse,Skyvern,6,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,6,40,0.15,0.0
+"one detector per group, maximum",event,bound movement,Skyvern,6,36,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,6,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,6,40,0.975,0.5
+"one detector per group, mean",event,replay: mouse,Skyvern,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,6,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,6,40,0.175,0.05
+"one detector per group, mean",event,bound movement,Skyvern,6,36,1.0,1.0
+standard,feature,none,Atlas Agent,7,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,7,40,0.025,0.025
+standard,feature,mouse+scroll,Atlas Agent,7,40,0.025,0.025
+standard,feature,mouse+scroll+keys,Atlas Agent,7,40,0.025,0.025
+standard,event,replay: mouse,Atlas Agent,7,40,0.0,0.0
+standard,event,replay: mouse+scroll,Atlas Agent,7,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Atlas Agent,7,40,0.0,0.0
+standard,event,bound movement,Atlas Agent,7,40,0.025,0.0
+augmented,feature,none,Atlas Agent,7,40,1.0,0.925
+augmented,feature,mouse,Atlas Agent,7,40,1.0,0.775
+augmented,feature,mouse+scroll,Atlas Agent,7,40,1.0,0.75
+augmented,feature,mouse+scroll+keys,Atlas Agent,7,40,0.875,0.475
+augmented,event,replay: mouse,Atlas Agent,7,40,0.975,0.55
+augmented,event,replay: mouse+scroll,Atlas Agent,7,40,0.975,0.525
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,7,40,0.2,0.1
+augmented,event,bound movement,Atlas Agent,7,40,1.0,0.725
+augmented with pacing,feature,none,Atlas Agent,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,7,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,7,40,0.95,0.575
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,7,40,0.75,0.25
+augmented with pacing,event,replay: mouse,Atlas Agent,7,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,7,40,0.95,0.425
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,7,40,0.15,0.025
+augmented with pacing,event,bound movement,Atlas Agent,7,40,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,7,40,1.0,0.8
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,7,40,0.575,0.325
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,7,40,1.0,0.675
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,7,40,0.1,0.0
+"one detector per group, maximum",event,bound movement,Atlas Agent,7,40,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,7,40,1.0,0.675
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,7,40,0.625,0.0
+"one detector per group, mean",event,replay: mouse,Atlas Agent,7,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,7,40,1.0,0.525
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,7,40,0.1,0.0
+"one detector per group, mean",event,bound movement,Atlas Agent,7,40,1.0,1.0
+standard,feature,none,Browser Use,7,40,1.0,1.0
+standard,feature,mouse,Browser Use,7,40,0.075,0.025
+standard,feature,mouse+scroll,Browser Use,7,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Browser Use,7,40,0.075,0.025
+standard,event,replay: mouse,Browser Use,7,40,0.075,0.0
+standard,event,replay: mouse+scroll,Browser Use,7,40,0.075,0.0
+standard,event,replay: mouse+scroll+keys,Browser Use,7,40,0.075,0.0
+standard,event,bound movement,Browser Use,7,38,0.15789473684210525,0.0
+augmented,feature,none,Browser Use,7,40,1.0,1.0
+augmented,feature,mouse,Browser Use,7,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,7,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,7,40,1.0,0.75
+augmented,event,replay: mouse,Browser Use,7,40,1.0,0.75
+augmented,event,replay: mouse+scroll,Browser Use,7,40,1.0,0.675
+augmented,event,replay: mouse+scroll+keys,Browser Use,7,40,0.1,0.025
+augmented,event,bound movement,Browser Use,7,38,1.0,1.0
+augmented with pacing,feature,none,Browser Use,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,7,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,7,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,7,40,1.0,0.7
+augmented with pacing,event,replay: mouse,Browser Use,7,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,7,40,1.0,0.9
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,7,40,0.15,0.025
+augmented with pacing,event,bound movement,Browser Use,7,38,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Browser Use,7,38,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,7,40,1.0,0.05
+"one detector per group, mean",event,replay: mouse,Browser Use,7,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,7,40,1.0,0.675
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,7,40,0.125,0.025
+"one detector per group, mean",event,bound movement,Browser Use,7,38,1.0,1.0
+standard,feature,none,ChatGPT Agent,7,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,7,40,0.125,0.05
+standard,feature,mouse+scroll,ChatGPT Agent,7,40,0.125,0.05
+standard,feature,mouse+scroll+keys,ChatGPT Agent,7,40,0.125,0.05
+standard,event,replay: mouse,ChatGPT Agent,7,40,0.15,0.1
+standard,event,replay: mouse+scroll,ChatGPT Agent,7,40,0.15,0.1
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.15,0.075
+standard,event,bound movement,ChatGPT Agent,7,35,0.2,0.0
+augmented,feature,none,ChatGPT Agent,7,40,1.0,0.85
+augmented,feature,mouse,ChatGPT Agent,7,40,0.975,0.5
+augmented,feature,mouse+scroll,ChatGPT Agent,7,40,0.975,0.525
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,7,40,0.675,0.425
+augmented,event,replay: mouse,ChatGPT Agent,7,40,0.875,0.6
+augmented,event,replay: mouse+scroll,ChatGPT Agent,7,40,0.875,0.65
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.225,0.125
+augmented,event,bound movement,ChatGPT Agent,7,35,0.9714285714285714,0.6
+augmented with pacing,feature,none,ChatGPT Agent,7,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,7,40,0.7,0.125
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,7,40,0.825,0.175
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,7,40,0.575,0.125
+augmented with pacing,event,replay: mouse,ChatGPT Agent,7,40,0.775,0.15
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,7,40,0.825,0.375
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.275,0.025
+augmented with pacing,event,bound movement,ChatGPT Agent,7,35,0.9142857142857143,0.08571428571428572
+"one detector per group, maximum",feature,none,ChatGPT Agent,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,7,40,0.475,0.225
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,7,40,0.475,0.25
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,7,40,0.475,0.25
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,7,40,0.45,0.175
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,7,40,0.45,0.225
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.2,0.1
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,7,35,0.42857142857142855,0.22857142857142856
+"one detector per group, mean",feature,none,ChatGPT Agent,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,7,40,0.65,0.625
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,7,40,0.675,0.675
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,7,40,0.525,0.175
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,7,40,0.575,0.525
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,7,40,0.625,0.575
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,7,40,0.225,0.175
+"one detector per group, mean",event,bound movement,ChatGPT Agent,7,35,0.6285714285714286,0.6
+standard,feature,none,Claude,7,40,1.0,1.0
+standard,feature,mouse,Claude,7,40,0.075,0.05
+standard,feature,mouse+scroll,Claude,7,40,0.075,0.05
+standard,feature,mouse+scroll+keys,Claude,7,40,0.05,0.05
+standard,event,replay: mouse,Claude,7,40,0.05,0.0
+standard,event,replay: mouse+scroll,Claude,7,40,0.075,0.0
+standard,event,replay: mouse+scroll+keys,Claude,7,40,0.05,0.0
+standard,event,bound movement,Claude,7,34,0.2647058823529412,0.029411764705882353
+augmented,feature,none,Claude,7,40,1.0,1.0
+augmented,feature,mouse,Claude,7,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,7,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,7,40,1.0,0.875
+augmented,event,replay: mouse,Claude,7,40,0.85,0.55
+augmented,event,replay: mouse+scroll,Claude,7,40,0.85,0.55
+augmented,event,replay: mouse+scroll+keys,Claude,7,40,0.05,0.0
+augmented,event,bound movement,Claude,7,34,1.0,1.0
+augmented with pacing,feature,none,Claude,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,7,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll,Claude,7,40,1.0,0.875
+augmented with pacing,feature,mouse+scroll+keys,Claude,7,40,1.0,0.725
+augmented with pacing,event,replay: mouse,Claude,7,40,0.975,0.8
+augmented with pacing,event,replay: mouse+scroll,Claude,7,40,0.925,0.55
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,7,40,0.125,0.0
+augmented with pacing,event,bound movement,Claude,7,34,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,7,40,1.0,0.575
+"one detector per group, maximum",feature,mouse,Claude,7,40,1.0,0.575
+"one detector per group, maximum",feature,mouse+scroll,Claude,7,40,1.0,0.475
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,7,40,0.975,0.475
+"one detector per group, maximum",event,replay: mouse,Claude,7,40,0.975,0.6
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,7,40,1.0,0.475
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,7,40,0.1,0.025
+"one detector per group, maximum",event,bound movement,Claude,7,34,1.0,0.5882352941176471
+"one detector per group, mean",feature,none,Claude,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,7,40,1.0,0.125
+"one detector per group, mean",event,replay: mouse,Claude,7,40,1.0,0.825
+"one detector per group, mean",event,replay: mouse+scroll,Claude,7,40,0.95,0.55
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,7,40,0.15,0.0
+"one detector per group, mean",event,bound movement,Claude,7,34,1.0,1.0
+standard,feature,none,Comet,7,40,1.0,1.0
+standard,feature,mouse,Comet,7,40,0.075,0.025
+standard,feature,mouse+scroll,Comet,7,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Comet,7,40,0.05,0.025
+standard,event,replay: mouse,Comet,7,40,0.05,0.0
+standard,event,replay: mouse+scroll,Comet,7,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Comet,7,40,0.05,0.0
+standard,event,bound movement,Comet,7,39,0.10256410256410256,0.0
+augmented,feature,none,Comet,7,40,1.0,1.0
+augmented,feature,mouse,Comet,7,40,1.0,0.95
+augmented,feature,mouse+scroll,Comet,7,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Comet,7,40,0.975,0.725
+augmented,event,replay: mouse,Comet,7,40,1.0,0.825
+augmented,event,replay: mouse+scroll,Comet,7,40,1.0,0.8
+augmented,event,replay: mouse+scroll+keys,Comet,7,40,0.2,0.1
+augmented,event,bound movement,Comet,7,39,1.0,0.9743589743589743
+augmented with pacing,feature,none,Comet,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,7,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,7,40,1.0,0.875
+augmented with pacing,feature,mouse+scroll+keys,Comet,7,40,0.925,0.6
+augmented with pacing,event,replay: mouse,Comet,7,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,7,40,1.0,0.575
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,7,40,0.175,0.0
+augmented with pacing,event,bound movement,Comet,7,39,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,7,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll,Comet,7,40,1.0,0.725
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,7,40,0.8,0.375
+"one detector per group, maximum",event,replay: mouse,Comet,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,7,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,7,40,0.15,0.025
+"one detector per group, maximum",event,bound movement,Comet,7,39,1.0,1.0
+"one detector per group, mean",feature,none,Comet,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,7,40,1.0,0.925
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,7,40,0.85,0.0
+"one detector per group, mean",event,replay: mouse,Comet,7,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,7,40,1.0,0.75
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,7,40,0.15,0.0
+"one detector per group, mean",event,bound movement,Comet,7,39,1.0,1.0
+standard,feature,none,Manus,7,40,1.0,1.0
+standard,feature,mouse,Manus,7,40,0.125,0.025
+standard,feature,mouse+scroll,Manus,7,40,0.125,0.025
+standard,feature,mouse+scroll+keys,Manus,7,40,0.05,0.025
+standard,event,replay: mouse,Manus,7,40,0.025,0.0
+standard,event,replay: mouse+scroll,Manus,7,40,0.0,0.0
+standard,event,replay: mouse+scroll+keys,Manus,7,40,0.025,0.0
+standard,event,bound movement,Manus,7,40,0.3,0.025
+augmented,feature,none,Manus,7,40,1.0,1.0
+augmented,feature,mouse,Manus,7,40,1.0,1.0
+augmented,feature,mouse+scroll,Manus,7,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Manus,7,40,1.0,0.95
+augmented,event,replay: mouse,Manus,7,40,0.925,0.775
+augmented,event,replay: mouse+scroll,Manus,7,40,0.925,0.725
+augmented,event,replay: mouse+scroll+keys,Manus,7,40,0.15,0.025
+augmented,event,bound movement,Manus,7,40,1.0,1.0
+augmented with pacing,feature,none,Manus,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,7,40,0.975,0.975
+augmented with pacing,feature,mouse+scroll,Manus,7,40,1.0,0.95
+augmented with pacing,feature,mouse+scroll+keys,Manus,7,40,0.95,0.9
+augmented with pacing,event,replay: mouse,Manus,7,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Manus,7,40,0.875,0.525
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,7,40,0.05,0.025
+augmented with pacing,event,bound movement,Manus,7,40,1.0,0.975
+"one detector per group, maximum",feature,none,Manus,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,7,40,1.0,0.85
+"one detector per group, maximum",feature,mouse+scroll,Manus,7,40,1.0,0.8
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,7,40,0.95,0.775
+"one detector per group, maximum",event,replay: mouse,Manus,7,40,1.0,0.925
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,7,40,0.975,0.825
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,7,40,0.125,0.0
+"one detector per group, maximum",event,bound movement,Manus,7,40,1.0,0.85
+"one detector per group, mean",feature,none,Manus,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,7,40,1.0,0.95
+"one detector per group, mean",feature,mouse+scroll,Manus,7,40,1.0,0.85
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,7,40,0.925,0.05
+"one detector per group, mean",event,replay: mouse,Manus,7,40,1.0,0.95
+"one detector per group, mean",event,replay: mouse+scroll,Manus,7,40,0.975,0.55
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,7,40,0.1,0.0
+"one detector per group, mean",event,bound movement,Manus,7,40,1.0,0.95
+standard,feature,none,Skyvern,7,40,1.0,1.0
+standard,feature,mouse,Skyvern,7,40,0.075,0.025
+standard,feature,mouse+scroll,Skyvern,7,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Skyvern,7,40,0.075,0.025
+standard,event,replay: mouse,Skyvern,7,40,0.025,0.0
+standard,event,replay: mouse+scroll,Skyvern,7,40,0.025,0.0
+standard,event,replay: mouse+scroll+keys,Skyvern,7,40,0.0,0.0
+standard,event,bound movement,Skyvern,7,39,0.1282051282051282,0.02564102564102564
+augmented,feature,none,Skyvern,7,40,1.0,1.0
+augmented,feature,mouse,Skyvern,7,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,7,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,7,40,1.0,1.0
+augmented,event,replay: mouse,Skyvern,7,40,0.975,0.95
+augmented,event,replay: mouse+scroll,Skyvern,7,40,0.975,0.95
+augmented,event,replay: mouse+scroll+keys,Skyvern,7,40,0.075,0.025
+augmented,event,bound movement,Skyvern,7,39,1.0,1.0
+augmented with pacing,feature,none,Skyvern,7,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,7,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,7,40,1.0,0.875
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,7,40,1.0,0.35
+augmented with pacing,event,replay: mouse,Skyvern,7,40,1.0,0.975
+augmented with pacing,event,replay: mouse+scroll,Skyvern,7,40,0.975,0.675
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,7,40,0.025,0.0
+augmented with pacing,event,bound movement,Skyvern,7,39,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,7,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,7,40,1.0,0.225
+"one detector per group, maximum",event,replay: mouse,Skyvern,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,7,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,7,40,0.025,0.0
+"one detector per group, maximum",event,bound movement,Skyvern,7,39,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,7,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,7,40,1.0,0.025
+"one detector per group, mean",event,replay: mouse,Skyvern,7,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,7,40,1.0,0.775
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,7,40,0.025,0.0
+"one detector per group, mean",event,bound movement,Skyvern,7,39,1.0,1.0
+standard,feature,none,Atlas Agent,8,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,8,40,0.025,0.0
+standard,feature,mouse+scroll,Atlas Agent,8,40,0.025,0.0
+standard,feature,mouse+scroll+keys,Atlas Agent,8,40,0.025,0.025
+standard,event,replay: mouse,Atlas Agent,8,40,0.05,0.025
+standard,event,replay: mouse+scroll,Atlas Agent,8,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Atlas Agent,8,40,0.05,0.05
+standard,event,bound movement,Atlas Agent,8,37,0.02702702702702703,0.0
+augmented,feature,none,Atlas Agent,8,40,1.0,1.0
+augmented,feature,mouse,Atlas Agent,8,40,1.0,0.975
+augmented,feature,mouse+scroll,Atlas Agent,8,40,1.0,0.95
+augmented,feature,mouse+scroll+keys,Atlas Agent,8,40,0.9,0.725
+augmented,event,replay: mouse,Atlas Agent,8,40,0.9,0.775
+augmented,event,replay: mouse+scroll,Atlas Agent,8,40,0.9,0.775
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.1
+augmented,event,bound movement,Atlas Agent,8,37,1.0,0.9459459459459459
+augmented with pacing,feature,none,Atlas Agent,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,8,40,0.975,0.825
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,8,40,0.725,0.55
+augmented with pacing,event,replay: mouse,Atlas Agent,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,8,40,0.925,0.65
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,8,40,0.1,0.025
+augmented with pacing,event,bound movement,Atlas Agent,8,37,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,8,40,0.775,0.6
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,8,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,8,40,0.15,0.1
+"one detector per group, maximum",event,bound movement,Atlas Agent,8,37,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,8,40,0.75,0.475
+"one detector per group, mean",event,replay: mouse,Atlas Agent,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,8,40,1.0,0.925
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,8,40,0.15,0.125
+"one detector per group, mean",event,bound movement,Atlas Agent,8,37,1.0,1.0
+standard,feature,none,Browser Use,8,40,1.0,1.0
+standard,feature,mouse,Browser Use,8,40,0.05,0.025
+standard,feature,mouse+scroll,Browser Use,8,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Browser Use,8,40,0.05,0.0
+standard,event,replay: mouse,Browser Use,8,40,0.05,0.025
+standard,event,replay: mouse+scroll,Browser Use,8,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Browser Use,8,40,0.05,0.0
+standard,event,bound movement,Browser Use,8,35,0.11428571428571428,0.05714285714285714
+augmented,feature,none,Browser Use,8,40,1.0,1.0
+augmented,feature,mouse,Browser Use,8,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,8,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,8,40,1.0,1.0
+augmented,event,replay: mouse,Browser Use,8,40,1.0,0.975
+augmented,event,replay: mouse+scroll,Browser Use,8,40,1.0,0.975
+augmented,event,replay: mouse+scroll+keys,Browser Use,8,40,0.05,0.025
+augmented,event,bound movement,Browser Use,8,35,1.0,1.0
+augmented with pacing,feature,none,Browser Use,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Browser Use,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,8,40,0.075,0.05
+augmented with pacing,event,bound movement,Browser Use,8,35,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Browser Use,8,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,8,40,0.1,0.025
+"one detector per group, maximum",event,bound movement,Browser Use,8,35,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,8,40,1.0,0.975
+"one detector per group, mean",event,replay: mouse,Browser Use,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,8,40,0.1,0.05
+"one detector per group, mean",event,bound movement,Browser Use,8,35,1.0,1.0
+standard,feature,none,ChatGPT Agent,8,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,8,40,0.025,0.0
+standard,feature,mouse+scroll,ChatGPT Agent,8,40,0.025,0.0
+standard,feature,mouse+scroll+keys,ChatGPT Agent,8,40,0.025,0.0
+standard,event,replay: mouse,ChatGPT Agent,8,40,0.05,0.025
+standard,event,replay: mouse+scroll,ChatGPT Agent,8,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.05,0.025
+standard,event,bound movement,ChatGPT Agent,8,38,0.05263157894736842,0.02631578947368421
+augmented,feature,none,ChatGPT Agent,8,40,1.0,0.975
+augmented,feature,mouse,ChatGPT Agent,8,40,0.975,0.95
+augmented,feature,mouse+scroll,ChatGPT Agent,8,40,0.975,0.925
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,8,40,0.8,0.7
+augmented,event,replay: mouse,ChatGPT Agent,8,40,0.825,0.6
+augmented,event,replay: mouse+scroll,ChatGPT Agent,8,40,0.8,0.6
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.1,0.075
+augmented,event,bound movement,ChatGPT Agent,8,38,1.0,1.0
+augmented with pacing,feature,none,ChatGPT Agent,8,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,8,40,0.8,0.35
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,8,40,0.725,0.4
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,8,40,0.725,0.35
+augmented with pacing,event,replay: mouse,ChatGPT Agent,8,40,0.525,0.125
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,8,40,0.65,0.125
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.1,0.075
+augmented with pacing,event,bound movement,ChatGPT Agent,8,38,0.8157894736842105,0.2894736842105263
+"one detector per group, maximum",feature,none,ChatGPT Agent,8,40,1.0,0.9
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,8,40,0.75,0.175
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,8,40,0.75,0.175
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,8,40,0.75,0.175
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,8,40,0.2,0.0
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,8,40,0.2,0.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.125,0.05
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,8,38,0.7631578947368421,0.15789473684210525
+"one detector per group, mean",feature,none,ChatGPT Agent,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,8,40,0.825,0.725
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,8,40,0.825,0.75
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,8,40,0.7,0.35
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,8,40,0.3,0.25
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,8,40,0.3,0.25
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,8,40,0.125,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,8,38,0.8421052631578947,0.7368421052631579
+standard,feature,none,Claude,8,40,1.0,1.0
+standard,feature,mouse,Claude,8,40,0.1,0.025
+standard,feature,mouse+scroll,Claude,8,40,0.1,0.025
+standard,feature,mouse+scroll+keys,Claude,8,40,0.05,0.025
+standard,event,replay: mouse,Claude,8,40,0.125,0.05
+standard,event,replay: mouse+scroll,Claude,8,40,0.15,0.05
+standard,event,replay: mouse+scroll+keys,Claude,8,40,0.05,0.0
+standard,event,bound movement,Claude,8,35,0.4,0.22857142857142856
+augmented,feature,none,Claude,8,40,1.0,1.0
+augmented,feature,mouse,Claude,8,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,8,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,8,40,1.0,1.0
+augmented,event,replay: mouse,Claude,8,40,0.95,0.925
+augmented,event,replay: mouse+scroll,Claude,8,40,0.95,0.925
+augmented,event,replay: mouse+scroll+keys,Claude,8,40,0.15,0.05
+augmented,event,bound movement,Claude,8,35,1.0,1.0
+augmented with pacing,feature,none,Claude,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Claude,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Claude,8,40,0.975,0.975
+augmented with pacing,event,replay: mouse+scroll,Claude,8,40,0.975,0.95
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,8,40,0.1,0.05
+augmented with pacing,event,bound movement,Claude,8,35,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Claude,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Claude,8,40,1.0,0.675
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,8,40,1.0,0.65
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,8,40,0.1,0.0
+"one detector per group, maximum",event,bound movement,Claude,8,35,1.0,1.0
+"one detector per group, mean",feature,none,Claude,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse,Claude,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Claude,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,8,40,0.1,0.05
+"one detector per group, mean",event,bound movement,Claude,8,35,1.0,1.0
+standard,feature,none,Comet,8,40,1.0,1.0
+standard,feature,mouse,Comet,8,40,0.05,0.05
+standard,feature,mouse+scroll,Comet,8,40,0.05,0.05
+standard,feature,mouse+scroll+keys,Comet,8,40,0.05,0.05
+standard,event,replay: mouse,Comet,8,40,0.075,0.025
+standard,event,replay: mouse+scroll,Comet,8,40,0.075,0.025
+standard,event,replay: mouse+scroll+keys,Comet,8,40,0.075,0.0
+standard,event,bound movement,Comet,8,38,0.10526315789473684,0.02631578947368421
+augmented,feature,none,Comet,8,40,1.0,1.0
+augmented,feature,mouse,Comet,8,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,8,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,8,40,0.975,0.9
+augmented,event,replay: mouse,Comet,8,40,0.95,0.95
+augmented,event,replay: mouse+scroll,Comet,8,40,0.95,0.95
+augmented,event,replay: mouse+scroll+keys,Comet,8,40,0.175,0.125
+augmented,event,bound movement,Comet,8,38,1.0,1.0
+augmented with pacing,feature,none,Comet,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,8,40,1.0,0.95
+augmented with pacing,feature,mouse+scroll+keys,Comet,8,40,0.925,0.8
+augmented with pacing,event,replay: mouse,Comet,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,8,40,0.95,0.85
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,8,40,0.125,0.05
+augmented with pacing,event,bound movement,Comet,8,38,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,8,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll,Comet,8,40,1.0,0.85
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,8,40,0.95,0.625
+"one detector per group, maximum",event,replay: mouse,Comet,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,8,40,1.0,0.875
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,8,40,0.125,0.05
+"one detector per group, maximum",event,bound movement,Comet,8,38,1.0,0.9736842105263158
+"one detector per group, mean",feature,none,Comet,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,8,40,0.9,0.275
+"one detector per group, mean",event,replay: mouse,Comet,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,8,40,1.0,0.9
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,8,40,0.125,0.05
+"one detector per group, mean",event,bound movement,Comet,8,38,1.0,1.0
+standard,feature,none,Manus,8,40,1.0,1.0
+standard,feature,mouse,Manus,8,40,0.05,0.025
+standard,feature,mouse+scroll,Manus,8,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Manus,8,40,0.025,0.025
+standard,event,replay: mouse,Manus,8,40,0.025,0.0
+standard,event,replay: mouse+scroll,Manus,8,40,0.025,0.0
+standard,event,replay: mouse+scroll+keys,Manus,8,40,0.025,0.025
+standard,event,bound movement,Manus,8,36,0.08333333333333333,0.05555555555555555
+augmented,feature,none,Manus,8,40,1.0,1.0
+augmented,feature,mouse,Manus,8,40,1.0,0.975
+augmented,feature,mouse+scroll,Manus,8,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Manus,8,40,0.975,0.975
+augmented,event,replay: mouse,Manus,8,40,0.875,0.825
+augmented,event,replay: mouse+scroll,Manus,8,40,0.875,0.825
+augmented,event,replay: mouse+scroll+keys,Manus,8,40,0.125,0.075
+augmented,event,bound movement,Manus,8,36,1.0,1.0
+augmented with pacing,feature,none,Manus,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,8,40,1.0,0.85
+augmented with pacing,feature,mouse+scroll+keys,Manus,8,40,0.95,0.825
+augmented with pacing,event,replay: mouse,Manus,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Manus,8,40,0.825,0.65
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,8,40,0.1,0.075
+augmented with pacing,event,bound movement,Manus,8,36,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,8,40,1.0,0.95
+"one detector per group, maximum",feature,mouse,Manus,8,40,1.0,0.725
+"one detector per group, maximum",feature,mouse+scroll,Manus,8,40,0.975,0.575
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,8,40,0.925,0.575
+"one detector per group, maximum",event,replay: mouse,Manus,8,40,1.0,0.625
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,8,40,0.65,0.375
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,8,40,0.025,0.025
+"one detector per group, maximum",event,bound movement,Manus,8,36,1.0,0.7222222222222222
+"one detector per group, mean",feature,none,Manus,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,8,40,0.95,0.8
+"one detector per group, mean",event,replay: mouse,Manus,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Manus,8,40,0.825,0.75
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,8,40,0.05,0.025
+"one detector per group, mean",event,bound movement,Manus,8,36,1.0,1.0
+standard,feature,none,Skyvern,8,40,1.0,1.0
+standard,feature,mouse,Skyvern,8,40,0.2,0.025
+standard,feature,mouse+scroll,Skyvern,8,40,0.2,0.025
+standard,feature,mouse+scroll+keys,Skyvern,8,40,0.125,0.025
+standard,event,replay: mouse,Skyvern,8,40,0.1,0.0
+standard,event,replay: mouse+scroll,Skyvern,8,40,0.1,0.0
+standard,event,replay: mouse+scroll+keys,Skyvern,8,40,0.1,0.0
+standard,event,bound movement,Skyvern,8,38,0.23684210526315788,0.07894736842105263
+augmented,feature,none,Skyvern,8,40,1.0,1.0
+augmented,feature,mouse,Skyvern,8,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,8,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,8,40,0.975,0.95
+augmented,event,replay: mouse,Skyvern,8,40,1.0,0.975
+augmented,event,replay: mouse+scroll,Skyvern,8,40,1.0,0.975
+augmented,event,replay: mouse+scroll+keys,Skyvern,8,40,0.175,0.05
+augmented,event,bound movement,Skyvern,8,38,1.0,1.0
+augmented with pacing,feature,none,Skyvern,8,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,8,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,8,40,1.0,0.925
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,8,40,0.975,0.55
+augmented with pacing,event,replay: mouse,Skyvern,8,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,8,40,1.0,0.875
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,8,40,0.175,0.025
+augmented with pacing,event,bound movement,Skyvern,8,38,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse,Skyvern,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,8,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,8,40,0.95,0.1
+"one detector per group, maximum",event,replay: mouse,Skyvern,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,8,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,8,40,0.15,0.0
+"one detector per group, maximum",event,bound movement,Skyvern,8,38,1.0,0.9736842105263158
+"one detector per group, mean",feature,none,Skyvern,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,8,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,8,40,0.95,0.55
+"one detector per group, mean",event,replay: mouse,Skyvern,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,8,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,8,40,0.15,0.05
+"one detector per group, mean",event,bound movement,Skyvern,8,38,1.0,1.0
+standard,feature,none,Atlas Agent,9,40,1.0,1.0
+standard,feature,mouse,Atlas Agent,9,40,0.05,0.05
+standard,feature,mouse+scroll,Atlas Agent,9,40,0.05,0.05
+standard,feature,mouse+scroll+keys,Atlas Agent,9,40,0.075,0.05
+standard,event,replay: mouse,Atlas Agent,9,40,0.075,0.05
+standard,event,replay: mouse+scroll,Atlas Agent,9,40,0.075,0.05
+standard,event,replay: mouse+scroll+keys,Atlas Agent,9,40,0.075,0.05
+standard,event,bound movement,Atlas Agent,9,34,0.0,0.0
+augmented,feature,none,Atlas Agent,9,40,1.0,1.0
+augmented,feature,mouse,Atlas Agent,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Atlas Agent,9,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Atlas Agent,9,40,0.925,0.8
+augmented,event,replay: mouse,Atlas Agent,9,40,0.825,0.775
+augmented,event,replay: mouse+scroll,Atlas Agent,9,40,0.825,0.775
+augmented,event,replay: mouse+scroll+keys,Atlas Agent,9,40,0.275,0.15
+augmented,event,bound movement,Atlas Agent,9,34,1.0,1.0
+augmented with pacing,feature,none,Atlas Agent,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Atlas Agent,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Atlas Agent,9,40,0.975,0.95
+augmented with pacing,feature,mouse+scroll+keys,Atlas Agent,9,40,0.825,0.7
+augmented with pacing,event,replay: mouse,Atlas Agent,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Atlas Agent,9,40,0.775,0.55
+augmented with pacing,event,replay: mouse+scroll+keys,Atlas Agent,9,40,0.15,0.1
+augmented with pacing,event,bound movement,Atlas Agent,9,34,1.0,1.0
+"one detector per group, maximum",feature,none,Atlas Agent,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Atlas Agent,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Atlas Agent,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Atlas Agent,9,40,0.75,0.7
+"one detector per group, maximum",event,replay: mouse,Atlas Agent,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Atlas Agent,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Atlas Agent,9,40,0.175,0.1
+"one detector per group, maximum",event,bound movement,Atlas Agent,9,34,1.0,1.0
+"one detector per group, mean",feature,none,Atlas Agent,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Atlas Agent,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Atlas Agent,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Atlas Agent,9,40,0.75,0.7
+"one detector per group, mean",event,replay: mouse,Atlas Agent,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Atlas Agent,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Atlas Agent,9,40,0.175,0.15
+"one detector per group, mean",event,bound movement,Atlas Agent,9,34,1.0,1.0
+standard,feature,none,Browser Use,9,40,1.0,1.0
+standard,feature,mouse,Browser Use,9,40,0.05,0.0
+standard,feature,mouse+scroll,Browser Use,9,40,0.05,0.0
+standard,feature,mouse+scroll+keys,Browser Use,9,40,0.05,0.0
+standard,event,replay: mouse,Browser Use,9,40,0.05,0.0
+standard,event,replay: mouse+scroll,Browser Use,9,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Browser Use,9,40,0.05,0.0
+standard,event,bound movement,Browser Use,9,38,0.10526315789473684,0.0
+augmented,feature,none,Browser Use,9,40,1.0,1.0
+augmented,feature,mouse,Browser Use,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Browser Use,9,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Browser Use,9,40,1.0,1.0
+augmented,event,replay: mouse,Browser Use,9,40,0.975,0.975
+augmented,event,replay: mouse+scroll,Browser Use,9,40,1.0,0.975
+augmented,event,replay: mouse+scroll+keys,Browser Use,9,40,0.1,0.0
+augmented,event,bound movement,Browser Use,9,38,1.0,1.0
+augmented with pacing,feature,none,Browser Use,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Browser Use,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Browser Use,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Browser Use,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Browser Use,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Browser Use,9,40,0.975,0.95
+augmented with pacing,event,replay: mouse+scroll+keys,Browser Use,9,40,0.15,0.05
+augmented with pacing,event,bound movement,Browser Use,9,38,1.0,1.0
+"one detector per group, maximum",feature,none,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Browser Use,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Browser Use,9,40,0.175,0.025
+"one detector per group, maximum",event,bound movement,Browser Use,9,38,1.0,1.0
+"one detector per group, mean",feature,none,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Browser Use,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Browser Use,9,40,0.2,0.025
+"one detector per group, mean",event,bound movement,Browser Use,9,38,1.0,1.0
+standard,feature,none,ChatGPT Agent,9,40,1.0,1.0
+standard,feature,mouse,ChatGPT Agent,9,40,0.15,0.075
+standard,feature,mouse+scroll,ChatGPT Agent,9,40,0.15,0.075
+standard,feature,mouse+scroll+keys,ChatGPT Agent,9,40,0.15,0.075
+standard,event,replay: mouse,ChatGPT Agent,9,40,0.075,0.075
+standard,event,replay: mouse+scroll,ChatGPT Agent,9,40,0.075,0.075
+standard,event,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.075,0.075
+standard,event,bound movement,ChatGPT Agent,9,35,0.14285714285714285,0.0
+augmented,feature,none,ChatGPT Agent,9,40,0.975,0.925
+augmented,feature,mouse,ChatGPT Agent,9,40,0.975,0.75
+augmented,feature,mouse+scroll,ChatGPT Agent,9,40,0.975,0.775
+augmented,feature,mouse+scroll+keys,ChatGPT Agent,9,40,0.95,0.75
+augmented,event,replay: mouse,ChatGPT Agent,9,40,0.775,0.6
+augmented,event,replay: mouse+scroll,ChatGPT Agent,9,40,0.75,0.55
+augmented,event,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.2,0.15
+augmented,event,bound movement,ChatGPT Agent,9,35,0.9428571428571428,0.8
+augmented with pacing,feature,none,ChatGPT Agent,9,40,1.0,1.0
+augmented with pacing,feature,mouse,ChatGPT Agent,9,40,0.625,0.375
+augmented with pacing,feature,mouse+scroll,ChatGPT Agent,9,40,0.625,0.475
+augmented with pacing,feature,mouse+scroll+keys,ChatGPT Agent,9,40,0.6,0.475
+augmented with pacing,event,replay: mouse,ChatGPT Agent,9,40,0.475,0.325
+augmented with pacing,event,replay: mouse+scroll,ChatGPT Agent,9,40,0.55,0.425
+augmented with pacing,event,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.15,0.1
+augmented with pacing,event,bound movement,ChatGPT Agent,9,35,0.6,0.34285714285714286
+"one detector per group, maximum",feature,none,ChatGPT Agent,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,ChatGPT Agent,9,40,0.625,0.5
+"one detector per group, maximum",feature,mouse+scroll,ChatGPT Agent,9,40,0.625,0.5
+"one detector per group, maximum",feature,mouse+scroll+keys,ChatGPT Agent,9,40,0.6,0.475
+"one detector per group, maximum",event,replay: mouse,ChatGPT Agent,9,40,0.6,0.325
+"one detector per group, maximum",event,replay: mouse+scroll,ChatGPT Agent,9,40,0.6,0.325
+"one detector per group, maximum",event,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.1,0.1
+"one detector per group, maximum",event,bound movement,ChatGPT Agent,9,35,0.6571428571428571,0.5142857142857142
+"one detector per group, mean",feature,none,ChatGPT Agent,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,ChatGPT Agent,9,40,0.75,0.6
+"one detector per group, mean",feature,mouse+scroll,ChatGPT Agent,9,40,0.75,0.65
+"one detector per group, mean",feature,mouse+scroll+keys,ChatGPT Agent,9,40,0.65,0.525
+"one detector per group, mean",event,replay: mouse,ChatGPT Agent,9,40,0.6,0.425
+"one detector per group, mean",event,replay: mouse+scroll,ChatGPT Agent,9,40,0.6,0.45
+"one detector per group, mean",event,replay: mouse+scroll+keys,ChatGPT Agent,9,40,0.125,0.1
+"one detector per group, mean",event,bound movement,ChatGPT Agent,9,35,0.7428571428571429,0.6285714285714286
+standard,feature,none,Claude,9,40,1.0,1.0
+standard,feature,mouse,Claude,9,40,0.075,0.025
+standard,feature,mouse+scroll,Claude,9,40,0.075,0.025
+standard,feature,mouse+scroll+keys,Claude,9,40,0.075,0.025
+standard,event,replay: mouse,Claude,9,40,0.1,0.05
+standard,event,replay: mouse+scroll,Claude,9,40,0.1,0.05
+standard,event,replay: mouse+scroll+keys,Claude,9,40,0.05,0.025
+standard,event,bound movement,Claude,9,36,0.1388888888888889,0.0
+augmented,feature,none,Claude,9,40,1.0,1.0
+augmented,feature,mouse,Claude,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Claude,9,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Claude,9,40,1.0,1.0
+augmented,event,replay: mouse,Claude,9,40,0.875,0.85
+augmented,event,replay: mouse+scroll,Claude,9,40,0.875,0.85
+augmented,event,replay: mouse+scroll+keys,Claude,9,40,0.075,0.05
+augmented,event,bound movement,Claude,9,36,1.0,1.0
+augmented with pacing,feature,none,Claude,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Claude,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Claude,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Claude,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse,Claude,9,40,1.0,0.95
+augmented with pacing,event,replay: mouse+scroll,Claude,9,40,0.925,0.8
+augmented with pacing,event,replay: mouse+scroll+keys,Claude,9,40,0.1,0.025
+augmented with pacing,event,bound movement,Claude,9,36,1.0,1.0
+"one detector per group, maximum",feature,none,Claude,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Claude,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Claude,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Claude,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse,Claude,9,40,1.0,0.925
+"one detector per group, maximum",event,replay: mouse+scroll,Claude,9,40,1.0,0.8
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Claude,9,40,0.125,0.05
+"one detector per group, maximum",event,bound movement,Claude,9,36,1.0,1.0
+"one detector per group, mean",feature,none,Claude,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Claude,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Claude,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Claude,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse,Claude,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Claude,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Claude,9,40,0.125,0.05
+"one detector per group, mean",event,bound movement,Claude,9,36,1.0,1.0
+standard,feature,none,Comet,9,40,1.0,1.0
+standard,feature,mouse,Comet,9,40,0.0,0.0
+standard,feature,mouse+scroll,Comet,9,40,0.0,0.0
+standard,feature,mouse+scroll+keys,Comet,9,40,0.0,0.0
+standard,event,replay: mouse,Comet,9,40,0.05,0.0
+standard,event,replay: mouse+scroll,Comet,9,40,0.05,0.0
+standard,event,replay: mouse+scroll+keys,Comet,9,40,0.05,0.0
+standard,event,bound movement,Comet,9,39,0.07692307692307693,0.0
+augmented,feature,none,Comet,9,40,1.0,1.0
+augmented,feature,mouse,Comet,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Comet,9,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Comet,9,40,1.0,0.975
+augmented,event,replay: mouse,Comet,9,40,0.9,0.9
+augmented,event,replay: mouse+scroll,Comet,9,40,0.9,0.9
+augmented,event,replay: mouse+scroll+keys,Comet,9,40,0.225,0.175
+augmented,event,bound movement,Comet,9,39,1.0,1.0
+augmented with pacing,feature,none,Comet,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Comet,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Comet,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll+keys,Comet,9,40,0.975,0.925
+augmented with pacing,event,replay: mouse,Comet,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Comet,9,40,0.875,0.85
+augmented with pacing,event,replay: mouse+scroll+keys,Comet,9,40,0.225,0.15
+augmented with pacing,event,bound movement,Comet,9,39,1.0,1.0
+"one detector per group, maximum",feature,none,Comet,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Comet,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Comet,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Comet,9,40,1.0,0.9
+"one detector per group, maximum",event,replay: mouse,Comet,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Comet,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Comet,9,40,0.25,0.15
+"one detector per group, maximum",event,bound movement,Comet,9,39,1.0,1.0
+"one detector per group, mean",feature,none,Comet,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Comet,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Comet,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Comet,9,40,0.975,0.925
+"one detector per group, mean",event,replay: mouse,Comet,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Comet,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Comet,9,40,0.25,0.175
+"one detector per group, mean",event,bound movement,Comet,9,39,1.0,1.0
+standard,feature,none,Manus,9,40,1.0,1.0
+standard,feature,mouse,Manus,9,40,0.05,0.025
+standard,feature,mouse+scroll,Manus,9,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Manus,9,40,0.025,0.025
+standard,event,replay: mouse,Manus,9,40,0.075,0.025
+standard,event,replay: mouse+scroll,Manus,9,40,0.075,0.025
+standard,event,replay: mouse+scroll+keys,Manus,9,40,0.05,0.025
+standard,event,bound movement,Manus,9,37,0.1891891891891892,0.05405405405405406
+augmented,feature,none,Manus,9,40,1.0,1.0
+augmented,feature,mouse,Manus,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Manus,9,40,1.0,0.975
+augmented,feature,mouse+scroll+keys,Manus,9,40,1.0,0.975
+augmented,event,replay: mouse,Manus,9,40,0.875,0.6
+augmented,event,replay: mouse+scroll,Manus,9,40,0.85,0.625
+augmented,event,replay: mouse+scroll+keys,Manus,9,40,0.15,0.1
+augmented,event,bound movement,Manus,9,37,1.0,1.0
+augmented with pacing,feature,none,Manus,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Manus,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Manus,9,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Manus,9,40,0.975,0.975
+augmented with pacing,event,replay: mouse,Manus,9,40,0.925,0.9
+augmented with pacing,event,replay: mouse+scroll,Manus,9,40,0.875,0.675
+augmented with pacing,event,replay: mouse+scroll+keys,Manus,9,40,0.275,0.075
+augmented with pacing,event,bound movement,Manus,9,37,1.0,1.0
+"one detector per group, maximum",feature,none,Manus,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Manus,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Manus,9,40,1.0,0.975
+"one detector per group, maximum",feature,mouse+scroll+keys,Manus,9,40,1.0,0.975
+"one detector per group, maximum",event,replay: mouse,Manus,9,40,0.925,0.85
+"one detector per group, maximum",event,replay: mouse+scroll,Manus,9,40,0.725,0.525
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Manus,9,40,0.2,0.175
+"one detector per group, maximum",event,bound movement,Manus,9,37,1.0,1.0
+"one detector per group, mean",feature,none,Manus,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Manus,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Manus,9,40,1.0,0.975
+"one detector per group, mean",feature,mouse+scroll+keys,Manus,9,40,0.975,0.975
+"one detector per group, mean",event,replay: mouse,Manus,9,40,1.0,0.95
+"one detector per group, mean",event,replay: mouse+scroll,Manus,9,40,0.8,0.725
+"one detector per group, mean",event,replay: mouse+scroll+keys,Manus,9,40,0.225,0.1
+"one detector per group, mean",event,bound movement,Manus,9,37,1.0,1.0
+standard,feature,none,Skyvern,9,40,1.0,1.0
+standard,feature,mouse,Skyvern,9,40,0.05,0.025
+standard,feature,mouse+scroll,Skyvern,9,40,0.05,0.025
+standard,feature,mouse+scroll+keys,Skyvern,9,40,0.05,0.025
+standard,event,replay: mouse,Skyvern,9,40,0.05,0.025
+standard,event,replay: mouse+scroll,Skyvern,9,40,0.05,0.025
+standard,event,replay: mouse+scroll+keys,Skyvern,9,40,0.025,0.025
+standard,event,bound movement,Skyvern,9,38,0.13157894736842105,0.02631578947368421
+augmented,feature,none,Skyvern,9,40,1.0,1.0
+augmented,feature,mouse,Skyvern,9,40,1.0,1.0
+augmented,feature,mouse+scroll,Skyvern,9,40,1.0,1.0
+augmented,feature,mouse+scroll+keys,Skyvern,9,40,0.975,0.95
+augmented,event,replay: mouse,Skyvern,9,40,1.0,0.975
+augmented,event,replay: mouse+scroll,Skyvern,9,40,1.0,0.975
+augmented,event,replay: mouse+scroll+keys,Skyvern,9,40,0.125,0.1
+augmented,event,bound movement,Skyvern,9,38,1.0,1.0
+augmented with pacing,feature,none,Skyvern,9,40,1.0,1.0
+augmented with pacing,feature,mouse,Skyvern,9,40,1.0,1.0
+augmented with pacing,feature,mouse+scroll,Skyvern,9,40,1.0,0.975
+augmented with pacing,feature,mouse+scroll+keys,Skyvern,9,40,0.975,0.95
+augmented with pacing,event,replay: mouse,Skyvern,9,40,1.0,1.0
+augmented with pacing,event,replay: mouse+scroll,Skyvern,9,40,1.0,0.9
+augmented with pacing,event,replay: mouse+scroll+keys,Skyvern,9,40,0.075,0.025
+augmented with pacing,event,bound movement,Skyvern,9,38,1.0,1.0
+"one detector per group, maximum",feature,none,Skyvern,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse,Skyvern,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll,Skyvern,9,40,1.0,1.0
+"one detector per group, maximum",feature,mouse+scroll+keys,Skyvern,9,40,0.95,0.95
+"one detector per group, maximum",event,replay: mouse,Skyvern,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+"one detector per group, maximum",event,replay: mouse+scroll+keys,Skyvern,9,40,0.2,0.05
+"one detector per group, maximum",event,bound movement,Skyvern,9,38,1.0,1.0
+"one detector per group, mean",feature,none,Skyvern,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse,Skyvern,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll,Skyvern,9,40,1.0,1.0
+"one detector per group, mean",feature,mouse+scroll+keys,Skyvern,9,40,0.95,0.95
+"one detector per group, mean",event,replay: mouse,Skyvern,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll,Skyvern,9,40,1.0,1.0
+"one detector per group, mean",event,replay: mouse+scroll+keys,Skyvern,9,40,0.125,0.05
+"one detector per group, mean",event,bound movement,Skyvern,9,38,1.0,1.0

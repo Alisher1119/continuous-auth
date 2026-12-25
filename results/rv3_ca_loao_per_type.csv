@@ -1,0 +1,73 @@
+impostor,detector,held_out_agent,n_agent_sessions,mean,ci_low,ci_high,unit
+agent,CA,Atlas Agent,994,0.9282692307692308,0.8615384615384615,0.9830769230769232,seed
+agent,CA,Browser Use,1139,0.9632692307692308,0.9221153846153847,0.9946153846153847,seed
+agent,CA,ChatGPT Agent,997,0.9569230769230769,0.9053846153846153,0.9946346153846152,seed
+agent,CA,Claude,1002,0.9292307692307691,0.8549999999999999,0.9919230769230769,seed
+agent,CA,Comet,1026,0.9096153846153847,0.8365384615384615,0.9732692307692308,seed
+agent,CA,Manus,994,0.9184615384615384,0.8561490384615384,0.9734615384615385,seed
+agent,CA,Skyvern,1029,0.9642307692307692,0.9173076923076924,0.9992355769230769,seed
+agent,CA,mean of the 7 types,7181,0.9385714285714285,0.9231311813186813,0.9537912087912088,agent type
+agent + victim's mouse,CA,Atlas Agent,994,0.012500000000000002,0.004423076923076924,0.022884615384615385,seed
+agent + victim's mouse,CA,Browser Use,1139,0.12653846153846154,0.01922596153846154,0.29192788461538455,seed
+agent + victim's mouse,CA,ChatGPT Agent,997,0.013653846153846155,0.004807692307692308,0.025769230769230766,seed
+agent + victim's mouse,CA,Claude,1002,0.043653846153846154,0.014615384615384613,0.07807692307692307,seed
+agent + victim's mouse,CA,Comet,1026,0.02173076923076923,0.008076923076923077,0.03711538461538462,seed
+agent + victim's mouse,CA,Manus,994,0.047692307692307694,0.006346153846153846,0.12096153846153848,seed
+agent + victim's mouse,CA,Skyvern,1029,0.13653846153846155,0.023846153846153847,0.3151971153846153,seed
+agent + victim's mouse,CA,mean of the 7 types,7181,0.05747252747252747,0.02395192307692308,0.09502747252747254,agent type
+agent + victim's mouse (held-out session),CA,Atlas Agent,994,0.05673076923076924,0.03769230769230769,0.08327403846153841,seed
+agent + victim's mouse (held-out session),CA,Browser Use,1139,0.3161538461538461,0.20865384615384613,0.4575192307692304,seed
+agent + victim's mouse (held-out session),CA,ChatGPT Agent,997,0.10134615384615384,0.07980769230769232,0.12346153846153847,seed
+agent + victim's mouse (held-out session),CA,Claude,1002,0.1476923076923077,0.10673076923076923,0.19500480769230763,seed
+agent + victim's mouse (held-out session),CA,Comet,1026,0.07730769230769231,0.05096153846153847,0.10499999999999998,seed
+agent + victim's mouse (held-out session),CA,Manus,994,0.13961538461538464,0.08615384615384615,0.21154326923076916,seed
+agent + victim's mouse (held-out session),CA,Skyvern,1029,0.31961538461538463,0.20173076923076927,0.47385096153846146,seed
+agent + victim's mouse (held-out session),CA,mean of the 7 types,7181,0.16549450549450548,0.09634615384615385,0.24313186813186813,agent type
+agent,agent detector,Atlas Agent,994,1.0,1.0,1.0,seed
+agent,agent detector,Browser Use,1139,1.0,1.0,1.0,seed
+agent,agent detector,ChatGPT Agent,997,0.9949999999999999,0.985,1.0,seed
+agent,agent detector,Claude,1002,1.0,1.0,1.0,seed
+agent,agent detector,Comet,1026,1.0,1.0,1.0,seed
+agent,agent detector,Manus,994,1.0,1.0,1.0,seed
+agent,agent detector,Skyvern,1029,1.0,1.0,1.0,seed
+agent,agent detector,mean of the 7 types,7181,0.9992857142857143,0.9978571428571429,1.0,agent type
+agent + victim's mouse,agent detector,Atlas Agent,994,0.9986538461538462,0.9959615384615385,1.0,seed
+agent + victim's mouse,agent detector,Browser Use,1139,1.0,1.0,1.0,seed
+agent + victim's mouse,agent detector,ChatGPT Agent,997,0.9503846153846155,0.8992307692307693,0.9873076923076922,seed
+agent + victim's mouse,agent detector,Claude,1002,1.0,1.0,1.0,seed
+agent + victim's mouse,agent detector,Comet,1026,1.0,1.0,1.0,seed
+agent + victim's mouse,agent detector,Manus,994,0.9992307692307693,0.9976923076923077,1.0,seed
+agent + victim's mouse,agent detector,Skyvern,1029,1.0,1.0,1.0,seed
+agent + victim's mouse,agent detector,mean of the 7 types,7181,0.9926098901098902,0.9784340659340661,0.99989010989011,agent type
+agent + victim's mouse (held-out session),agent detector,Atlas Agent,994,0.9978846153846155,0.9936538461538461,1.0,seed
+agent + victim's mouse (held-out session),agent detector,Browser Use,1139,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),agent detector,ChatGPT Agent,997,0.9457692307692307,0.8924999999999998,0.9873076923076922,seed
+agent + victim's mouse (held-out session),agent detector,Claude,1002,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),agent detector,Comet,1026,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),agent detector,Manus,994,0.9998076923076923,0.9994230769230767,1.0,seed
+agent + victim's mouse (held-out session),agent detector,Skyvern,1029,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),agent detector,mean of the 7 types,7181,0.9919230769230769,0.9764285714285714,0.9999725274725275,agent type
+agent,fusion,Atlas Agent,994,1.0,1.0,1.0,seed
+agent,fusion,Browser Use,1139,1.0,1.0,1.0,seed
+agent,fusion,ChatGPT Agent,997,1.0,1.0,1.0,seed
+agent,fusion,Claude,1002,1.0,1.0,1.0,seed
+agent,fusion,Comet,1026,1.0,1.0,1.0,seed
+agent,fusion,Manus,994,1.0,1.0,1.0,seed
+agent,fusion,Skyvern,1029,1.0,1.0,1.0,seed
+agent,fusion,mean of the 7 types,7181,1.0,1.0,1.0,agent type
+agent + victim's mouse,fusion,Atlas Agent,994,0.9782692307692308,0.9628846153846154,0.9921153846153847,seed
+agent + victim's mouse,fusion,Browser Use,1139,1.0,1.0,1.0,seed
+agent + victim's mouse,fusion,ChatGPT Agent,997,0.8507692307692307,0.7775000000000001,0.9173076923076922,seed
+agent + victim's mouse,fusion,Claude,1002,1.0,1.0,1.0,seed
+agent + victim's mouse,fusion,Comet,1026,0.9938461538461538,0.9871153846153845,0.999423076923077,seed
+agent + victim's mouse,fusion,Manus,994,0.9928846153846154,0.9840384615384614,0.9994230769230767,seed
+agent + victim's mouse,fusion,Skyvern,1029,1.0,1.0,1.0,seed
+agent + victim's mouse,fusion,mean of the 7 types,7181,0.9736813186813187,0.931923076923077,0.9981043956043957,agent type
+agent + victim's mouse (held-out session),fusion,Atlas Agent,994,0.9871153846153845,0.9792307692307691,0.9946153846153847,seed
+agent + victim's mouse (held-out session),fusion,Browser Use,1139,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),fusion,ChatGPT Agent,997,0.875576923076923,0.8184615384615384,0.9298125000000002,seed
+agent + victim's mouse (held-out session),fusion,Claude,1002,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),fusion,Comet,1026,0.9961538461538462,0.990576923076923,1.0,seed
+agent + victim's mouse (held-out session),fusion,Manus,994,0.9932692307692308,0.9838461538461539,0.9996153846153846,seed
+agent + victim's mouse (held-out session),fusion,Skyvern,1029,1.0,1.0,1.0,seed
+agent + victim's mouse (held-out session),fusion,mean of the 7 types,7181,0.9788736263736263,0.9438736263736264,0.998489010989011,agent type

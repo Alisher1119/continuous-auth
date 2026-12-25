@@ -1,0 +1,235 @@
+verifier_features,threshold,impostor,detector,mean,ci_low,ci_high,roc_auc,n_seeds,frr_eval
+all 84 features,test users,other human,CA,0.7615384615384615,0.7444230769230769,0.7784615384615385,0.9275225138615995,10,
+all 84 features,test users,agent,CA,0.9342307692307692,0.8748076923076923,0.9834615384615384,0.9901926088569291,10,
+all 84 features,test users,agent + victim's mouse,CA,0.059807692307692305,0.01076923076923077,0.135,0.5968205020443913,10,
+all 84 features,test users,human outside the experiment,CA,0.8086538461538462,0.7802197802197802,0.8366758241758243,0.9453916250886687,10,
+all 84 features,test users,"LLM agent, auto.",CA,0.9335897435897437,0.9121794871794873,0.9553846153846154,0.9863830031701741,10,
+all 84 features,test users,"LLM agent, OS",CA,0.8651923076923078,0.8438461538461539,0.8837524038461538,0.9631941444869643,10,
+all 84 features,test users,human outside the experiment + victim's mouse,CA,0.023076923076923078,0.007005494505494506,0.04697802197802198,0.5074899915661912,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse",CA,0.016730769230769233,0.004423076923076924,0.03576923076923076,0.4746856128596266,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse",CA,0.014423076923076924,0.004615384615384616,0.026826923076923075,0.4743887900294125,10,
+all 84 features,test users,agent + victim's mouse (held-out session),CA,0.18096153846153845,0.12596153846153846,0.2438509615384615,0.6814403165367502,10,
+all 84 features,test users,human outside the experiment + victim's mouse (held-out session),CA,0.10357142857142858,0.08008241758241758,0.13077266483516478,0.5922152254392793,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.07903846153846154,0.059485576923076926,0.10205128205128207,0.5551822618098399,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.08192307692307692,0.06721153846153846,0.0975,0.5595434205982305,10,
+all 84 features,calibration users,other human,CA,0.7634615384615384,0.7307692307692308,0.7899999999999999,,10,0.06458224525104964
+all 84 features,calibration users,agent,CA,0.951923076923077,0.8803846153846153,0.9919230769230769,,10,0.06458224525104964
+all 84 features,calibration users,agent + victim's mouse,CA,0.07115384615384615,0.018461538461538463,0.14923076923076922,,10,0.06458224525104964
+all 84 features,calibration users,human outside the experiment,CA,0.8175824175824176,0.78489010989011,0.8475274725274726,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, auto.",CA,0.9337179487179487,0.9047435897435896,0.9589743589743588,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, OS",CA,0.8682692307692308,0.8438461538461539,0.8917307692307691,,10,0.06458224525104964
+all 84 features,calibration users,human outside the experiment + victim's mouse,CA,0.03159340659340659,0.01346153846153846,0.05521978021978021,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse",CA,0.02551282051282051,0.010769230769230769,0.04256410256410256,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, OS + victim's mouse",CA,0.01615384615384615,0.0075000000000000015,0.024615384615384615,,10,0.06458224525104964
+all 84 features,calibration users,agent + victim's mouse (held-out session),CA,0.20192307692307693,0.13423076923076924,0.27961538461538465,,10,0.06458224525104964
+all 84 features,calibration users,human outside the experiment + victim's mouse (held-out session),CA,0.11208791208791209,0.08021978021978021,0.14807692307692308,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.08115384615384616,0.05371794871794873,0.1096185897435897,,10,0.06458224525104964
+all 84 features,calibration users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.08288461538461539,0.05884615384615385,0.11096153846153847,,10,0.06458224525104964
+all 84 features,test users,other human,agent detector,0.06384615384615386,0.04076923076923077,0.09269230769230768,0.4974014543793171,10,
+all 84 features,test users,agent,agent detector,1.0,1.0,1.0,1.0,10,
+all 84 features,test users,agent + victim's mouse,agent detector,1.0,1.0,1.0,0.9997901744021671,10,
+all 84 features,test users,human outside the experiment,agent detector,0.046428571428571416,0.02857142857142857,0.06428571428571428,0.5617931691995209,10,
+all 84 features,test users,"LLM agent, auto.",agent detector,0.07666666666666667,0.03333333333333333,0.14499999999999996,0.5528969291023428,10,
+all 84 features,test users,"LLM agent, OS",agent detector,0.1375,0.085,0.19250000000000003,0.4818102834137236,10,
+all 84 features,test users,human outside the experiment + victim's mouse,agent detector,0.056043956043956046,0.04505494505494505,0.0668956043956044,0.5774875155948089,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse",agent detector,0.2212820512820513,0.16301282051282054,0.27878205128205125,0.5771704794000672,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse",agent detector,0.1955769230769231,0.14788461538461542,0.23961778846153842,0.5135031119931419,10,
+all 84 features,test users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,0.9998238307780376,10,
+all 84 features,test users,human outside the experiment + victim's mouse (held-out session),agent detector,0.05521978021978021,0.04395604395604395,0.0673076923076923,0.572995461401782,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.20833333333333334,0.15333173076923076,0.26833493589743584,0.5734675414127667,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.1898076923076923,0.14807692307692308,0.23326923076923078,0.5096656846257386,10,
+all 84 features,calibration users,other human,agent detector,0.07076923076923076,0.05269230769230769,0.09038461538461538,,10,0.07741452901908333
+all 84 features,calibration users,agent,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+all 84 features,calibration users,agent + victim's mouse,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+all 84 features,calibration users,human outside the experiment,agent detector,0.06785714285714287,0.046428571428571416,0.09285714285714283,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, auto.",agent detector,0.12833333333333333,0.07166666666666667,0.19166666666666668,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, OS",agent detector,0.16499999999999998,0.11500000000000002,0.215,,10,0.07741452901908333
+all 84 features,calibration users,human outside the experiment + victim's mouse,agent detector,0.06318681318681318,0.04917582417582418,0.07664835164835165,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse",agent detector,0.266025641025641,0.20833333333333331,0.31999999999999995,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, OS + victim's mouse",agent detector,0.22788461538461538,0.18211538461538462,0.27,,10,0.07741452901908333
+all 84 features,calibration users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+all 84 features,calibration users,human outside the experiment + victim's mouse (held-out session),agent detector,0.06263736263736265,0.05,0.07582417582417582,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.2508974358974359,0.1979455128205128,0.3030769230769231,,10,0.07741452901908333
+all 84 features,calibration users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.21923076923076926,0.17923076923076925,0.25903846153846155,,10,0.07741452901908333
+all 84 features,test users,other human,fusion,0.7059615384615385,0.6792307692307693,0.7311538461538462,0.9071421522547191,10,
+all 84 features,test users,agent,fusion,1.0,1.0,1.0,0.9999700548854745,10,
+all 84 features,test users,agent + victim's mouse,fusion,0.9986538461538462,0.9963461538461538,1.0,0.9940590289202035,10,
+all 84 features,test users,human outside the experiment,fusion,0.7495879120879121,0.7135989010989011,0.7869505494505494,0.9242092077289676,10,
+all 84 features,test users,"LLM agent, auto.",fusion,0.9036538461538461,0.8730753205128204,0.9270512820512821,0.9722356069397591,10,
+all 84 features,test users,"LLM agent, OS",fusion,0.8457692307692308,0.8136514423076925,0.8736538461538462,0.9567955438226667,10,
+all 84 features,test users,human outside the experiment + victim's mouse,fusion,0.042032967032967036,0.03406593406593407,0.04958791208791209,0.49986584353581254,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse",fusion,0.09955128205128205,0.0695496794871795,0.13397435897435897,0.5760569515561389,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse",fusion,0.09413461538461537,0.07076923076923078,0.11807692307692308,0.5532304136288063,10,
+all 84 features,test users,agent + victim's mouse (held-out session),fusion,0.999423076923077,0.9982692307692307,1.0,0.99570144270568,10,
+all 84 features,test users,human outside the experiment + victim's mouse (held-out session),fusion,0.0870879120879121,0.07101648351648351,0.10178571428571428,0.5752296323650637,10,
+all 84 features,test users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.1503205128205128,0.1171153846153846,0.1901923076923077,0.6340139719798809,10,
+all 84 features,test users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.14048076923076921,0.11317307692307692,0.16875,0.6193010909046868,10,
+all 84 features,calibration users,other human,fusion,0.7238461538461539,0.6861538461538462,0.757701923076923,,10,0.08080215408088631
+all 84 features,calibration users,agent,fusion,1.0,1.0,1.0,,10,0.08080215408088631
+all 84 features,calibration users,agent + victim's mouse,fusion,1.0,1.0,1.0,,10,0.08080215408088631
+all 84 features,calibration users,human outside the experiment,fusion,0.768956043956044,0.7274725274725274,0.8074244505494504,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, auto.",fusion,0.9214102564102564,0.9053846153846153,0.9374358974358975,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, OS",fusion,0.8669230769230769,0.8473076923076924,0.8863461538461538,,10,0.08080215408088631
+all 84 features,calibration users,human outside the experiment + victim's mouse,fusion,0.04615384615384615,0.035164835164835165,0.05796703296703296,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse",fusion,0.11794871794871795,0.09320512820512819,0.14269230769230767,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, OS + victim's mouse",fusion,0.11365384615384615,0.09326923076923078,0.1319230769230769,,10,0.08080215408088631
+all 84 features,calibration users,agent + victim's mouse (held-out session),fusion,1.0,1.0,1.0,,10,0.08080215408088631
+all 84 features,calibration users,human outside the experiment + victim's mouse (held-out session),fusion,0.09615384615384616,0.07967032967032968,0.11511675824175815,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.16756410256410254,0.13846153846153847,0.19705128205128203,,10,0.08080215408088631
+all 84 features,calibration users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.15980769230769232,0.14192307692307693,0.1769230769230769,,10,0.08080215408088631
+without the mouse group (41),test users,other human,CA,0.36750000000000005,0.33326923076923076,0.4048076923076923,0.8058156361034936,10,
+without the mouse group (41),test users,agent,CA,0.5603846153846154,0.46557692307692305,0.6619278846153845,0.8946771875016243,10,
+without the mouse group (41),test users,agent + victim's mouse,CA,0.5603846153846154,0.46557692307692305,0.6619278846153845,0.8946771875016243,10,
+without the mouse group (41),test users,human outside the experiment,CA,0.33928571428571425,0.3049450549450549,0.3773351648351648,0.8136546919488843,10,
+without the mouse group (41),test users,"LLM agent, auto.",CA,0.2775,0.21160256410256412,0.34660416666666666,0.7829713299471455,10,
+without the mouse group (41),test users,"LLM agent, OS",CA,0.20221153846153844,0.16797836538461536,0.24653846153846154,0.7059218358998542,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse,CA,0.33928571428571425,0.3049450549450549,0.3773351648351648,0.8136546919488843,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse",CA,0.2775,0.21160256410256412,0.34660416666666666,0.7829713299471455,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse",CA,0.20221153846153844,0.16797836538461536,0.24653846153846154,0.7059218358998542,10,
+without the mouse group (41),test users,agent + victim's mouse (held-out session),CA,0.5603846153846154,0.46557692307692305,0.6619278846153845,0.8946771875016243,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse (held-out session),CA,0.33928571428571425,0.3049450549450549,0.3773351648351648,0.8136546919488843,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.2775,0.21160256410256412,0.34660416666666666,0.7829713299471455,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.20221153846153844,0.16797836538461536,0.24653846153846154,0.7059218358998542,10,
+without the mouse group (41),calibration users,other human,CA,0.39653846153846156,0.35307692307692307,0.4426923076923077,,10,0.06851021148371117
+without the mouse group (41),calibration users,agent,CA,0.6061538461538462,0.5023076923076923,0.7119230769230769,,10,0.06851021148371117
+without the mouse group (41),calibration users,agent + victim's mouse,CA,0.6061538461538462,0.5023076923076923,0.7119230769230769,,10,0.06851021148371117
+without the mouse group (41),calibration users,human outside the experiment,CA,0.37637362637362637,0.321978021978022,0.43489697802197785,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, auto.",CA,0.29448717948717945,0.2179455128205128,0.3676923076923077,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, OS",CA,0.2103846153846154,0.16403846153846152,0.26096153846153847,,10,0.06851021148371117
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse,CA,0.37637362637362637,0.321978021978022,0.43489697802197785,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse",CA,0.29448717948717945,0.2179455128205128,0.3676923076923077,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse",CA,0.2103846153846154,0.16403846153846152,0.26096153846153847,,10,0.06851021148371117
+without the mouse group (41),calibration users,agent + victim's mouse (held-out session),CA,0.6061538461538462,0.5023076923076923,0.7119230769230769,,10,0.06851021148371117
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse (held-out session),CA,0.37637362637362637,0.321978021978022,0.43489697802197785,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.29448717948717945,0.2179455128205128,0.3676923076923077,,10,0.06851021148371117
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.2103846153846154,0.16403846153846152,0.26096153846153847,,10,0.06851021148371117
+without the mouse group (41),test users,other human,agent detector,0.06384615384615386,0.04076923076923077,0.09269230769230768,0.4974014543793171,10,
+without the mouse group (41),test users,agent,agent detector,1.0,1.0,1.0,1.0,10,
+without the mouse group (41),test users,agent + victim's mouse,agent detector,1.0,1.0,1.0,0.9997901744021671,10,
+without the mouse group (41),test users,human outside the experiment,agent detector,0.046428571428571416,0.02857142857142857,0.06428571428571428,0.5617931691995209,10,
+without the mouse group (41),test users,"LLM agent, auto.",agent detector,0.07666666666666667,0.03333333333333333,0.14499999999999996,0.5528969291023428,10,
+without the mouse group (41),test users,"LLM agent, OS",agent detector,0.1375,0.085,0.19250000000000003,0.4818102834137236,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse,agent detector,0.056043956043956046,0.04505494505494505,0.0668956043956044,0.5774875155948089,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse",agent detector,0.2212820512820513,0.16301282051282054,0.27878205128205125,0.5771704794000672,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse",agent detector,0.1955769230769231,0.14788461538461542,0.23961778846153842,0.5135031119931419,10,
+without the mouse group (41),test users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,0.9998238307780376,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse (held-out session),agent detector,0.05521978021978021,0.04395604395604395,0.0673076923076923,0.572995461401782,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.20833333333333334,0.15333173076923076,0.26833493589743584,0.5734675414127667,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.1898076923076923,0.14807692307692308,0.23326923076923078,0.5096656846257386,10,
+without the mouse group (41),calibration users,other human,agent detector,0.07076923076923076,0.05269230769230769,0.09038461538461538,,10,0.07741452901908333
+without the mouse group (41),calibration users,agent,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+without the mouse group (41),calibration users,agent + victim's mouse,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+without the mouse group (41),calibration users,human outside the experiment,agent detector,0.06785714285714287,0.046428571428571416,0.09285714285714283,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, auto.",agent detector,0.12833333333333333,0.07166666666666667,0.19166666666666668,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, OS",agent detector,0.16499999999999998,0.11500000000000002,0.215,,10,0.07741452901908333
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse,agent detector,0.06318681318681318,0.04917582417582418,0.07664835164835165,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse",agent detector,0.266025641025641,0.20833333333333331,0.31999999999999995,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse",agent detector,0.22788461538461538,0.18211538461538462,0.27,,10,0.07741452901908333
+without the mouse group (41),calibration users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse (held-out session),agent detector,0.06263736263736265,0.05,0.07582417582417582,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.2508974358974359,0.1979455128205128,0.3030769230769231,,10,0.07741452901908333
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.21923076923076926,0.17923076923076925,0.25903846153846155,,10,0.07741452901908333
+without the mouse group (41),test users,other human,fusion,0.22038461538461535,0.14115384615384616,0.3025048076923076,0.777981228489952,10,
+without the mouse group (41),test users,agent,fusion,1.0,1.0,1.0,0.9975731325675874,10,
+without the mouse group (41),test users,agent + victim's mouse,fusion,0.9998076923076923,0.9994230769230767,1.0,0.9975087006180026,10,
+without the mouse group (41),test users,human outside the experiment,fusion,0.19835164835164837,0.13557005494505497,0.2570054945054945,0.7793095204587611,10,
+without the mouse group (41),test users,"LLM agent, auto.",fusion,0.24846153846153846,0.17333333333333334,0.3164134615384615,0.7821220422285696,10,
+without the mouse group (41),test users,"LLM agent, OS",fusion,0.19326923076923075,0.1470192307692308,0.2358653846153846,0.7282200620257486,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse,fusion,0.2043956043956044,0.14148351648351648,0.2642857142857143,0.7832976880600965,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse",fusion,0.33057692307692305,0.26153846153846155,0.3907724358974358,0.8036455440194714,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse",fusion,0.23057692307692307,0.18576923076923074,0.2753846153846154,0.7411935193747261,10,
+without the mouse group (41),test users,agent + victim's mouse (held-out session),fusion,1.0,1.0,1.0,0.9975309537882561,10,
+without the mouse group (41),test users,human outside the experiment + victim's mouse (held-out session),fusion,0.2032967032967033,0.13873626373626374,0.26442651098901093,0.7824669162057849,10,
+without the mouse group (41),test users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.3287179487179487,0.2554471153846153,0.3916025641025641,0.8018117182956109,10,
+without the mouse group (41),test users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.2308653846153846,0.1826923076923077,0.27740624999999997,0.7397077614941663,10,
+without the mouse group (41),calibration users,other human,fusion,0.2634615384615385,0.17423076923076924,0.3515384615384615,,10,0.08749364195167204
+without the mouse group (41),calibration users,agent,fusion,0.9996153846153846,0.9988461538461539,1.0,,10,0.08749364195167204
+without the mouse group (41),calibration users,agent + victim's mouse,fusion,0.9996153846153846,0.9988461538461539,1.0,,10,0.08749364195167204
+without the mouse group (41),calibration users,human outside the experiment,fusion,0.24450549450549447,0.16071428571428573,0.3258241758241758,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, auto.",fusion,0.29384615384615387,0.19243589743589745,0.3883333333333333,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, OS",fusion,0.2203846153846154,0.1551875,0.2828846153846154,,10,0.08749364195167204
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse,fusion,0.2505494505494506,0.16620879120879123,0.33241758241758246,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse",fusion,0.3717948717948718,0.2826923076923077,0.4543621794871794,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse",fusion,0.26269230769230767,0.2048076923076923,0.31846153846153846,,10,0.08749364195167204
+without the mouse group (41),calibration users,agent + victim's mouse (held-out session),fusion,0.9996153846153846,0.9988461538461539,1.0,,10,0.08749364195167204
+without the mouse group (41),calibration users,human outside the experiment + victim's mouse (held-out session),fusion,0.25109890109890115,0.16647664835164838,0.3315934065934066,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.36589743589743595,0.26987179487179486,0.45166666666666655,,10,0.08749364195167204
+without the mouse group (41),calibration users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.25807692307692304,0.19596153846153846,0.31769230769230766,,10,0.08749364195167204
+mouse group only (43),test users,other human,CA,0.6934615384615385,0.6625,0.7221153846153847,0.9011621824059466,10,
+mouse group only (43),test users,agent,CA,0.8973076923076924,0.8211538461538461,0.9703846153846154,0.9838558961229902,10,
+mouse group only (43),test users,agent + victim's mouse,CA,0.01,0.0040384615384615385,0.016923076923076923,0.3676982215778976,10,
+mouse group only (43),test users,human outside the experiment,CA,0.7467032967032967,0.7104395604395604,0.7839285714285713,0.9276236230903041,10,
+mouse group only (43),test users,"LLM agent, auto.",CA,0.9291025641025641,0.8958333333333334,0.9599375000000001,0.9866756754726632,10,
+mouse group only (43),test users,"LLM agent, OS",CA,0.8523076923076923,0.8210576923076923,0.8835576923076923,0.9580582324394907,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse,CA,0.009203296703296704,0.004120879120879121,0.014285714285714285,0.3666905603407546,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse",CA,0.009166666666666667,0.0038461538461538464,0.014935897435897438,0.367746525386781,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse",CA,0.009807692307692307,0.004326923076923077,0.015480769230769232,0.36692602918796646,10,
+mouse group only (43),test users,agent + victim's mouse (held-out session),CA,0.03461538461538462,0.026346153846153852,0.04211538461538462,0.463345463934773,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse (held-out session),CA,0.03942307692307693,0.03035714285714286,0.04793956043956044,0.462353643164915,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.038653846153846164,0.03141025641025641,0.04557692307692308,0.4656180346214301,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.037788461538461535,0.029807692307692313,0.04509615384615384,0.46558079809135516,10,
+mouse group only (43),calibration users,other human,CA,0.7280769230769232,0.6873076923076924,0.7703846153846154,,10,0.11075719071218301
+mouse group only (43),calibration users,agent,CA,0.9403846153846154,0.8726923076923077,0.9930769230769231,,10,0.11075719071218301
+mouse group only (43),calibration users,agent + victim's mouse,CA,0.027307692307692304,0.003076923076923077,0.06307692307692307,,10,0.11075719071218301
+mouse group only (43),calibration users,human outside the experiment,CA,0.7813186813186814,0.7346153846153846,0.8321497252747253,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, auto.",CA,0.9458974358974361,0.9035897435897435,0.9826923076923076,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, OS",CA,0.8728846153846155,0.8286538461538461,0.9132692307692307,,10,0.11075719071218301
+mouse group only (43),calibration users,human outside the experiment + victim's mouse,CA,0.031868131868131866,0.005494505494505494,0.06923076923076923,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse",CA,0.031153846153846153,0.005384615384615385,0.06820512820512821,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse",CA,0.03,0.0038461538461538464,0.06885576923076911,,10,0.11075719071218301
+mouse group only (43),calibration users,agent + victim's mouse (held-out session),CA,0.07307692307692308,0.03769230769230769,0.11846153846153847,,10,0.11075719071218301
+mouse group only (43),calibration users,human outside the experiment + victim's mouse (held-out session),CA,0.07582417582417582,0.04065934065934066,0.11923076923076922,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",CA,0.07974358974358975,0.043333333333333335,0.12653846153846154,,10,0.11075719071218301
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse (held-out session)",CA,0.07384615384615384,0.03923076923076922,0.11769711538461532,,10,0.11075719071218301
+mouse group only (43),test users,other human,agent detector,0.06384615384615386,0.04076923076923077,0.09269230769230768,0.4974014543793171,10,
+mouse group only (43),test users,agent,agent detector,1.0,1.0,1.0,1.0,10,
+mouse group only (43),test users,agent + victim's mouse,agent detector,1.0,1.0,1.0,0.9997901744021671,10,
+mouse group only (43),test users,human outside the experiment,agent detector,0.046428571428571416,0.02857142857142857,0.06428571428571428,0.5617931691995209,10,
+mouse group only (43),test users,"LLM agent, auto.",agent detector,0.07666666666666667,0.03333333333333333,0.14499999999999996,0.5528969291023428,10,
+mouse group only (43),test users,"LLM agent, OS",agent detector,0.1375,0.085,0.19250000000000003,0.4818102834137236,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse,agent detector,0.056043956043956046,0.04505494505494505,0.0668956043956044,0.5774875155948089,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse",agent detector,0.2212820512820513,0.16301282051282054,0.27878205128205125,0.5771704794000672,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse",agent detector,0.1955769230769231,0.14788461538461542,0.23961778846153842,0.5135031119931419,10,
+mouse group only (43),test users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,0.9998238307780376,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse (held-out session),agent detector,0.05521978021978021,0.04395604395604395,0.0673076923076923,0.572995461401782,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.20833333333333334,0.15333173076923076,0.26833493589743584,0.5734675414127667,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.1898076923076923,0.14807692307692308,0.23326923076923078,0.5096656846257386,10,
+mouse group only (43),calibration users,other human,agent detector,0.07076923076923076,0.05269230769230769,0.09038461538461538,,10,0.07741452901908333
+mouse group only (43),calibration users,agent,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+mouse group only (43),calibration users,agent + victim's mouse,agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+mouse group only (43),calibration users,human outside the experiment,agent detector,0.06785714285714287,0.046428571428571416,0.09285714285714283,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, auto.",agent detector,0.12833333333333333,0.07166666666666667,0.19166666666666668,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, OS",agent detector,0.16499999999999998,0.11500000000000002,0.215,,10,0.07741452901908333
+mouse group only (43),calibration users,human outside the experiment + victim's mouse,agent detector,0.06318681318681318,0.04917582417582418,0.07664835164835165,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse",agent detector,0.266025641025641,0.20833333333333331,0.31999999999999995,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse",agent detector,0.22788461538461538,0.18211538461538462,0.27,,10,0.07741452901908333
+mouse group only (43),calibration users,agent + victim's mouse (held-out session),agent detector,1.0,1.0,1.0,,10,0.07741452901908333
+mouse group only (43),calibration users,human outside the experiment + victim's mouse (held-out session),agent detector,0.06263736263736265,0.05,0.07582417582417582,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",agent detector,0.2508974358974359,0.1979455128205128,0.3030769230769231,,10,0.07741452901908333
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse (held-out session)",agent detector,0.21923076923076926,0.17923076923076925,0.25903846153846155,,10,0.07741452901908333
+mouse group only (43),test users,other human,fusion,0.6309615384615385,0.5828846153846154,0.673076923076923,0.880339568204833,10,
+mouse group only (43),test users,agent,fusion,1.0,1.0,1.0,1.0,10,
+mouse group only (43),test users,agent + victim's mouse,fusion,0.9963461538461539,0.9915384615384616,1.0,0.9902279751414886,10,
+mouse group only (43),test users,human outside the experiment,fusion,0.6791208791208792,0.614423076923077,0.7368131868131867,0.9074270631351398,10,
+mouse group only (43),test users,"LLM agent, auto.",fusion,0.8930128205128206,0.8486538461538462,0.9326923076923077,0.972881650791545,10,
+mouse group only (43),test users,"LLM agent, OS",fusion,0.8256730769230769,0.7757692307692308,0.8705793269230769,0.951647035689013,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse,fusion,0.030219780219780217,0.021153846153846155,0.038461538461538464,0.3822777681589943,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse",fusion,0.07147435897435897,0.05147435897435898,0.09326923076923076,0.49905127985571235,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse",fusion,0.0710576923076923,0.050096153846153846,0.09048076923076923,0.4705840634064596,10,
+mouse group only (43),test users,agent + victim's mouse (held-out session),fusion,0.9976923076923077,0.9942307692307691,1.0,0.9920589724230462,10,
+mouse group only (43),test users,human outside the experiment + victim's mouse (held-out session),fusion,0.04024725274725275,0.03008241758241758,0.04958791208791209,0.4632394757311987,10,
+mouse group only (43),test users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.10653846153846154,0.08224358974358974,0.1348733974358974,0.5668356359879966,10,
+mouse group only (43),test users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.09865384615384615,0.07548076923076923,0.12115384615384614,0.5423802480039214,10,
+mouse group only (43),calibration users,other human,fusion,0.6923076923076924,0.658076923076923,0.7300000000000001,,10,0.11449215986975725
+mouse group only (43),calibration users,agent,fusion,1.0,1.0,1.0,,10,0.11449215986975725
+mouse group only (43),calibration users,agent + victim's mouse,fusion,1.0,1.0,1.0,,10,0.11449215986975725
+mouse group only (43),calibration users,human outside the experiment,fusion,0.7491758241758242,0.701923076923077,0.8010989010989011,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, auto.",fusion,0.9356410256410257,0.8979455128205128,0.9682051282051282,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, OS",fusion,0.874423076923077,0.8376923076923077,0.9113461538461538,,10,0.11449215986975725
+mouse group only (43),calibration users,human outside the experiment + victim's mouse,fusion,0.044230769230769226,0.02747252747252747,0.06785714285714285,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse",fusion,0.12038461538461538,0.07564102564102565,0.17115384615384616,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse",fusion,0.10942307692307693,0.0775,0.14365384615384613,,10,0.11449215986975725
+mouse group only (43),calibration users,agent + victim's mouse (held-out session),fusion,0.9996153846153846,0.9988461538461539,1.0,,10,0.11449215986975725
+mouse group only (43),calibration users,human outside the experiment + victim's mouse (held-out session),fusion,0.07609890109890108,0.05494505494505494,0.1071497252747252,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, auto. + victim's mouse (held-out session)",fusion,0.16230769230769232,0.11717628205128207,0.21602884615384615,,10,0.11449215986975725
+mouse group only (43),calibration users,"LLM agent, OS + victim's mouse (held-out session)",fusion,0.14692307692307693,0.10980769230769231,0.1930769230769231,,10,0.11449215986975725
