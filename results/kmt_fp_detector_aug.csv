@@ -1,0 +1,181 @@
+detector,seed,target,n,alarm_rate,alarm_rate_at_0_5
+standard,0,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+standard,0,"FP-Agent held-out agents, mouse substituted",2155,0.07517401392111368,0.005104408352668214
+standard,0,"FP-Agent held-out agents, mouse+keys substituted",2155,0.058932714617169375,0.008816705336426913
+standard,0,FP-Agent held-out humans,142,0.056338028169014086,0.0
+standard,0,"KMT, genuine entries",880,0.004545454545454545,0.0
+standard,0,"KMT, all entries",1760,0.003977272727272727,0.0
+augmented,0,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+augmented,0,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9995359628770302
+augmented,0,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9846867749419954,0.982830626450116
+augmented,0,FP-Agent held-out humans,142,0.056338028169014086,0.04225352112676056
+augmented,0,"KMT, genuine entries",880,0.08636363636363636,0.07727272727272727
+augmented,0,"KMT, all entries",1760,0.09090909090909091,0.07784090909090909
+pacing features only,0,FP-Agent held-out agents,2155,0.9874709976798144,0.9860788863109049
+pacing features only,0,"FP-Agent held-out agents, mouse substituted",2155,0.9874709976798144,0.9860788863109049
+pacing features only,0,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9874709976798144,0.9860788863109049
+pacing features only,0,FP-Agent held-out humans,142,0.056338028169014086,0.04929577464788732
+pacing features only,0,"KMT, genuine entries",880,0.06704545454545455,0.06363636363636363
+pacing features only,0,"KMT, all entries",1760,0.07272727272727272,0.06704545454545455
+standard,1,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,1,"FP-Agent held-out agents, mouse substituted",2155,0.10301624129930395,0.0069605568445475635
+standard,1,"FP-Agent held-out agents, mouse+keys substituted",2155,0.07935034802784223,0.0060324825986078886
+standard,1,FP-Agent held-out humans,172,0.05232558139534884,0.0
+standard,1,"KMT, genuine entries",880,0.003409090909090909,0.0
+standard,1,"KMT, all entries",1760,0.003409090909090909,0.0
+augmented,1,FP-Agent held-out agents,2155,1.0,1.0
+augmented,1,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9981438515081207
+augmented,1,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9819025522041763,0.9772621809744779
+augmented,1,FP-Agent held-out humans,172,0.05232558139534884,0.03488372093023256
+augmented,1,"KMT, genuine entries",880,0.08977272727272727,0.06931818181818182
+augmented,1,"KMT, all entries",1760,0.0903409090909091,0.06704545454545455
+pacing features only,1,FP-Agent held-out agents,2155,0.9777262180974478,0.9758700696055684
+pacing features only,1,"FP-Agent held-out agents, mouse substituted",2155,0.9777262180974478,0.9758700696055684
+pacing features only,1,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9777262180974478,0.9758700696055684
+pacing features only,1,FP-Agent held-out humans,172,0.05232558139534884,0.046511627906976744
+pacing features only,1,"KMT, genuine entries",880,0.06931818181818182,0.060227272727272727
+pacing features only,1,"KMT, all entries",1760,0.07272727272727272,0.06420454545454546
+standard,2,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,2,"FP-Agent held-out agents, mouse substituted",2155,0.23712296983758702,0.0060324825986078886
+standard,2,"FP-Agent held-out agents, mouse+keys substituted",2155,0.20928074245939676,0.004176334106728539
+standard,2,FP-Agent held-out humans,172,0.05232558139534884,0.0
+standard,2,"KMT, genuine entries",880,0.03068181818181818,0.0
+standard,2,"KMT, all entries",1760,0.025,0.0
+augmented,2,FP-Agent held-out agents,2155,1.0,1.0
+augmented,2,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9990719257540603
+augmented,2,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9888631090487239,0.9819025522041763
+augmented,2,FP-Agent held-out humans,172,0.05232558139534884,0.023255813953488372
+augmented,2,"KMT, genuine entries",880,0.13522727272727272,0.09772727272727273
+augmented,2,"KMT, all entries",1760,0.13068181818181818,0.09147727272727273
+pacing features only,2,FP-Agent held-out agents,2155,0.9805104408352668,0.9865429234338747
+pacing features only,2,"FP-Agent held-out agents, mouse substituted",2155,0.9805104408352668,0.9865429234338747
+pacing features only,2,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9805104408352668,0.9865429234338747
+pacing features only,2,FP-Agent held-out humans,172,0.05232558139534884,0.0755813953488372
+pacing features only,2,"KMT, genuine entries",880,0.06363636363636363,0.09204545454545454
+pacing features only,2,"KMT, all entries",1760,0.07443181818181818,0.09659090909090909
+standard,3,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,3,"FP-Agent held-out agents, mouse substituted",2155,0.21763341067285383,0.0027842227378190253
+standard,3,"FP-Agent held-out agents, mouse+keys substituted",2155,0.09466357308584687,0.004640371229698376
+standard,3,FP-Agent held-out humans,158,0.05063291139240506,0.0
+standard,3,"KMT, genuine entries",880,0.05454545454545454,0.0
+standard,3,"KMT, all entries",1760,0.05568181818181818,0.0
+augmented,3,FP-Agent held-out agents,2155,1.0,1.0
+augmented,3,"FP-Agent held-out agents, mouse substituted",2155,1.0,0.9995359628770302
+augmented,3,"FP-Agent held-out agents, mouse+keys substituted",2155,0.988399071925754,0.9819025522041763
+augmented,3,FP-Agent held-out humans,158,0.05063291139240506,0.02531645569620253
+augmented,3,"KMT, genuine entries",880,0.12840909090909092,0.07954545454545454
+augmented,3,"KMT, all entries",1760,0.12556818181818183,0.07045454545454545
+pacing features only,3,FP-Agent held-out agents,2155,0.9897911832946635,0.9851508120649652
+pacing features only,3,"FP-Agent held-out agents, mouse substituted",2155,0.9897911832946635,0.9851508120649652
+pacing features only,3,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9897911832946635,0.9851508120649652
+pacing features only,3,FP-Agent held-out humans,158,0.05063291139240506,0.0379746835443038
+pacing features only,3,"KMT, genuine entries",880,0.12386363636363637,0.09204545454545454
+pacing features only,3,"KMT, all entries",1760,0.12386363636363637,0.09090909090909091
+standard,4,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+standard,4,"FP-Agent held-out agents, mouse substituted",2155,0.1740139211136891,0.026450116009280742
+standard,4,"FP-Agent held-out agents, mouse+keys substituted",2155,0.08770301624129931,0.026450116009280742
+standard,4,FP-Agent held-out humans,153,0.05228758169934641,0.0
+standard,4,"KMT, genuine entries",880,0.06477272727272727,0.0
+standard,4,"KMT, all entries",1760,0.0625,0.0
+augmented,4,FP-Agent held-out agents,2155,0.9995359628770302,1.0
+augmented,4,"FP-Agent held-out agents, mouse substituted",2155,0.9981438515081207,0.9986078886310905
+augmented,4,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9819025522041763,0.982830626450116
+augmented,4,FP-Agent held-out humans,153,0.05228758169934641,0.058823529411764705
+augmented,4,"KMT, genuine entries",880,0.07272727272727272,0.08636363636363636
+augmented,4,"KMT, all entries",1760,0.06306818181818181,0.07897727272727273
+pacing features only,4,FP-Agent held-out agents,2155,0.9777262180974478,0.9823665893271462
+pacing features only,4,"FP-Agent held-out agents, mouse substituted",2155,0.9777262180974478,0.9823665893271462
+pacing features only,4,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9777262180974478,0.9823665893271462
+pacing features only,4,FP-Agent held-out humans,153,0.05228758169934641,0.058823529411764705
+pacing features only,4,"KMT, genuine entries",880,0.06136363636363636,0.07727272727272727
+pacing features only,4,"KMT, all entries",1760,0.0659090909090909,0.08011363636363636
+standard,5,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,5,"FP-Agent held-out agents, mouse substituted",2155,0.05986078886310905,0.0
+standard,5,"FP-Agent held-out agents, mouse+keys substituted",2155,0.06357308584686774,0.0
+standard,5,FP-Agent held-out humans,155,0.05161290322580645,0.0
+standard,5,"KMT, genuine entries",880,0.0,0.0
+standard,5,"KMT, all entries",1760,0.0,0.0
+augmented,5,FP-Agent held-out agents,2155,0.9995359628770302,0.9995359628770302
+augmented,5,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9995359628770302
+augmented,5,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9865429234338747,0.9823665893271462
+augmented,5,FP-Agent held-out humans,155,0.05161290322580645,0.03225806451612903
+augmented,5,"KMT, genuine entries",880,0.11477272727272728,0.09772727272727273
+augmented,5,"KMT, all entries",1760,0.11875,0.09772727272727273
+pacing features only,5,FP-Agent held-out agents,2155,0.9754060324825986,0.9819025522041763
+pacing features only,5,"FP-Agent held-out agents, mouse substituted",2155,0.9754060324825986,0.9819025522041763
+pacing features only,5,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9754060324825986,0.9819025522041763
+pacing features only,5,FP-Agent held-out humans,155,0.05161290322580645,0.08387096774193549
+pacing features only,5,"KMT, genuine entries",880,0.04090909090909091,0.060227272727272727
+pacing features only,5,"KMT, all entries",1760,0.04659090909090909,0.07215909090909091
+standard,6,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+standard,6,"FP-Agent held-out agents, mouse substituted",2155,0.3846867749419954,0.01577726218097448
+standard,6,"FP-Agent held-out agents, mouse+keys substituted",2155,0.13410672853828307,0.012529002320185615
+standard,6,FP-Agent held-out humans,134,0.05223880597014925,0.0
+standard,6,"KMT, genuine entries",880,0.05795454545454545,0.0
+standard,6,"KMT, all entries",1760,0.05568181818181818,0.0
+augmented,6,FP-Agent held-out agents,2155,1.0,1.0
+augmented,6,"FP-Agent held-out agents, mouse substituted",2155,1.0,0.997215777262181
+augmented,6,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9879350348027842,0.9735498839907193
+augmented,6,FP-Agent held-out humans,134,0.05223880597014925,0.014925373134328358
+augmented,6,"KMT, genuine entries",880,0.12613636363636363,0.07727272727272727
+augmented,6,"KMT, all entries",1760,0.12386363636363637,0.07897727272727273
+pacing features only,6,FP-Agent held-out agents,2155,0.9846867749419954,0.9781902552204176
+pacing features only,6,"FP-Agent held-out agents, mouse substituted",2155,0.9846867749419954,0.9781902552204176
+pacing features only,6,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9846867749419954,0.9781902552204176
+pacing features only,6,FP-Agent held-out humans,134,0.05223880597014925,0.03731343283582089
+pacing features only,6,"KMT, genuine entries",880,0.10227272727272728,0.060227272727272727
+pacing features only,6,"KMT, all entries",1760,0.10056818181818182,0.06704545454545455
+standard,7,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,7,"FP-Agent held-out agents, mouse substituted",2155,0.054292343387471,0.0
+standard,7,"FP-Agent held-out agents, mouse+keys substituted",2155,0.05568445475638051,0.0
+standard,7,FP-Agent held-out humans,148,0.05405405405405406,0.0
+standard,7,"KMT, genuine entries",880,0.007954545454545454,0.0
+standard,7,"KMT, all entries",1760,0.007386363636363636,0.0
+augmented,7,FP-Agent held-out agents,2155,1.0,1.0
+augmented,7,"FP-Agent held-out agents, mouse substituted",2155,0.9981438515081207,0.997215777262181
+augmented,7,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9805104408352668,0.9772621809744779
+augmented,7,FP-Agent held-out humans,148,0.05405405405405406,0.0472972972972973
+augmented,7,"KMT, genuine entries",880,0.12954545454545455,0.1125
+augmented,7,"KMT, all entries",1760,0.1215909090909091,0.10340909090909091
+pacing features only,7,FP-Agent held-out agents,2155,0.9726218097447796,0.9846867749419954
+pacing features only,7,"FP-Agent held-out agents, mouse substituted",2155,0.9726218097447796,0.9846867749419954
+pacing features only,7,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9726218097447796,0.9846867749419954
+pacing features only,7,FP-Agent held-out humans,148,0.05405405405405406,0.06756756756756757
+pacing features only,7,"KMT, genuine entries",880,0.05113636363636364,0.08636363636363636
+pacing features only,7,"KMT, all entries",1760,0.04715909090909091,0.08238636363636363
+standard,8,FP-Agent held-out agents,2155,1.0,0.9990719257540603
+standard,8,"FP-Agent held-out agents, mouse substituted",2155,0.2074245939675174,0.0
+standard,8,"FP-Agent held-out agents, mouse+keys substituted",2155,0.08491879350348028,0.0
+standard,8,FP-Agent held-out humans,200,0.05,0.0
+standard,8,"KMT, genuine entries",880,0.07840909090909091,0.0
+standard,8,"KMT, all entries",1760,0.07556818181818181,0.0
+augmented,8,FP-Agent held-out agents,2155,1.0,1.0
+augmented,8,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9990719257540603
+augmented,8,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9837587006960556,0.9763341067285383
+augmented,8,FP-Agent held-out humans,200,0.05,0.04
+augmented,8,"KMT, genuine entries",880,0.09204545454545454,0.08295454545454546
+augmented,8,"KMT, all entries",1760,0.09772727272727273,0.08409090909090909
+pacing features only,8,FP-Agent held-out agents,2155,0.962877030162413,0.982830626450116
+pacing features only,8,"FP-Agent held-out agents, mouse substituted",2155,0.962877030162413,0.982830626450116
+pacing features only,8,"FP-Agent held-out agents, mouse+keys substituted",2155,0.962877030162413,0.982830626450116
+pacing features only,8,FP-Agent held-out humans,200,0.05,0.065
+pacing features only,8,"KMT, genuine entries",880,0.045454545454545456,0.0715909090909091
+pacing features only,8,"KMT, all entries",1760,0.053409090909090906,0.08409090909090909
+standard,9,FP-Agent held-out agents,2155,1.0,0.9995359628770302
+standard,9,"FP-Agent held-out agents, mouse substituted",2155,0.0654292343387471,0.012064965197215777
+standard,9,"FP-Agent held-out agents, mouse+keys substituted",2155,0.06728538283062645,0.01531322505800464
+standard,9,FP-Agent held-out humans,151,0.052980132450331126,0.0
+standard,9,"KMT, genuine entries",880,0.0,0.0
+standard,9,"KMT, all entries",1760,0.0,0.0
+augmented,9,FP-Agent held-out agents,2155,0.9995359628770302,0.9995359628770302
+augmented,9,"FP-Agent held-out agents, mouse substituted",2155,0.9995359628770302,0.9986078886310905
+augmented,9,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9897911832946635,0.9805104408352668
+augmented,9,FP-Agent held-out humans,151,0.052980132450331126,0.013245033112582781
+augmented,9,"KMT, genuine entries",880,0.16704545454545455,0.11022727272727273
+augmented,9,"KMT, all entries",1760,0.16988636363636364,0.10340909090909091
+pacing features only,9,FP-Agent held-out agents,2155,0.9860788863109049,0.9846867749419954
+pacing features only,9,"FP-Agent held-out agents, mouse substituted",2155,0.9860788863109049,0.9846867749419954
+pacing features only,9,"FP-Agent held-out agents, mouse+keys substituted",2155,0.9860788863109049,0.9846867749419954
+pacing features only,9,FP-Agent held-out humans,151,0.052980132450331126,0.052980132450331126
+pacing features only,9,"KMT, genuine entries",880,0.08977272727272727,0.0875
+pacing features only,9,"KMT, all entries",1760,0.08522727272727272,0.08352272727272728

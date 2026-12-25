@@ -85,6 +85,13 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   Human control for the CA experiment (`rc_reviewer_runs.ipynb` section 4, `rv2_ca_human_control_ci.csv`; 28 sessions of 12 participants outside
   the experiment): detector 4.6% as recorded, 5.6% with the victim's mouse; verifier 80.9 / 2.3%, fusion 75.0 / 4.2% (held-out donor 10.2 / 8.6%).
   In Paper 1: abstract, §4.5, §5.4, conclusion (22 pages). In Paper 2: abstract, §5.1, §6.1, §6.3, conclusion (21 pages).
+  Three more checks (run 2026-12-24, 10 seeds, all reproduce the earlier files exactly). Baselines on the harness recordings (harness
+  `scripts/score_baselines.py` → `results/baselines/baseline_rates.csv`; pooled, 5% FPR): CDP LLM pacing-aware 97.7%, one detector per group
+  79.8 / 84.7%, masking 1.0%; OS LLM 44.0 vs 38.8 / 42.5%. Fusion rules (`rc_reviewer_runs.ipynb` section 5, `rv2_fusion_rules_ci.csv`;
+  `ca_experiment` takes `keep`): agent + victim's mouse: mean 99.9, maximum 99.8, either score 100.0, mean of ranks 43.3%; LLM agents +
+  victim's mouse 5–11% under every rule. Augmented detector on KMT (`ca_kmt.ipynb` section 5b, `kmt_fp_detector_aug_ci.csv`): false alarms
+  on KMT entries standard 2.9%, augmented 11.3% (9.6–13.0), pacing only 7.4%.
+  In Paper 1: abstract, §4.10, §4.11, §5.8, §5.9, conclusion (23 pages). In Paper 2: abstract, §4.2, §5.2, §6.1, conclusion (22 pages).
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
