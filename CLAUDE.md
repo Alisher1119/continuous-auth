@@ -134,6 +134,9 @@ Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen a
 over 6: 0.094), so report effect sizes and agent-cluster CIs. 5% false alarms per 30 s window = 64% of 10-min and 99.8% of 1-h
 genuine sessions with ≥1 alarm. Takeover (`rc_takeover_*.csv`, hardened, first window): 96.1% at 5%/window (6.1 false alarms/h),
 87.7% at 1% (1.3/h), 77.7% at 0.5%, 61.2% at 0.1% (indicative); naive 13.4% → 1.6%.
+Corrected 2026-12-25: FP-Agent user/task/trial is not unique (531 human sessions, 172 keys); `takeover_scores.ipynb` had merged sessions. Genuine
+sessions 1,774 (not 758), 2.5 windows on average, with an alarm: 11.5% at 5%/window (not 25.1%); two consecutive windows 0.57/h, 1.2% of
+sessions (at 1%: 0.05/h, 0.1%). Detection rates and single-window false alarms/h unchanged. Paper 2 §4.4, §5.3, §6.3.
 
 Recorded human-like agent (github.com/Alisher1119/ca-agent-harness, v1.1 DOI 10.5281/zenodo.25079035, the ICAIIT version; v1.2 with the LLM agents, 2026-12-23, DOI 10.5281/zenodo.25558887): the standard detector flags
 0–6.4% of sessions (pooled 62 sessions: 2.3%, 0.1–9.7%). Augmented detector with LLM-like waits: fill typing 100% caught; key-by-key
