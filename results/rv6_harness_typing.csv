@@ -1,0 +1,529 @@
+definition,model,set,input,agent,pacing,typing,task,level,n_sessions,flagged_at_5fpr,cp_low_5,cp_high_5,flagged_at_1fpr,cp_low_1,cp_high_1
+as published,standard,scripted,cdp,script,llm,fill,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+as published,standard,scripted,cdp,script,llm,fill,Shopping,task,10,0.06,0.00017383431852017623,0.3946432258181021,0.01,5.5402166306723634e-18,0.3240642704909652
+as published,standard,scripted,cdp,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,standard,scripted,cdp,script,human,keys,Shopping,task,11,0.06363636363636363,0.00040328642353737654,0.37767108181222536,0.00909090909090909,5.0566730516179196e-18,0.29943904933251786
+as published,standard,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,scripted,cdp,script,llm,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,scripted,os,script,human,keys,Forums,task,11,0.00909090909090909,5.0566730516179196e-18,0.29943904933251786,0.0,0.0,0.28491415291815436
+as published,standard,scripted,os,script,human,keys,Shopping,task,11,0.02727272727272727,2.8059403441878433e-07,0.3270044479853135,0.0,0.0,0.28491415291815436
+as published,standard,scripted,os,script,llm,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.05,4.7890433157581876e-05,0.3813147710666164
+as published,standard,scripted,os,script,llm,keys,Shopping,task,10,0.15,0.011011673763161133,0.502774496439993,0.02,6.125180166932962e-10,0.33906300663032
+as published,standard,scripted,os,script,llm,fill,Forums,task,10,0.16,0.013429954521870869,0.5137602910951258,0.02,6.125180166932962e-10,0.33906300663032
+as published,standard,scripted,os,script,llm,fill,Shopping,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.02,6.125180166932962e-10,0.33906300663032
+as published,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+as published,standard,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,standard,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.01,5.5402166306723634e-18,0.3240642704909652
+as published,standard,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.01,5.5402166306723634e-18,0.3240642704909652
+as published,augmented,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,augmented,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.95,0.6186852289333836,0.9999521095668424
+as published,augmented,scripted,cdp,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,augmented,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,augmented,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,scripted,cdp,script,llm,keys,Shopping,task,10,0.65,0.3036794856004882,0.9073054060618468,0.07,0.0004429946188427508,0.4076527981217359
+as published,augmented,scripted,os,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,augmented,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,augmented,scripted,os,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,scripted,os,script,llm,keys,Shopping,task,10,0.64,0.2952186550775152,0.9017566732013106,0.13,0.0068726053956049745,0.4802672868358629
+as published,augmented,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,augmented,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.99,0.6759357295090347,1.0
+as published,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.3,0.06673951117773448,0.6524528500599973,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.1,0.0025285785444617848,0.4450161170281954,0.02,6.125180166932962e-10,0.33906300663032
+as published,augmented,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.31,0.07168265619295913,0.6614398584105381,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.83,0.4754215174275742,0.9839318281505854,0.09,0.0015930611206562127,0.4328181783887882
+as published,augmented,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,augmented,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+as published,augmented with pacing,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,augmented with pacing,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,augmented with pacing,scripted,cdp,script,human,keys,Forums,task,11,0.8727272727272727,0.5433001792740771,0.9919914459243888,0.10909090909090909,0.004696204369991629,0.4351089873532568
+as published,augmented with pacing,scripted,cdp,script,human,keys,Shopping,task,11,1.0,0.7150858470818455,1.0,0.5545454545454546,0.24085201446151677,0.8387087425779957
+as published,augmented with pacing,scripted,cdp,script,llm,keys,Forums,task,10,0.91,0.5671818216112117,0.9984069388793437,0.07,0.0004429946188427508,0.4076527981217359
+as published,augmented with pacing,scripted,cdp,script,llm,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.82,0.4647637795930554,0.9810830262020525
+as published,augmented with pacing,scripted,os,script,human,keys,Forums,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+as published,augmented with pacing,scripted,os,script,human,keys,Shopping,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+as published,augmented with pacing,scripted,os,script,llm,keys,Forums,task,10,0.03,3.07686271481345e-07,0.3535673254369866,0.0,0.0,0.3084971078187608
+as published,augmented with pacing,scripted,os,script,llm,keys,Shopping,task,10,0.5,0.18708602844739855,0.8129139715526015,0.05,4.7890433157581876e-05,0.3813147710666164
+as published,augmented with pacing,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,augmented with pacing,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.99,0.6759357295090347,1.0
+as published,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.96,0.6323644010737265,0.9999928874906859
+as published,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.9,0.5549838829718047,0.9974714214555382
+as published,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.95,0.6186852289333836,0.9999521095668424,0.21,0.028639066663284134,0.566308044772786
+as published,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.92,0.5796297807345482,0.9990953979168524,0.53,0.20866322342482932,0.8336198289120582
+as published,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.99,0.6759357295090347,1.0,0.37,0.10390547805594028,0.7131409416821772
+as published,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.8,0.4439045376923585,0.9747892736731666
+as published,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.66,0.3122426966961662,0.9127384325599762
+as published,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.59,0.25441440741349575,0.8723512796410051,0.06,0.00017383431852017623,0.3946432258181021
+as published,augmented with pacing,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.04,7.112509314085922e-06,0.3676355989262734,0.0,0.0,0.3084971078187608
+as published,augmented with pacing,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.0,0.0,0.3084971078187608
+as published,pacing features only,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,pacing features only,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.98,0.6609369933696799,0.999999999387482
+as published,pacing features only,scripted,cdp,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,pacing features only,scripted,cdp,script,human,keys,Shopping,task,11,0.02727272727272727,2.8059403441878433e-07,0.3270044479853135,0.0,0.0,0.28491415291815436
+as published,pacing features only,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,scripted,cdp,script,llm,keys,Shopping,task,10,0.47,0.1663801710879418,0.7913367765751707,0.11,0.0037202758643325577,0.4569808339467499
+as published,pacing features only,scripted,os,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+as published,pacing features only,scripted,os,script,human,keys,Shopping,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+as published,pacing features only,scripted,os,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,scripted,os,script,llm,keys,Shopping,task,10,0.44,0.14656004303137968,0.7688945238229821,0.11,0.0037202758643325577,0.4569808339467499
+as published,pacing features only,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+as published,pacing features only,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.98,0.6609369933696799,0.999999999387482
+as published,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.32,0.07675278714380838,0.6703184736656773,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.06,0.00017383431852017623,0.3946432258181021,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.29,0.06192678886781526,0.6433555411188644,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.36,0.09824332679868931,0.7047813449224847,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+as published,pacing features only,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.03,3.07686271481345e-07,0.3535673254369866
+press and click merged,standard,scripted,cdp,script,llm,fill,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+press and click merged,standard,scripted,cdp,script,llm,fill,Shopping,task,10,0.08,0.0009046020831475571,0.42037021926545176,0.0,0.0,0.3084971078187608
+press and click merged,standard,scripted,cdp,script,human,keys,Forums,task,11,0.00909090909090909,5.0566730516179196e-18,0.29943904933251786,0.0,0.0,0.28491415291815436
+press and click merged,standard,scripted,cdp,script,human,keys,Shopping,task,11,0.07272727272727272,0.0008231608272165648,0.38961089842939245,0.0,0.0,0.28491415291815436
+press and click merged,standard,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,scripted,cdp,script,llm,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,scripted,os,script,human,keys,Forums,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+press and click merged,standard,scripted,os,script,human,keys,Shopping,task,11,0.03636363636363636,6.4834465711673094e-06,0.3401665100128474,0.0,0.0,0.28491415291815436
+press and click merged,standard,scripted,os,script,llm,keys,Forums,task,10,0.12,0.005169512924704274,0.4687269525226713,0.06,0.00017383431852017623,0.3946432258181021
+press and click merged,standard,scripted,os,script,llm,keys,Shopping,task,10,0.16,0.013429954521870869,0.5137602910951258,0.0,0.0,0.3084971078187608
+press and click merged,standard,scripted,os,script,llm,fill,Forums,task,10,0.16,0.013429954521870869,0.5137602910951258,0.02,6.125180166932962e-10,0.33906300663032
+press and click merged,standard,scripted,os,script,llm,fill,Shopping,task,10,0.16,0.013429954521870869,0.5137602910951258,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,standard,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.15,0.011011673763161133,0.502774496439993,0.02,6.125180166932962e-10,0.33906300663032
+press and click merged,standard,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.08,0.0009046020831475571,0.42037021926545176,0.0,0.0,0.3084971078187608
+press and click merged,augmented,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,0.94,0.6053567741818975,0.9998261656814799
+press and click merged,augmented,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.67,0.32090956930507036,0.918053267287057
+press and click merged,augmented,scripted,cdp,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,augmented,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,augmented,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,scripted,cdp,script,llm,keys,Shopping,task,10,0.54,0.2160479391598179,0.8403259059597475,0.01,5.5402166306723634e-18,0.3240642704909652
+press and click merged,augmented,scripted,os,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,augmented,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,augmented,scripted,os,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,scripted,os,script,llm,keys,Shopping,task,10,0.61,0.2704396092534238,0.884438206188749,0.06,0.00017383431852017623,0.3946432258181021
+press and click merged,augmented,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+press and click merged,augmented,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.79,0.43369195522721404,0.9713609333367159
+press and click merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.16,0.013429954521870869,0.5137602910951258,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.1,0.0025285785444617848,0.4450161170281954,0.03,3.07686271481345e-07,0.3535673254369866
+press and click merged,augmented,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.05,4.7890433157581876e-05,0.3813147710666164,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.24,0.03996126433762496,0.5961338216477736,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.55,0.22352867025270517,0.8469328988738241,0.04,7.112509314085922e-06,0.3676355989262734
+press and click merged,augmented,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,augmented,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.0,0.0,0.3084971078187608
+press and click merged,augmented with pacing,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+press and click merged,augmented with pacing,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+press and click merged,augmented with pacing,scripted,cdp,script,human,keys,Forums,task,11,0.8363636363636363,0.5020334132135309,0.9828555543556855,0.06363636363636363,0.00040328642353737654,0.37767108181222536
+press and click merged,augmented with pacing,scripted,cdp,script,human,keys,Shopping,task,11,0.9636363636363636,0.6598334899871525,0.9999935165534288,0.4909090909090909,0.1930717161914649,0.7936650702489885
+press and click merged,augmented with pacing,scripted,cdp,script,llm,keys,Forums,task,10,0.78,0.4236175327012684,0.9677551527865088,0.04,7.112509314085922e-06,0.3676355989262734
+press and click merged,augmented with pacing,scripted,cdp,script,llm,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.72,0.3658541616838285,0.9427517870002456
+press and click merged,augmented with pacing,scripted,os,script,human,keys,Forums,task,11,0.00909090909090909,5.0566730516179196e-18,0.29943904933251786,0.0,0.0,0.28491415291815436
+press and click merged,augmented with pacing,scripted,os,script,human,keys,Shopping,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+press and click merged,augmented with pacing,scripted,os,script,llm,keys,Forums,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+press and click merged,augmented with pacing,scripted,os,script,llm,keys,Shopping,task,10,0.35,0.09269459393815316,0.6963205143995117,0.06,0.00017383431852017623,0.3946432258181021
+press and click merged,augmented with pacing,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+press and click merged,augmented with pacing,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.94,0.6053567741818975,0.9998261656814799
+press and click merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.78,0.4236175327012684,0.9677551527865088
+press and click merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.85,0.4972255035600069,0.9889883262368389
+press and click merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.84,0.4862397089048742,0.9865700454781291,0.1,0.0025285785444617848,0.4450161170281954
+press and click merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.91,0.5671818216112117,0.9984069388793437,0.47,0.1663801710879418,0.7913367765751707
+press and click merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.99,0.6759357295090347,1.0,0.24,0.03996126433762496,0.5961338216477736
+press and click merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.8,0.4439045376923585,0.9747892736731666
+press and click merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.48,0.17318459145497206,0.798625439438381
+press and click merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.44,0.14656004303137968,0.7688945238229821,0.07,0.0004429946188427508,0.4076527981217359
+press and click merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.04,7.112509314085922e-06,0.3676355989262734,0.0,0.0,0.3084971078187608
+press and click merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.16,0.013429954521870869,0.5137602910951258,0.02,6.125180166932962e-10,0.33906300663032
+press and click merged,pacing features only,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,0.94,0.6053567741818975,0.9998261656814799
+press and click merged,pacing features only,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.76,0.4038661783522263,0.960038735662375
+press and click merged,pacing features only,scripted,cdp,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,pacing features only,scripted,cdp,script,human,keys,Shopping,task,11,0.045454545454545456,4.363579814218967e-05,0.3529757976292187,0.0,0.0,0.28491415291815436
+press and click merged,pacing features only,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,scripted,cdp,script,llm,keys,Shopping,task,10,0.72,0.3658541616838285,0.9427517870002456,0.12,0.005169512924704274,0.4687269525226713
+press and click merged,pacing features only,scripted,os,script,human,keys,Forums,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+press and click merged,pacing features only,scripted,os,script,human,keys,Shopping,task,11,0.06363636363636363,0.00040328642353737654,0.37767108181222536,0.0,0.0,0.28491415291815436
+press and click merged,pacing features only,scripted,os,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,scripted,os,script,llm,keys,Shopping,task,10,0.75,0.3941816818513287,0.9559405864473692,0.15,0.011011673763161133,0.502774496439993
+press and click merged,pacing features only,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+press and click merged,pacing features only,scripted,os,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.76,0.4038661783522263,0.960038735662375
+press and click merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.54,0.2160479391598179,0.8403259059597475,0.12,0.005169512924704274,0.4687269525226713
+press and click merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.03,3.07686271481345e-07,0.3535673254369866,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.54,0.2160479391598179,0.8403259059597475,0.06,0.00017383431852017623,0.3946432258181021
+press and click merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.58,0.24654803913057863,0.8661502921547064,0.12,0.005169512924704274,0.4687269525226713
+press and click merged,pacing features only,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+press and click merged,pacing features only,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.06,0.00017383431852017623,0.3946432258181021,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,cdp,script,llm,fill,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,cdp,script,llm,fill,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,cdp,script,human,keys,Forums,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+typing bursts merged,standard,scripted,cdp,script,human,keys,Shopping,task,11,0.07272727272727272,0.0008231608272165648,0.38961089842939245,0.0,0.0,0.28491415291815436
+typing bursts merged,standard,scripted,cdp,script,llm,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,cdp,script,llm,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,os,script,human,keys,Forums,task,11,0.02727272727272727,2.8059403441878433e-07,0.3270044479853135,0.0,0.0,0.28491415291815436
+typing bursts merged,standard,scripted,os,script,human,keys,Shopping,task,11,0.01818181818181818,5.588229315544563e-10,0.31344649576605094,0.0,0.0,0.28491415291815436
+typing bursts merged,standard,scripted,os,script,llm,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.05,4.7890433157581876e-05,0.3813147710666164
+typing bursts merged,standard,scripted,os,script,llm,keys,Shopping,task,10,0.18,0.01891697379794749,0.5352362204069445,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,scripted,os,script,llm,fill,Forums,task,10,0.16,0.013429954521870869,0.5137602910951258,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,standard,scripted,os,script,llm,fill,Shopping,task,10,0.16,0.013429954521870869,0.5137602910951258,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.0,0.0,0.3084971078187608
+typing bursts merged,standard,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.1,0.0025285785444617848,0.4450161170281954,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,0.95,0.6186852289333836,0.9999521095668424
+typing bursts merged,augmented,scripted,cdp,script,llm,fill,Shopping,task,10,0.94,0.6053567741818975,0.9998261656814799,0.64,0.2952186550775152,0.9017566732013106
+typing bursts merged,augmented,scripted,cdp,script,human,keys,Forums,task,11,0.06363636363636363,0.00040328642353737654,0.37767108181222536,0.0,0.0,0.28491415291815436
+typing bursts merged,augmented,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+typing bursts merged,augmented,scripted,cdp,script,llm,keys,Forums,task,10,0.83,0.4754215174275742,0.9839318281505854,0.5,0.18708602844739855,0.8129139715526015
+typing bursts merged,augmented,scripted,cdp,script,llm,keys,Shopping,task,10,0.26,0.04830997342557235,0.6153798572747784,0.04,7.112509314085922e-06,0.3676355989262734
+typing bursts merged,augmented,scripted,os,script,human,keys,Forums,task,11,0.08181818181818182,0.0014490169331289957,0.4013078823821913,0.0,0.0,0.28491415291815436
+typing bursts merged,augmented,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+typing bursts merged,augmented,scripted,os,script,llm,keys,Forums,task,10,0.92,0.5796297807345482,0.9990953979168524,0.55,0.22352867025270517,0.8469328988738241
+typing bursts merged,augmented,scripted,os,script,llm,keys,Shopping,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,augmented,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+typing bursts merged,augmented,scripted,os,script,llm,fill,Shopping,task,10,0.91,0.5671818216112117,0.9984069388793437,0.46,0.1596740940402525,0.7839520608401822
+typing bursts merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.73,0.375178552361537,0.9472921822150541,0.28,0.057248212999754335,0.6341458383161716
+typing bursts merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.25,0.044059413552630794,0.6058183181486713,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,augmented,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.12,0.005169512924704274,0.4687269525226713,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.9,0.5549838829718047,0.9974714214555382,0.59,0.25441440741349575,0.8723512796410051
+typing bursts merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.89,0.5430191660532502,0.9962797241356675
+typing bursts merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.4,0.12155225811982719,0.7376219233930549,0.08,0.0009046020831475571,0.42037021926545176
+typing bursts merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.12,0.005169512924704274,0.4687269525226713,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.99,0.6759357295090347,1.0
+typing bursts merged,augmented with pacing,scripted,cdp,script,human,keys,Forums,task,11,1.0,0.7150858470818455,1.0,0.5727272727272728,0.2552018288123628,0.8508591938709172
+typing bursts merged,augmented with pacing,scripted,cdp,script,human,keys,Shopping,task,11,0.6909090909090909,0.3562657665859645,0.9213819441071697,0.23636363636363636,0.04365314761025085,0.5742284466406353
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.98,0.6609369933696799,0.999999999387482
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,keys,Shopping,task,10,0.99,0.6759357295090347,1.0,0.88,0.5312730474773286,0.9948304870752958
+typing bursts merged,augmented with pacing,scripted,os,script,human,keys,Forums,task,11,0.41818181818181815,0.14318874458226183,0.7375063691184331,0.1,0.003381046855159191,0.4240424629123712
+typing bursts merged,augmented with pacing,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+typing bursts merged,augmented with pacing,scripted,os,script,llm,keys,Forums,task,10,0.98,0.6609369933696799,0.999999999387482,0.67,0.32090956930507036,0.918053267287057
+typing bursts merged,augmented with pacing,scripted,os,script,llm,keys,Shopping,task,10,0.21,0.028639066663284134,0.566308044772786,0.01,5.5402166306723634e-18,0.3240642704909652
+typing bursts merged,augmented with pacing,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+typing bursts merged,augmented with pacing,scripted,os,script,llm,fill,Shopping,task,10,0.93,0.5923472018782642,0.9995570053811572,0.73,0.375178552361537,0.9472921822150541
+typing bursts merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.98,0.6609369933696799,0.999999999387482
+typing bursts merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.97,0.6464326745630133,0.9999996923137285
+typing bursts merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.71,0.35664445888113555,0.9380732111321847,0.31,0.07168265619295913,0.6614398584105381
+typing bursts merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.83,0.4754215174275742,0.9839318281505854,0.45,0.15306710112617597,0.7764713297472947
+typing bursts merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.96,0.6323644010737265,0.9999928874906859,0.9,0.5549838829718047,0.9974714214555382
+typing bursts merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+typing bursts merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.97,0.6464326745630133,0.9999996923137285
+typing bursts merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+typing bursts merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,scripted,cdp,script,llm,fill,Forums,task,10,0.69,0.3385601415894617,0.9283173438070408,0.09,0.0015930611206562127,0.4328181783887882
+typing bursts merged,pacing features only,scripted,cdp,script,llm,fill,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,scripted,cdp,script,human,keys,Forums,task,11,0.045454545454545456,4.363579814218967e-05,0.3529757976292187,0.0,0.0,0.28491415291815436
+typing bursts merged,pacing features only,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+typing bursts merged,pacing features only,scripted,cdp,script,llm,keys,Forums,task,10,0.88,0.5312730474773286,0.9948304870752958,0.38,0.10967894408493778,0.7214003242125535
+typing bursts merged,pacing features only,scripted,cdp,script,llm,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,scripted,os,script,human,keys,Forums,task,11,0.03636363636363636,6.4834465711673094e-06,0.3401665100128474,0.0,0.0,0.28491415291815436
+typing bursts merged,pacing features only,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+typing bursts merged,pacing features only,scripted,os,script,llm,keys,Forums,task,10,0.91,0.5671818216112117,0.9984069388793437,0.44,0.14656004303137968,0.7688945238229821
+typing bursts merged,pacing features only,scripted,os,script,llm,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,scripted,os,script,llm,fill,Forums,task,10,0.78,0.4236175327012684,0.9677551527865088,0.08,0.0009046020831475571,0.42037021926545176
+typing bursts merged,pacing features only,scripted,os,script,llm,fill,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.49,0.18008672080718655,0.8058179150058411,0.11,0.0037202758643325577,0.4569808339467499
+typing bursts merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.05,4.7890433157581876e-05,0.3813147710666164,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.05,4.7890433157581876e-05,0.3813147710666164,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.85,0.4972255035600069,0.9889883262368389,0.3,0.06673951117773448,0.6524528500599973
+typing bursts merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.97,0.6464326745630133,0.9999996923137285,0.28,0.057248212999754335,0.6341458383161716
+typing bursts merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.19,0.02196734551846592,0.5457399423204785,0.04,7.112509314085922e-06,0.3676355989262734
+typing bursts merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+typing bursts merged,pacing features only,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,cdp,script,llm,fill,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,cdp,script,llm,fill,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,cdp,script,human,keys,Forums,task,11,0.02727272727272727,2.8059403441878433e-07,0.3270044479853135,0.0,0.0,0.28491415291815436
+both merged,standard,scripted,cdp,script,human,keys,Shopping,task,11,0.06363636363636363,0.00040328642353737654,0.37767108181222536,0.0,0.0,0.28491415291815436
+both merged,standard,scripted,cdp,script,llm,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,cdp,script,llm,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,os,script,human,keys,Forums,task,11,0.02727272727272727,2.8059403441878433e-07,0.3270044479853135,0.0,0.0,0.28491415291815436
+both merged,standard,scripted,os,script,human,keys,Shopping,task,11,0.045454545454545456,4.363579814218967e-05,0.3529757976292187,0.0,0.0,0.28491415291815436
+both merged,standard,scripted,os,script,llm,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.05,4.7890433157581876e-05,0.3813147710666164
+both merged,standard,scripted,os,script,llm,keys,Shopping,task,10,0.15,0.011011673763161133,0.502774496439993,0.0,0.0,0.3084971078187608
+both merged,standard,scripted,os,script,llm,fill,Forums,task,10,0.18,0.01891697379794749,0.5352362204069445,0.02,6.125180166932962e-10,0.33906300663032
+both merged,standard,scripted,os,script,llm,fill,Shopping,task,10,0.15,0.011011673763161133,0.502774496439993,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.0,0.0,0.3084971078187608
+both merged,standard,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.07,0.0004429946188427508,0.4076527981217359,0.0,0.0,0.3084971078187608
+both merged,augmented,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,0.94,0.6053567741818975,0.9998261656814799
+both merged,augmented,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,0.64,0.2952186550775152,0.9017566732013106
+both merged,augmented,scripted,cdp,script,human,keys,Forums,task,11,0.09090909090909091,0.002298972213814267,0.4127799169883827,0.0,0.0,0.28491415291815436
+both merged,augmented,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+both merged,augmented,scripted,cdp,script,llm,keys,Forums,task,10,0.95,0.6186852289333836,0.9999521095668424,0.83,0.4754215174275742,0.9839318281505854
+both merged,augmented,scripted,cdp,script,llm,keys,Shopping,task,10,0.31,0.07168265619295913,0.6614398584105381,0.07,0.0004429946188427508,0.4076527981217359
+both merged,augmented,scripted,os,script,human,keys,Forums,task,11,0.20909090909090908,0.03258479622659346,0.5465048638962127,0.00909090909090909,5.0566730516179196e-18,0.29943904933251786
+both merged,augmented,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+both merged,augmented,scripted,os,script,llm,keys,Forums,task,10,0.75,0.3941816818513287,0.9559405864473692,0.62,0.2785996757874464,0.8903210559150622
+both merged,augmented,scripted,os,script,llm,keys,Shopping,task,10,0.13,0.0068726053956049745,0.4802672868358629,0.02,6.125180166932962e-10,0.33906300663032
+both merged,augmented,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented,scripted,os,script,llm,fill,Shopping,task,10,0.99,0.6759357295090347,1.0,0.49,0.18008672080718655,0.8058179150058411
+both merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.6,0.26237807660694507,0.8784477418801728,0.19,0.02196734551846592,0.5457399423204785
+both merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.0,0.0,0.3084971078187608
+both merged,augmented,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.01,5.5402166306723634e-18,0.3240642704909652,0.0,0.0,0.3084971078187608
+both merged,augmented,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.14,0.008822807708040224,0.4916131319199598,0.03,3.07686271481345e-07,0.3535673254369866
+both merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.97,0.6464326745630133,0.9999996923137285,0.39,0.11556179381125098,0.7295603907465762
+both merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.45,0.15306710112617597,0.7764713297472947
+both merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.32,0.07675278714380838,0.6703184736656773,0.05,4.7890433157581876e-05,0.3813147710666164
+both merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,augmented,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+both merged,augmented,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.12,0.005169512924704274,0.4687269525226713,0.01,5.5402166306723634e-18,0.3240642704909652
+both merged,augmented with pacing,scripted,cdp,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,scripted,cdp,script,llm,fill,Shopping,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,scripted,cdp,script,human,keys,Forums,task,11,0.6636363636363637,0.3317046700336893,0.9064919960367974,0.39090909090909093,0.1258363280673556,0.7151595103633352
+both merged,augmented with pacing,scripted,cdp,script,human,keys,Shopping,task,11,0.5636363636363636,0.24798803536163205,0.8448247504443888,0.2727272727272727,0.06021773417290665,0.6097425595724212
+both merged,augmented with pacing,scripted,cdp,script,llm,keys,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,scripted,cdp,script,llm,keys,Shopping,task,10,0.98,0.6609369933696799,0.999999999387482,0.86,0.5083868680800403,0.9911771922919598
+both merged,augmented with pacing,scripted,os,script,human,keys,Forums,task,11,0.16363636363636364,0.017144445644314502,0.4979665867864691,0.01818181818181818,5.588229315544563e-10,0.31344649576605094
+both merged,augmented with pacing,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+both merged,augmented with pacing,scripted,os,script,llm,keys,Forums,task,10,0.81,0.45426005767952166,0.9780326544815341,0.67,0.32090956930507036,0.918053267287057
+both merged,augmented with pacing,scripted,os,script,llm,keys,Shopping,task,10,0.21,0.028639066663284134,0.566308044772786,0.09,0.0015930611206562127,0.4328181783887882
+both merged,augmented with pacing,scripted,os,script,llm,fill,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,scripted,os,script,llm,fill,Shopping,task,10,0.97,0.6464326745630133,0.9999996923137285,0.75,0.3941816818513287,0.9559405864473692
+both merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,0.93,0.5923472018782642,0.9995570053811572
+both merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.53,0.20866322342482932,0.8336198289120582,0.23,0.03602107477264245,0.5863230740815344
+both merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.74,0.38462014272522155,0.9516900265744277,0.43,0.14015388428425565,0.7612214860566593
+both merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,1.0,0.6915028921812392,1.0,1.0,0.6915028921812392,1.0
+both merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,1.0,0.6915028921812392,1.0,0.94,0.6053567741818975,0.9998261656814799
+both merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+both merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.02,6.125180166932962e-10,0.33906300663032
+both merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.08,0.0009046020831475571,0.42037021926545176,0.02,6.125180166932962e-10,0.33906300663032
+both merged,pacing features only,scripted,cdp,script,llm,fill,Forums,task,10,0.69,0.3385601415894617,0.9283173438070408,0.37,0.10390547805594028,0.7131409416821772
+both merged,pacing features only,scripted,cdp,script,llm,fill,Shopping,task,10,0.24,0.03996126433762496,0.5961338216477736,0.07,0.0004429946188427508,0.4076527981217359
+both merged,pacing features only,scripted,cdp,script,human,keys,Forums,task,11,0.05454545454545454,0.0001583215378119541,0.3654675711858973,0.0,0.0,0.28491415291815436
+both merged,pacing features only,scripted,cdp,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+both merged,pacing features only,scripted,cdp,script,llm,keys,Forums,task,10,0.89,0.5430191660532502,0.9962797241356675,0.48,0.17318459145497206,0.798625439438381
+both merged,pacing features only,scripted,cdp,script,llm,keys,Shopping,task,10,0.2,0.02521072632683336,0.5560954623076415,0.03,3.07686271481345e-07,0.3535673254369866
+both merged,pacing features only,scripted,os,script,human,keys,Forums,task,11,0.07272727272727272,0.0008231608272165648,0.38961089842939245,0.0,0.0,0.28491415291815436
+both merged,pacing features only,scripted,os,script,human,keys,Shopping,task,11,0.0,0.0,0.28491415291815436,0.0,0.0,0.28491415291815436
+both merged,pacing features only,scripted,os,script,llm,keys,Forums,task,10,0.69,0.3385601415894617,0.9283173438070408,0.41,0.12764872035899474,0.745585592586504
+both merged,pacing features only,scripted,os,script,llm,keys,Shopping,task,10,0.19,0.02196734551846592,0.5457399423204785,0.03,3.07686271481345e-07,0.3535673254369866
+both merged,pacing features only,scripted,os,script,llm,fill,Forums,task,10,0.79,0.43369195522721404,0.9713609333367159,0.42,0.13384970784529354,0.7534519608694215
+both merged,pacing features only,scripted,os,script,llm,fill,Shopping,task,10,0.24,0.03996126433762496,0.5961338216477736,0.07,0.0004429946188427508,0.4076527981217359
+both merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Forums,task,10,0.22,0.032244847213491204,0.5763824672987315,0.05,4.7890433157581876e-05,0.3813147710666164
+both merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,Shopping,task,10,0.03,3.07686271481345e-07,0.3535673254369866,0.01,5.5402166306723634e-18,0.3240642704909652
+both merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Forums,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,Shopping,task,10,0.09,0.0015930611206562127,0.4328181783887882,0.0,0.0,0.3084971078187608
+both merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Forums,task,10,0.61,0.2704396092534238,0.884438206188749,0.3,0.06673951117773448,0.6524528500599973
+both merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,Shopping,task,10,0.43,0.14015388428425565,0.7612214860566593,0.11,0.0037202758643325577,0.4569808339467499
+both merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Forums,task,10,0.11,0.0037202758643325577,0.4569808339467499,0.02,6.125180166932962e-10,0.33906300663032
+both merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,Shopping,task,10,0.0,0.0,0.3084971078187608,0.0,0.0,0.3084971078187608
+both merged,pacing features only,LLM,os,oai:qwen4,none,keys,Forums,task,10,0.03,3.07686271481345e-07,0.3535673254369866,0.0,0.0,0.3084971078187608
+both merged,pacing features only,LLM,os,oai:qwen4,none,keys,Shopping,task,10,0.02,6.125180166932962e-10,0.33906300663032,0.0,0.0,0.3084971078187608
+as published,standard,scripted,cdp,script,llm,fill,,both tasks,20,0.035,0.0002232050917546865,0.22639598202496525,0.005,2.8318529280204573e-18,0.1774129143346223
+as published,standard,scripted,cdp,script,human,keys,,both tasks,22,0.031818181818181815,0.00020305501545803684,0.20781312661223408,0.004545454545454545,2.5796153260876072e-18,0.16264227819515334
+as published,standard,scripted,cdp,script,llm,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+as published,standard,scripted,os,script,human,keys,,both tasks,22,0.01818181818181818,3.2860074876843295e-06,0.186023741492582,0.0,0.0,0.15437251281557454
+as published,standard,scripted,os,script,llm,keys,,both tasks,20,0.13,0.023389891362559555,0.35473990816872625,0.035,0.0002232050917546865,0.22639598202496525
+as published,standard,scripted,os,script,llm,fill,,both tasks,20,0.145,0.029813879225188366,0.3729463051273755,0.02,3.609698992024551e-06,0.20278111084308734
+as published,standard,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+as published,standard,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+as published,standard,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+as published,standard,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+as published,standard,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.09,0.009302995928294894,0.30393568067533794,0.01,3.1234939669769443e-10,0.18610602437528048
+as published,augmented,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.975,0.7891813637507348,0.9999757535215408
+as published,augmented,scripted,cdp,script,human,keys,,both tasks,22,0.0,0.0,0.15437251281557454,0.0,0.0,0.15437251281557454
+as published,augmented,scripted,cdp,script,llm,keys,,both tasks,20,0.325,0.13611622658719047,0.5677660938414961,0.035,0.0002232050917546865,0.22639598202496525
+as published,augmented,scripted,os,script,human,keys,,both tasks,22,0.0,0.0,0.15437251281557454,0.0,0.0,0.15437251281557454
+as published,augmented,scripted,os,script,llm,keys,,both tasks,20,0.32,0.1326293909971872,0.5628159150863703,0.065,0.003415476187462209,0.2700781500455307
+as published,augmented,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.995,0.8225870856653776,1.0
+as published,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.15,0.0320709371854637,0.37892682654531396,0.0,0.0,0.16843347098308528
+as published,augmented,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.05,0.0012650894979498038,0.24873276277202777,0.01,3.1234939669769443e-10,0.18610602437528048
+as published,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.155,0.03438218326830145,0.3848655142616478,0.0,0.0,0.16843347098308528
+as published,augmented,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.415,0.202791762464767,0.6532433217299201,0.045,0.0007988815952136429,0.24140889189590287
+as published,augmented,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.035,0.0002232050917546865,0.22639598202496525,0.0,0.0,0.16843347098308528
+as published,augmented with pacing,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,1.0,0.8315665290169146,1.0
+as published,augmented with pacing,scripted,cdp,script,human,keys,,both tasks,22,0.9363636363636364,0.7454101113154659,0.9960254740377976,0.33181818181818185,0.1484494323798055,0.5623162006553932
+as published,augmented with pacing,scripted,cdp,script,llm,keys,,both tasks,20,0.955,0.758591108104097,0.9992011184047863,0.445,0.22654810695672561,0.6802834452934787
+as published,augmented with pacing,scripted,os,script,human,keys,,both tasks,22,0.01818181818181818,3.2860074876843295e-06,0.186023741492582,0.0,0.0,0.15437251281557454
+as published,augmented with pacing,scripted,os,script,llm,keys,,both tasks,20,0.265,0.09597943800241772,0.506832274802622,0.025,2.4246478459242733e-05,0.2108186362492652
+as published,augmented with pacing,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.995,0.8225870856653776,1.0
+as published,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,1.0,0.8315665290169146,1.0,0.93,0.7229925828002342,0.9956248054362039
+as published,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.935,0.7299218499544695,0.9965845238125378,0.37,0.16855828580416388,0.6113430297499998
+as published,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.995,0.8225870856653776,1.0,0.585,0.34675667827007983,0.797208237535233
+as published,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.795,0.5578080689234435,0.939903195527263,0.36,0.1611887914160141,0.6018076388196427
+as published,augmented with pacing,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.085,0.007918152909631193,0.2973133049763974,0.0,0.0,0.16843347098308528
+as published,pacing features only,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.99,0.8138939756247194,0.9999999996876506
+as published,pacing features only,scripted,cdp,script,human,keys,,both tasks,22,0.013636363636363636,1.4252514913146433e-07,0.17843601265947429,0.0,0.0,0.15437251281557454
+as published,pacing features only,scripted,cdp,script,llm,keys,,both tasks,20,0.235,0.07744233351303231,0.47501892503062076,0.055,0.00185708396936632,0.25594724436818256
+as published,pacing features only,scripted,os,script,human,keys,,both tasks,22,0.00909090909090909,2.8446571867577944e-10,0.17065156349905083,0.0,0.0,0.15437251281557454
+as published,pacing features only,scripted,os,script,llm,keys,,both tasks,20,0.22,0.06861030543709655,0.4587390670305569,0.055,0.00185708396936632,0.25594724436818256
+as published,pacing features only,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.99,0.8138939756247194,0.9999999996876506
+as published,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.16,0.036745636118851205,0.3907636171060856,0.0,0.0,0.16843347098308528
+as published,pacing features only,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.03,8.77982547141243e-05,0.2186846581091801,0.0,0.0,0.16843347098308528
+as published,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.145,0.029813879225188366,0.3729463051273755,0.0,0.0,0.16843347098308528
+as published,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.18,0.046686296900806376,0.41397253404940904,0.0,0.0,0.16843347098308528
+as published,pacing features only,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.045,0.0007988815952136429,0.24140889189590287,0.015,1.5653008528944196e-07,0.19455182800116233
+press and click merged,standard,scripted,cdp,script,llm,fill,,both tasks,20,0.045,0.0007988815952136429,0.24140889189590287,0.0,0.0,0.16843347098308528
+press and click merged,standard,scripted,cdp,script,human,keys,,both tasks,22,0.04090909090909091,0.0007264495019386188,0.2216774630545672,0.0,0.0,0.15437251281557454
+press and click merged,standard,scripted,cdp,script,llm,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+press and click merged,standard,scripted,os,script,human,keys,,both tasks,22,0.02727272727272727,7.988971670849734e-05,0.20069537777760443,0.0,0.0,0.15437251281557454
+press and click merged,standard,scripted,os,script,llm,keys,,both tasks,20,0.14,0.02761313501521137,0.366922615085567,0.03,8.77982547141243e-05,0.2186846581091801
+press and click merged,standard,scripted,os,script,llm,fill,,both tasks,20,0.16,0.036745636118851205,0.3907636171060856,0.01,3.1234939669769443e-10,0.18610602437528048
+press and click merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+press and click merged,standard,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+press and click merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+press and click merged,standard,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+press and click merged,standard,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.115,0.017540360169193164,0.3361027458871376,0.01,3.1234939669769443e-10,0.18610602437528048
+press and click merged,augmented,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.805,0.5689961518784927,0.9453896019015952
+press and click merged,augmented,scripted,cdp,script,human,keys,,both tasks,22,0.0,0.0,0.15437251281557454,0.0,0.0,0.15437251281557454
+press and click merged,augmented,scripted,cdp,script,llm,keys,,both tasks,20,0.27,0.09917461374225273,0.5120428459521309,0.005,2.8318529280204573e-18,0.1774129143346223
+press and click merged,augmented,scripted,os,script,human,keys,,both tasks,22,0.0,0.0,0.15437251281557454,0.0,0.0,0.15437251281557454
+press and click merged,augmented,scripted,os,script,llm,keys,,both tasks,20,0.305,0.12231792246905608,0.547830238428068,0.03,8.77982547141243e-05,0.2186846581091801
+press and click merged,augmented,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.895,0.6765865365441038,0.9859998829987134
+press and click merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.08,0.006631776971901609,0.2906204548303762,0.0,0.0,0.16843347098308528
+press and click merged,augmented,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.075,0.005449032581426599,0.28385325730425237,0.015,1.5653008528944196e-07,0.19455182800116233
+press and click merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.12,0.019421622435674878,0.34236596140407655,0.0,0.0,0.16843347098308528
+press and click merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.275,0.1023984856830451,0.5172282485669721,0.02,3.609698992024551e-06,0.20278111084308734
+press and click merged,augmented,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.045,0.0007988815952136429,0.24140889189590287,0.0,0.0,0.16843347098308528
+press and click merged,augmented with pacing,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,1.0,0.8315665290169146,1.0
+press and click merged,augmented with pacing,scripted,cdp,script,human,keys,,both tasks,22,0.9,0.6965148944543589,0.9857289083012786,0.2772727272727273,0.1103286040911101,0.5069579749717872
+press and click merged,augmented with pacing,scripted,cdp,script,llm,keys,,both tasks,20,0.89,0.6702140054956045,0.9842679948663933,0.38,0.17601599638288454,0.6207958152282794
+press and click merged,augmented with pacing,scripted,os,script,human,keys,,both tasks,22,0.013636363636363636,1.4252514913146433e-07,0.17843601265947429,0.0,0.0,0.15437251281557454
+press and click merged,augmented with pacing,scripted,os,script,llm,keys,,both tasks,20,0.185,0.04928533281214814,0.419683905349241,0.03,8.77982547141243e-05,0.2186846581091801
+press and click merged,augmented with pacing,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.97,0.7813153418908197,0.9999122017452858
+press and click merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,1.0,0.8315665290169146,1.0,0.815,0.5803160946507586,0.9507146671878518
+press and click merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.875,0.651422289141546,0.9786275119775252,0.285,0.10893034232541098,0.5275249021123524
+press and click merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.995,0.8225870856653776,1.0,0.52,0.2890541262941249,0.74482858607158
+press and click merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.72,0.47761117493159366,0.8943494460129191,0.275,0.1023984856830451,0.5172282485669721
+press and click merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.1,0.012348527170294808,0.31698271401908235,0.01,3.1234939669769443e-10,0.18610602437528048
+press and click merged,pacing features only,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.85,0.621073173454686,0.9679290628145363
+press and click merged,pacing features only,scripted,cdp,script,human,keys,,both tasks,22,0.022727272727272728,2.206733239835081e-05,0.19343736468331,0.0,0.0,0.15437251281557454
+press and click merged,pacing features only,scripted,cdp,script,llm,keys,,both tasks,20,0.36,0.1611887914160141,0.6018076388196427,0.06,0.0025747467021720732,0.2630601007984975
+press and click merged,pacing features only,scripted,os,script,human,keys,,both tasks,22,0.031818181818181815,0.00020305501545803684,0.20781312661223408,0.0,0.0,0.15437251281557454
+press and click merged,pacing features only,scripted,os,script,llm,keys,,both tasks,20,0.375,0.172276213631912,0.6160796836554037,0.075,0.005449032581426599,0.28385325730425237
+press and click merged,pacing features only,scripted,os,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.88,0.6576340385959235,0.9805783775643252
+press and click merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.27,0.09917461374225273,0.5120428459521309,0.06,0.0025747467021720732,0.2630601007984975
+press and click merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.015,1.5653008528944196e-07,0.19455182800116233,0.0,0.0,0.16843347098308528
+press and click merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.27,0.09917461374225273,0.5120428459521309,0.03,8.77982547141243e-05,0.2186846581091801
+press and click merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.29,0.11223739658569766,0.532636791354574,0.06,0.0025747467021720732,0.2630601007984975
+press and click merged,pacing features only,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.03,8.77982547141243e-05,0.2186846581091801,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,scripted,cdp,script,llm,fill,,both tasks,20,0.04,0.00045470376851138657,0.2339667282147952,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,scripted,cdp,script,human,keys,,both tasks,22,0.045454545454545456,0.0011501475265735751,0.22844439766763341,0.0,0.0,0.15437251281557454
+typing bursts merged,standard,scripted,cdp,script,llm,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,scripted,os,script,human,keys,,both tasks,22,0.022727272727272728,2.206733239835081e-05,0.19343736468331,0.0,0.0,0.15437251281557454
+typing bursts merged,standard,scripted,os,script,llm,keys,,both tasks,20,0.145,0.029813879225188366,0.3729463051273755,0.025,2.4246478459242733e-05,0.2108186362492652
+typing bursts merged,standard,scripted,os,script,llm,fill,,both tasks,20,0.16,0.036745636118851205,0.3907636171060856,0.01,3.1234939669769443e-10,0.18610602437528048
+typing bursts merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+typing bursts merged,standard,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.115,0.017540360169193164,0.3361027458871376,0.0,0.0,0.16843347098308528
+typing bursts merged,augmented,scripted,cdp,script,llm,fill,,both tasks,20,0.97,0.7813153418908197,0.9999122017452858,0.795,0.5578080689234435,0.939903195527263
+typing bursts merged,augmented,scripted,cdp,script,human,keys,,both tasks,22,0.031818181818181815,0.00020305501545803684,0.20781312661223408,0.0,0.0,0.15437251281557454
+typing bursts merged,augmented,scripted,cdp,script,llm,keys,,both tasks,20,0.545,0.3108591074334059,0.7653724431574036,0.27,0.09917461374225273,0.5120428459521309
+typing bursts merged,augmented,scripted,os,script,human,keys,,both tasks,22,0.04090909090909091,0.0007264495019386188,0.2216774630545672,0.0,0.0,0.15437251281557454
+typing bursts merged,augmented,scripted,os,script,llm,keys,,both tasks,20,0.525,0.29337648473319405,0.7489765568261071,0.28,0.1056505539870809,0.5223888250684063
+typing bursts merged,augmented,scripted,os,script,llm,fill,,both tasks,20,0.955,0.758591108104097,0.9992011184047863,0.73,0.48795715404786916,0.9008253862577472
+typing bursts merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.49,0.26352579781793356,0.7195326601737437,0.145,0.029813879225188366,0.3729463051273755
+typing bursts merged,augmented,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.07,0.004375194563796148,0.2770074171997658,0.005,2.8318529280204573e-18,0.1774129143346223
+typing bursts merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.95,0.7512672372279722,0.9987349105020502,0.74,0.4984038238916906,0.9071865167946244
+typing bursts merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.2,0.05733399705003277,0.4366140029966683,0.04,0.00045470376851138657,0.2339667282147952
+typing bursts merged,augmented,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.06,0.0025747467021720732,0.2630601007984975,0.005,2.8318529280204573e-18,0.1774129143346223
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.995,0.8225870856653776,1.0
+typing bursts merged,augmented with pacing,scripted,cdp,script,human,keys,,both tasks,22,0.8454545454545455,0.6289981621468084,0.9623137593642538,0.40454545454545454,0.20350564288308715,0.632222497117797
+typing bursts merged,augmented with pacing,scripted,cdp,script,llm,keys,,both tasks,20,0.995,0.8225870856653776,1.0,0.93,0.7229925828002342,0.9956248054362039
+typing bursts merged,augmented with pacing,scripted,os,script,human,keys,,both tasks,22,0.20909090909090908,0.06730683004047171,0.43366495799800764,0.05,0.0016880099237746226,0.23511243699160567
+typing bursts merged,augmented with pacing,scripted,os,script,llm,keys,,both tasks,20,0.595,0.35592740625647895,0.8049635184690275,0.34,0.14672138402413737,0.5824844826109611
+typing bursts merged,augmented with pacing,scripted,os,script,llm,fill,,both tasks,20,0.965,0.7736040179750348,0.9997767949082453,0.865,0.6391456728851215,0.9745290124624377
+typing bursts merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,1.0,0.8315665290169146,1.0,0.975,0.7891813637507348,0.9999757535215408
+typing bursts merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.77,0.5303789282316478,0.9255356747014263,0.38,0.17601599638288454,0.6207958152282794
+typing bursts merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.98,0.7972188891569127,0.999996390301008,0.95,0.7512672372279722,0.9987349105020502
+typing bursts merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.5,0.27195784956079183,0.7280421504392081,0.485,0.25933887962980284,0.7152489234459063
+typing bursts merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.09,0.009302995928294894,0.30393568067533794,0.0,0.0,0.16843347098308528
+typing bursts merged,pacing features only,scripted,cdp,script,llm,fill,,both tasks,20,0.39,0.18356038590641666,0.6301669841310882,0.045,0.0007988815952136429,0.24140889189590287
+typing bursts merged,pacing features only,scripted,cdp,script,human,keys,,both tasks,22,0.022727272727272728,2.206733239835081e-05,0.19343736468331,0.0,0.0,0.15437251281557454
+typing bursts merged,pacing features only,scripted,cdp,script,llm,keys,,both tasks,20,0.445,0.22654810695672561,0.6802834452934787,0.19,0.05192711729217445,0.4253607386851195
+typing bursts merged,pacing features only,scripted,os,script,human,keys,,both tasks,22,0.01818181818181818,3.2860074876843295e-06,0.186023741492582,0.0,0.0,0.15437251281557454
+typing bursts merged,pacing features only,scripted,os,script,llm,keys,,both tasks,20,0.46,0.23869700984316342,0.6935405502480669,0.22,0.06861030543709655,0.4587390670305569
+typing bursts merged,pacing features only,scripted,os,script,llm,fill,,both tasks,20,0.435,0.21854847813670245,0.6713482736639915,0.04,0.00045470376851138657,0.2339667282147952
+typing bursts merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.28,0.1056505539870809,0.5223888250684063,0.055,0.00185708396936632,0.25594724436818256
+typing bursts merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.05,0.0012650894979498038,0.24873276277202777,0.0,0.0,0.16843347098308528
+typing bursts merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.91,0.6960643193246622,0.9906970040717051,0.29,0.11223739658569766,0.532636791354574
+typing bursts merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.095,0.010781351374057545,0.3104910882568748,0.02,3.609698992024551e-06,0.20278111084308734
+typing bursts merged,pacing features only,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.01,3.1234939669769443e-10,0.18610602437528048,0.0,0.0,0.16843347098308528
+both merged,standard,scripted,cdp,script,llm,fill,,both tasks,20,0.04,0.00045470376851138657,0.2339667282147952,0.0,0.0,0.16843347098308528
+both merged,standard,scripted,cdp,script,human,keys,,both tasks,22,0.045454545454545456,0.0011501475265735751,0.22844439766763341,0.0,0.0,0.15437251281557454
+both merged,standard,scripted,cdp,script,llm,keys,,both tasks,20,0.01,3.1234939669769443e-10,0.18610602437528048,0.0,0.0,0.16843347098308528
+both merged,standard,scripted,os,script,human,keys,,both tasks,22,0.03636363636363636,0.00041356528119212407,0.2148035042752432,0.0,0.0,0.15437251281557454
+both merged,standard,scripted,os,script,llm,keys,,both tasks,20,0.13,0.023389891362559555,0.35473990816872625,0.025,2.4246478459242733e-05,0.2108186362492652
+both merged,standard,scripted,os,script,llm,fill,,both tasks,20,0.165,0.03915944669336616,0.3966223051825762,0.01,3.1234939669769443e-10,0.18610602437528048
+both merged,standard,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+both merged,standard,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+both merged,standard,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.0,0.0,0.16843347098308528,0.0,0.0,0.16843347098308528
+both merged,standard,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.005,2.8318529280204573e-18,0.1774129143346223,0.0,0.0,0.16843347098308528
+both merged,standard,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.1,0.012348527170294808,0.31698271401908235,0.0,0.0,0.16843347098308528
+both merged,augmented,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,0.79,0.5522616785794241,0.9371022258540408
+both merged,augmented,scripted,cdp,script,human,keys,,both tasks,22,0.045454545454545456,0.0011501475265735751,0.22844439766763341,0.0,0.0,0.15437251281557454
+both merged,augmented,scripted,cdp,script,llm,keys,,both tasks,20,0.63,0.38865697025000007,0.8314417141958361,0.45,0.2305778967759241,0.6847218669594515
+both merged,augmented,scripted,os,script,human,keys,,both tasks,22,0.10454545454545454,0.01590889323939653,0.309345258516135,0.004545454545454545,2.5796153260876072e-18,0.16264227819515334
+both merged,augmented,scripted,os,script,llm,keys,,both tasks,20,0.44,0.22253827083893504,0.6758255939276805,0.32,0.1326293909971872,0.5628159150863703
+both merged,augmented,scripted,os,script,llm,fill,,both tasks,20,0.995,0.8225870856653776,1.0,0.745,0.5036658266169729,0.9103226994945857
+both merged,augmented,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.345,0.15030370066391857,0.5873472093276404,0.095,0.010781351374057545,0.3104910882568748
+both merged,augmented,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.075,0.005449032581426599,0.28385325730425237,0.015,1.5653008528944196e-07,0.19455182800116233
+both merged,augmented,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.985,0.8054481719988376,0.9999998434699147,0.42,0.2067003543761859,0.6577990228875668
+both merged,augmented,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.16,0.036745636118851205,0.3907636171060856,0.025,2.4246478459242733e-05,0.2108186362492652
+both merged,augmented,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.07,0.004375194563796148,0.2770074171997658,0.005,2.8318529280204573e-18,0.1774129143346223
+both merged,augmented with pacing,scripted,cdp,script,llm,fill,,both tasks,20,1.0,0.8315665290169146,1.0,1.0,0.8315665290169146,1.0
+both merged,augmented with pacing,scripted,cdp,script,human,keys,,both tasks,22,0.6136363636363636,0.38485935537880156,0.8106771105117594,0.33181818181818185,0.1484494323798055,0.5623162006553932
+both merged,augmented with pacing,scripted,cdp,script,llm,keys,,both tasks,20,0.99,0.8138939756247194,0.9999999996876506,0.93,0.7229925828002342,0.9956248054362039
+both merged,augmented with pacing,scripted,os,script,human,keys,,both tasks,22,0.08181818181818182,0.00844487098439176,0.279521753019018,0.00909090909090909,2.8446571867577944e-10,0.17065156349905083
+both merged,augmented with pacing,scripted,os,script,llm,keys,,both tasks,20,0.51,0.28046733982625627,0.7364742021820664,0.38,0.17601599638288454,0.6207958152282794
+both merged,augmented with pacing,scripted,os,script,llm,fill,,both tasks,20,0.985,0.8054481719988376,0.9999998434699147,0.875,0.651422289141546,0.9786275119775252
+both merged,augmented with pacing,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,1.0,0.8315665290169146,1.0,0.965,0.7736040179750348,0.9997767949082453
+both merged,augmented with pacing,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.635,0.39341427366048576,0.8351375903842702,0.33,0.13962736774744838,0.5726941139735687
+both merged,augmented with pacing,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,1.0,0.8315665290169146,1.0,1.0,0.8315665290169146,1.0
+both merged,augmented with pacing,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.51,0.28046733982625627,0.7364742021820664,0.47,0.2468950154429351,0.7022818470678308
+both merged,augmented with pacing,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.095,0.010781351374057545,0.3104910882568748,0.02,3.609698992024551e-06,0.20278111084308734
+both merged,pacing features only,scripted,cdp,script,llm,fill,,both tasks,20,0.465,0.24278618449440148,0.6979208626705469,0.22,0.06861030543709655,0.4587390670305569
+both merged,pacing features only,scripted,cdp,script,human,keys,,both tasks,22,0.02727272727272727,7.988971670849734e-05,0.20069537777760443,0.0,0.0,0.15437251281557454
+both merged,pacing features only,scripted,cdp,script,llm,keys,,both tasks,20,0.545,0.3108591074334059,0.7653724431574036,0.255,0.08967730050541436,0.4963341733830271
+both merged,pacing features only,scripted,os,script,human,keys,,both tasks,22,0.03636363636363636,0.00041356528119212407,0.2148035042752432,0.0,0.0,0.15437251281557454
+both merged,pacing features only,scripted,os,script,llm,keys,,both tasks,20,0.44,0.22253827083893504,0.6758255939276805,0.22,0.06861030543709655,0.4587390670305569
+both merged,pacing features only,scripted,os,script,llm,fill,,both tasks,20,0.515,0.2847510765540936,0.7406611203701972,0.245,0.08349659800500639,0.48573085669902777
+both merged,pacing features only,LLM,cdp,api:claude-opus-5-5,none,keys,,both tasks,20,0.125,0.021372488022474788,0.348577710858454,0.03,8.77982547141243e-05,0.2186846581091801
+both merged,pacing features only,LLM,cdp,oai:qwen4,none,keys,,both tasks,20,0.045,0.0007988815952136429,0.24140889189590287,0.0,0.0,0.16843347098308528
+both merged,pacing features only,LLM,cdp,ollama:gemma3:12b,none,keys,,both tasks,20,0.52,0.2890541262941249,0.74482858607158,0.205,0.06009680447273702,0.4421919310765564
+both merged,pacing features only,LLM,os,api:claude-opus-5-5,none,keys,,both tasks,20,0.055,0.00185708396936632,0.25594724436818256,0.01,3.1234939669769443e-10,0.18610602437528048
+both merged,pacing features only,LLM,os,oai:qwen4,none,keys,,both tasks,20,0.025,2.4246478459242733e-05,0.2108186362492652,0.0,0.0,0.16843347098308528

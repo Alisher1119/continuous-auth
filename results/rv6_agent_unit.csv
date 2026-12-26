@@ -1,0 +1,25 @@
+comparison,metric,n_agents,difference,ci_low,ci_high,agents_better,p_wilcoxon_exact,p_holm
+as published: augmented - pacing features only,tpr_at_5fpr,7,0.03163969891478781,0.006545673633521003,0.06387520537943217,6,0.03125,0.375
+as published: augmented - pacing features only,tpr_at_1fpr,7,0.03544947585926182,-0.033491348278370775,0.10241732334228715,5,0.375,0.9375
+"as published: augmented - augmented, pacing features only",tpr_at_5fpr,7,0.02458809680331873,0.005161241923202743,0.053029213997451814,6,0.03125,0.375
+"as published: augmented - augmented, pacing features only",tpr_at_1fpr,7,0.02172621359535238,-0.04270836889259338,0.08199777472106189,5,0.46875,0.9375
+"as published: augmented - one detector per group, maximum",tpr_at_5fpr,7,0.0740078197134096,0.0196181508823583,0.1378942226368726,7,0.015625,0.375
+"as published: augmented - one detector per group, maximum",tpr_at_1fpr,7,0.18551995089915757,0.07692042239409526,0.2890371904575659,6,0.046875,0.375
+"as published: augmented - one detector per group, mean",tpr_at_5fpr,7,0.07096848175479264,0.02399419167415121,0.12525939873897737,7,0.015625,0.375
+"as published: augmented - one detector per group, mean",tpr_at_1fpr,7,0.5030885922937788,0.4291753486544097,0.5782331838381296,7,0.015625,0.375
+as published: augmented - group masking,tpr_at_5fpr,7,0.1253830835797525,0.0845628314529823,0.1811751220814787,7,0.015625,0.375
+as published: augmented - group masking,tpr_at_1fpr,7,0.50294262841479,0.40540629568295544,0.6081657733899788,7,0.015625,0.375
+typing bursts merged: augmented - pacing features only,tpr_at_5fpr,7,0.17267315567127314,0.12025799880079047,0.23619223920958762,7,0.015625,0.375
+typing bursts merged: augmented - pacing features only,tpr_at_1fpr,7,0.25561804412176337,0.19385363933098826,0.32875470879689134,7,0.015625,0.375
+"typing bursts merged: augmented - augmented, pacing features only",tpr_at_5fpr,7,0.17599044483018655,0.11833609055644287,0.24310147891811093,7,0.015625,0.375
+"typing bursts merged: augmented - augmented, pacing features only",tpr_at_1fpr,7,0.2513265762277755,0.19280040880642785,0.31975642597850357,7,0.015625,0.375
+"typing bursts merged: augmented - one detector per group, maximum",tpr_at_5fpr,7,0.2613959837398474,0.20948007459138326,0.31625274377093593,7,0.015625,0.375
+"typing bursts merged: augmented - one detector per group, maximum",tpr_at_1fpr,7,0.29627445736681846,0.2220975080551181,0.3787227897170566,7,0.015625,0.375
+"typing bursts merged: augmented - one detector per group, mean",tpr_at_5fpr,7,0.27125813394562165,0.21675773310992844,0.32789363328449384,7,0.015625,0.375
+"typing bursts merged: augmented - one detector per group, mean",tpr_at_1fpr,7,0.312869194407452,0.20914494146406581,0.41972506700028583,7,0.015625,0.375
+typing bursts merged: augmented - group masking,tpr_at_5fpr,7,0.2837203453123089,0.22059510601016155,0.34758296366895325,7,0.015625,0.375
+typing bursts merged: augmented - group masking,tpr_at_1fpr,7,0.27699709047421583,0.18364251177414825,0.37833703612396247,7,0.015625,0.375
+augmented: press and click merged - as published,tpr_at_5fpr,7,-0.006883428727998837,-0.03932531297141273,0.026559577939621826,1,0.3125,0.9375
+augmented: press and click merged - as published,tpr_at_1fpr,7,-0.1152595661374771,-0.193735382826214,-0.030916128741593964,1,0.046875,0.375
+augmented: typing bursts merged - as published,tpr_at_5fpr,7,-0.2511817426908007,-0.34631617526753,-0.1683026088862635,0,0.015625,0.375
+augmented: typing bursts merged - as published,tpr_at_1fpr,7,-0.38506988570740946,-0.506515104774972,-0.2701349523603331,0,0.015625,0.375

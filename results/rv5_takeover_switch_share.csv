@@ -1,0 +1,145 @@
+source,input,mouse,model,window_fpr,agent_part,mean,size
+FP-Agent agents,,as recorded,hardened,0.005,0-10 s,0.10966057441253264,383
+FP-Agent agents,,as recorded,hardened,0.005,10-20 s,0.23291139240506328,395
+FP-Agent agents,,as recorded,hardened,0.005,20-30 s,0.4527777777777778,360
+FP-Agent agents,,as recorded,hardened,0.01,0-10 s,0.1409921671018277,383
+FP-Agent agents,,as recorded,hardened,0.01,10-20 s,0.28860759493670884,395
+FP-Agent agents,,as recorded,hardened,0.01,20-30 s,0.5333333333333333,360
+FP-Agent agents,,as recorded,hardened,0.05,0-10 s,0.24804177545691905,383
+FP-Agent agents,,as recorded,hardened,0.05,10-20 s,0.44050632911392407,395
+FP-Agent agents,,as recorded,hardened,0.05,20-30 s,0.6916666666666667,360
+FP-Agent agents,,as recorded,naive,0.005,0-10 s,0.06005221932114883,383
+FP-Agent agents,,as recorded,naive,0.005,10-20 s,0.0759493670886076,395
+FP-Agent agents,,as recorded,naive,0.005,20-30 s,0.20555555555555555,360
+FP-Agent agents,,as recorded,naive,0.01,0-10 s,0.07571801566579635,383
+FP-Agent agents,,as recorded,naive,0.01,10-20 s,0.08860759493670886,395
+FP-Agent agents,,as recorded,naive,0.01,20-30 s,0.23055555555555557,360
+FP-Agent agents,,as recorded,naive,0.05,0-10 s,0.15926892950391644,383
+FP-Agent agents,,as recorded,naive,0.05,10-20 s,0.24050632911392406,395
+FP-Agent agents,,as recorded,naive,0.05,20-30 s,0.425,360
+FP-Agent agents,,victim's mouse,hardened,0.005,0-10 s,0.10443864229765012,383
+FP-Agent agents,,victim's mouse,hardened,0.005,10-20 s,0.22531645569620254,395
+FP-Agent agents,,victim's mouse,hardened,0.005,20-30 s,0.45,360
+FP-Agent agents,,victim's mouse,hardened,0.01,0-10 s,0.13838120104438642,383
+FP-Agent agents,,victim's mouse,hardened,0.01,10-20 s,0.28354430379746837,395
+FP-Agent agents,,victim's mouse,hardened,0.01,20-30 s,0.5361111111111111,360
+FP-Agent agents,,victim's mouse,hardened,0.05,0-10 s,0.2454308093994778,383
+FP-Agent agents,,victim's mouse,hardened,0.05,10-20 s,0.4379746835443038,395
+FP-Agent agents,,victim's mouse,hardened,0.05,20-30 s,0.6944444444444444,360
+FP-Agent agents,,victim's mouse,naive,0.005,0-10 s,0.010443864229765013,383
+FP-Agent agents,,victim's mouse,naive,0.005,10-20 s,0.005063291139240506,395
+FP-Agent agents,,victim's mouse,naive,0.005,20-30 s,0.011111111111111112,360
+FP-Agent agents,,victim's mouse,naive,0.01,0-10 s,0.013054830287206266,383
+FP-Agent agents,,victim's mouse,naive,0.01,10-20 s,0.005063291139240506,395
+FP-Agent agents,,victim's mouse,naive,0.01,20-30 s,0.022222222222222223,360
+FP-Agent agents,,victim's mouse,naive,0.05,0-10 s,0.03655352480417755,383
+FP-Agent agents,,victim's mouse,naive,0.05,10-20 s,0.05822784810126582,395
+FP-Agent agents,,victim's mouse,naive,0.05,20-30 s,0.1,360
+LLM agents,cdp,as recorded,hardened,0.005,0-10 s,0.021621621621621623,185
+LLM agents,cdp,as recorded,hardened,0.005,10-20 s,0.023121387283236993,173
+LLM agents,cdp,as recorded,hardened,0.005,20-30 s,0.05232558139534884,172
+LLM agents,cdp,as recorded,hardened,0.01,0-10 s,0.02702702702702703,185
+LLM agents,cdp,as recorded,hardened,0.01,10-20 s,0.046242774566473986,173
+LLM agents,cdp,as recorded,hardened,0.01,20-30 s,0.0872093023255814,172
+LLM agents,cdp,as recorded,hardened,0.05,0-10 s,0.0918918918918919,185
+LLM agents,cdp,as recorded,hardened,0.05,10-20 s,0.12138728323699421,173
+LLM agents,cdp,as recorded,hardened,0.05,20-30 s,0.11627906976744186,172
+LLM agents,cdp,as recorded,naive,0.005,0-10 s,0.005405405405405406,185
+LLM agents,cdp,as recorded,naive,0.005,10-20 s,0.011560693641618497,173
+LLM agents,cdp,as recorded,naive,0.005,20-30 s,0.0,172
+LLM agents,cdp,as recorded,naive,0.01,0-10 s,0.005405405405405406,185
+LLM agents,cdp,as recorded,naive,0.01,10-20 s,0.011560693641618497,173
+LLM agents,cdp,as recorded,naive,0.01,20-30 s,0.0,172
+LLM agents,cdp,as recorded,naive,0.05,0-10 s,0.04864864864864865,185
+LLM agents,cdp,as recorded,naive,0.05,10-20 s,0.023121387283236993,173
+LLM agents,cdp,as recorded,naive,0.05,20-30 s,0.0,172
+LLM agents,cdp,victim's mouse,hardened,0.005,0-10 s,0.032432432432432434,185
+LLM agents,cdp,victim's mouse,hardened,0.005,10-20 s,0.04046242774566474,173
+LLM agents,cdp,victim's mouse,hardened,0.005,20-30 s,0.0755813953488372,172
+LLM agents,cdp,victim's mouse,hardened,0.01,0-10 s,0.03783783783783784,185
+LLM agents,cdp,victim's mouse,hardened,0.01,10-20 s,0.06936416184971098,173
+LLM agents,cdp,victim's mouse,hardened,0.01,20-30 s,0.10465116279069768,172
+LLM agents,cdp,victim's mouse,hardened,0.05,0-10 s,0.11351351351351352,185
+LLM agents,cdp,victim's mouse,hardened,0.05,10-20 s,0.16184971098265896,173
+LLM agents,cdp,victim's mouse,hardened,0.05,20-30 s,0.1511627906976744,172
+LLM agents,cdp,victim's mouse,naive,0.005,0-10 s,0.005405405405405406,185
+LLM agents,cdp,victim's mouse,naive,0.005,10-20 s,0.0,173
+LLM agents,cdp,victim's mouse,naive,0.005,20-30 s,0.01744186046511628,172
+LLM agents,cdp,victim's mouse,naive,0.01,0-10 s,0.010810810810810811,185
+LLM agents,cdp,victim's mouse,naive,0.01,10-20 s,0.0,173
+LLM agents,cdp,victim's mouse,naive,0.01,20-30 s,0.01744186046511628,172
+LLM agents,cdp,victim's mouse,naive,0.05,0-10 s,0.10270270270270271,185
+LLM agents,cdp,victim's mouse,naive,0.05,10-20 s,0.057803468208092484,173
+LLM agents,cdp,victim's mouse,naive,0.05,20-30 s,0.08139534883720931,172
+LLM agents,os,as recorded,hardened,0.005,0-10 s,0.0,104
+LLM agents,os,as recorded,hardened,0.005,10-20 s,0.013157894736842105,76
+LLM agents,os,as recorded,hardened,0.005,20-30 s,0.0,80
+LLM agents,os,as recorded,hardened,0.01,0-10 s,0.009615384615384616,104
+LLM agents,os,as recorded,hardened,0.01,10-20 s,0.013157894736842105,76
+LLM agents,os,as recorded,hardened,0.01,20-30 s,0.0,80
+LLM agents,os,as recorded,hardened,0.05,0-10 s,0.125,104
+LLM agents,os,as recorded,hardened,0.05,10-20 s,0.10526315789473684,76
+LLM agents,os,as recorded,hardened,0.05,20-30 s,0.0,80
+LLM agents,os,as recorded,naive,0.005,0-10 s,0.009615384615384616,104
+LLM agents,os,as recorded,naive,0.005,10-20 s,0.0,76
+LLM agents,os,as recorded,naive,0.005,20-30 s,0.0,80
+LLM agents,os,as recorded,naive,0.01,0-10 s,0.009615384615384616,104
+LLM agents,os,as recorded,naive,0.01,10-20 s,0.0,76
+LLM agents,os,as recorded,naive,0.01,20-30 s,0.0,80
+LLM agents,os,as recorded,naive,0.05,0-10 s,0.019230769230769232,104
+LLM agents,os,as recorded,naive,0.05,10-20 s,0.013157894736842105,76
+LLM agents,os,as recorded,naive,0.05,20-30 s,0.0,80
+LLM agents,os,victim's mouse,hardened,0.005,0-10 s,0.009615384615384616,104
+LLM agents,os,victim's mouse,hardened,0.005,10-20 s,0.013157894736842105,76
+LLM agents,os,victim's mouse,hardened,0.005,20-30 s,0.0,80
+LLM agents,os,victim's mouse,hardened,0.01,0-10 s,0.057692307692307696,104
+LLM agents,os,victim's mouse,hardened,0.01,10-20 s,0.02631578947368421,76
+LLM agents,os,victim's mouse,hardened,0.01,20-30 s,0.0,80
+LLM agents,os,victim's mouse,hardened,0.05,0-10 s,0.1346153846153846,104
+LLM agents,os,victim's mouse,hardened,0.05,10-20 s,0.11842105263157894,76
+LLM agents,os,victim's mouse,hardened,0.05,20-30 s,0.0125,80
+LLM agents,os,victim's mouse,naive,0.005,0-10 s,0.009615384615384616,104
+LLM agents,os,victim's mouse,naive,0.005,10-20 s,0.0,76
+LLM agents,os,victim's mouse,naive,0.005,20-30 s,0.0,80
+LLM agents,os,victim's mouse,naive,0.01,0-10 s,0.019230769230769232,104
+LLM agents,os,victim's mouse,naive,0.01,10-20 s,0.0,76
+LLM agents,os,victim's mouse,naive,0.01,20-30 s,0.0,80
+LLM agents,os,victim's mouse,naive,0.05,0-10 s,0.038461538461538464,104
+LLM agents,os,victim's mouse,naive,0.05,10-20 s,0.039473684210526314,76
+LLM agents,os,victim's mouse,naive,0.05,20-30 s,0.0125,80
+other person (control),,as recorded,hardened,0.005,0-10 s,0.0,379
+other person (control),,as recorded,hardened,0.005,10-20 s,0.005479452054794521,365
+other person (control),,as recorded,hardened,0.005,20-30 s,0.01015228426395939,394
+other person (control),,as recorded,hardened,0.01,0-10 s,0.0,379
+other person (control),,as recorded,hardened,0.01,10-20 s,0.00821917808219178,365
+other person (control),,as recorded,hardened,0.01,20-30 s,0.01015228426395939,394
+other person (control),,as recorded,hardened,0.05,0-10 s,0.0712401055408971,379
+other person (control),,as recorded,hardened,0.05,10-20 s,0.06301369863013699,365
+other person (control),,as recorded,hardened,0.05,20-30 s,0.048223350253807105,394
+other person (control),,as recorded,naive,0.005,0-10 s,0.002638522427440633,379
+other person (control),,as recorded,naive,0.005,10-20 s,0.0027397260273972603,365
+other person (control),,as recorded,naive,0.005,20-30 s,0.0,394
+other person (control),,as recorded,naive,0.01,0-10 s,0.002638522427440633,379
+other person (control),,as recorded,naive,0.01,10-20 s,0.0027397260273972603,365
+other person (control),,as recorded,naive,0.01,20-30 s,0.0,394
+other person (control),,as recorded,naive,0.05,0-10 s,0.0158311345646438,379
+other person (control),,as recorded,naive,0.05,10-20 s,0.00821917808219178,365
+other person (control),,as recorded,naive,0.05,20-30 s,0.007614213197969543,394
+other person (control),,victim's mouse,hardened,0.005,0-10 s,0.013192612137203167,379
+other person (control),,victim's mouse,hardened,0.005,10-20 s,0.019178082191780823,365
+other person (control),,victim's mouse,hardened,0.005,20-30 s,0.050761421319796954,394
+other person (control),,victim's mouse,hardened,0.01,0-10 s,0.018469656992084433,379
+other person (control),,victim's mouse,hardened,0.01,10-20 s,0.0410958904109589,365
+other person (control),,victim's mouse,hardened,0.01,20-30 s,0.06852791878172589,394
+other person (control),,victim's mouse,hardened,0.05,0-10 s,0.09234828496042216,379
+other person (control),,victim's mouse,hardened,0.05,10-20 s,0.12602739726027398,365
+other person (control),,victim's mouse,hardened,0.05,20-30 s,0.1751269035532995,394
+other person (control),,victim's mouse,naive,0.005,0-10 s,0.002638522427440633,379
+other person (control),,victim's mouse,naive,0.005,10-20 s,0.005479452054794521,365
+other person (control),,victim's mouse,naive,0.005,20-30 s,0.0025380710659898475,394
+other person (control),,victim's mouse,naive,0.01,0-10 s,0.010554089709762533,379
+other person (control),,victim's mouse,naive,0.01,10-20 s,0.005479452054794521,365
+other person (control),,victim's mouse,naive,0.01,20-30 s,0.0025380710659898475,394
+other person (control),,victim's mouse,naive,0.05,0-10 s,0.03430079155672823,379
+other person (control),,victim's mouse,naive,0.05,10-20 s,0.03561643835616438,365
+other person (control),,victim's mouse,naive,0.05,20-30 s,0.03299492385786802,394

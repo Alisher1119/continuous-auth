@@ -127,6 +127,23 @@ behavioural continuous authentication (CA). Paper at ICAIIT (accepted after thre
   impostors resampled): mean - verifier -5.6 points (-17.7 to -2.7), maximum - verifier -1.9 (-7.6 to -0.3), maximum - mean +3.7 (1.3 to 13.2).
   Verifier without mouse features on LLM agents with the victim's mouse (already in `rv3_ca_verifier_cols_ci.csv`): 27.8 / 20.2% (auto. / OS), fusion 33.1 / 23.1%,
   against 1.7 / 1.4% and 10.0 / 9.4% with all features.
+- Fifth set of reviewer checks (run 2026-12-26, 10 seeds; every repeated row reproduces its old CSV exactly; in Paper 1: abstract, contribution 3, new §4.13 / §5.11 with Table 17, §5.3, §5.7, §5.10, §6.3,
+  conclusion (33 pages); in Paper 2: abstract, §4.4, §5.1, §5.2 with Table 5, §5.3 with Table 8, §6.3, conclusion (28 pages, 13 tables)).
+  Definition of an action (`rc_pacing_definition.ipynb`, 10 min, needs `data/raw`; `rv5_pacing_def_*.csv`, `rv5_gain_over_pacing.csv`): the pacing features count the gaps between key presses (median gap 10 ms Browser Use, 21 ms Skyvern).
+  Three groups faked, augmented: published 94.8%, press and click merged 94.1%, typing bursts merged (keys < 1.5 s apart = one action) 69.7% (66.1-73.4), both 67.5%; pacing features alone 92.3 -> 52.1%.
+  So about 25 points of the 94.8% are typing rhythm. Gain over pacing alone, agent as unit: 2.5 (0.5-5.3), with bursts merged 17.6 (11.8-24.3). Replay of mouse events: 94.3 -> 65.1% (people 9.3 -> 24.8%).
+  Recordings with bursts merged, augmented: Gemma 3 95.0% (15.5%), Claude OS Shopping 0% (83%), Qwen4 at most 7.0%. Donor not repeated: full replay agents 23.7% (18.7-29.6), people 9.9% (7.2-12.5).
+  Fusion at 1% false rejections (`rc_reviewer_runs4.ipynb`, 0.5 min, `rv5_fusion_rules_ci.csv`): agent + victim's mouse / other humans: mean 82.8 / 24.6%, maximum 98.2 / 57.6%, either score 98.1 / 51.6%, verifier 2.6 / 65.6%; LLM agents + victim's mouse <= 3.6%.
+  Cost of fusion (`rv5_ca_fusion_cost_bias.csv`): -5.6 points, bootstrap mean -8.0 (thresholds re-estimated); bias-corrected 1.2-11.2, thresholds fixed 3.5-7.5, basic interval includes zero.
+  Takeover (`rc_takeover_checks.ipynb`, 3.5 min, `rv5_takeover_checks_ci.csv`; 5%/window, thresholds on all windows): random moment: window with the switch 45.8%, by the first full window 87.9% (85.0% victim's mouse); 21% of the takeovers have no
+  full window, where there is one 100 / 96.3%. LLM agents, switch on the border, first window: 4.2% (auto.) / 0.4% (OS), another person 5.4%. Another person with the victim's mouse: 25.0%, so the window-level detector reacts to the replacement.
+- Sixth set of reviewer checks (run 2026-12-26, `rc_reviewer_runs5.ipynb`, 9 min, 10 seeds, `rv6_*.csv`; every repeated row reproduces its old CSV exactly; in Paper 1: abstract, §4.4, §4.13, §5.1,
+  §5.3, §5.11 with Tables 18 and 19, §6.3, §6.4, conclusion (36 pages, 19 tables); Paper 2 only text and Table 8 from `rv5_*` (29 pages, 13 tables)).
+  Control for the feature-level attack (`rv6_people_control_ci.csv`): people's sessions with three groups of another participant, 5%: augmented 18.4% (16.3-20.4; same task 17.5%), pacing-aware 14.7%, masking 7.8%,
+  one detector per group 5.3 / 6.0% (max / mean), standard 6.0%; mouse only: augmented 7.1%. So the augmented detector partly reacts to groups that do not belong together.
+  Typing bursts merged, detectors trained again, three groups faked (`rv6_attacks_ci.csv`): augmented 69.7%, one per group 43.5 / 42.6%, masking 41.3%, pacing only 52.4%; gain with the agent as unit 26.1 / 27.1 / 28.4 points, 7 of 7 (`rv6_agent_unit.csv`);
+  control 13.8% against 5.4-9.2%. Mouse+keys+pacing: pacing-aware 59.2% = one per group 59.5 / 57.8%. The 69.7% belongs to a retrained detector, not to the published one.
+  Scripted agent, LLM-like waits, key by key (`rv6_harness_typing.csv`), augmented, published -> merged: Forums 0 -> 83 / 92% (auto. / OS), Shopping 65 / 64 -> 26 / 13%.
 - ClawBench: pacing-only ROC-AUC 0.963; FP-Agent→ClawBench transfer 0.87, 24% of ClawBench humans flagged at 0.5.
 
 Robustness (`rc_*.csv`): without 10 recorder / synthetic-input features unseen agents are still caught 100% (hardened detector,
